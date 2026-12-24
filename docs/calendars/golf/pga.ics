@@ -1,0 +1,598 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PGA Tour
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401850978@sports-teams-calendar
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261102
+SUMMARY:VidantaWorld Mexico Open (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
+ derboard?tournamentId=401850978
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401850978
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401850979@sports-teams-calendar
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261109
+SUMMARY:World Wide Technology Championship (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
+ derboard?tournamentId=401850979
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401850979
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401850980@sports-teams-calendar
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261117
+SUMMARY:Austin Championship pres. by Compliance Solutions (ESPN+ / Golf Cha
+ nnel)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, Golf Channel\nEarly and late 
+ rounds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/
+ golf/leaderboard?tournamentId=401850980
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401850980
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401850981@sports-teams-calendar
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261124
+SUMMARY:The RSM Classic (ESPN+ / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, Golf Channel\nEarly and late 
+ rounds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/
+ golf/leaderboard?tournamentId=401850981
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401850981
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401850982@sports-teams-calendar
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261207
+SUMMARY:Hero World Challenge (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401850982
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401850982
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401909147@sports-teams-calendar
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+SUMMARY:PGA Tour Q-School presented by Korn Ferry (CNBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CNBC\, Golf Channel\nEarly and late r
+ ounds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/g
+ olf/leaderboard?tournamentId=401909147
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401909147
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916371@sports-teams-calendar
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:The American Express (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916371
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916371
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916372@sports-teams-calendar
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:The Sentry (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916372
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916372
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916373@sports-teams-calendar
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:AT&T Pebble Beach Pro-Am (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916373
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916373
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916374@sports-teams-calendar
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:WM Phoenix Open (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916374
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916374
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916375@sports-teams-calendar
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:The Genesis Invitational (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916375
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916375
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916376@sports-teams-calendar
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Puerto Rico Open (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
+ derboard?tournamentId=401916376
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916377@sports-teams-calendar
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Cognizant Classic in The Palm Beaches (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916377
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916378@sports-teams-calendar
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Cadillac Championship (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916378
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916379@sports-teams-calendar
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:THE PLAYERS Championship (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916379
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916379
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916380@sports-teams-calendar
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Arnold Palmer Invitational pres. by Mastercard (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916380
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916381@sports-teams-calendar
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:Texas Children's Houston Open (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916381
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916381
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916382@sports-teams-calendar
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Valero Texas Open (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916382
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916382
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916383@sports-teams-calendar
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Masters Tournament
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401916383
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916383
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916384@sports-teams-calendar
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:RBC Heritage (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916384
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916384
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916385@sports-teams-calendar
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Zurich Classic of New Orleans (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916385
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916385
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916386@sports-teams-calendar
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270503
+SUMMARY:THE CJ CUP Byron Nelson (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916386
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916387@sports-teams-calendar
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Valspar Championship (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916387
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916387
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916388@sports-teams-calendar
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Truist Championship (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916388
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916388
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916389@sports-teams-calendar
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:ONEflight Myrtle Beach Classic (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
+ derboard?tournamentId=401916389
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916390@sports-teams-calendar
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:PGA Championship
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401916390
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916391@sports-teams-calendar
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Charles Schwab Challenge (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916391
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916391
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916392@sports-teams-calendar
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:the Memorial Tournament pres. by Workday (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916392
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916392
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916393@sports-teams-calendar
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:RBC Canadian Open (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916393
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916394@sports-teams-calendar
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:U.S. Open
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401916394
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916395@sports-teams-calendar
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:Travelers Championship (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916395
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916395
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916396@sports-teams-calendar
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:John Deere Classic (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916396
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916396
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916397@sports-teams-calendar
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:Genesis Scottish Open (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916397
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916397
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916398@sports-teams-calendar
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:ISCO Championship (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
+ derboard?tournamentId=401916398
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916398
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916399@sports-teams-calendar
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:The Open
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401916399
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916399
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916400@sports-teams-calendar
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:Corales Puntacana Championship (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
+ derboard?tournamentId=401916400
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916400
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916401@sports-teams-calendar
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:3M Open (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916401
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916401
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916402@sports-teams-calendar
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Sompo Championship (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916402
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916403@sports-teams-calendar
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270809
+SUMMARY:GO by Raymond James (CBS / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Golf Channel\, Paramount+\nEarl
+ y and late rounds are often on different channels.\n\nPGA Tour\nhttps://ww
+ w.espn.com/golf/leaderboard?tournamentId=401916403
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916403
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916404@sports-teams-calendar
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270816
+SUMMARY:FedEx St. Jude Championship (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916404
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916404
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916405@sports-teams-calendar
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270823
+SUMMARY:BMW Championship (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916405
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916405
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401916406@sports-teams-calendar
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:TOUR Championship (NBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Golf Channel\, Peacock\nEarly a
+ nd late rounds are often on different channels.\n\nPGA Tour\nhttps://www.e
+ spn.com/golf/leaderboard?tournamentId=401916406
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401916406
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401921676@sports-teams-calendar
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Ryder Cup
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401921676
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401921676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401948594@sports-teams-calendar
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:Biltmore Championship Asheville
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401948594
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401948594
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401948595@sports-teams-calendar
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Bank of Utah Championship
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401948595
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401948595
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401948596@sports-teams-calendar
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:Baycurrent Classic
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401948596
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401948596
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401948597@sports-teams-calendar
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:World Wide Technology Championship
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401948597
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401948597
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401948598@sports-teams-calendar
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:Butterfield Bermuda Championship
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401948598
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401948598
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401948599@sports-teams-calendar
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271122
+SUMMARY:The RSM Classic
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401948599
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401948599
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

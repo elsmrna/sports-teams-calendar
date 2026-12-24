@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LPGA Tour
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401835174@sports-teams-calendar
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261102
+SUMMARY:Maybank Championship (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/golf/le
+ aderboard?tournamentId=401835174
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401835174
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401835175@sports-teams-calendar
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261109
+SUMMARY:TOTO Japan Classic (Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
+ re often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/golf/le
+ aderboard?tournamentId=401835175
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401835175
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401835176@sports-teams-calendar
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261116
+SUMMARY:The ANNIKA driven by Gainbridge at Pelican (CNBC / Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nNational: CNBC\, Golf Channel\nEarly and late r
+ ounds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/
+ golf/leaderboard?tournamentId=401835176
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401835176
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401835177@sports-teams-calendar
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261123
+SUMMARY:CME Group Tour Championship (CNBC / NBC)
+DESCRIPTION:WHERE TO WATCH\nNational: CNBC\, NBC\, Golf Channel\, Peacock\n
+ Early and late rounds are often on different channels.\n\nLPGA Tour\nhttps
+ ://www.espn.com/golf/leaderboard?tournamentId=401835177
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401835177
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929307@sports-teams-calendar
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Hilton Grand Vacations Tournament of Champions (usually Golf Channe
+ l)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929307
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929307
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929308@sports-teams-calendar
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:Honda LPGA Thailand (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929308
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929308
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929309@sports-teams-calendar
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:HSBC Women's World Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929309
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929309
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929346@sports-teams-calendar
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Futu Ladies World Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929346
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929346
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929347@sports-teams-calendar
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Nanea Cup (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929347
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929310@sports-teams-calendar
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:LOTTE Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929310
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929310
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929311@sports-teams-calendar
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:Ford Championship pres. by Wild Horse Pass (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929311
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929311
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929312@sports-teams-calendar
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Fortinet Founders Cup (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929312
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929312
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929313@sports-teams-calendar
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:JM Eagle LA Championship pres. by Plastpro (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929313
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929314@sports-teams-calendar
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:The Chevron Championship
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/gol
+ f/leaderboard?tournamentId=401929314
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929314
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929315@sports-teams-calendar
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Riviera Maya Open at Mayakoba (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929315
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929315
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929316@sports-teams-calendar
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mizuho Americas Open (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929316
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929316
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929349@sports-teams-calendar
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:The Classic (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929349
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929349
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929317@sports-teams-calendar
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:U.S. Women's Open
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/gol
+ f/leaderboard?tournamentId=401929317
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929317
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929318@sports-teams-calendar
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270615
+SUMMARY:ShopRite LPGA Classic powered by Wakefern (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929318
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929321@sports-teams-calendar
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:Meijer LPGA Classic for Simply Give (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929321
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929323@sports-teams-calendar
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:KPMG Women's PGA Championship
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/gol
+ f/leaderboard?tournamentId=401929323
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929323
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929325@sports-teams-calendar
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+SUMMARY:The Amundi Evian Championship
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/gol
+ f/leaderboard?tournamentId=401929325
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929325
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929350@sports-teams-calendar
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:The Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929350
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929350
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929326@sports-teams-calendar
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:AIG Women's Open
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/gol
+ f/leaderboard?tournamentId=401929326
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929327@sports-teams-calendar
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270823
+SUMMARY:CPKC Women's Open (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929327
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929327
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929328@sports-teams-calendar
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:FM Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929328
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929328
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929329@sports-teams-calendar
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Hanwha LIFEPLUS International Crown
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/gol
+ f/leaderboard?tournamentId=401929329
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929329
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929330@sports-teams-calendar
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:The Standard Portland Classic (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929330
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929330
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929333@sports-teams-calendar
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270928
+SUMMARY:Walmart NW Arkansas Championship pres. by P&G (usually Golf Channel
+ )
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929333
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929333
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929334@sports-teams-calendar
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:Dow Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929334
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929334
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929337@sports-teams-calendar
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+SUMMARY:BMW Ladies Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929337
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929338@sports-teams-calendar
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:Buick LPGA Shanghai (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929338
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929338
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929339@sports-teams-calendar
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271101
+SUMMARY:Maybank Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929339
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929339
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929341@sports-teams-calendar
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:KONAMI CHAMPIONSHIP (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929341
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929341
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929343@sports-teams-calendar
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:The ANNIKA driven by Gainbridge at Pelican (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929343
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929343
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T174955Z
+UID:espn-golf-401929344@sports-teams-calendar
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271122
+SUMMARY:CME Group Tour Championship (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nLPGA Tour\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401929344
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401929344
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

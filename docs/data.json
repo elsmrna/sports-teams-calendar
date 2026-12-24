@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T17:03:29.364Z",
+ "updated": "2026-12-24T17:49:55.763Z",
  "leagues": [
   {
    "key": "nfl",
    "name": "NFL",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "22",
@@ -907,7 +907,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "1",
@@ -1934,7 +1934,7 @@
   {
    "key": "mlb",
    "name": "MLB",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "29",
@@ -2961,7 +2961,7 @@
   {
    "key": "nhl",
    "name": "NHL",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "25",
@@ -4056,7 +4056,7 @@
   {
    "key": "wnba",
    "name": "WNBA",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "20",
@@ -4573,7 +4573,7 @@
   {
    "key": "mls",
    "name": "MLS",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "18418",
@@ -5600,7 +5600,7 @@
   {
    "key": "nwsl",
    "name": "NWSL",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "21422",
@@ -6151,7 +6151,7 @@
   {
    "key": "unrivaled",
    "name": "Unrivaled",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "breeze",
@@ -6430,7 +6430,7 @@
   {
    "key": "pwhl",
    "name": "PWHL",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "135279",
@@ -6845,7 +6845,7 @@
   {
    "key": "tgl",
    "name": "TGL",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "130349",
@@ -7076,9 +7076,169 @@
    ]
   },
   {
+   "key": "golf",
+   "name": "Golf tours",
+   "noun": "tournament",
+   "updated": "2026-12-24T17:49:55.763Z",
+   "teams": [
+    {
+     "id": "dpworld",
+     "name": "DP World Tour",
+     "short": "DP World Tour",
+     "abbr": "DP World Tour",
+     "color": "1f5f4a",
+     "games": 29,
+     "next": [
+      {
+       "start": "2027-01-15T05:00:00.000Z",
+       "allDay": "2027-01-15",
+       "lastDay": "2027-01-17",
+       "where": "",
+       "title": "Team Cup"
+      },
+      {
+       "start": "2027-01-21T05:00:00.000Z",
+       "allDay": "2027-01-21",
+       "lastDay": "2027-01-24",
+       "where": "usually Golf Channel",
+       "title": "Hero Dubai Desert Classic"
+      },
+      {
+       "start": "2027-01-28T05:00:00.000Z",
+       "allDay": "2027-01-28",
+       "lastDay": "2027-01-31",
+       "where": "usually Golf Channel",
+       "title": "Bapco Energies Bahrain Championship"
+      },
+      {
+       "start": "2027-02-03T05:00:00.000Z",
+       "allDay": "2027-02-03",
+       "lastDay": "2027-02-06",
+       "where": "usually Golf Channel",
+       "title": "Qatar Masters"
+      }
+     ]
+    },
+    {
+     "id": "lpga",
+     "name": "LPGA Tour",
+     "short": "LPGA Tour",
+     "abbr": "LPGA Tour",
+     "color": "0a5cab",
+     "games": 32,
+     "next": [
+      {
+       "start": "2027-02-04T05:00:00.000Z",
+       "allDay": "2027-02-04",
+       "lastDay": "2027-02-07",
+       "where": "usually Golf Channel",
+       "title": "Hilton Grand Vacations Tournament of Champions"
+      },
+      {
+       "start": "2027-02-18T05:00:00.000Z",
+       "allDay": "2027-02-18",
+       "lastDay": "2027-02-21",
+       "where": "usually Golf Channel",
+       "title": "Honda LPGA Thailand"
+      },
+      {
+       "start": "2027-02-25T05:00:00.000Z",
+       "allDay": "2027-02-25",
+       "lastDay": "2027-02-28",
+       "where": "usually Golf Channel",
+       "title": "HSBC Women's World Championship"
+      },
+      {
+       "start": "2027-03-04T05:00:00.000Z",
+       "allDay": "2027-03-04",
+       "lastDay": "2027-03-07",
+       "where": "usually Golf Channel",
+       "title": "Futu Ladies World Championship"
+      }
+     ]
+    },
+    {
+     "id": "pga",
+     "name": "PGA Tour",
+     "short": "PGA Tour",
+     "abbr": "PGA Tour",
+     "color": "003865",
+     "games": 43,
+     "next": [
+      {
+       "start": "2027-01-21T05:00:00.000Z",
+       "allDay": "2027-01-21",
+       "lastDay": "2027-01-24",
+       "where": "NBC / Golf Channel",
+       "title": "The American Express"
+      },
+      {
+       "start": "2027-01-27T05:00:00.000Z",
+       "allDay": "2027-01-27",
+       "lastDay": "2027-01-30",
+       "where": "CBS / Golf Channel",
+       "title": "The Sentry"
+      },
+      {
+       "start": "2027-02-04T05:00:00.000Z",
+       "allDay": "2027-02-04",
+       "lastDay": "2027-02-07",
+       "where": "CBS / Golf Channel",
+       "title": "AT&T Pebble Beach Pro-Am"
+      },
+      {
+       "start": "2027-02-11T05:00:00.000Z",
+       "allDay": "2027-02-11",
+       "lastDay": "2027-02-14",
+       "where": "CBS / Golf Channel",
+       "title": "WM Phoenix Open"
+      }
+     ]
+    },
+    {
+     "id": "champions",
+     "name": "PGA Tour Champions",
+     "short": "PGA Tour Champions",
+     "abbr": "PGA Tour Champions",
+     "color": "7a1f2b",
+     "games": 27,
+     "next": [
+      {
+       "start": "2027-01-14T05:00:00.000Z",
+       "allDay": "2027-01-14",
+       "lastDay": "2027-01-16",
+       "where": "usually Golf Channel",
+       "title": "Sony Championship Hawaii"
+      },
+      {
+       "start": "2027-01-21T05:00:00.000Z",
+       "allDay": "2027-01-21",
+       "lastDay": "2027-01-23",
+       "where": "usually Golf Channel",
+       "title": "Mitsubishi Electric Championship at Hualalai"
+      },
+      {
+       "start": "2027-02-12T05:00:00.000Z",
+       "allDay": "2027-02-12",
+       "lastDay": "2027-02-14",
+       "where": "usually Golf Channel",
+       "title": "Chubb Classic"
+      },
+      {
+       "start": "2027-03-05T05:00:00.000Z",
+       "allDay": "2027-03-05",
+       "lastDay": "2027-03-07",
+       "where": "usually Golf Channel",
+       "title": "James Hardie Pro-Football HOF Invitational"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "key": "gleague",
    "name": "NBA G League",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "2",
@@ -8139,7 +8299,7 @@
   {
    "key": "nll",
    "name": "NLL",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "125429",
@@ -8554,7 +8714,7 @@
   {
    "key": "pll",
    "name": "Premier Lacrosse League",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "122997",
@@ -8633,7 +8793,7 @@
   {
    "key": "ufl",
    "name": "UFL",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "126073",
@@ -8712,7 +8872,7 @@
   {
    "key": "epl",
    "name": "Premier League",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "349",
@@ -9399,7 +9559,7 @@
   {
    "key": "wsl",
    "name": "Women’s Super League",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "19973",
@@ -9882,7 +10042,7 @@
   {
    "key": "laliga",
    "name": "La Liga",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "96",
@@ -10569,7 +10729,7 @@
   {
    "key": "seriea",
    "name": "Serie A",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "103",
@@ -11256,7 +11416,7 @@
   {
    "key": "bundesliga",
    "name": "Bundesliga",
-   "updated": "2026-12-24T17:03:29.364Z",
+   "updated": "2026-12-24T17:49:55.763Z",
    "teams": [
     {
      "id": "598",
