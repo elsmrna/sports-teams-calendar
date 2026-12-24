@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { toGame, describe } from '../lib/games.mjs';
 import { toICS } from '../lib/ics.mjs';
 import { months } from '../lib/feed.mjs';
+import { toTournament } from '../lib/tours.mjs';
 import { parseUnrivaled, toUTC } from '../lib/unrivaled.mjs';
 
 const cast = (name, market = 'National', type = 'TV') => ({ type: { shortName: type }, market: { type: market }, media: { shortName: name } });
@@ -112,4 +113,17 @@ test('Unrivaled games are read from the schedule page', () => {
   // An unreadable upcoming game, or an empty page, must not wipe the calendars.
   assert.throws(() => parseUnrivaled(night('2027-01-19', 'Something new'), now));
   assert.throws(() => parseUnrivaled('<html></html>', now));
+});
+
+test('golf tournaments are one multi-day event, with the usual channel marked', () => {
+  const e = (name, names = []) => ({ id: '9', name, date: '2027-03-11T05:00Z', endDate: '2027-03-14T05:00Z',
+    status: { type: { name: 'STATUS_SCHEDULED' } }, competitions: [{ broadcasts: [{ market: 'national', names }] }] });
+  const tour = { id: 'lpga', name: 'LPGA Tour', usual: 'Golf Channel' };
+  const g = toTournament(e('THE PLAYERS', ['NBC', 'Golf Chnl', 'Peacock']), { id: 'pga', name: 'PGA Tour' });
+  assert.equal(g.text.title, 'THE PLAYERS (NBC / Golf Channel)');
+  assert.match(toICS('X', [{ uid: 'a', hours: 24, ...g, ...g.text }]), /DTSTART;VALUE=DATE:20270311\r\nDTEND;VALUE=DATE:20270315/);
+  assert.equal(toTournament(e('Nanea Cup'), tour).text.title, 'Nanea Cup (usually Golf Channel)');
+  assert.equal(toTournament(e("U.S. Women's Open"), tour).text.title, "U.S. Women's Open");
+  // Events ESPN lists without a competition, like the Ryder Cup.
+  assert.equal(toTournament({ ...e('Ryder Cup'), competitions: undefined }, tour).text.title, 'Ryder Cup');
 });

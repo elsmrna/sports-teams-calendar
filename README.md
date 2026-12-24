@@ -3,7 +3,7 @@
 Pick a team, get its games in your calendar with where to watch each one.
 Covers the NFL, NBA, MLB, NHL, WNBA, MLS, NWSL, Unrivaled, PWHL, TGL, NBA G League,
 NLL, Premier Lacrosse League, UFL, Premier League, Women's Super League, La Liga,
-Serie A and Bundesliga. Soccer teams' calendars include the main cups they play in.
+Serie A and Bundesliga, plus the PGA, LPGA, Champions and DP World golf tours. Soccer teams' calendars include the main cups they play in.
 
 Twice a day, GitHub Actions reads ESPN's schedule feed (and Unrivaled's website), writes one calendar file
 per team into `docs/`, and publishes `docs/` as a website. There is no server.
@@ -26,6 +26,8 @@ To host your own copy, push it to a public GitHub repository and set
   `EVERY_GAME` in `lib/usual.mjs` fills them in, and expires on the same date.
 - **Unrivaled** isn't on ESPN, so `lib/unrivaled.mjs` reads its schedule page. If the
   page is redesigned, its calendars stay as they were until that file is updated.
+- **Golf tours:** `lib/tours.mjs` gives each tour one calendar. Its "usually Golf
+  Channel" labels stop applying on January 1, 2028.
 - **Adding a league:** add it to `lib/leagues.mjs`, if ESPN lists its games and channels.
 - **Streaming apps:** `lib/watch.mjs` maps channels to apps (NBC to Peacock, and so
   on). Edit it when rights move.
