@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T17:02:23.731Z",
+ "updated": "2026-12-24T17:03:29.364Z",
  "leagues": [
   {
    "key": "nfl",
    "name": "NFL",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "22",
@@ -907,7 +907,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "1",
@@ -1934,7 +1934,7 @@
   {
    "key": "mlb",
    "name": "MLB",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "29",
@@ -2961,7 +2961,7 @@
   {
    "key": "nhl",
    "name": "NHL",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "25",
@@ -4056,7 +4056,7 @@
   {
    "key": "wnba",
    "name": "WNBA",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "20",
@@ -4573,7 +4573,7 @@
   {
    "key": "mls",
    "name": "MLS",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "18418",
@@ -5600,7 +5600,7 @@
   {
    "key": "nwsl",
    "name": "NWSL",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "21422",
@@ -6149,9 +6149,288 @@
    ]
   },
   {
+   "key": "unrivaled",
+   "name": "Unrivaled",
+   "updated": "2026-12-24T17:03:29.364Z",
+   "teams": [
+    {
+     "id": "breeze",
+     "name": "Breeze",
+     "short": "Breeze",
+     "abbr": "Breeze",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T01:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Breeze vs Vinyl"
+      },
+      {
+       "start": "2027-01-12T00:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Breeze vs Mist"
+      },
+      {
+       "start": "2027-01-21T02:00:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Breeze vs Phantom"
+      },
+      {
+       "start": "2027-01-23T00:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Breeze vs Lunar Owls"
+      }
+     ]
+    },
+    {
+     "id": "hive",
+     "name": "Hive",
+     "short": "Hive",
+     "abbr": "Hive",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T04:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Hive vs Laces"
+      },
+      {
+       "start": "2027-01-12T03:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Hive vs Rose"
+      },
+      {
+       "start": "2027-01-20T02:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Hive vs Lunar Owls"
+      },
+      {
+       "start": "2027-01-23T02:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Hive vs Mist"
+      }
+     ]
+    },
+    {
+     "id": "laces",
+     "name": "Laces",
+     "short": "Laces",
+     "abbr": "Laces",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T04:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Laces vs Hive"
+      },
+      {
+       "start": "2027-01-12T04:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Laces vs Lunar Owls"
+      },
+      {
+       "start": "2027-01-21T00:30:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Laces vs Rose"
+      },
+      {
+       "start": "2027-01-24T01:00:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Laces vs Vinyl"
+      }
+     ]
+    },
+    {
+     "id": "lunar-owls",
+     "name": "Lunar Owls",
+     "short": "Lunar Owls",
+     "abbr": "Lunar Owls",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T03:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Lunar Owls vs Rose"
+      },
+      {
+       "start": "2027-01-12T04:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Lunar Owls vs Laces"
+      },
+      {
+       "start": "2027-01-20T02:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Lunar Owls vs Hive"
+      },
+      {
+       "start": "2027-01-23T00:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Lunar Owls vs Breeze"
+      }
+     ]
+    },
+    {
+     "id": "mist",
+     "name": "Mist",
+     "short": "Mist",
+     "abbr": "Mist",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T00:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Mist vs Phantom"
+      },
+      {
+       "start": "2027-01-12T00:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Mist vs Breeze"
+      },
+      {
+       "start": "2027-01-20T00:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Mist vs Vinyl"
+      },
+      {
+       "start": "2027-01-23T02:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Mist vs Hive"
+      }
+     ]
+    },
+    {
+     "id": "phantom",
+     "name": "Phantom",
+     "short": "Phantom",
+     "abbr": "Phantom",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T00:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Phantom vs Mist"
+      },
+      {
+       "start": "2027-01-12T01:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Phantom vs Vinyl"
+      },
+      {
+       "start": "2027-01-21T02:00:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Phantom vs Breeze"
+      },
+      {
+       "start": "2027-01-24T02:30:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Phantom vs Rose"
+      }
+     ]
+    },
+    {
+     "id": "rose",
+     "name": "Rose",
+     "short": "Rose",
+     "abbr": "Rose",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T03:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Rose vs Lunar Owls"
+      },
+      {
+       "start": "2027-01-12T03:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Rose vs Hive"
+      },
+      {
+       "start": "2027-01-21T00:30:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Rose vs Laces"
+      },
+      {
+       "start": "2027-01-24T02:30:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Rose vs Phantom"
+      }
+     ]
+    },
+    {
+     "id": "vinyl",
+     "name": "Vinyl",
+     "short": "Vinyl",
+     "abbr": "Vinyl",
+     "color": "444444",
+     "games": 13,
+     "next": [
+      {
+       "start": "2027-01-09T01:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Vinyl vs Breeze"
+      },
+      {
+       "start": "2027-01-12T01:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Vinyl vs Phantom"
+      },
+      {
+       "start": "2027-01-20T00:30:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Vinyl vs Mist"
+      },
+      {
+       "start": "2027-01-24T01:00:00.000Z",
+       "allDay": null,
+       "where": "truTV / HBO Max",
+       "title": "Vinyl vs Laces"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "key": "pwhl",
    "name": "PWHL",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "135279",
@@ -6566,7 +6845,7 @@
   {
    "key": "tgl",
    "name": "TGL",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "130349",
@@ -6799,7 +7078,7 @@
   {
    "key": "gleague",
    "name": "NBA G League",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "2",
@@ -7860,7 +8139,7 @@
   {
    "key": "nll",
    "name": "NLL",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "125429",
@@ -8275,7 +8554,7 @@
   {
    "key": "pll",
    "name": "Premier Lacrosse League",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "122997",
@@ -8354,7 +8633,7 @@
   {
    "key": "ufl",
    "name": "UFL",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "126073",
@@ -8433,7 +8712,7 @@
   {
    "key": "epl",
    "name": "Premier League",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "349",
@@ -9120,7 +9399,7 @@
   {
    "key": "wsl",
    "name": "Women’s Super League",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "19973",
@@ -9603,7 +9882,7 @@
   {
    "key": "laliga",
    "name": "La Liga",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "96",
@@ -10290,7 +10569,7 @@
   {
    "key": "seriea",
    "name": "Serie A",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "103",
@@ -10977,7 +11256,7 @@
   {
    "key": "bundesliga",
    "name": "Bundesliga",
-   "updated": "2026-12-24T17:02:23.731Z",
+   "updated": "2026-12-24T17:03:29.364Z",
    "teams": [
     {
      "id": "598",
