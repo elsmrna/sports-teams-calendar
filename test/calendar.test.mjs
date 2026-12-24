@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { toGame, describe } from '../lib/games.mjs';
 import { toICS } from '../lib/ics.mjs';
 import { months } from '../lib/feed.mjs';
+import { parseUnrivaled, fromPacific } from '../lib/unrivaled.mjs';
 
 const cast = (name, market = 'National', type = 'TV') => ({ type: { shortName: type }, market: { type: market }, media: { shortName: name } });
 const event = (over = {}, comp = {}) => ({
@@ -74,4 +75,36 @@ test('files are valid, and timestamps move only when a game changes', () => {
 test('month window crosses the year', () => {
   const m = months(new Date('2026-12-24'));
   assert.deepEqual([m[0], m[1], m[2], m.at(-1)], ['202611', '202612', '202701', '202711']);
+});
+
+test('PWHL and NLL games name their league-wide stream until the list expires', () => {
+  const at = (league, over = {}) => toGame(event(over, only()), league).watch.national;
+  assert.deepEqual(at('pwhl'), ['PWHL on YouTube']);
+  assert.deepEqual(at('nll'), ['FloSports']);
+  assert.deepEqual(at('pwhl', { season: { slug: 'post-season' } }), []);
+  assert.deepEqual(at('nll', { season: { slug: 'post-season' } }), ['FloSports']);
+  assert.deepEqual(at('bundesliga'), ['USA Network or Fandango']);
+  assert.deepEqual(toGame(event({}, only(cast('Fandango'))), 'bundesliga').watch.national, ['Fandango']);
+  assert.deepEqual(at('nll', { date: '2027-12-01T18:00Z' }), []);
+});
+test('G League app streams show for both teams; Spanish channels come last', () => {
+  const g = toGame(event({}, only(cast('NBA App', 'Home', 'Streaming'))), 'gleague');
+  assert.equal(describe(g, '22', 'G').title, 'Trail Blazers @ Wizards (NBA App)');
+  assert.deepEqual(toGame(event({}, only(cast('Tele'), cast('USA Net'))), 'epl').watch.national, ['USA Network', 'Telemundo']);
+});
+const night = (day, label) => `<article id="x"><time dateTime="${day}"></time><h3 class="a__name">Sephora Arena</h3>
+  <span class="a__venue"><span class="a__venuePlace">Miami, FL</span></span></div>
+  <img alt="TNT" class="a__mark"/><img alt="HBO Max" class="a__mark a__markHbo"/>
+  <a class="a__gameLink" aria-label="${label}" href="/game/abc"></a></article>`;
+test('Unrivaled games are read from the schedule page', () => {
+  const now = new Date('2026-12-24');
+  const { teams, games: [g] } = parseUnrivaled(night('2027-01-19', 'Vinyl vs Lunar Owls, 4:30 PM PT'), now);
+  assert.equal(g.start, '2027-01-20T00:30:00.000Z');
+  assert.equal(g.venue, 'Sephora Arena, Miami, FL');
+  assert.deepEqual(teams.map(t => t.id), ['vinyl', 'lunar-owls']);
+  assert.equal(describe(g, 'vinyl', 'Unrivaled').title, 'Vinyl vs Lunar Owls (TNT / HBO Max)');
+  assert.equal(fromPacific('2027-07-01', '12:00 PM'), '2027-07-01T19:00:00.000Z');
+  // An unreadable upcoming game, or an empty page, must not wipe the calendars.
+  assert.throws(() => parseUnrivaled(night('2027-01-19', 'Something new'), now));
+  assert.throws(() => parseUnrivaled('<html></html>', now));
 });

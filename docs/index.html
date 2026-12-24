@@ -19,7 +19,9 @@ h1 { font-size:clamp(2rem,5vw,3.1rem); font-stretch:75%; font-weight:800; line-h
 .intro { margin:0 0 1.5rem; max-width:52ch; color:var(--quiet); }
 #search { width:100%; padding:.7rem .9rem; background:#fff; border:1px solid var(--quiet); border-radius:4px; }
 #search::placeholder { color:var(--quiet); }
-.league { margin-top:1.8rem; }
+#jump { display:flex; flex-wrap:wrap; gap:0 1rem; margin-top:.8rem; }
+#jump a { color:var(--ink); font-size:.9rem; padding:.3rem 0; text-underline-offset:.2em; }
+.league { margin-top:1.8rem; scroll-margin-top:1rem; }
 .league h2 { font-size:1.15rem; font-stretch:75%; font-weight:800; margin:0; padding-bottom:.3rem; border-bottom:2px solid var(--ink); }
 .league h2 small { font-weight:400; font-stretch:100%; font-size:.8rem; color:var(--quiet); margin-left:.5rem; }
 .teams { list-style:none; margin:.4rem 0 0; padding:0; columns:13.5rem; column-gap:1rem; }
@@ -61,6 +63,7 @@ footer p { margin:0 0 .4rem; max-width:75ch; }
     <h1>Put your team’s games in your calendar</h1>
     <p class="intro">Pick a team. Every game shows up with where to watch it, and stays current when times or channels change.</p>
     <input id="search" type="search" placeholder="Find a team or city" aria-label="Find a team or city" autocomplete="off">
+    <nav id="jump" aria-label="Leagues"></nav>
   </header>
   <aside id="card" aria-live="polite" hidden></aside>
   <main id="list"></main>
@@ -106,12 +109,14 @@ function start() {
     const h = el('h2', { textContent: league.name });
     if (Date.now() - Date.parse(league.updated) > 3 * 864e5)
       h.append(el('small', { textContent: `last updated ${new Date(league.updated).toLocaleDateString()}` }));
-    $('list').append(el('section', { className: 'league' }, h, ul));
+    $('list').append(el('section', { className: 'league', id: league.key }, h, ul));
+    $('jump').append(el('a', { href: '#' + league.key, textContent: league.name }));
   }
   $('list').append(none);
 
   $('search').oninput = e => {
     const words = plain(e.target.value).split(/\s+/).filter(Boolean);
+    $('jump').hidden = words.length > 0;
     let any = false;
     for (const sec of document.querySelectorAll('.league')) {
       let shown = 0;
@@ -167,7 +172,7 @@ function start() {
   const saved = buttons.get(store.get());
   if (saved) pick(saved.league, saved.team, false);
   $('foot').append(
-    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN.` }),
+    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN and Unrivaled.` }),
     el('p', { textContent: '“Usually” means that’s the team’s regular local channel, but this game’s listing isn’t confirmed. Local blackouts can apply.' }));
 }
 </script>
