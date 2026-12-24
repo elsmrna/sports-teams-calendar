@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { toGame, describe } from '../lib/games.mjs';
 import { toICS } from '../lib/ics.mjs';
 import { months } from '../lib/feed.mjs';
-import { parseUnrivaled, fromPacific } from '../lib/unrivaled.mjs';
+import { parseUnrivaled, toUTC } from '../lib/unrivaled.mjs';
 
 const cast = (name, market = 'National', type = 'TV') => ({ type: { shortName: type }, market: { type: market }, media: { shortName: name } });
 const event = (over = {}, comp = {}) => ({
@@ -103,7 +103,12 @@ test('Unrivaled games are read from the schedule page', () => {
   assert.equal(g.venue, 'Sephora Arena, Miami, FL');
   assert.deepEqual(teams.map(t => t.id), ['vinyl', 'lunar-owls']);
   assert.equal(describe(g, 'vinyl', 'Unrivaled').title, 'Vinyl vs Lunar Owls (TNT / HBO Max)');
-  assert.equal(fromPacific('2027-07-01', '12:00 PM'), '2027-07-01T19:00:00.000Z');
+  assert.equal(toUTC('2027-07-01', '12:00 PM', 'PT'), '2027-07-01T19:00:00.000Z');
+  // The page uses the visitor's time zone; the result must not depend on it.
+  for (const time of ['7:30 PM ET', '6:30 PM CT', '5:30 PM MST'])
+    assert.equal(parseUnrivaled(night('2027-01-19', `Vinyl vs Mist, ${time}`), now).games[0].start, g.start);
+  const clash = night('2027-01-19', 'Vinyl vs Mist, 4:30 PM PT').replace('</a>', '</a><span class="a__venueTime">9:30 PM ET</span>');
+  assert.throws(() => parseUnrivaled(clash, now), /disagree/);
   // An unreadable upcoming game, or an empty page, must not wipe the calendars.
   assert.throws(() => parseUnrivaled(night('2027-01-19', 'Something new'), now));
   assert.throws(() => parseUnrivaled('<html></html>', now));
