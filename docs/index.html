@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Team calendars</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+:root { --paper:#e9eef2; --ink:#14233a; --quiet:#52627a; --rule:#b9c5d1; --team:#14233a; --on:#fff; color-scheme:light; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:400 1rem/1.5 Archivo, "Helvetica Neue", Arial, sans-serif; }
+button, input { font:inherit; color:inherit; }
+:focus-visible { outline:3px solid #1d6fd1; outline-offset:2px; }
+.page { max-width:1160px; margin:auto; padding:2.5rem 1.5rem 4rem; display:grid; grid-template-columns:minmax(0,1fr) 400px; grid-template-rows:auto 1fr; gap:0 3rem; align-items:start; }
+h1 { font-size:clamp(2rem,5vw,3.1rem); font-stretch:75%; font-weight:800; line-height:1; margin:0 0 .6rem; text-wrap:balance; }
+.intro { margin:0 0 1.5rem; max-width:52ch; color:var(--quiet); }
+#search { width:100%; padding:.7rem .9rem; background:#fff; border:1px solid var(--quiet); border-radius:4px; }
+#search::placeholder { color:var(--quiet); }
+.league { margin-top:1.8rem; }
+.league h2 { font-size:1.15rem; font-stretch:75%; font-weight:800; margin:0; padding-bottom:.3rem; border-bottom:2px solid var(--ink); }
+.league h2 small { font-weight:400; font-stretch:100%; font-size:.8rem; color:var(--quiet); margin-left:.5rem; }
+.teams { list-style:none; margin:.4rem 0 0; padding:0; columns:13.5rem; column-gap:1rem; }
+.teams li { break-inside:avoid; }
+.teams button { width:100%; min-height:2.25rem; display:flex; align-items:center; gap:.6rem; padding:.2rem .4rem; border:0; border-radius:3px; background:none; text-align:left; cursor:pointer; line-height:1.2; }
+.teams button::before { content:""; flex:none; width:.45rem; height:1.25rem; background:var(--c); box-shadow:0 0 0 1px rgba(20,35,58,.25); }
+.teams button:hover { background:#fff; }
+.teams button[aria-pressed=true] { background:var(--c); color:var(--t); font-weight:700; }
+#none { margin-top:1.5rem; }
+
+/* The pocket schedule: a folded card in the team's color */
+#card { grid-column:2; grid-row:1/3; position:sticky; top:2rem; background:var(--team); color:var(--on); border-radius:4px; padding:1.6rem 1.6rem 1.4rem; }
+#card h2 { font-size:2.5rem; font-stretch:62%; font-weight:800; line-height:.95; margin:0; text-wrap:balance; overflow-wrap:anywhere; }
+#card .count { margin:.5rem 0 1rem; }
+#card ol { list-style:none; margin:0 0 1.4rem; padding:0; border-bottom:1px solid; }
+#card li { display:grid; grid-template-columns:4.9rem 1fr; gap:0 .8rem; padding:.6rem 0; border-top:1px solid; line-height:1.3; }
+#card time { font-variant-numeric:tabular-nums; }
+#card time b { display:block; }
+#card li b { font-weight:700; }
+#card li span { display:block; }
+.act { display:block; width:100%; padding:.75rem 1rem; border:2px solid var(--on); border-radius:4px; text-align:center; text-decoration:none; font-weight:700; background:none; color:var(--on); cursor:pointer; }
+.act.main { background:var(--on); color:var(--team); margin-bottom:.6rem; }
+#card :focus-visible { outline-color:var(--on); }
+.pair .act { padding-inline:.4rem; }
+.pair { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; }
+#card .tip { font-size:.875rem; margin:1rem 0 0; line-height:1.45; }
+footer { grid-column:1/-1; margin-top:2.5rem; border-top:1px solid var(--rule); padding-top:1rem; font-size:.875rem; color:var(--quiet); max-width:none; }
+footer p { margin:0 0 .4rem; max-width:75ch; }
+[hidden] { display:none !important; }
+@media (max-width:860px) {
+  .page { grid-template-columns:minmax(0,1fr); grid-template-rows:none; padding:1.5rem 1rem 3rem; }
+  #card { grid-column:1; grid-row:auto; position:static; margin-top:1.25rem; scroll-margin-top:1rem; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Put your team’s games in your calendar</h1>
+    <p class="intro">Pick a team. Every game shows up with where to watch it, and stays current when times or channels change.</p>
+    <input id="search" type="search" placeholder="Find a team or city" aria-label="Find a team or city" autocomplete="off">
+  </header>
+  <aside id="card" aria-live="polite" hidden></aside>
+  <main id="list"></main>
+  <footer id="foot"></footer>
+</div>
+<script type="module">
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const store = { get: () => { try { return localStorage.getItem('team'); } catch { return null; } }, set: v => { try { localStorage.setItem('team', v); } catch {} } };
+
+// Black or white text, whichever is easier to read on the team's color.
+function textOn(hex) {
+  const [r, g, b] = [0, 2, 4].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+  return .2126 * r + .7152 * g + .0722 * b > .179 ? '#000' : '#fff';
+}
+const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f.]/g, '').toLowerCase();
+
+let data;
+try {
+  const r = await fetch('data.json');
+  if (!r.ok) throw 0;
+  data = await r.json();
+} catch {
+  $('list').append(el('p', { textContent: 'The team list didn’t load. If you just set this up, wait for the first update to finish, then reload.' }));
+}
+if (data) start();
+
+function start() {
+  const buttons = new Map();
+  const none = el('p', { id: 'none', hidden: true, textContent: 'No team matches that. Try a city or nickname.' });
+  for (const league of data.leagues) {
+    const ul = el('ul', { className: 'teams' });
+    for (const team of league.teams) {
+      const b = el('button', { type: 'button', textContent: team.name });
+      b.style.setProperty('--c', '#' + team.color);
+      b.style.setProperty('--t', textOn(team.color));
+      b.setAttribute('aria-pressed', 'false');
+      b.onclick = () => pick(league, team, true);
+      b.dataset.find = plain(`${team.name} ${team.abbr} ${league.name}`);
+      buttons.set(`${league.key}/${team.id}`, { b, league, team });
+      ul.append(el('li', {}, b));
+    }
+    const h = el('h2', { textContent: league.name });
+    if (Date.now() - Date.parse(league.updated) > 3 * 864e5)
+      h.append(el('small', { textContent: `last updated ${new Date(league.updated).toLocaleDateString()}` }));
+    $('list').append(el('section', { className: 'league' }, h, ul));
+  }
+  $('list').append(none);
+
+  $('search').oninput = e => {
+    const words = plain(e.target.value).split(/\s+/).filter(Boolean);
+    let any = false;
+    for (const sec of document.querySelectorAll('.league')) {
+      let shown = 0;
+      for (const b of sec.querySelectorAll('button')) {
+        const hit = words.every(w => b.dataset.find.includes(w));
+        b.parentElement.hidden = !hit;
+        shown += hit;
+      }
+      sec.hidden = !shown;
+      any ||= shown > 0;
+    }
+    none.hidden = any;
+  };
+
+  function pick(league, team, scroll) {
+    const key = `${league.key}/${team.id}`;
+    for (const [k, v] of buttons) v.b.setAttribute('aria-pressed', String(k === key));
+    store.set(key);
+    const url = new URL(`calendars/${key}.ics`, location.href.split(/[?#]/)[0]).href;
+    const webcal = url.replace(/^https?:/, 'webcal:');
+    const card = $('card');
+    card.style.setProperty('--team', '#' + team.color);
+    card.style.setProperty('--on', textOn(team.color));
+
+    const games = el('ol');
+    for (const g of team.next) {
+      // Games without a set time are stored as a plain date, so don't shift them.
+      const d = g.allDay ? new Date(g.allDay + 'T12:00') : new Date(g.start);
+      games.append(el('li', {},
+        el('time', {}, el('b', { textContent: d.toLocaleDateString([], { month: 'short', day: 'numeric' }) }),
+          g.allDay ? 'Time TBD' : d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })),
+        el('div', {}, el('b', { textContent: g.title }), el('span', { textContent: g.where || 'Channel not announced' }))));
+    }
+    const copy = el('button', { type: 'button', className: 'act', textContent: 'Copy link' });
+    copy.onclick = async () => {
+      try { await navigator.clipboard.writeText(url); copy.textContent = 'Copied'; }
+      catch { prompt('Calendar link', url); }
+      setTimeout(() => { copy.textContent = 'Copy link'; }, 2000);
+    };
+    card.replaceChildren(
+      el('h2', { textContent: team.name }),
+      el('p', { className: 'count', textContent: team.games ? `${team.games} upcoming ${team.games === 1 ? 'game' : 'games'}` : 'No games scheduled yet. Add it now and they’ll appear when the schedule comes out.' }),
+      ...(team.next.length ? [games] : []),
+      el('a', { className: 'act main', target: '_blank', rel: 'noopener', textContent: 'Add to Google Calendar',
+        href: 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(webcal) }),
+      el('div', { className: 'pair' }, el('a', { className: 'act', href: webcal, textContent: 'Apple Calendar' }), copy),
+      el('p', { className: 'tip', textContent: 'For Google, do this once on a computer. It then shows up on your phone too. Google can take up to a day to pick up changes.' }));
+    card.hidden = false;
+    if (scroll && matchMedia('(max-width:860px)').matches)
+      card.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  }
+
+  const saved = buttons.get(store.get());
+  if (saved) pick(saved.league, saved.team, false);
+  $('foot').append(
+    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN.` }),
+    el('p', { textContent: '“Usually” means that’s the team’s regular local channel, but this game’s listing isn’t confirmed. Local blackouts can apply.' }));
+}
+</script>
+</body>
+</html>

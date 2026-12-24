@@ -1,0 +1,77 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { toGame, describe } from '../lib/games.mjs';
+import { toICS } from '../lib/ics.mjs';
+import { months } from '../lib/feed.mjs';
+
+const cast = (name, market = 'National', type = 'TV') => ({ type: { shortName: type }, market: { type: market }, media: { shortName: name } });
+const event = (over = {}, comp = {}) => ({
+  id: '1', date: '2026-12-26T18:00Z', season: { slug: 'regular-season' },
+  competitions: [{
+    timeValid: true, status: { type: { name: 'STATUS_SCHEDULED' } },
+    venue: { fullName: 'Capital One Arena', address: { city: 'Washington', state: 'DC' } },
+    competitors: [
+      { homeAway: 'home', team: { id: '27', displayName: 'Washington Wizards', shortDisplayName: 'Wizards' } },
+      { homeAway: 'away', team: { id: '22', displayName: 'Portland Trail Blazers', shortDisplayName: 'Trail Blazers' } },
+    ],
+    broadcasts: [{ market: 'away', names: ['NBA League Pass', 'KUNP 16', 'BlazerVision'] }, { market: 'home', names: ['MNMT'] }],
+    geoBroadcasts: [cast('KUNP 16', 'Away'), cast('BlazerVision', 'Away', 'Streaming'), cast('MNMT', 'Home')],
+    ...comp,
+  }], ...over,
+});
+const only = (...geoBroadcasts) => ({ broadcasts: [], geoBroadcasts });
+
+test('each team sees its own channel first', () => {
+  const g = toGame(event(), 'nba');
+  assert.equal(describe(g, '22', 'NBA').title, 'Trail Blazers @ Wizards (KUNP 16 / BlazerVision)');
+  assert.equal(describe(g, '27', 'NBA').title, 'Wizards vs Trail Blazers (Monumental Sports Network)');
+  assert.match(describe(g, '27', 'NBA').description, /Outside both teams' local areas: NBA League Pass/);
+});
+test('national games name the streaming app', () => {
+  assert.equal(describe(toGame(event({}, only(cast('NBC'))), 'nba'), '27', 'NBA').title, 'Wizards vs Trail Blazers (NBC / Peacock)');
+});
+test('NHL ESPN+ is national only alongside Hulu or Disney+', () => {
+  assert.deepEqual(toGame(event({}, only(cast('ESPN+'), cast('MSG', 'Home'))), 'nhl').watch.outOfMarket, ['ESPN+']);
+  assert.deepEqual(toGame(event({}, only(cast('ESPN+'), cast('Hulu'))), 'nhl').watch.national, ['ESPN+', 'Hulu']);
+});
+test('a missing local channel falls back to the usual one, marked as such', () => {
+  const g = toGame(event({}, only()), 'nba');
+  const d = describe(g, '27', 'NBA');
+  assert.equal(d.title, 'Wizards vs Trail Blazers (usually Monumental Sports Network)');
+  assert.match(d.description, /not confirmed for this game/);
+  // Not for exclusive national games, playoffs, or once the list has expired.
+  assert.deepEqual(toGame(event({}, only(cast('NBC'))), 'nba').watch.usual.home, []);
+  assert.deepEqual(toGame(event({ season: { slug: 'post-season' } }, only()), 'nba').watch.usual.home, []);
+  assert.deepEqual(toGame(event({ date: '2027-10-26T18:00Z' }, only()), 'nba').watch.usual.home, []);
+});
+test('radio is ignored; missing channels are stated', () => {
+  const g = toGame(event({}, { broadcasts: [{ market: 'national', names: ['ESPN Radio'] }], geoBroadcasts: [cast('ESPN Radio', 'National', 'Radio')] }), 'wnba');
+  const d = describe(g, '27', 'WNBA');
+  assert.equal(d.title, 'Wizards vs Trail Blazers');
+  assert.match(d.description, /Channels not announced yet/);
+});
+test('undecided times become all-day events on the US date', () => {
+  const g = toGame(event({ date: '2027-01-10T05:00Z' }, { timeValid: false }), 'nfl');
+  assert.equal(g.allDay, '2027-01-10');
+  const ics = toICS('X', [{ uid: 'a', hours: 3, ...g, ...describe(g, '27', 'NFL') }]);
+  assert.match(ics, /DTSTART;VALUE=DATE:20270110\r\nDTEND;VALUE=DATE:20270111/);
+});
+test('canceled games are dropped, postponed ones flagged', () => {
+  assert.equal(toGame(event({}, { status: { type: { name: 'STATUS_CANCELED' } } }), 'nba'), null);
+  const g = toGame(event({}, { status: { type: { name: 'STATUS_POSTPONED' } } }), 'nba');
+  assert.equal(describe(g, '27', 'NBA').title, 'Postponed: Wizards vs Trail Blazers');
+});
+test('files are valid, and timestamps move only when a game changes', () => {
+  const g = toGame(event(), 'nba');
+  const e = { uid: 'a', hours: 2.5, ...g, ...describe(g, '27', 'NBA') };
+  const first = toICS('Wizards', [e], undefined, new Date('2026-01-01'));
+  for (const l of first.split('\r\n')) assert.ok(Buffer.byteLength(l) <= 75, l);
+  assert.ok(!/[^\r]\n/.test(first));
+  assert.match(first, /DTSTART:20261226T180000Z\r\nDTEND:20261226T203000Z/);
+  assert.equal(toICS('Wizards', [e], first, new Date('2026-02-01')), first);
+  assert.match(toICS('Wizards', [{ ...e, start: '2026-12-26T19:00:00.000Z' }], first, new Date('2026-02-01')), /DTSTAMP:20260201/);
+});
+test('month window crosses the year', () => {
+  const m = months(new Date('2026-12-24'));
+  assert.deepEqual([m[0], m[1], m[2], m.at(-1)], ['202611', '202612', '202701', '202711']);
+});
