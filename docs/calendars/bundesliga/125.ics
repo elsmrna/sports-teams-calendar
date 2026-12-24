@@ -1,0 +1,382 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eintracht Frankfurt
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884752@sports-teams-calendar
+DTSTART:20261101T163000Z
+DTEND:20261101T183000Z
+SUMMARY:Frankfurt vs Hamburg (USA Network)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884752/hamburg-sv-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884752/hamburg-sv-eintrac
+ ht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884737@sports-teams-calendar
+DTSTART:20261107T143000Z
+DTEND:20261107T163000Z
+SUMMARY:Frankfurt @ Paderborn (Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884737/eintracht-frankfurt-sc-paderborn-0
+ 7
+URL:https://www.espn.com/soccer/match/_/gameId/401884737/eintracht-frankfur
+ t-sc-paderborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884734@sports-teams-calendar
+DTSTART:20261121T143000Z
+DTEND:20261121T163000Z
+SUMMARY:Frankfurt vs Hoffenheim (Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884734/tsg-hoffenheim-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884734/tsg-hoffenheim-ein
+ tracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884726@sports-teams-calendar
+DTSTART:20261128T173000Z
+DTEND:20261128T193000Z
+SUMMARY:Frankfurt @ Stuttgart (Fandango)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884726/eintracht-frankfurt-vfb-stuttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884726/eintracht-frankfur
+ t-vfb-stuttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884714@sports-teams-calendar
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:Frankfurt vs Bremen (Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884714/werder-bremen-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884714/werder-bremen-eint
+ racht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884705@sports-teams-calendar
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Frankfurt @ Gladbach (Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884705/eintracht-frankfurt-borussia-monch
+ engladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884705/eintracht-frankfur
+ t-borussia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884698@sports-teams-calendar
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Frankfurt @ Leverkusen (Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkus
+ en
+URL:https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfur
+ t-bayer-leverkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884688@sports-teams-calendar
+DTSTART:20270109T143000Z
+DTEND:20270109T163000Z
+SUMMARY:Frankfurt vs Schalke (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884688/schalke-04-eintrach
+ t-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884688/schalke-04-eintrac
+ ht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884674@sports-teams-calendar
+DTSTART:20270113T173000Z
+DTEND:20270113T193000Z
+SUMMARY:Frankfurt @ Elversberg (USA Network or Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884674/eintracht-frankfurt
+ -sv-elversberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884674/eintracht-frankfur
+ t-sv-elversberg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884669@sports-teams-calendar
+DTSTART:20270116T173000Z
+DTEND:20270116T193000Z
+SUMMARY:Frankfurt vs Bayern (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884669/bayern-munich-eintr
+ acht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884669/bayern-munich-eint
+ racht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884661@sports-teams-calendar
+DTSTART:20270124T143000Z
+DTEND:20270124T163000Z
+SUMMARY:Frankfurt vs Union Berlin (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884661/1-fc-union-berlin-e
+ intracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884661/1-fc-union-berlin-
+ eintracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884651@sports-teams-calendar
+DTSTART:20270129T193000Z
+DTEND:20270129T213000Z
+SUMMARY:Frankfurt @ Augsburg (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884651/eintracht-frankfurt
+ -fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884651/eintracht-frankfur
+ t-fc-augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884643@sports-teams-calendar
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
+SUMMARY:Frankfurt vs Mainz (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884643/mainz-eintracht-fra
+ nkfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884643/mainz-eintracht-fr
+ ankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884634@sports-teams-calendar
+DTSTART:20270214T163000Z
+DTEND:20270214T183000Z
+SUMMARY:Frankfurt @ Freiburg (USA Network or Fandango)
+LOCATION:Europa-Park Stadion\, Freiburg im Breisgau
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884634/eintracht-frankfurt
+ -sc-freiburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884634/eintracht-frankfur
+ t-sc-freiburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884625@sports-teams-calendar
+DTSTART:20270220T173000Z
+DTEND:20270220T193000Z
+SUMMARY:Frankfurt vs RB Leipzig (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884625/rb-leipzig-eintrach
+ t-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884625/rb-leipzig-eintrac
+ ht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884612@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Frankfurt @ Cologne (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884612/eintracht-frankfurt-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884612/eintracht-frankfur
+ t-fc-cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884608@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Frankfurt vs Dortmund (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884608/borussia-dortmund-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884608/borussia-dortmund-
+ eintracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884595@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Frankfurt @ Hamburg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884595/eintracht-frankfurt-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884595/eintracht-frankfur
+ t-hamburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884590@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Frankfurt vs Paderborn (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884590/sc-paderborn-07-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884590/sc-paderborn-07-ei
+ ntracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884580@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Frankfurt @ Hoffenheim (USA Network or Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884580/eintracht-frankfurt-tsg-hoffenheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884580/eintracht-frankfur
+ t-tsg-hoffenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884571@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Frankfurt vs Stuttgart (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884571/vfb-stuttgart-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884571/vfb-stuttgart-eint
+ racht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884558@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Frankfurt @ Bremen (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884558/eintracht-frankfurt-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884558/eintracht-frankfur
+ t-werder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884552@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Frankfurt vs Gladbach (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884552/borussia-monchengladbach-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884552/borussia-monchengl
+ adbach-eintracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884544@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Frankfurt vs Leverkusen (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884544/bayer-leverkusen-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884544/bayer-leverkusen-e
+ intracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884531@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Frankfurt @ Schalke (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884531/eintracht-frankfurt-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884531/eintracht-frankfur
+ t-schalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884525@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Frankfurt vs Elversberg (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884525/sv-elversberg-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884525/sv-elversberg-eint
+ racht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884500@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Frankfurt @ Bayern (ESPN+)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nBundesliga\nhttps://www.espn
+ .com/soccer/match/_/gameId/401884500/eintracht-frankfurt-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884500/eintracht-frankfur
+ t-bayern-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

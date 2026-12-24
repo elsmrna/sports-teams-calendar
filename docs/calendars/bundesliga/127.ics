@@ -1,0 +1,379 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hamburg SV
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884752@sports-teams-calendar
+DTSTART:20261101T163000Z
+DTEND:20261101T183000Z
+SUMMARY:Hamburg @ Frankfurt (USA Network)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884752/hamburg-sv-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884752/hamburg-sv-eintrac
+ ht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884739@sports-teams-calendar
+DTSTART:20261106T193000Z
+DTEND:20261106T213000Z
+SUMMARY:Hamburg vs Gladbach (Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884739/borussia-monchengladbach-hamburg-s
+ v
+URL:https://www.espn.com/soccer/match/_/gameId/401884739/borussia-monchengl
+ adbach-hamburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884730@sports-teams-calendar
+DTSTART:20261122T163000Z
+DTEND:20261122T183000Z
+SUMMARY:Hamburg @ Bremen (Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884730/hamburg-sv-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884730/hamburg-sv-werder-
+ bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884722@sports-teams-calendar
+DTSTART:20261128T143000Z
+DTEND:20261128T163000Z
+SUMMARY:Hamburg vs Bayern (Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884722/bayern-munich-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884722/bayern-munich-hamb
+ urg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884712@sports-teams-calendar
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:Hamburg @ Union Berlin (Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884712/hamburg-sv-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884712/hamburg-sv-1-fc-un
+ ion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884704@sports-teams-calendar
+DTSTART:20261211T193000Z
+DTEND:20261211T213000Z
+SUMMARY:Hamburg vs Schalke (USA Network)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884704/schalke-04-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884704/schalke-04-hamburg
+ -sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884692@sports-teams-calendar
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Hamburg @ Elversberg (Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884692/hamburg-sv-sv-elversberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884692/hamburg-sv-sv-elve
+ rsberg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884686@sports-teams-calendar
+DTSTART:20270110T163000Z
+DTEND:20270110T183000Z
+SUMMARY:Hamburg vs Leverkusen (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884686/bayer-leverkusen-ha
+ mburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884686/bayer-leverkusen-h
+ amburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884680@sports-teams-calendar
+DTSTART:20270113T193000Z
+DTEND:20270113T213000Z
+SUMMARY:Hamburg @ Freiburg (USA Network or Fandango)
+LOCATION:Europa-Park Stadion\, Freiburg im Breisgau
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884680/hamburg-sv-sc-freib
+ urg
+URL:https://www.espn.com/soccer/match/_/gameId/401884680/hamburg-sv-sc-frei
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884667@sports-teams-calendar
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:Hamburg vs Augsburg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884667/fc-augsburg-hamburg
+ -sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884667/fc-augsburg-hambur
+ g-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884659@sports-teams-calendar
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Hamburg vs Dortmund (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884659/borussia-dortmund-h
+ amburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884659/borussia-dortmund-
+ hamburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884650@sports-teams-calendar
+DTSTART:20270130T143000Z
+DTEND:20270130T163000Z
+SUMMARY:Hamburg @ Mainz (USA Network or Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884650/hamburg-sv-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884650/hamburg-sv-mainz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884641@sports-teams-calendar
+DTSTART:20270206T173000Z
+DTEND:20270206T193000Z
+SUMMARY:Hamburg vs RB Leipzig (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884641/rb-leipzig-hamburg-
+ sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884641/rb-leipzig-hamburg
+ -sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884630@sports-teams-calendar
+DTSTART:20270213T173000Z
+DTEND:20270213T193000Z
+SUMMARY:Hamburg @ Cologne (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884630/hamburg-sv-fc-colog
+ ne
+URL:https://www.espn.com/soccer/match/_/gameId/401884630/hamburg-sv-fc-colo
+ gne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884623@sports-teams-calendar
+DTSTART:20270221T163000Z
+DTEND:20270221T183000Z
+SUMMARY:Hamburg vs Hoffenheim (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884623/tsg-hoffenheim-hamb
+ urg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884623/tsg-hoffenheim-ham
+ burg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884617@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Hamburg @ Stuttgart (USA Network or Fandango)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884617/hamburg-sv-vfb-stuttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884617/hamburg-sv-vfb-stu
+ ttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884605@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Hamburg vs Paderborn (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884605/sc-paderborn-07-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884605/sc-paderborn-07-ha
+ mburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884595@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Hamburg vs Frankfurt (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884595/eintracht-frankfurt-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884595/eintracht-frankfur
+ t-hamburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884587@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Hamburg @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884587/hamburg-sv-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884587/hamburg-sv-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884577@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Hamburg vs Bremen (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884577/werder-bremen-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884577/werder-bremen-hamb
+ urg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884574@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hamburg @ Bayern (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884574/hamburg-sv-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884574/hamburg-sv-bayern-
+ munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884560@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Hamburg vs Union Berlin (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884560/1-fc-union-berlin-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884560/1-fc-union-berlin-
+ hamburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884549@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Hamburg @ Schalke (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884549/hamburg-sv-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884549/hamburg-sv-schalke
+ -04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884542@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Hamburg vs Elversberg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884542/sv-elversberg-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884542/sv-elversberg-hamb
+ urg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884536@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Hamburg @ Leverkusen (USA Network or Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884536/hamburg-sv-bayer-leverkusen
+URL:https://www.espn.com/soccer/match/_/gameId/401884536/hamburg-sv-bayer-l
+ everkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884503@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Hamburg vs Freiburg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884503/sc-freiburg-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884503/sc-freiburg-hambur
+ g-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884497@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Hamburg @ Augsburg (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884497/hamburg-sv-fc-augsb
+ urg
+URL:https://www.espn.com/soccer/match/_/gameId/401884497/hamburg-sv-fc-augs
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

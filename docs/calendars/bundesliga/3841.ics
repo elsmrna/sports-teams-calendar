@@ -1,0 +1,365 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Augsburg
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884744@sports-teams-calendar
+DTSTART:20261107T143000Z
+DTEND:20261107T163000Z
+SUMMARY:Augsburg @ RB Leipzig (Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884744/fc-augsburg-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884744/fc-augsburg-rb-lei
+ pzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884733@sports-teams-calendar
+DTSTART:20261122T143000Z
+DTEND:20261122T163000Z
+SUMMARY:Augsburg vs Mainz (Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884733/mainz-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884733/mainz-fc-augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884725@sports-teams-calendar
+DTSTART:20261129T163000Z
+DTEND:20261129T183000Z
+SUMMARY:Augsburg @ Hoffenheim (Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884725/fc-augsburg-tsg-hoffenheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884725/fc-augsburg-tsg-ho
+ ffenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884713@sports-teams-calendar
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:Augsburg vs Cologne (Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884713/fc-cologne-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884713/fc-cologne-fc-augs
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884709@sports-teams-calendar
+DTSTART:20261212T143000Z
+DTEND:20261212T163000Z
+SUMMARY:Augsburg @ Dortmund (Fandango)
+LOCATION:Signal Iduna Park\, Aue
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884709/fc-augsburg-borussia-dortmund
+URL:https://www.espn.com/soccer/match/_/gameId/401884709/fc-augsburg-boruss
+ ia-dortmund
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884696@sports-teams-calendar
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Augsburg vs Paderborn (Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884696/sc-paderborn-07-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884696/sc-paderborn-07-fc
+ -augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884690@sports-teams-calendar
+DTSTART:20270109T143000Z
+DTEND:20270109T163000Z
+SUMMARY:Augsburg @ Stuttgart (USA Network or Fandango)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884690/fc-augsburg-vfb-stu
+ ttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884690/fc-augsburg-vfb-st
+ uttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884679@sports-teams-calendar
+DTSTART:20270112T193000Z
+DTEND:20270112T213000Z
+SUMMARY:Augsburg vs Gladbach (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884679/borussia-monchengla
+ dbach-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884679/borussia-monchengl
+ adbach-fc-augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884667@sports-teams-calendar
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:Augsburg @ Hamburg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884667/fc-augsburg-hamburg
+ -sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884667/fc-augsburg-hambur
+ g-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884657@sports-teams-calendar
+DTSTART:20270123T143000Z
+DTEND:20270123T163000Z
+SUMMARY:Augsburg @ Schalke (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884657/fc-augsburg-schalke
+ -04
+URL:https://www.espn.com/soccer/match/_/gameId/401884657/fc-augsburg-schalk
+ e-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884651@sports-teams-calendar
+DTSTART:20270129T193000Z
+DTEND:20270129T213000Z
+SUMMARY:Augsburg vs Frankfurt (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884651/eintracht-frankfurt
+ -fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884651/eintracht-frankfur
+ t-fc-augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884644@sports-teams-calendar
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
+SUMMARY:Augsburg @ Leverkusen (USA Network or Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884644/fc-augsburg-bayer-l
+ everkusen
+URL:https://www.espn.com/soccer/match/_/gameId/401884644/fc-augsburg-bayer-
+ leverkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884633@sports-teams-calendar
+DTSTART:20270214T143000Z
+DTEND:20270214T163000Z
+SUMMARY:Augsburg vs Bremen (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884633/werder-bremen-fc-au
+ gsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884633/werder-bremen-fc-a
+ ugsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884628@sports-teams-calendar
+DTSTART:20270220T143000Z
+DTEND:20270220T163000Z
+SUMMARY:Augsburg @ Bayern (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884628/fc-augsburg-bayern-
+ munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884628/fc-augsburg-bayern
+ -munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884614@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Augsburg vs Elversberg (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884614/sv-elversberg-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884614/sv-elversberg-fc-a
+ ugsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884607@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Augsburg @ Union Berlin (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884607/fc-augsburg-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884607/fc-augsburg-1-fc-u
+ nion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884597@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Augsburg @ Freiburg (USA Network or Fandango)
+LOCATION:Europa-Park Stadion\, Freiburg im Breisgau
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884597/fc-augsburg-sc-freiburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884597/fc-augsburg-sc-fre
+ iburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884589@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Augsburg vs RB Leipzig (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884589/rb-leipzig-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884589/rb-leipzig-fc-augs
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884578@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Augsburg @ Mainz (USA Network or Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884578/fc-augsburg-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884578/fc-augsburg-mainz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884570@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Augsburg vs Hoffenheim (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884570/tsg-hoffenheim-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884570/tsg-hoffenheim-fc-
+ augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884559@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Augsburg @ Cologne (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884559/fc-augsburg-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884559/fc-augsburg-fc-col
+ ogne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884551@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Augsburg vs Dortmund (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884551/borussia-dortmund-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884551/borussia-dortmund-
+ fc-augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884539@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Augsburg @ Paderborn (USA Network or Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884539/fc-augsburg-sc-paderborn-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884539/fc-augsburg-sc-pad
+ erborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884534@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Augsburg vs Stuttgart (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884534/vfb-stuttgart-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884534/vfb-stuttgart-fc-a
+ ugsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884524@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Augsburg @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884524/fc-augsburg-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884524/fc-augsburg-boruss
+ ia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884497@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Augsburg vs Hamburg (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884497/hamburg-sv-fc-augsb
+ urg
+URL:https://www.espn.com/soccer/match/_/gameId/401884497/hamburg-sv-fc-augs
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

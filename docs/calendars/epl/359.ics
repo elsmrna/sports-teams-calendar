@@ -1,0 +1,483 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arsenal
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879246@sports-teams-calendar
+DTSTART:20261101T163000Z
+DTEND:20261101T183000Z
+SUMMARY:Arsenal @ Liverpool (NBCSN / Peacock)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\, Peacock\, Telemundo\n\nPremie
+ r League\nhttps://www.espn.com/soccer/match/_/gameId/401879246/arsenal-liv
+ erpool
+URL:https://www.espn.com/soccer/match/_/gameId/401879246/arsenal-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915381@sports-teams-calendar
+DTSTART:20261104T200000Z
+DTEND:20261104T220000Z
+SUMMARY:Arsenal @ Slavia Prague (Paramount+)
+LOCATION:Fortuna Arena\, Prague
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915381/arsenal-
+ slavia-prague
+URL:https://www.espn.com/soccer/match/_/gameId/401915381/arsenal-slavia-pra
+ gue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878760@sports-teams-calendar
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:Arsenal vs Hull (Peacock / Universo)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, Universo\n\nPremier League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878760/hull-city-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878760/hull-city-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879232@sports-teams-calendar
+DTSTART:20261121T173000Z
+DTEND:20261121T193000Z
+SUMMARY:Arsenal @ Newcastle (USA Network / Telemundo)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401879232/arsenal-newcast
+ le-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879232/arsenal-newcastle-
+ united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915295@sports-teams-calendar
+DTSTART:20261124T200000Z
+DTEND:20261124T220000Z
+SUMMARY:Arsenal vs Dortmund (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915295/borussia
+ -dortmund-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401915295/borussia-dortmund-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878753@sports-teams-calendar
+DTSTART:20261129T163000Z
+DTEND:20261129T183000Z
+SUMMARY:Arsenal vs Man City (USA Network / Telemundo)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401878753/manchester-city
+ -arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878753/manchester-city-ar
+ senal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878750@sports-teams-calendar
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Arsenal @ Brentford (Peacock)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879209@sports-teams-calendar
+DTSTART:20261206T163000Z
+DTEND:20261206T183000Z
+SUMMARY:Arsenal @ Spurs (NBC / Peacock)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401879209
+ /arsenal-tottenham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879209/arsenal-tottenham-
+ hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915367@sports-teams-calendar
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:Arsenal vs Real Madrid (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915367/real-mad
+ rid-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsena
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878746@sports-teams-calendar
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Arsenal vs Bournemouth (Peacock)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878746/afc-bournemouth-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878746/afc-bournemouth-ar
+ senal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879204@sports-teams-calendar
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:Arsenal vs Man Utd (NBC / Peacock)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401879204
+ /manchester-united-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878735@sports-teams-calendar
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:Arsenal @ C Palace (NBC / Peacock)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878735
+ /arsenal-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-pa
+ lace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879191@sports-teams-calendar
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Arsenal @ Fulham
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879185@sports-teams-calendar
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Arsenal vs Ipswich
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsen
+ al
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879177@sports-teams-calendar
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Arsenal vs Brentford
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879177/brentford-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401879177/brentford-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401939126@sports-teams-calendar
+DTSTART:20270108T194500Z
+DTEND:20270108T214500Z
+SUMMARY:Arsenal @ Bradford (ESPN+ / ESPN Deportes)
+LOCATION:Valley Parade\, Bradford
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nPremier Leag
+ ue · FA Cup\nhttps://www.espn.com/soccer/match/_/gameId/401939126/arsenal
+ -bradford-city
+URL:https://www.espn.com/soccer/match/_/gameId/401939126/arsenal-bradford-c
+ ity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878723@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Arsenal @ Hull
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878723/arsenal-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878723/arsenal-hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915275@sports-teams-calendar
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Arsenal @ Betis (Paramount+)
+LOCATION:Estadio La Cartuja\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915275/arsenal-
+ real-betis
+URL:https://www.espn.com/soccer/match/_/gameId/401915275/arsenal-real-betis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878720@sports-teams-calendar
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Arsenal vs Newcastle
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878720/newcastle-united-arsen
+ al
+URL:https://www.espn.com/soccer/match/_/gameId/401878720/newcastle-united-a
+ rsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915346@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Arsenal vs Sabah (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915346/sabah-fk
+ -arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401915346/sabah-fk-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879154@sports-teams-calendar
+DTSTART:20270131T163000Z
+DTEND:20270131T183000Z
+SUMMARY:Arsenal @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879154/arsenal-manchester-cit
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401879154/arsenal-manchester
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878712@sports-teams-calendar
+DTSTART:20270207T163000Z
+DTEND:20270207T183000Z
+SUMMARY:Arsenal vs Liverpool
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878712/liverpool-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878712/liverpool-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878706@sports-teams-calendar
+DTSTART:20270211T200000Z
+DTEND:20270211T220000Z
+SUMMARY:Arsenal @ Ipswich
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878706/arsenal-ipswich-town
+URL:https://www.espn.com/soccer/match/_/gameId/401878706/arsenal-ipswich-to
+ wn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878705@sports-teams-calendar
+DTSTART:20270220T123000Z
+DTEND:20270220T143000Z
+SUMMARY:Arsenal vs Fulham
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878705/fulham-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878705/fulham-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878697@sports-teams-calendar
+DTSTART:20270228T163000Z
+DTEND:20270228T183000Z
+SUMMARY:Arsenal @ Man Utd
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878697/arsenal-manchester-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401878697/arsenal-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878696@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Arsenal vs C Palace
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878696/crystal-palace-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878696/crystal-palace-ars
+ enal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878693@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Arsenal @ Chelsea
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878693/arsenal-chelsea
+URL:https://www.espn.com/soccer/match/_/gameId/401878693/arsenal-chelsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879115@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Arsenal vs Sunderland
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879115/sunderland-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401879115/sunderland-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879103@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Arsenal @ Coventry
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879103/arsenal-coventry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879103/arsenal-coventry-c
+ ity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878686@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Arsenal vs Aston Villa
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878686/aston-villa-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878686/aston-villa-arsena
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878680@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Arsenal @ Bournemouth
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878680/arsenal-afc-bournemout
+ h
+URL:https://www.espn.com/soccer/match/_/gameId/401878680/arsenal-afc-bourne
+ mouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878676@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Arsenal vs Spurs
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878676/tottenham-hotspur-arse
+ nal
+URL:https://www.espn.com/soccer/match/_/gameId/401878676/tottenham-hotspur-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879081@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Arsenal @ Leeds
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879081/arsenal-leeds-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879081/arsenal-leeds-unit
+ ed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879079@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Arsenal vs Nottm Forest
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879079/nottingham-forest-arse
+ nal
+URL:https://www.espn.com/soccer/match/_/gameId/401879079/nottingham-forest-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879070@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Arsenal @ Everton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879070/arsenal-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879070/arsenal-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878660@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Arsenal vs Brighton
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878660/brighton-hove-albion-a
+ rsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878660/brighton-hove-albi
+ on-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

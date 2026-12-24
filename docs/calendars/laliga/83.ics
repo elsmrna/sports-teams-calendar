@@ -1,0 +1,462 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barcelona
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401915387@sports-teams-calendar
+DTSTART:20261103T200000Z
+DTEND:20261103T220000Z
+SUMMARY:Barcelona vs Aston Villa (Paramount+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLa Liga · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915387/aston-villa-bar
+ celona
+URL:https://www.espn.com/soccer/match/_/gameId/401915387/aston-villa-barcel
+ ona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882816@sports-teams-calendar
+DTSTART:20261108T200000Z
+DTEND:20261108T220000Z
+SUMMARY:Barcelona @ Atlético (ESPN+ / ESPN Deportes)
+LOCATION:Riyadh Air Metropolitano\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882816/barcelona-atletico-madri
+ d
+URL:https://www.espn.com/soccer/match/_/gameId/401882816/barcelona-atletico
+ -madrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882804@sports-teams-calendar
+DTSTART:20261122T130000Z
+DTEND:20261122T150000Z
+SUMMARY:Barcelona vs Villarreal (ESPN+ / ESPN Deportes)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882804/villarreal-barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401882804/villarreal-barcelo
+ na
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401915378@sports-teams-calendar
+DTSTART:20261125T174500Z
+DTEND:20261125T194500Z
+SUMMARY:Barcelona @ Sabah (Paramount+)
+LOCATION:Baku Olympic Stadium\, Baku
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLa Liga · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915378/barcelona-sabah
+ -fk
+URL:https://www.espn.com/soccer/match/_/gameId/401915378/barcelona-sabah-fk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882794@sports-teams-calendar
+DTSTART:20261129T151500Z
+DTEND:20261129T171500Z
+SUMMARY:Barcelona @ Deportivo (ESPN+ / ESPN Deportes)
+LOCATION:Riazor\, La Coruña
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882794/barcelona-deportivo
+URL:https://www.espn.com/soccer/match/_/gameId/401882794/barcelona-deportiv
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882700@sports-teams-calendar
+DTSTART:20261202T203000Z
+DTEND:20261202T223000Z
+SUMMARY:Barcelona vs Atlético (ESPN2 / ESPN app)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN+\, ESPN Deportes\nStream
+ ing app: ESPN app\n\nLa Liga\nhttps://www.espn.com/soccer/match/_/gameId/4
+ 01882700/atletico-madrid-barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401882700/atletico-madrid-ba
+ rcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882783@sports-teams-calendar
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:Barcelona vs Celta Vigo (ESPN+ / ESPN Deportes)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882783/celta-vigo-barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401882783/celta-vigo-barcelo
+ na
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401915285@sports-teams-calendar
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Barcelona vs Man City (Paramount+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLa Liga · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915285/manchester-city
+ -barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-ba
+ rcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882770@sports-teams-calendar
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Barcelona @ Málaga (ESPN+ / ESPN Deportes)
+LOCATION:La Rosaleda\, Malaga
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga
+URL:https://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401938080@sports-teams-calendar
+DTSTART:20261215T200000Z
+DTEND:20261215T220000Z
+SUMMARY:Barcelona @ Real Zaragoza (ESPN+ / ESPN Deportes)
+LOCATION:Ibercaja Estadio\, Zaragoza
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga · C
+ opa del Rey\nhttps://www.espn.com/soccer/match/_/gameId/401938080/barcelon
+ a-real-zaragoza
+URL:https://www.espn.com/soccer/match/_/gameId/401938080/barcelona-real-zar
+ agoza
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882762@sports-teams-calendar
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Barcelona vs Real Sociedad (ESPN+ / ESPN Deportes)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882762/real-sociedad-barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401882762/real-sociedad-barc
+ elona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882754@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Barcelona @ Espanyol (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882754/barcelona-espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882754/barcelona-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401945504@sports-teams-calendar
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Barcelona @ Gijón (ESPN+)
+LOCATION:Estadio El Molinón-Enrique Castro "Quini"\, Gijón
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401945504/barcelona-sporting-gijon
+URL:https://www.espn.com/soccer/match/_/gameId/401945504/barcelona-sporting
+ -gijon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882740@sports-teams-calendar
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+SUMMARY:Barcelona @ Osasuna (ESPN+)
+LOCATION:El Sadar\, Pamplona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882740/barcelona-osasuna
+URL:https://www.espn.com/soccer/match/_/gameId/401882740/barcelona-osasuna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882733@sports-teams-calendar
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Barcelona vs Elche (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882733/elche-barcelon
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401882733/elche-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401915356@sports-teams-calendar
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Barcelona @ Sporting (Paramount+)
+LOCATION:Estádio José Alvalade\, Lisbon
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLa Liga · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915356/barcelona-sport
+ ing-cp
+URL:https://www.espn.com/soccer/match/_/gameId/401915356/barcelona-sporting
+ -cp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882726@sports-teams-calendar
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Barcelona @ Alavés (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882726/barcelona-alav
+ es
+URL:https://www.espn.com/soccer/match/_/gameId/401882726/barcelona-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401915264@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Barcelona vs Como (Paramount+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLa Liga · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915264/como-barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401915264/como-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882713@sports-teams-calendar
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Barcelona vs Valencia (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882713/valencia-barce
+ lona
+URL:https://www.espn.com/soccer/match/_/gameId/401882713/valencia-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882687@sports-teams-calendar
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Barcelona @ Villarreal (ESPN+)
+LOCATION:Estadio de la Cerámica\, Villarreal
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882687/barcelona-vill
+ arreal
+URL:https://www.espn.com/soccer/match/_/gameId/401882687/barcelona-villarre
+ al
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882681@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Barcelona vs Levante (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882681/levante-barcel
+ ona
+URL:https://www.espn.com/soccer/match/_/gameId/401882681/levante-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882676@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Barcelona @ Athletic (ESPN+)
+LOCATION:San Mamés\, Bilbao
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882676/barcelona-athl
+ etic-club
+URL:https://www.espn.com/soccer/match/_/gameId/401882676/barcelona-athletic
+ -club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882661@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Barcelona vs Betis (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882661/real-betis-bar
+ celona
+URL:https://www.espn.com/soccer/match/_/gameId/401882661/real-betis-barcelo
+ na
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882652@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Barcelona vs Deportivo (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882652/deportivo-barc
+ elona
+URL:https://www.espn.com/soccer/match/_/gameId/401882652/deportivo-barcelon
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882641@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Barcelona @ Rayo (ESPN+)
+LOCATION:Estadio de Vallecas\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882641/barcelona-rayo
+ -vallecano
+URL:https://www.espn.com/soccer/match/_/gameId/401882641/barcelona-rayo-val
+ lecano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882632@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Barcelona vs Sevilla (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882632/sevilla-barcel
+ ona
+URL:https://www.espn.com/soccer/match/_/gameId/401882632/sevilla-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882621@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Barcelona @ Racing (ESPN+)
+LOCATION:El Sardineros\, Santander
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882621/barcelona-raci
+ ng-santander
+URL:https://www.espn.com/soccer/match/_/gameId/401882621/barcelona-racing-s
+ antander
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882611@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Barcelona vs Espanyol (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882611/espanyol-barce
+ lona
+URL:https://www.espn.com/soccer/match/_/gameId/401882611/espanyol-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882605@sports-teams-calendar
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Barcelona @ Celta Vigo (ESPN+)
+LOCATION:Balaidos\, Vigo
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882605/barcelona-celt
+ a-vigo
+URL:https://www.espn.com/soccer/match/_/gameId/401882605/barcelona-celta-vi
+ go
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882591@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Barcelona vs Osasuna (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882591/osasuna-barcel
+ ona
+URL:https://www.espn.com/soccer/match/_/gameId/401882591/osasuna-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882579@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Barcelona @ Real Madrid (ESPN+)
+LOCATION:Santiago Bernabéu\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882579/barcelona-real
+ -madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882579/barcelona-real-mad
+ rid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882568@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Barcelona @ Real Sociedad (ESPN+)
+LOCATION:Reale Arena\, San Sebastian
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882568/barcelona-real
+ -sociedad
+URL:https://www.espn.com/soccer/match/_/gameId/401882568/barcelona-real-soc
+ iedad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882562@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Barcelona vs Málaga (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882562/malaga-barcelo
+ na
+URL:https://www.espn.com/soccer/match/_/gameId/401882562/malaga-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882552@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Barcelona @ Getafe (ESPN+)
+LOCATION:Estadio Coliseum\, Getafe
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882552/barcelona-geta
+ fe
+URL:https://www.espn.com/soccer/match/_/gameId/401882552/barcelona-getafe
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

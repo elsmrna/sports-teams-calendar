@@ -1,0 +1,426 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nottingham Forest
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878757@sports-teams-calendar
+DTSTART:20261107T173000Z
+DTEND:20261107T193000Z
+SUMMARY:Nottm Forest vs Man City (NBC / Peacock)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878757
+ /manchester-city-nottingham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878757/manchester-city-no
+ ttingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879238@sports-teams-calendar
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Nottm Forest @ Bournemouth (Peacock)
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879238/nottingham-forest-afc-bournemou
+ th
+URL:https://www.espn.com/soccer/match/_/gameId/401879238/nottingham-forest-
+ afc-bournemouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879225@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T220000Z
+SUMMARY:Nottm Forest vs Chelsea (USA Network / Universo)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879225/chelsea-nottingh
+ am-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879225/chelsea-nottingham
+ -forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879220@sports-teams-calendar
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Nottm Forest @ Hull (Peacock)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-
+ hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878747@sports-teams-calendar
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:Nottm Forest vs Brighton (NBC / Peacock)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Universo\nStreaming app: Peacoc
+ k\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878747/
+ brighton-hove-albion-nottingham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878747/brighton-hove-albi
+ on-nottingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878741@sports-teams-calendar
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Nottm Forest @ Sunderland (Peacock)
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878741/nottingham-forest-sunderland
+URL:https://www.espn.com/soccer/match/_/gameId/401878741/nottingham-forest-
+ sunderland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879198@sports-teams-calendar
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Nottm Forest vs Everton (Peacock)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879198/everton-nottingham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879198/everton-nottingham
+ -forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879195@sports-teams-calendar
+DTSTART:20261227T163000Z
+DTEND:20261227T183000Z
+SUMMARY:Nottm Forest @ Man Utd (USA Network / Telemundo)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401879195/nottingham-fore
+ st-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-
+ manchester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879187@sports-teams-calendar
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Nottm Forest @ Newcastle
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newc
+ astle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-
+ newcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879179@sports-teams-calendar
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Nottm Forest vs Fulham
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879179/fulham-nottingham-fore
+ st
+URL:https://www.espn.com/soccer/match/_/gameId/401879179/fulham-nottingham-
+ forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879169@sports-teams-calendar
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Nottm Forest vs Hull
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879169/hull-city-nottingham-f
+ orest
+URL:https://www.espn.com/soccer/match/_/gameId/401879169/hull-city-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401939112@sports-teams-calendar
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
+SUMMARY:Nottm Forest vs Liverpool (ESPN+)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401939112/liverpool-nottingham-fo
+ rest
+URL:https://www.espn.com/soccer/match/_/gameId/401939112/liverpool-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878722@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Nottm Forest @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878722/nottingham-forest-manc
+ hester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878722/nottingham-forest-
+ manchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878717@sports-teams-calendar
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Nottm Forest vs Bournemouth
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878717/afc-bournemouth-nottin
+ gham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878717/afc-bournemouth-no
+ ttingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878714@sports-teams-calendar
+DTSTART:20270130T173000Z
+DTEND:20270130T193000Z
+SUMMARY:Nottm Forest @ Chelsea
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878714/nottingham-forest-chel
+ sea
+URL:https://www.espn.com/soccer/match/_/gameId/401878714/nottingham-forest-
+ chelsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879147@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Nottm Forest vs Brentford
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879147/brentford-nottingham-f
+ orest
+URL:https://www.espn.com/soccer/match/_/gameId/401879147/brentford-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879144@sports-teams-calendar
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:Nottm Forest @ Fulham
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879144/nottingham-forest-fulh
+ am
+URL:https://www.espn.com/soccer/match/_/gameId/401879144/nottingham-forest-
+ fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879134@sports-teams-calendar
+DTSTART:20270221T163000Z
+DTEND:20270221T183000Z
+SUMMARY:Nottm Forest vs Man Utd
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879134/manchester-united-nott
+ ingham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879134/manchester-united-
+ nottingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878700@sports-teams-calendar
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Nottm Forest @ Everton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878700/nottingham-forest-ever
+ ton
+URL:https://www.espn.com/soccer/match/_/gameId/401878700/nottingham-forest-
+ everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879123@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Nottm Forest vs Newcastle
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879123/newcastle-united-notti
+ ngham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879123/newcastle-united-n
+ ottingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879116@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Nottm Forest @ Spurs
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879116/nottingham-forest-tott
+ enham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879116/nottingham-forest-
+ tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878689@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Nottm Forest vs Aston Villa
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878689/aston-villa-nottingham
+ -forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878689/aston-villa-nottin
+ gham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878688@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Nottm Forest @ Leeds
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878688/nottingham-forest-leed
+ s-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878688/nottingham-forest-
+ leeds-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878681@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Nottm Forest vs Liverpool
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878681/liverpool-nottingham-f
+ orest
+URL:https://www.espn.com/soccer/match/_/gameId/401878681/liverpool-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879089@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Nottm Forest vs Sunderland
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879089/sunderland-nottingham-
+ forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879089/sunderland-notting
+ ham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879088@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Nottm Forest @ Brighton
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879088/nottingham-forest-brig
+ hton-hove-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401879088/nottingham-forest-
+ brighton-hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878667@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Nottm Forest vs C Palace
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878667/crystal-palace-notting
+ ham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878667/crystal-palace-not
+ tingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879079@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Nottm Forest @ Arsenal
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879079/nottingham-forest-arse
+ nal
+URL:https://www.espn.com/soccer/match/_/gameId/401879079/nottingham-forest-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878661@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Nottm Forest vs Ipswich
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878661/ipswich-town-nottingha
+ m-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878661/ipswich-town-notti
+ ngham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878659@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Nottm Forest @ Coventry
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878659/nottingham-forest-cove
+ ntry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878659/nottingham-forest-
+ coventry-city
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

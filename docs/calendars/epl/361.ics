@@ -1,0 +1,441 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Newcastle United
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878762@sports-teams-calendar
+DTSTART:20261102T200000Z
+DTEND:20261102T220000Z
+SUMMARY:Newcastle vs Everton (USA Network / Universo)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastl
+ e-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastle-
+ united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879241@sports-teams-calendar
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:Newcastle @ Fulham (USA Network / Peacock)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Peacock\n\nPremier Leag
+ ue\nhttps://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-
+ fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-f
+ ulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879232@sports-teams-calendar
+DTSTART:20261121T173000Z
+DTEND:20261121T193000Z
+SUMMARY:Newcastle vs Arsenal (USA Network / Telemundo)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401879232/arsenal-newcast
+ le-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879232/arsenal-newcastle-
+ united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879231@sports-teams-calendar
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Newcastle @ Brighton (USA Network / Universo)
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879231/newcastle-united
+ -brighton-hove-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401879231/newcastle-united-b
+ righton-hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879217@sports-teams-calendar
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Newcastle vs Man Utd (Peacock)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-
+ newcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878748@sports-teams-calendar
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:Newcastle vs Sunderland (Peacock)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878748/sunderland-newcastle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878748/sunderland-newcast
+ le-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878744@sports-teams-calendar
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Newcastle @ Ipswich (Peacock)
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878744/newcastle-united-ipswich-town
+URL:https://www.espn.com/soccer/match/_/gameId/401878744/newcastle-united-i
+ pswich-town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879203@sports-teams-calendar
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Newcastle @ Brentford (USA Network / Universo)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united
+ -brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-b
+ rentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878732@sports-teams-calendar
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Newcastle vs Man City (NBC / Peacock)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\, Universo\nStreaming
+  app: Peacock\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401878732/manchester-city-newcastle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-ne
+ wcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879187@sports-teams-calendar
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Newcastle vs Nottm Forest
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newc
+ astle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-
+ newcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879183@sports-teams-calendar
+DTSTART:20270103T140000Z
+DTEND:20270103T160000Z
+SUMMARY:Newcastle @ Chelsea
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879183/newcastle-united-chels
+ ea
+URL:https://www.espn.com/soccer/match/_/gameId/401879183/newcastle-united-c
+ helsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879170@sports-teams-calendar
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Newcastle @ Man Utd
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879170/newcastle-united-manch
+ ester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879170/newcastle-united-m
+ anchester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401939118@sports-teams-calendar
+DTSTART:20270111T193000Z
+DTEND:20270111T213000Z
+SUMMARY:Newcastle @ Blackburn (ESPN+)
+LOCATION:Ewood Park\, Blackburn
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401939118/newcastle-united-blackb
+ urn-rovers
+URL:https://www.espn.com/soccer/match/_/gameId/401939118/newcastle-united-b
+ lackburn-rovers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878721@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Newcastle vs Fulham
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878721/fulham-newcastle-unite
+ d
+URL:https://www.espn.com/soccer/match/_/gameId/401878721/fulham-newcastle-u
+ nited
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878720@sports-teams-calendar
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Newcastle @ Arsenal
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878720/newcastle-united-arsen
+ al
+URL:https://www.espn.com/soccer/match/_/gameId/401878720/newcastle-united-a
+ rsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878713@sports-teams-calendar
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:Newcastle vs Brighton
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878713/brighton-hove-albion-n
+ ewcastle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878713/brighton-hove-albi
+ on-newcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879151@sports-teams-calendar
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:Newcastle @ Everton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879151/newcastle-united-evert
+ on
+URL:https://www.espn.com/soccer/match/_/gameId/401879151/newcastle-united-e
+ verton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879141@sports-teams-calendar
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:Newcastle vs Chelsea
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879141/chelsea-newcastle-unit
+ ed
+URL:https://www.espn.com/soccer/match/_/gameId/401879141/chelsea-newcastle-
+ united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879135@sports-teams-calendar
+DTSTART:20270220T173000Z
+DTEND:20270220T193000Z
+SUMMARY:Newcastle @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879135/newcastle-united-manch
+ ester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879135/newcastle-united-m
+ anchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879130@sports-teams-calendar
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Newcastle vs Brentford
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879130/brentford-newcastle-un
+ ited
+URL:https://www.espn.com/soccer/match/_/gameId/401879130/brentford-newcastl
+ e-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879123@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Newcastle @ Nottm Forest
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879123/newcastle-united-notti
+ ngham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879123/newcastle-united-n
+ ottingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879121@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Newcastle @ Bournemouth
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879121/newcastle-united-afc-b
+ ournemouth
+URL:https://www.espn.com/soccer/match/_/gameId/401879121/newcastle-united-a
+ fc-bournemouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879107@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Newcastle vs Leeds
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879107/leeds-united-newcastle
+ -united
+URL:https://www.espn.com/soccer/match/_/gameId/401879107/leeds-united-newca
+ stle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879101@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Newcastle @ Liverpool
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879101/newcastle-united-liver
+ pool
+URL:https://www.espn.com/soccer/match/_/gameId/401879101/newcastle-united-l
+ iverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878682@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Newcastle vs Spurs
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878682/tottenham-hotspur-newc
+ astle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878682/tottenham-hotspur-
+ newcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879090@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Newcastle vs Ipswich
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879090/ipswich-town-newcastle
+ -united
+URL:https://www.espn.com/soccer/match/_/gameId/401879090/ipswich-town-newca
+ stle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878673@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Newcastle @ Sunderland
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878673/newcastle-united-sunde
+ rland
+URL:https://www.espn.com/soccer/match/_/gameId/401878673/newcastle-united-s
+ underland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879080@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Newcastle vs Coventry
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879080/coventry-city-newcastl
+ e-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879080/coventry-city-newc
+ astle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878665@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Newcastle @ Aston Villa
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878665/newcastle-united-aston
+ -villa
+URL:https://www.espn.com/soccer/match/_/gameId/401878665/newcastle-united-a
+ ston-villa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879066@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Newcastle vs C Palace
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879066/crystal-palace-newcast
+ le-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879066/crystal-palace-new
+ castle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879061@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Newcastle @ Hull
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879061/newcastle-united-hull-
+ city
+URL:https://www.espn.com/soccer/match/_/gameId/401879061/newcastle-united-h
+ ull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

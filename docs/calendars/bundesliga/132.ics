@@ -1,0 +1,436 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bayern Munich
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915386@sports-teams-calendar
+DTSTART:20261103T200000Z
+DTEND:20261103T220000Z
+SUMMARY:Bayern @ Atlético (Paramount+)
+LOCATION:Riyadh Air Metropolitano\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915386/bayern-munic
+ h-atletico-madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401915386/bayern-munich-atle
+ tico-madrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884740@sports-teams-calendar
+DTSTART:20261107T143000Z
+DTEND:20261107T163000Z
+SUMMARY:Bayern @ Mainz (Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884740/bayern-munich-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884740/bayern-munich-main
+ z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884736@sports-teams-calendar
+DTSTART:20261120T193000Z
+DTEND:20261120T213000Z
+SUMMARY:Bayern vs Cologne (USA Network)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884736/fc-cologne-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884736/fc-cologne-bayern-
+ munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915377@sports-teams-calendar
+DTSTART:20261125T200000Z
+DTEND:20261125T220000Z
+SUMMARY:Bayern @ Lille (Paramount+)
+LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, Lille
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915377/bayern-munic
+ h-lille
+URL:https://www.espn.com/soccer/match/_/gameId/401915377/bayern-munich-lill
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884722@sports-teams-calendar
+DTSTART:20261128T143000Z
+DTEND:20261128T163000Z
+SUMMARY:Bayern @ Hamburg (Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884722/bayern-munich-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884722/bayern-munich-hamb
+ urg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884718@sports-teams-calendar
+DTSTART:20261204T193000Z
+DTEND:20261204T213000Z
+SUMMARY:Bayern vs Paderborn (Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884718/sc-paderborn-07-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884718/sc-paderborn-07-ba
+ yern-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915284@sports-teams-calendar
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Bayern vs Slavia Prague (Paramount+)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915284/slavia-pragu
+ e-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-baye
+ rn-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884707@sports-teams-calendar
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Bayern @ Hoffenheim (Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-
+ hoffenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884700@sports-teams-calendar
+DTSTART:20261218T193000Z
+DTEND:20261218T213000Z
+SUMMARY:Bayern vs Bremen (Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-baye
+ rn-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884687@sports-teams-calendar
+DTSTART:20270109T173000Z
+DTEND:20270109T193000Z
+SUMMARY:Bayern @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884687/bayern-munich-borus
+ sia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884687/bayern-munich-boru
+ ssia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884682@sports-teams-calendar
+DTSTART:20270113T193000Z
+DTEND:20270113T213000Z
+SUMMARY:Bayern vs Leverkusen (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884682/bayer-leverkusen-ba
+ yern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884682/bayer-leverkusen-b
+ ayern-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884669@sports-teams-calendar
+DTSTART:20270116T173000Z
+DTEND:20270116T193000Z
+SUMMARY:Bayern @ Frankfurt (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884669/bayern-munich-eintr
+ acht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884669/bayern-munich-eint
+ racht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915357@sports-teams-calendar
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Bayern @ Man Utd (Paramount+)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915357/bayern-munic
+ h-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401915357/bayern-munich-manc
+ hester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884664@sports-teams-calendar
+DTSTART:20270123T143000Z
+DTEND:20270123T163000Z
+SUMMARY:Bayern @ Stuttgart (USA Network or Fandango)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884664/bayern-munich-vfb-s
+ tuttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884664/bayern-munich-vfb-
+ stuttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915348@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Bayern vs Betis (Paramount+)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915348/real-betis-b
+ ayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401915348/real-betis-bayern-
+ munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884655@sports-teams-calendar
+DTSTART:20270130T173000Z
+DTEND:20270130T193000Z
+SUMMARY:Bayern vs Schalke (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884655/schalke-04-bayern-m
+ unich
+URL:https://www.espn.com/soccer/match/_/gameId/401884655/schalke-04-bayern-
+ munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884646@sports-teams-calendar
+DTSTART:20270207T143000Z
+DTEND:20270207T163000Z
+SUMMARY:Bayern vs Elversberg (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884646/sv-elversberg-bayer
+ n-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884646/sv-elversberg-baye
+ rn-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884631@sports-teams-calendar
+DTSTART:20270213T143000Z
+DTEND:20270213T163000Z
+SUMMARY:Bayern @ Union Berlin (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884631/bayern-munich-1-fc-
+ union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884631/bayern-munich-1-fc
+ -union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884628@sports-teams-calendar
+DTSTART:20270220T143000Z
+DTEND:20270220T163000Z
+SUMMARY:Bayern vs Augsburg (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884628/fc-augsburg-bayern-
+ munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884628/fc-augsburg-bayern
+ -munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884618@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bayern @ RB Leipzig (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884618/bayern-munich-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884618/bayern-munich-rb-l
+ eipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884610@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Bayern vs Freiburg (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884610/sc-freiburg-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884610/sc-freiburg-bayern
+ -munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884601@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Bayern @ Dortmund (USA Network or Fandango)
+LOCATION:Signal Iduna Park\, Aue
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884601/bayern-munich-borussia-dortmund
+URL:https://www.espn.com/soccer/match/_/gameId/401884601/bayern-munich-boru
+ ssia-dortmund
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884592@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Bayern vs Mainz (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884592/mainz-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884592/mainz-bayern-munic
+ h
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884576@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Bayern @ Cologne (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884576/bayern-munich-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884576/bayern-munich-fc-c
+ ologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884574@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Bayern vs Hamburg (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884574/hamburg-sv-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884574/hamburg-sv-bayern-
+ munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884557@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Bayern @ Paderborn (USA Network or Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884557/bayern-munich-sc-paderborn-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884557/bayern-munich-sc-p
+ aderborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884556@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Bayern vs Hoffenheim (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884556/tsg-hoffenheim-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884556/tsg-hoffenheim-bay
+ ern-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884540@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Bayern @ Bremen (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884540/bayern-munich-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884540/bayern-munich-werd
+ er-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884538@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Bayern vs Gladbach (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884538/borussia-monchengladbach-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884538/borussia-monchengl
+ adbach-bayern-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884526@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Bayern @ Leverkusen (USA Network or Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884526/bayern-munich-bayer-leverkusen
+URL:https://www.espn.com/soccer/match/_/gameId/401884526/bayern-munich-baye
+ r-leverkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884500@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Bayern vs Frankfurt (ESPN+)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nBundesliga\nhttps://www.espn
+ .com/soccer/match/_/gameId/401884500/eintracht-frankfurt-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884500/eintracht-frankfur
+ t-bayern-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

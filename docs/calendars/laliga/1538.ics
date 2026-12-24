@@ -1,0 +1,383 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Levante
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882815@sports-teams-calendar
+DTSTART:20261108T173000Z
+DTEND:20261108T193000Z
+SUMMARY:Levante @ Celta Vigo (ESPN+)
+LOCATION:Balaidos\, Vigo
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882815/levante-celta-vigo
+URL:https://www.espn.com/soccer/match/_/gameId/401882815/levante-celta-vigo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401928527@sports-teams-calendar
+DTSTART:20261112T180000Z
+DTEND:20261112T200000Z
+SUMMARY:Levante @ CD Tarancon (ESPN+)
+LOCATION:Polideportivo Estadio Municipal Tarancón\, Cuenca
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401928527/levante-cd-tarancon
+URL:https://www.espn.com/soccer/match/_/gameId/401928527/levante-cd-taranco
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882802@sports-teams-calendar
+DTSTART:20261123T200000Z
+DTEND:20261123T220000Z
+SUMMARY:Levante vs Elche (ESPN+ / ESPN Deportes)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882802/elche-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882802/elche-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882791@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T220000Z
+SUMMARY:Levante vs Racing (ESPN+ / ESPN Deportes)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882791/racing-santander-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882791/racing-santander-l
+ evante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401936411@sports-teams-calendar
+DTSTART:20261201T180000Z
+DTEND:20261201T200000Z
+SUMMARY:Levante @ Antequera CF (ESPN+)
+LOCATION:Estadio El Maulí\, Antequera
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401936411/levante-antequera-cf
+URL:https://www.espn.com/soccer/match/_/gameId/401936411/levante-antequera-
+ cf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882779@sports-teams-calendar
+DTSTART:20261205T151500Z
+DTEND:20261205T171500Z
+SUMMARY:Levante @ Rayo (ESPN+ / ESPN Deportes)
+LOCATION:Estadio de Vallecas\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882779/levante-rayo-vallecano
+URL:https://www.espn.com/soccer/match/_/gameId/401882779/levante-rayo-valle
+ cano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882771@sports-teams-calendar
+DTSTART:20261212T130000Z
+DTEND:20261212T150000Z
+SUMMARY:Levante vs Alavés (ESPN+ / ESPN Deportes)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882771/alaves-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882771/alaves-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882761@sports-teams-calendar
+DTSTART:20261220T173000Z
+DTEND:20261220T193000Z
+SUMMARY:Levante @ Getafe (ESPN+)
+LOCATION:Estadio Coliseum\, Getafe
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882761/levante-getafe
+URL:https://www.espn.com/soccer/match/_/gameId/401882761/levante-getafe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882753@sports-teams-calendar
+DTSTART:20270102T151500Z
+DTEND:20270102T171500Z
+SUMMARY:Levante vs Valencia (ESPN+ / ESPN Deportes)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882753/valencia-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882753/valencia-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882739@sports-teams-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:Levante @ Real Madrid (ESPN+)
+LOCATION:Santiago Bernabéu\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882739/levante-real-madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882739/levante-real-madri
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882731@sports-teams-calendar
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Levante vs Espanyol (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882731/espanyol-levan
+ te
+URL:https://www.espn.com/soccer/match/_/gameId/401882731/espanyol-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882725@sports-teams-calendar
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Levante @ Athletic (ESPN+)
+LOCATION:San Mamés\, Bilbao
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882725/levante-athlet
+ ic-club
+URL:https://www.espn.com/soccer/match/_/gameId/401882725/levante-athletic-c
+ lub
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882712@sports-teams-calendar
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Levante vs Real Sociedad (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882712/real-sociedad-
+ levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882712/real-sociedad-leva
+ nte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882702@sports-teams-calendar
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Levante @ Elche (ESPN+)
+LOCATION:Estadio Martínez Valero\, Elche
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882702/levante-elche
+URL:https://www.espn.com/soccer/match/_/gameId/401882702/levante-elche
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882694@sports-teams-calendar
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Levante vs Málaga (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882694/malaga-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882694/malaga-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882681@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Levante @ Barcelona (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882681/levante-barcel
+ ona
+URL:https://www.espn.com/soccer/match/_/gameId/401882681/levante-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882672@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Levante vs Deportivo (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882672/deportivo-leva
+ nte
+URL:https://www.espn.com/soccer/match/_/gameId/401882672/deportivo-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882658@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Levante @ Valencia (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882658/levante-valenc
+ ia
+URL:https://www.espn.com/soccer/match/_/gameId/401882658/levante-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882654@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Levante @ Betis (ESPN+)
+LOCATION:Estadio La Cartuja\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882654/levante-real-b
+ etis
+URL:https://www.espn.com/soccer/match/_/gameId/401882654/levante-real-betis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882643@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Levante vs Osasuna (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882643/osasuna-levant
+ e
+URL:https://www.espn.com/soccer/match/_/gameId/401882643/osasuna-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882630@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Levante vs Rayo (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882630/rayo-vallecano
+ -levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882630/rayo-vallecano-lev
+ ante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882625@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Levante @ Atlético (ESPN+)
+LOCATION:Riyadh Air Metropolitano\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882625/levante-atleti
+ co-madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882625/levante-atletico-m
+ adrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882609@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Levante vs Villarreal (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882609/villarreal-lev
+ ante
+URL:https://www.espn.com/soccer/match/_/gameId/401882609/villarreal-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882599@sports-teams-calendar
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Levante @ Sevilla (ESPN+)
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882599/levante-sevill
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401882599/levante-sevilla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882590@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Levante vs Real Madrid (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882590/real-madrid-le
+ vante
+URL:https://www.espn.com/soccer/match/_/gameId/401882590/real-madrid-levant
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882586@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Levante @ Alavés (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882586/levante-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882586/levante-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882572@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Levante vs Getafe (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882572/getafe-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882572/getafe-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882561@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Levante @ Racing (ESPN+)
+LOCATION:El Sardineros\, Santander
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882561/levante-racing
+ -santander
+URL:https://www.espn.com/soccer/match/_/gameId/401882561/levante-racing-san
+ tander
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882551@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Levante vs Celta Vigo (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882551/celta-vigo-lev
+ ante
+URL:https://www.espn.com/soccer/match/_/gameId/401882551/celta-vigo-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

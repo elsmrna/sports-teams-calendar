@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jupiter Links Golf Club
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401931989@sports-teams-calendar
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:Jupiter vs Los Angeles (ABC / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nTGL\n
+ https://www.espn.com/golf/leaderboard?tournamentId=401931989&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401931989&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401931993@sports-teams-calendar
+DTSTART:20270110T210000Z
+DTEND:20270110T230000Z
+SUMMARY:Jupiter vs Motor City (ABC / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nTGL\n
+ https://www.espn.com/golf/leaderboard?tournamentId=401931993&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401931993&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932008@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:Jupiter vs Boston (ESPN / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nTGL\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401932008&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932008&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932004@sports-teams-calendar
+DTSTART:20270210T020000Z
+DTEND:20270210T040000Z
+SUMMARY:Jupiter vs New York (ESPN2 / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nTGL
+ \nhttps://www.espn.com/golf/leaderboard?tournamentId=401932004&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932004&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

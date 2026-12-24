@@ -1,0 +1,368 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Werder Bremen
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884743@sports-teams-calendar
+DTSTART:20261107T173000Z
+DTEND:20261107T193000Z
+SUMMARY:Bremen @ Stuttgart (USA Network)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884743/werder-bremen-vfb-stuttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884743/werder-bremen-vfb-
+ stuttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884730@sports-teams-calendar
+DTSTART:20261122T163000Z
+DTEND:20261122T183000Z
+SUMMARY:Bremen vs Hamburg (Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884730/hamburg-sv-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884730/hamburg-sv-werder-
+ bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884720@sports-teams-calendar
+DTSTART:20261127T193000Z
+DTEND:20261127T213000Z
+SUMMARY:Bremen vs Gladbach (Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884720/borussia-monchengladbach-werder-br
+ emen
+URL:https://www.espn.com/soccer/match/_/gameId/401884720/borussia-monchengl
+ adbach-werder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884714@sports-teams-calendar
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:Bremen @ Frankfurt (Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884714/werder-bremen-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884714/werder-bremen-eint
+ racht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884702@sports-teams-calendar
+DTSTART:20261213T183000Z
+DTEND:20261213T203000Z
+SUMMARY:Bremen vs Leverkusen (Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884702/bayer-leverkusen-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884702/bayer-leverkusen-w
+ erder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884700@sports-teams-calendar
+DTSTART:20261218T193000Z
+DTEND:20261218T213000Z
+SUMMARY:Bremen @ Bayern (Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-baye
+ rn-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884684@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Bremen vs Union Berlin (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884684/1-fc-union-berlin-w
+ erder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884684/1-fc-union-berlin-
+ werder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884675@sports-teams-calendar
+DTSTART:20270114T193000Z
+DTEND:20270114T213000Z
+SUMMARY:Bremen @ Schalke (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884675/werder-bremen-schal
+ ke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884675/werder-bremen-scha
+ lke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884666@sports-teams-calendar
+DTSTART:20270117T143000Z
+DTEND:20270117T163000Z
+SUMMARY:Bremen vs Elversberg (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884666/sv-elversberg-werde
+ r-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884666/sv-elversberg-werd
+ er-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884658@sports-teams-calendar
+DTSTART:20270122T193000Z
+DTEND:20270122T213000Z
+SUMMARY:Bremen vs Freiburg (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884658/sc-freiburg-werder-
+ bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884658/sc-freiburg-werder
+ -bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884653@sports-teams-calendar
+DTSTART:20270130T143000Z
+DTEND:20270130T163000Z
+SUMMARY:Bremen @ RB Leipzig (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884653/werder-bremen-rb-le
+ ipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884653/werder-bremen-rb-l
+ eipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884640@sports-teams-calendar
+DTSTART:20270205T193000Z
+DTEND:20270205T213000Z
+SUMMARY:Bremen vs Cologne (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884640/fc-cologne-werder-b
+ remen
+URL:https://www.espn.com/soccer/match/_/gameId/401884640/fc-cologne-werder-
+ bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884633@sports-teams-calendar
+DTSTART:20270214T143000Z
+DTEND:20270214T163000Z
+SUMMARY:Bremen @ Augsburg (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884633/werder-bremen-fc-au
+ gsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884633/werder-bremen-fc-a
+ ugsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884622@sports-teams-calendar
+DTSTART:20270220T143000Z
+DTEND:20270220T163000Z
+SUMMARY:Bremen vs Dortmund (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884622/borussia-dortmund-w
+ erder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884622/borussia-dortmund-
+ werder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884611@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bremen @ Paderborn (USA Network or Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884611/werder-bremen-sc-paderborn-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884611/werder-bremen-sc-p
+ aderborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884604@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Bremen vs Mainz (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884604/mainz-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884604/mainz-werder-breme
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884598@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Bremen @ Hoffenheim (USA Network or Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884598/werder-bremen-tsg-hoffenheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884598/werder-bremen-tsg-
+ hoffenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884586@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Bremen vs Stuttgart (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884586/vfb-stuttgart-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884586/vfb-stuttgart-werd
+ er-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884577@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Bremen @ Hamburg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884577/werder-bremen-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884577/werder-bremen-hamb
+ urg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884568@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Bremen @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884568/werder-bremen-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884568/werder-bremen-boru
+ ssia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884558@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Bremen vs Frankfurt (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884558/eintracht-frankfurt-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884558/eintracht-frankfur
+ t-werder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884554@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Bremen @ Leverkusen (USA Network or Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884554/werder-bremen-bayer-leverkusen
+URL:https://www.espn.com/soccer/match/_/gameId/401884554/werder-bremen-baye
+ r-leverkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884540@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Bremen vs Bayern (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884540/bayern-munich-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884540/bayern-munich-werd
+ er-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884532@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Bremen @ Union Berlin (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884532/werder-bremen-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884532/werder-bremen-1-fc
+ -union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884502@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Bremen vs Schalke (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884502/schalke-04-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884502/schalke-04-werder-
+ bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884492@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Bremen @ Elversberg (USA Network or Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884492/werder-bremen-sv-el
+ versberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884492/werder-bremen-sv-e
+ lversberg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

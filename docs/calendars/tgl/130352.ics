@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Angeles Golf Club
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401931989@sports-teams-calendar
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:Los Angeles vs Jupiter (ABC / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nTGL\n
+ https://www.espn.com/golf/leaderboard?tournamentId=401931989&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401931989&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932006@sports-teams-calendar
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+SUMMARY:Los Angeles vs New York (ESPN / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nTGL\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401932006&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932006&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932003@sports-teams-calendar
+DTSTART:20270223T010000Z
+DTEND:20270223T030000Z
+SUMMARY:Los Angeles vs Motor City (ESPN2 / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nTGL
+ \nhttps://www.espn.com/golf/leaderboard?tournamentId=401932003&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932003&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932002@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T020000Z
+SUMMARY:Los Angeles vs Atlanta (ESPN / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nTGL\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401932002&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932002&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

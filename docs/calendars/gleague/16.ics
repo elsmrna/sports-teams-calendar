@@ -1,0 +1,639 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oklahoma City Blue
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914502@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:Blue vs Capitanes (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914502/capita
+ nes-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914502/capitanes-blu
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914515@sports-teams-calendar
+DTSTART:20261108T200000Z
+DTEND:20261108T221500Z
+SUMMARY:Blue @ Magic (NBA App)
+LOCATION:Silver Spurs Arena\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nMagic broadcast: MagicTV 27\
+ n\nNBA G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/g
+ ame/_/gameId/401914515/blue-magic
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914515/blue-magic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914520@sports-teams-calendar
+DTSTART:20261110T170000Z
+DTEND:20261110T191500Z
+SUMMARY:Blue vs Vipers (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nVipers broadcast: KGBT CW 4\n\
+ nNBA G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/gam
+ e/_/gameId/401914520/vipers-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914520/vipers-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914534@sports-teams-calendar
+DTSTART:20261113T010000Z
+DTEND:20261113T031500Z
+SUMMARY:Blue @ Hustle (ESPN+)
+LOCATION:Landers Center\, Southaven\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914534/blue-hus
+ tle
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914534/blue-hustle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914540@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T031500Z
+SUMMARY:Blue @ Hustle (NBA App)
+LOCATION:Landers Center\, Southaven\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914540/blue-h
+ ustle
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914540/blue-hustle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914557@sports-teams-calendar
+DTSTART:20261116T170000Z
+DTEND:20261116T191500Z
+SUMMARY:Blue @ Squadron (NBA App)
+LOCATION:Pontchartrain Center\, Kenner\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914557/blue-s
+ quadron
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914557/blue-squadron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914573@sports-teams-calendar
+DTSTART:20261120T010000Z
+DTEND:20261120T031500Z
+SUMMARY:Blue vs Capitanes (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914573/capitane
+ s-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914573/capitanes-blu
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914594@sports-teams-calendar
+DTSTART:20261122T200000Z
+DTEND:20261122T221500Z
+SUMMARY:Blue vs Spurs (NBA TV)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\n\nNBA G League · Tip-Off Tou
+ rnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914594/spurs-b
+ lue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914594/spurs-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914599@sports-teams-calendar
+DTSTART:20261125T010000Z
+DTEND:20261125T031500Z
+SUMMARY:Blue vs Spurs (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914599/spurs-bl
+ ue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914599/spurs-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914635@sports-teams-calendar
+DTSTART:20261202T170000Z
+DTEND:20261202T191500Z
+SUMMARY:Blue @ Vipers (ESPN+)
+LOCATION:Bert Ogden Arena\, Edinburg\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914635/blue-vip
+ ers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914635/blue-vipers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914650@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T031500Z
+SUMMARY:Blue vs Legends (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914650/legend
+ s-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914650/legends-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914662@sports-teams-calendar
+DTSTART:20261208T010000Z
+DTEND:20261208T031500Z
+SUMMARY:Blue vs Legends (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914662/legend
+ s-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914662/legends-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914693@sports-teams-calendar
+DTSTART:20261213T200000Z
+DTEND:20261213T221500Z
+SUMMARY:Blue @ Magic (NBA App)
+LOCATION:Silver Spurs Arena\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nMagic broadcast: MagicTV 27\
+ n\nNBA G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/g
+ ame/_/gameId/401914693/blue-magic
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914693/blue-magic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914706@sports-teams-calendar
+DTSTART:20261216T003000Z
+DTEND:20261216T024500Z
+SUMMARY:Blue @ Squadron (ESPN+)
+LOCATION:Pontchartrain Center\, Kenner\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914706/blue-squ
+ adron
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914706/blue-squadron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401932991@sports-teams-calendar
+DTSTART:20261221T003000Z
+DTEND:20261221T024500Z
+SUMMARY:Blue vs Charge (NBA TV)
+LOCATION:Orange County Convention Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\n\nNBA G League\nhttps://www.e
+ spn.com/nba-g-league/game/_/gameId/401932991/charge-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401932991/charge-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401933002@sports-teams-calendar
+DTSTART:20261222T170000Z
+DTEND:20261222T191500Z
+SUMMARY:Blue vs Boom (ESPN+)
+LOCATION:Orange County Convention Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401933002/blue-boom
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401933002/blue-boom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914730@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T031500Z
+SUMMARY:Blue vs Stars (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nStars broadcast: Jazz+\n\nNB
+ A G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914730/star
+ s-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914730/stars-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914745@sports-teams-calendar
+DTSTART:20261231T010000Z
+DTEND:20261231T031500Z
+SUMMARY:Blue vs Stars (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nStars broadcast: Jazz+\n\nNBA 
+ G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914745/stars-
+ blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914745/stars-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914768@sports-teams-calendar
+DTSTART:20270103T210000Z
+DTEND:20270103T231500Z
+SUMMARY:Blue @ Skyforce (NBA App)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nSkyforce broadcast: Midco Sp
+ orts Plus\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId
+ /401914768/blue-skyforce
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914768/blue-skyforce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914777@sports-teams-calendar
+DTSTART:20270106T003000Z
+DTEND:20270106T024500Z
+SUMMARY:Blue @ Skyforce (ESPN+)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nSkyforce broadcast: Midco Spor
+ ts Plus\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/4
+ 01914777/blue-skyforce
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914777/blue-skyforce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914790@sports-teams-calendar
+DTSTART:20270108T010000Z
+DTEND:20270108T031500Z
+SUMMARY:Blue vs Vipers (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401914790/vipers-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914790/vipers-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914796@sports-teams-calendar
+DTSTART:20270109T010000Z
+DTEND:20270109T031500Z
+SUMMARY:Blue vs Hustle (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914796/hustle-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914796/hustle-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914811@sports-teams-calendar
+DTSTART:20270110T200000Z
+DTEND:20270110T221500Z
+SUMMARY:Blue vs Hustle (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914811/hustle-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914811/hustle-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914819@sports-teams-calendar
+DTSTART:20270113T010000Z
+DTEND:20270113T031500Z
+SUMMARY:Blue vs Wolves (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401914819/wolves-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914819/wolves-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914857@sports-teams-calendar
+DTSTART:20270118T210000Z
+DTEND:20270118T231500Z
+SUMMARY:Blue @ Legends (NBA App)
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nLegends broadcast: MavsTV\n\
+ nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914857/b
+ lue-legends
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914857/blue-legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914868@sports-teams-calendar
+DTSTART:20270120T170000Z
+DTEND:20270120T191500Z
+SUMMARY:Blue @ Spurs (NBA App)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914868/blue-spurs
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914868/blue-spurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914881@sports-teams-calendar
+DTSTART:20270123T010000Z
+DTEND:20270123T031500Z
+SUMMARY:Blue @ Spurs (Prime Video)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA G League\nhttps://
+ www.espn.com/nba-g-league/game/_/gameId/401914881/blue-spurs
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914881/blue-spurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914898@sports-teams-calendar
+DTSTART:20270124T220000Z
+DTEND:20270125T001500Z
+SUMMARY:Blue @ Capitanes (NBA App)
+LOCATION:Mexico City Arena\, Mexico City\, Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914898/blue-capitanes
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914898/blue-capitane
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914902@sports-teams-calendar
+DTSTART:20270126T020000Z
+DTEND:20270126T041500Z
+SUMMARY:Blue @ Capitanes (NBA App)
+LOCATION:Mexico City Arena\, Mexico City\, Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914902/blue-capitanes
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914902/blue-capitane
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914909@sports-teams-calendar
+DTSTART:20270127T170000Z
+DTEND:20270127T191500Z
+SUMMARY:Blue vs Kings (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914909/kings-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914909/kings-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914923@sports-teams-calendar
+DTSTART:20270130T010000Z
+DTEND:20270130T031500Z
+SUMMARY:Blue vs Kings (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914923/kings-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914923/kings-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914940@sports-teams-calendar
+DTSTART:20270131T230000Z
+DTEND:20270201T011500Z
+SUMMARY:Blue @ Lakers (NBA App)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nLakers broadcast: SportsNet 
+ LA\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914
+ 940/blue-lakers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914940/blue-lakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914952@sports-teams-calendar
+DTSTART:20270203T030000Z
+DTEND:20270203T051500Z
+SUMMARY:Blue @ Lakers (ESPN+)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nLakers broadcast: SportsNet LA
+ \n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/40191495
+ 2/blue-lakers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914952/blue-lakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914963@sports-teams-calendar
+DTSTART:20270205T030000Z
+DTEND:20270205T051500Z
+SUMMARY:Blue @ Kings (ESPN+)
+LOCATION:Adventist Health Arena\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401914963/blue-kings
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914963/blue-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914985@sports-teams-calendar
+DTSTART:20270208T020000Z
+DTEND:20270208T041500Z
+SUMMARY:Blue @ Clippers (NBA App)
+LOCATION:Frontwave Arena\, Oceanside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914985/blue-clippers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914985/blue-clippers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915021@sports-teams-calendar
+DTSTART:20270215T210000Z
+DTEND:20270215T231500Z
+SUMMARY:Blue @ Legends (NBA App)
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nLegends broadcast: MavsTV\n\
+ nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915021/b
+ lue-legends
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915021/blue-legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915038@sports-teams-calendar
+DTSTART:20270217T180000Z
+DTEND:20270217T201500Z
+SUMMARY:Blue vs Wolves (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915038/wolves-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915038/wolves-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915050@sports-teams-calendar
+DTSTART:20270225T170000Z
+DTEND:20270225T191500Z
+SUMMARY:Blue vs Remix (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915050/remix-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915050/remix-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915080@sports-teams-calendar
+DTSTART:20270228T230000Z
+DTEND:20270301T011500Z
+SUMMARY:Blue @ Remix (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915080/blue-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915080/blue-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915084@sports-teams-calendar
+DTSTART:20270302T020000Z
+DTEND:20270302T041500Z
+SUMMARY:Blue @ Remix (Prime Video)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA G League\nhttps://
+ www.espn.com/nba-g-league/game/_/gameId/401915084/blue-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915084/blue-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915094@sports-teams-calendar
+DTSTART:20270303T170000Z
+DTEND:20270303T191500Z
+SUMMARY:Blue vs Warriors (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nWarriors broadcast: NBC Spor
+ ts Bay Area\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/game
+ Id/401915094/warriors-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915094/warriors-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915107@sports-teams-calendar
+DTSTART:20270306T013000Z
+DTEND:20270306T034500Z
+SUMMARY:Blue vs Warriors (Prime Video)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nWarriors broadcast: NBC 
+ Sports Bay Area\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/
+ gameId/401915107/warriors-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915107/warriors-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915124@sports-teams-calendar
+DTSTART:20270310T010000Z
+DTEND:20270310T031500Z
+SUMMARY:Blue vs Remix (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915124/remix-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915124/remix-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915143@sports-teams-calendar
+DTSTART:20270313T030000Z
+DTEND:20270313T051500Z
+SUMMARY:Blue @ Warriors (NBA App / Roku)
+LOCATION:Kaiser Permanente Arena\, Santa Cruz\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\, Roku\nWarriors broadcast: N
+ BC Sports BA +\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/g
+ ameId/401915143/blue-warriors
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915143/blue-warriors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915149@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T051500Z
+SUMMARY:Blue @ Warriors (NBA App)
+LOCATION:Kaiser Permanente Arena\, Santa Cruz\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nWarriors broadcast: NBC Spor
+ ts Bay Area\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/game
+ Id/401915149/blue-warriors
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915149/blue-warriors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915163@sports-teams-calendar
+DTSTART:20270316T170000Z
+DTEND:20270316T191500Z
+SUMMARY:Blue vs Suns (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915163/suns-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915163/suns-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915169@sports-teams-calendar
+DTSTART:20270317T163000Z
+DTEND:20270317T184500Z
+SUMMARY:Blue vs Suns (NBA App)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915169/suns-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915169/suns-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915191@sports-teams-calendar
+DTSTART:20270321T020000Z
+DTEND:20270321T041500Z
+SUMMARY:Blue @ Kings (NBA App)
+LOCATION:Adventist Health Arena\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915191/blue-kings
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915191/blue-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915202@sports-teams-calendar
+DTSTART:20270323T000000Z
+DTEND:20270323T021500Z
+SUMMARY:Blue vs Lakers (Prime Video)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA G League\nhttps://
+ www.espn.com/nba-g-league/game/_/gameId/401915202/lakers-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915202/lakers-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915211@sports-teams-calendar
+DTSTART:20270324T000000Z
+DTEND:20270324T021500Z
+SUMMARY:Blue vs Lakers (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915211/lakers-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915211/lakers-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

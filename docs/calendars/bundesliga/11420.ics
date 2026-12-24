@@ -1,0 +1,434 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RB Leipzig
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915306@sports-teams-calendar
+DTSTART:20261104T200000Z
+DTEND:20261104T220000Z
+SUMMARY:RB Leipzig vs Man City (Paramount+)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915306/manchester-c
+ ity-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401915306/manchester-city-rb
+ -leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884744@sports-teams-calendar
+DTSTART:20261107T143000Z
+DTEND:20261107T163000Z
+SUMMARY:RB Leipzig vs Augsburg (Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884744/fc-augsburg-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884744/fc-augsburg-rb-lei
+ pzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884732@sports-teams-calendar
+DTSTART:20261121T143000Z
+DTEND:20261121T163000Z
+SUMMARY:RB Leipzig @ Union Berlin (Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884732/rb-leipzig-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884732/rb-leipzig-1-fc-un
+ ion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915299@sports-teams-calendar
+DTSTART:20261124T200000Z
+DTEND:20261124T220000Z
+SUMMARY:RB Leipzig vs Lens (Paramount+)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915299/lens-rb-leip
+ zig
+URL:https://www.espn.com/soccer/match/_/gameId/401915299/lens-rb-leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884724@sports-teams-calendar
+DTSTART:20261129T143000Z
+DTEND:20261129T163000Z
+SUMMARY:RB Leipzig @ Freiburg (Fandango)
+LOCATION:Europa-Park Stadion\, Freiburg im Breisgau
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884724/rb-leipzig-sc-freiburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884724/rb-leipzig-sc-frei
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884717@sports-teams-calendar
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:RB Leipzig vs Mainz (Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884717/mainz-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884717/mainz-rb-leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915371@sports-teams-calendar
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:RB Leipzig @ Man Utd (Paramount+)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-m
+ anchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manches
+ ter-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884703@sports-teams-calendar
+DTSTART:20261212T143000Z
+DTEND:20261212T163000Z
+SUMMARY:RB Leipzig @ Cologne (Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884703/rb-leipzig-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884703/rb-leipzig-fc-colo
+ gne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884699@sports-teams-calendar
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:RB Leipzig vs Dortmund (USA Network)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884699/borussia-dortmund-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884699/borussia-dortmund-
+ rb-leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884683@sports-teams-calendar
+DTSTART:20270109T143000Z
+DTEND:20270109T163000Z
+SUMMARY:RB Leipzig @ Paderborn (USA Network or Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884683/rb-leipzig-sc-pader
+ born-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884683/rb-leipzig-sc-pade
+ rborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884681@sports-teams-calendar
+DTSTART:20270112T173000Z
+DTEND:20270112T193000Z
+SUMMARY:RB Leipzig vs Stuttgart (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884681/vfb-stuttgart-rb-le
+ ipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884681/vfb-stuttgart-rb-l
+ eipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884671@sports-teams-calendar
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:RB Leipzig @ Hoffenheim (USA Network or Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884671/rb-leipzig-tsg-hoff
+ enheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884671/rb-leipzig-tsg-hof
+ fenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915276@sports-teams-calendar
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:RB Leipzig vs Shakhtar (Paramount+)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915276/shakhtar-don
+ etsk-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401915276/shakhtar-donetsk-r
+ b-leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884660@sports-teams-calendar
+DTSTART:20270123T143000Z
+DTEND:20270123T163000Z
+SUMMARY:RB Leipzig @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884660/rb-leipzig-borussia
+ -monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884660/rb-leipzig-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401915271@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:RB Leipzig @ Feyenoord (Paramount+)
+LOCATION:De Kuip\, Rotterdam
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nBundesliga · Champions
+  League\nhttps://www.espn.com/soccer/match/_/gameId/401915271/rb-leipzig-f
+ eyenoord-rotterdam
+URL:https://www.espn.com/soccer/match/_/gameId/401915271/rb-leipzig-feyenoo
+ rd-rotterdam
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884653@sports-teams-calendar
+DTSTART:20270130T143000Z
+DTEND:20270130T163000Z
+SUMMARY:RB Leipzig vs Bremen (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884653/werder-bremen-rb-le
+ ipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884653/werder-bremen-rb-l
+ eipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884641@sports-teams-calendar
+DTSTART:20270206T173000Z
+DTEND:20270206T193000Z
+SUMMARY:RB Leipzig @ Hamburg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884641/rb-leipzig-hamburg-
+ sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884641/rb-leipzig-hamburg
+ -sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884636@sports-teams-calendar
+DTSTART:20270213T143000Z
+DTEND:20270213T163000Z
+SUMMARY:RB Leipzig vs Leverkusen (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884636/bayer-leverkusen-rb
+ -leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884636/bayer-leverkusen-r
+ b-leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884625@sports-teams-calendar
+DTSTART:20270220T173000Z
+DTEND:20270220T193000Z
+SUMMARY:RB Leipzig @ Frankfurt (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884625/rb-leipzig-eintrach
+ t-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884625/rb-leipzig-eintrac
+ ht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884618@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:RB Leipzig vs Bayern (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884618/bayern-munich-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884618/bayern-munich-rb-l
+ eipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884602@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:RB Leipzig @ Elversberg (USA Network or Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884602/rb-leipzig-sv-elversberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884602/rb-leipzig-sv-elve
+ rsberg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884600@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:RB Leipzig vs Schalke (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884600/schalke-04-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884600/schalke-04-rb-leip
+ zig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884589@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:RB Leipzig @ Augsburg (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884589/rb-leipzig-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884589/rb-leipzig-fc-augs
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884582@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:RB Leipzig vs Union Berlin (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884582/1-fc-union-berlin-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884582/1-fc-union-berlin-
+ rb-leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884573@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:RB Leipzig vs Freiburg (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884573/sc-freiburg-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884573/sc-freiburg-rb-lei
+ pzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884562@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:RB Leipzig @ Mainz (USA Network or Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884562/rb-leipzig-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884562/rb-leipzig-mainz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884555@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:RB Leipzig vs Cologne (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884555/fc-cologne-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884555/fc-cologne-rb-leip
+ zig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884547@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:RB Leipzig @ Dortmund (USA Network or Fandango)
+LOCATION:Signal Iduna Park\, Aue
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884547/rb-leipzig-borussia-dortmund
+URL:https://www.espn.com/soccer/match/_/gameId/401884547/rb-leipzig-borussi
+ a-dortmund
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884537@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:RB Leipzig vs Paderborn (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884537/sc-paderborn-07-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884537/sc-paderborn-07-rb
+ -leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884528@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:RB Leipzig @ Stuttgart (USA Network or Fandango)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884528/rb-leipzig-vfb-stuttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884528/rb-leipzig-vfb-stu
+ ttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884499@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:RB Leipzig vs Hoffenheim (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884499/tsg-hoffenheim-rb-l
+ eipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884499/tsg-hoffenheim-rb-
+ leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

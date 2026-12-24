@@ -1,0 +1,658 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Windy City Bulls
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914503@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:Bulls vs Boom (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/game/_/
+ gameId/401914503/boom-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914503/boom-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914510@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T031500Z
+SUMMARY:Bulls vs Boom (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914510/boom-b
+ ulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914510/boom-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914535@sports-teams-calendar
+DTSTART:20261113T010000Z
+DTEND:20261113T031500Z
+SUMMARY:Bulls vs Gold (ESPN+)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914535/gold-bul
+ ls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914535/gold-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914548@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T011500Z
+SUMMARY:Bulls vs Gold (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914548/gold-b
+ ulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914548/gold-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914553@sports-teams-calendar
+DTSTART:20261115T210000Z
+DTEND:20261115T231500Z
+SUMMARY:Bulls vs Herd (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\nHerd 
+ broadcast: TV32\n\nNBA G League · Tip-Off Tournament\nhttps://www.espn.co
+ m/nba-g-league/game/_/gameId/401914553/herd-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914553/herd-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914565@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Bulls @ Herd (CHSN / NBA App)
+LOCATION:Oshkosh Arena\, Oshkosh\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\nHerd 
+ broadcast: TV32\n\nNBA G League · Tip-Off Tournament\nhttps://www.espn.co
+ m/nba-g-league/game/_/gameId/401914565/bulls-herd
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914565/bulls-herd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914579@sports-teams-calendar
+DTSTART:20261121T010000Z
+DTEND:20261121T031500Z
+SUMMARY:Bulls @ Skyforce (NBA App)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nSkyforce broadcast: Midco Sp
+ orts Plus\n\nNBA G League · Tip-Off Tournament\nhttps://www.espn.com/nba-
+ g-league/game/_/gameId/401914579/bulls-skyforce
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914579/bulls-skyforc
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914586@sports-teams-calendar
+DTSTART:20261122T010000Z
+DTEND:20261122T031500Z
+SUMMARY:Bulls @ Skyforce (CHSN / NBA App)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\nSkyfo
+ rce broadcast: Midco Sports Plus 2\n\nNBA G League · Tip-Off Tournament\n
+ https://www.espn.com/nba-g-league/game/_/gameId/401914586/bulls-skyforce
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914586/bulls-skyforc
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914606@sports-teams-calendar
+DTSTART:20261127T233000Z
+DTEND:20261128T014500Z
+SUMMARY:Bulls @ Cruise (CHSN / NBA App)
+LOCATION:Wayne State Fieldhouse\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/game/_/
+ gameId/401914606/bulls-cruise
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914606/bulls-cruise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914621@sports-teams-calendar
+DTSTART:20261129T200000Z
+DTEND:20261129T221500Z
+SUMMARY:Bulls @ Cruise (NBA App)
+LOCATION:Wayne State Fieldhouse\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914621/bulls-
+ cruise
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914621/bulls-cruise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914647@sports-teams-calendar
+DTSTART:20261205T010000Z
+DTEND:20261205T031500Z
+SUMMARY:Bulls vs Wolves (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914647/wolves
+ -bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914647/wolves-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914658@sports-teams-calendar
+DTSTART:20261206T200000Z
+DTEND:20261206T221500Z
+SUMMARY:Bulls vs Wolves (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/game/_/
+ gameId/401914658/wolves-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914658/wolves-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914677@sports-teams-calendar
+DTSTART:20261212T000000Z
+DTEND:20261212T021500Z
+SUMMARY:Bulls @ Charge (CHSN+ / NBA App)
+LOCATION:Public Auditorium\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN+\n\nNB
+ A G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/game/_
+ /gameId/401914677/bulls-charge
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914677/bulls-charge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914686@sports-teams-calendar
+DTSTART:20261212T230000Z
+DTEND:20261213T011500Z
+SUMMARY:Bulls @ Charge (NBA App)
+LOCATION:Public Auditorium\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914686/bulls-
+ charge
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914686/bulls-charge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401932977@sports-teams-calendar
+DTSTART:20261219T173000Z
+DTEND:20261219T194500Z
+SUMMARY:Bulls vs Skyforce (CHSN / NBA TV)
+LOCATION:Orange County Convention Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nBulls broadcast: CHSN\n\nNBA 
+ G League · Winter Showcase - Quarterfinal\nhttps://www.espn.com/nba-g-lea
+ gue/game/_/gameId/401932977/bulls-skyforce
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401932977/bulls-skyforc
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401932995@sports-teams-calendar
+DTSTART:20261221T190000Z
+DTEND:20261221T211500Z
+SUMMARY:Bulls vs Clippers (CHSN / NBA TV)
+LOCATION:Orange County Convention Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nBulls broadcast: CHSN\n\nNBA 
+ G League · Winter Showcase - Consolation\nhttps://www.espn.com/nba-g-leag
+ ue/game/_/gameId/401932995/bulls-clippers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401932995/bulls-clipper
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914728@sports-teams-calendar
+DTSTART:20261229T000000Z
+DTEND:20261229T021500Z
+SUMMARY:Bulls @ Swarm (CHSN / NBA App)
+LOCATION:Novant Health Fieldhouse\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914728/bulls
+ -swarm
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914728/bulls-swarm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914743@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:Bulls @ Swarm (ESPN+)
+LOCATION:Novant Health Fieldhouse\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401914743/bulls-swarm
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914743/bulls-swarm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914754@sports-teams-calendar
+DTSTART:20270102T000000Z
+DTEND:20270102T021500Z
+SUMMARY:Bulls @ Gold (CHSN / NBA App)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914754/bulls
+ -gold
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914754/bulls-gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914759@sports-teams-calendar
+DTSTART:20270103T000000Z
+DTEND:20270103T021500Z
+SUMMARY:Bulls @ Gold (NBA App)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914759/bulls-gold
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914759/bulls-gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914797@sports-teams-calendar
+DTSTART:20270109T010000Z
+DTEND:20270109T031500Z
+SUMMARY:Bulls vs Magic (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914797/magic
+ -bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914797/magic-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914807@sports-teams-calendar
+DTSTART:20270110T010000Z
+DTEND:20270110T031500Z
+SUMMARY:Bulls vs Magic (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914807/magic-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914807/magic-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914833@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T031500Z
+SUMMARY:Bulls vs 905 (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914833/905-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914833/905-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914846@sports-teams-calendar
+DTSTART:20270117T010000Z
+DTEND:20270117T031500Z
+SUMMARY:Bulls vs 905 (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914846/905-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914846/905-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914855@sports-teams-calendar
+DTSTART:20270118T190000Z
+DTEND:20270118T211500Z
+SUMMARY:Bulls vs Boom (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914855/boom-
+ bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914855/boom-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914873@sports-teams-calendar
+DTSTART:20270122T000000Z
+DTEND:20270122T021500Z
+SUMMARY:Bulls @ Go-Go (CHSN / ESPN+)
+LOCATION:CareFirst Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nBulls broadcast: CHSN\nGo-Go b
+ roadcast: Monumental+\n\nNBA G League\nhttps://www.espn.com/nba-g-league/g
+ ame/_/gameId/401914873/bulls-go-go
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914873/bulls-go-go
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914877@sports-teams-calendar
+DTSTART:20270123T000000Z
+DTEND:20270123T021500Z
+SUMMARY:Bulls @ Go-Go (NBA App)
+LOCATION:CareFirst Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nGo-Go broadcast: Monumental+
+ \n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/40191487
+ 7/bulls-go-go
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914877/bulls-go-go
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914897@sports-teams-calendar
+DTSTART:20270124T220000Z
+DTEND:20270125T001500Z
+SUMMARY:Bulls @ Skyhawks (NBA App)
+LOCATION:Gateway Center\, College Park\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nSkyhawks broadcast: Peachtre
+ e Sports Network\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_
+ /gameId/401914897/bulls-skyhawks
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914897/bulls-skyhawk
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914911@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Bulls @ Herd (CHSN / NBA App)
+LOCATION:Oshkosh Arena\, Oshkosh\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\nHerd 
+ broadcast: TV32\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/
+ gameId/401914911/bulls-herd
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914911/bulls-herd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914942@sports-teams-calendar
+DTSTART:20270202T000000Z
+DTEND:20270202T021500Z
+SUMMARY:Bulls @ Magic (CHSN / Prime Video)
+LOCATION:Silver Spurs Arena\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nBulls broadcast: CHSN\nM
+ agic broadcast: MagicTV 27\n\nNBA G League\nhttps://www.espn.com/nba-g-lea
+ gue/game/_/gameId/401914942/bulls-magic
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914942/bulls-magic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914955@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Bulls @ Magic (CHSN / NBA App)
+LOCATION:Silver Spurs Arena\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\nMagic
+  broadcast: MagicTV 27\n\nNBA G League\nhttps://www.espn.com/nba-g-league/
+ game/_/gameId/401914955/bulls-magic
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914955/bulls-magic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914995@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Bulls @ Celtics (CHSN / NBA App)
+LOCATION:Portland Expo Building\, Portland\, ME
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914995/bulls
+ -celtics
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914995/bulls-celtics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915007@sports-teams-calendar
+DTSTART:20270213T010000Z
+DTEND:20270213T031500Z
+SUMMARY:Bulls vs Charge (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\, Roku\nBulls broadcast: CHSN
+ \n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/40191500
+ 7/charge-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915007/charge-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915016@sports-teams-calendar
+DTSTART:20270214T010000Z
+DTEND:20270214T031500Z
+SUMMARY:Bulls vs Charge (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915016/charge-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915016/charge-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915020@sports-teams-calendar
+DTSTART:20270215T190000Z
+DTEND:20270215T211500Z
+SUMMARY:Bulls vs Cruise (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915020/cruis
+ e-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915020/cruise-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915037@sports-teams-calendar
+DTSTART:20270217T170000Z
+DTEND:20270217T191500Z
+SUMMARY:Bulls vs Cruise (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915037/cruis
+ e-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915037/cruise-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915059@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T021500Z
+SUMMARY:Bulls @ Knicks (Prime Video)
+LOCATION:Westchester County Center\, White Plains\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nKnicks broadcast: MSG2\n
+ \nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915059/
+ bulls-knicks
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915059/bulls-knicks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915076@sports-teams-calendar
+DTSTART:20270228T190000Z
+DTEND:20270228T211500Z
+SUMMARY:Bulls @ Skyhawks (CHSN / NBA App)
+LOCATION:Gateway Center\, College Park\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\nSkyha
+ wks broadcast: Peachtree Sports Network\n\nNBA G League\nhttps://www.espn.
+ com/nba-g-league/game/_/gameId/401915076/bulls-skyhawks
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915076/bulls-skyhawk
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915088@sports-teams-calendar
+DTSTART:20270303T003000Z
+DTEND:20270303T024500Z
+SUMMARY:Bulls @ Squadron (CHSN / ESPN+)
+LOCATION:Pontchartrain Center\, Kenner\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nBulls broadcast: CHSN\n\nNBA G
+  League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915088/bulls-s
+ quadron
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915088/bulls-squadro
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915097@sports-teams-calendar
+DTSTART:20270304T170000Z
+DTEND:20270304T191500Z
+SUMMARY:Bulls @ Squadron (CHSN / ESPN+)
+LOCATION:Pontchartrain Center\, Kenner\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nBulls broadcast: CHSN\n\nNBA G
+  League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915097/bulls-s
+ quadron
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915097/bulls-squadro
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915129@sports-teams-calendar
+DTSTART:20270311T000000Z
+DTEND:20270311T021500Z
+SUMMARY:Bulls @ Celtics (CHSN / NBA App)
+LOCATION:Portland Expo Building\, Portland\, ME
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\nCelti
+ cs broadcast: NBC Sports Boston\n\nNBA G League\nhttps://www.espn.com/nba-
+ g-league/game/_/gameId/401915129/bulls-celtics
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915129/bulls-celtics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915142@sports-teams-calendar
+DTSTART:20270313T010000Z
+DTEND:20270313T031500Z
+SUMMARY:Bulls vs Go-Go (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nBulls broadcast: CHSN\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915142/go-go
+ -bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915142/go-go-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915154@sports-teams-calendar
+DTSTART:20270314T190000Z
+DTEND:20270314T211500Z
+SUMMARY:Bulls vs Go-Go (CHSN / NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\, Roku\, Samsung TV Plus\nBul
+ ls broadcast: CHSN\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game
+ /_/gameId/401915154/go-go-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915154/go-go-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915166@sports-teams-calendar
+DTSTART:20270316T230000Z
+DTEND:20270317T011500Z
+SUMMARY:Bulls @ Herd (CHSN / ESPN+)
+LOCATION:Oshkosh Arena\, Oshkosh\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nBulls broadcast: CHSN\nHerd br
+ oadcast: TV32\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/ga
+ meId/401915166/bulls-herd
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915166/bulls-herd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915174@sports-teams-calendar
+DTSTART:20270318T160000Z
+DTEND:20270318T181500Z
+SUMMARY:Bulls vs Blue Coats (CHSN / ESPN+)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nBulls broadcast: CHSN\n\nNBA G
+  League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915174/blue-co
+ ats-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915174/blue-coats-bu
+ lls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915182@sports-teams-calendar
+DTSTART:20270320T000000Z
+DTEND:20270320T021500Z
+SUMMARY:Bulls vs Blue Coats (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915182/blue-coats-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915182/blue-coats-bu
+ lls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915203@sports-teams-calendar
+DTSTART:20270323T000000Z
+DTEND:20270323T021500Z
+SUMMARY:Bulls vs Nets (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915203/nets-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915203/nets-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915217@sports-teams-calendar
+DTSTART:20270325T000000Z
+DTEND:20270325T021500Z
+SUMMARY:Bulls vs Nets (ESPN+)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915217/nets-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915217/nets-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915227@sports-teams-calendar
+DTSTART:20270327T000000Z
+DTEND:20270327T021500Z
+SUMMARY:Bulls vs Swarm (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915227/swarm-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915227/swarm-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915239@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T021500Z
+SUMMARY:Bulls vs Swarm (NBA App)
+LOCATION:Now Arena\, Hoffman Estates\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915239/swarm-bulls
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915239/swarm-bulls
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

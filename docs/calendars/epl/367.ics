@@ -1,0 +1,428 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tottenham Hotspur
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878758@sports-teams-calendar
+DTSTART:20261107T123000Z
+DTEND:20261107T143000Z
+SUMMARY:Spurs @ Leeds (USA Network / Universo)
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401878758/tottenham-hotspu
+ r-leeds-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878758/tottenham-hotspur-
+ leeds-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878754@sports-teams-calendar
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Spurs vs Ipswich (USA Network / Universo)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401878754/ipswich-town-tot
+ tenham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401878754/ipswich-town-totte
+ nham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879224@sports-teams-calendar
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Spurs @ Sunderland (Peacock)
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879224/tottenham-hotspur-sunderland
+URL:https://www.espn.com/soccer/match/_/gameId/401879224/tottenham-hotspur-
+ sunderland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878749@sports-teams-calendar
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Spurs vs Fulham (USA Network / Universo)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401878749/fulham-tottenham
+ -hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401878749/fulham-tottenham-h
+ otspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879209@sports-teams-calendar
+DTSTART:20261206T163000Z
+DTEND:20261206T183000Z
+SUMMARY:Spurs vs Arsenal (NBC / Peacock)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401879209
+ /arsenal-tottenham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879209/arsenal-tottenham-
+ hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879205@sports-teams-calendar
+DTSTART:20261214T200000Z
+DTEND:20261214T220000Z
+SUMMARY:Spurs @ Hull (USA Network / Universo)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspu
+ r-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-
+ hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879200@sports-teams-calendar
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Spurs @ Liverpool (NBC / Peacock)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401879200
+ /tottenham-hotspur-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401879200/tottenham-hotspur-
+ liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878731@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Spurs vs Bournemouth (Peacock)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-tottenham-hotsp
+ ur
+URL:https://www.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-to
+ ttenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879186@sports-teams-calendar
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:Spurs vs Brighton (Peacock)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-
+ hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albi
+ on-tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879180@sports-teams-calendar
+DTSTART:20270103T163000Z
+DTEND:20270103T183000Z
+SUMMARY:Spurs @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879180/tottenham-hotspur-manc
+ hester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879180/tottenham-hotspur-
+ manchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879173@sports-teams-calendar
+DTSTART:20270106T193000Z
+DTEND:20270106T213000Z
+SUMMARY:Spurs @ Fulham
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879173/tottenham-hotspur-fulh
+ am
+URL:https://www.espn.com/soccer/match/_/gameId/401879173/tottenham-hotspur-
+ fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401938982@sports-teams-calendar
+DTSTART:20270110T133000Z
+DTEND:20270110T153000Z
+SUMMARY:Spurs @ Mansfield (ESPN+)
+LOCATION:One Call Stadium\, Mansfield
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401938982/tottenham-hotspur-mansf
+ ield-town
+URL:https://www.espn.com/soccer/match/_/gameId/401938982/tottenham-hotspur-
+ mansfield-town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879165@sports-teams-calendar
+DTSTART:20270117T163000Z
+DTEND:20270117T183000Z
+SUMMARY:Spurs vs Leeds
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879165/leeds-united-tottenham
+ -hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879165/leeds-united-totte
+ nham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879163@sports-teams-calendar
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Spurs @ C Palace
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879163/tottenham-hotspur-crys
+ tal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879163/tottenham-hotspur-
+ crystal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879153@sports-teams-calendar
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Spurs vs Sunderland
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879153/sunderland-tottenham-h
+ otspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879153/sunderland-tottenh
+ am-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879149@sports-teams-calendar
+DTSTART:20270206T123000Z
+DTEND:20270206T143000Z
+SUMMARY:Spurs @ Ipswich
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879149/tottenham-hotspur-ipsw
+ ich-town
+URL:https://www.espn.com/soccer/match/_/gameId/401879149/tottenham-hotspur-
+ ipswich-town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879140@sports-teams-calendar
+DTSTART:20270210T201500Z
+DTEND:20270210T221500Z
+SUMMARY:Spurs vs Man City
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879140/manchester-city-totten
+ ham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879140/manchester-city-to
+ ttenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879137@sports-teams-calendar
+DTSTART:20270222T200000Z
+DTEND:20270222T220000Z
+SUMMARY:Spurs @ Brighton
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879137/tottenham-hotspur-brig
+ hton-hove-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401879137/tottenham-hotspur-
+ brighton-hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879129@sports-teams-calendar
+DTSTART:20270227T173000Z
+DTEND:20270227T193000Z
+SUMMARY:Spurs vs Liverpool
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879129/liverpool-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879129/liverpool-tottenha
+ m-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879128@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Spurs @ Bournemouth
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879128/tottenham-hotspur-afc-
+ bournemouth
+URL:https://www.espn.com/soccer/match/_/gameId/401879128/tottenham-hotspur-
+ afc-bournemouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879116@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Spurs vs Nottm Forest
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879116/nottingham-forest-tott
+ enham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879116/nottingham-forest-
+ tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879112@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Spurs @ Everton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879112/tottenham-hotspur-ever
+ ton
+URL:https://www.espn.com/soccer/match/_/gameId/401879112/tottenham-hotspur-
+ everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879099@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Spurs vs Brentford
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879099/brentford-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879099/brentford-tottenha
+ m-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878682@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Spurs @ Newcastle
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878682/tottenham-hotspur-newc
+ astle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878682/tottenham-hotspur-
+ newcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878677@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Spurs vs Hull
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878677/hull-city-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401878677/hull-city-tottenha
+ m-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878676@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Spurs @ Arsenal
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878676/tottenham-hotspur-arse
+ nal
+URL:https://www.espn.com/soccer/match/_/gameId/401878676/tottenham-hotspur-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878666@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Spurs vs Chelsea
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878666/chelsea-tottenham-hots
+ pur
+URL:https://www.espn.com/soccer/match/_/gameId/401878666/chelsea-tottenham-
+ hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879077@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Spurs @ Coventry
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879077/tottenham-hotspur-cove
+ ntry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879077/tottenham-hotspur-
+ coventry-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879065@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Spurs vs Man Utd
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879065/manchester-united-tott
+ enham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879065/manchester-united-
+ tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879064@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Spurs @ Aston Villa
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879064/tottenham-hotspur-asto
+ n-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401879064/tottenham-hotspur-
+ aston-villa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

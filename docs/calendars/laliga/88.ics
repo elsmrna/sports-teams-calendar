@@ -1,0 +1,363 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Espanyol
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882813@sports-teams-calendar
+DTSTART:20261107T151500Z
+DTEND:20261107T171500Z
+SUMMARY:Espanyol vs Deportivo (ESPN+ / ESPN Deportes)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882813/deportivo-espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882813/deportivo-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882805@sports-teams-calendar
+DTSTART:20261120T200000Z
+DTEND:20261120T220000Z
+SUMMARY:Espanyol @ Athletic (ESPN+ / ESPN Deportes)
+LOCATION:San Mamés\, Bilbao
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882805/espanyol-athletic-club
+URL:https://www.espn.com/soccer/match/_/gameId/401882805/espanyol-athletic-
+ club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882792@sports-teams-calendar
+DTSTART:20261130T200000Z
+DTEND:20261130T220000Z
+SUMMARY:Espanyol vs Getafe (ESPN+ / ESPN Deportes)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882786@sports-teams-calendar
+DTSTART:20261204T200000Z
+DTEND:20261204T220000Z
+SUMMARY:Espanyol @ Alavés (ESPN+ / ESPN Deportes)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882772@sports-teams-calendar
+DTSTART:20261214T200000Z
+DTEND:20261214T220000Z
+SUMMARY:Espanyol vs Celta Vigo (ESPN+ / ESPN Deportes)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882772/celta-vigo-espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882772/celta-vigo-espanyo
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882757@sports-teams-calendar
+DTSTART:20261219T151500Z
+DTEND:20261219T171500Z
+SUMMARY:Espanyol @ Valencia (ESPN+ / ESPN Deportes)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882754@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Espanyol vs Barcelona (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882754/barcelona-espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882754/barcelona-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882741@sports-teams-calendar
+DTSTART:20270110T151500Z
+DTEND:20270110T171500Z
+SUMMARY:Espanyol vs Betis (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882741/real-betis-espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882741/real-betis-espanyo
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882731@sports-teams-calendar
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Espanyol @ Levante (ESPN+)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882731/espanyol-levan
+ te
+URL:https://www.espn.com/soccer/match/_/gameId/401882731/espanyol-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882722@sports-teams-calendar
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Espanyol vs Villarreal (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882722/villarreal-esp
+ anyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882722/villarreal-espanyo
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882716@sports-teams-calendar
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Espanyol @ Atlético (ESPN+)
+LOCATION:Riyadh Air Metropolitano\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882716/espanyol-atlet
+ ico-madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882716/espanyol-atletico-
+ madrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882701@sports-teams-calendar
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Espanyol vs Rayo (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882701/rayo-vallecano
+ -espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882701/rayo-vallecano-esp
+ anyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882689@sports-teams-calendar
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Espanyol @ Sevilla (ESPN+)
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882689/espanyol-sevil
+ la
+URL:https://www.espn.com/soccer/match/_/gameId/401882689/espanyol-sevilla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882682@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Espanyol vs Osasuna (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882682/osasuna-espany
+ ol
+URL:https://www.espn.com/soccer/match/_/gameId/401882682/osasuna-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882674@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Espanyol @ Celta Vigo (ESPN+)
+LOCATION:Balaidos\, Vigo
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882674/espanyol-celta
+ -vigo
+URL:https://www.espn.com/soccer/match/_/gameId/401882674/espanyol-celta-vig
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882662@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Espanyol vs Racing (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882662/racing-santand
+ er-espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882662/racing-santander-e
+ spanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882647@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Espanyol @ Real Madrid (ESPN+)
+LOCATION:Santiago Bernabéu\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882647/espanyol-real-
+ madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882647/espanyol-real-madr
+ id
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882644@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Espanyol vs Athletic (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882644/athletic-club-
+ espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882644/athletic-club-espa
+ nyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882631@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Espanyol @ Getafe (ESPN+)
+LOCATION:Estadio Coliseum\, Getafe
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882631/espanyol-getaf
+ e
+URL:https://www.espn.com/soccer/match/_/gameId/401882631/espanyol-getafe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882623@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Espanyol vs Málaga (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882623/malaga-espanyo
+ l
+URL:https://www.espn.com/soccer/match/_/gameId/401882623/malaga-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882611@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Espanyol @ Barcelona (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882611/espanyol-barce
+ lona
+URL:https://www.espn.com/soccer/match/_/gameId/401882611/espanyol-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882604@sports-teams-calendar
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Espanyol vs Real Sociedad (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882604/real-sociedad-
+ espanyol
+URL:https://www.espn.com/soccer/match/_/gameId/401882604/real-sociedad-espa
+ nyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882592@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Espanyol @ Elche (ESPN+)
+LOCATION:Estadio Martínez Valero\, Elche
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882592/espanyol-elche
+URL:https://www.espn.com/soccer/match/_/gameId/401882592/espanyol-elche
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882584@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Espanyol @ Betis (ESPN+)
+LOCATION:Estadio La Cartuja\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882584/espanyol-real-
+ betis
+URL:https://www.espn.com/soccer/match/_/gameId/401882584/espanyol-real-beti
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882573@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Espanyol vs Valencia (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882573/valencia-espan
+ yol
+URL:https://www.espn.com/soccer/match/_/gameId/401882573/valencia-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882563@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Espanyol @ Deportivo (ESPN+)
+LOCATION:Riazor\, La Coruña
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882563/espanyol-depor
+ tivo
+URL:https://www.espn.com/soccer/match/_/gameId/401882563/espanyol-deportivo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882553@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Espanyol vs Alavés (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882553/alaves-espanyo
+ l
+URL:https://www.espn.com/soccer/match/_/gameId/401882553/alaves-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

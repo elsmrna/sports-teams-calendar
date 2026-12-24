@@ -1,0 +1,530 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crystal Palace
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915526@sports-teams-calendar
+DTSTART:20261105T174500Z
+DTEND:20261105T194500Z
+SUMMARY:C Palace vs Hoffenheim (Paramount+)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Europ
+ a League\nhttps://www.espn.com/soccer/match/_/gameId/401915526/tsg-hoffenh
+ eim-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401915526/tsg-hoffenheim-cry
+ stal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879243@sports-teams-calendar
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:C Palace vs Liverpool (Peacock)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879243/liverpool-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879243/liverpool-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879235@sports-teams-calendar
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:C Palace @ Coventry (Peacock)
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879235/crystal-palace-coventry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879235/crystal-palace-cov
+ entry-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915504@sports-teams-calendar
+DTSTART:20261126T200000Z
+DTEND:20261126T220000Z
+SUMMARY:C Palace vs Real Sociedad (Paramount+)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Europ
+ a League\nhttps://www.espn.com/soccer/match/_/gameId/401915504/real-socied
+ ad-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401915504/real-sociedad-crys
+ tal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879230@sports-teams-calendar
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:C Palace vs Hull (Peacock)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879230/hull-city-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879230/hull-city-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879222@sports-teams-calendar
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:C Palace @ Chelsea (Peacock)
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea
+URL:https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-che
+ lsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879215@sports-teams-calendar
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:C Palace @ Aston Villa (Peacock)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879215/crystal-palace-aston-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401879215/crystal-palace-ast
+ on-villa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915496@sports-teams-calendar
+DTSTART:20261210T174500Z
+DTEND:20261210T194500Z
+SUMMARY:C Palace @ Jagiellonia (Paramount+)
+LOCATION:Stadion Miejski Bialystok\, Bialystok
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Europ
+ a League\nhttps://www.espn.com/soccer/match/_/gameId/401915496/crystal-pal
+ ace-jagiellonia-bialystok
+URL:https://www.espn.com/soccer/match/_/gameId/401915496/crystal-palace-jag
+ iellonia-bialystok
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879207@sports-teams-calendar
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:C Palace vs Man Utd (USA Network)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nPremier League\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401879207/manchester-united-crystal-p
+ alace
+URL:https://www.espn.com/soccer/match/_/gameId/401879207/manchester-united-
+ crystal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401932163@sports-teams-calendar
+DTSTART:20261216T193000Z
+DTEND:20261216T213000Z
+SUMMARY:C Palace vs Sunderland (Paramount+)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Leagu
+ e Cup\nhttps://www.espn.com/soccer/match/_/gameId/401932163/sunderland-cry
+ stal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal
+ -palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878738@sports-teams-calendar
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:C Palace @ Sunderland (Peacock)
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878738/crystal-palace-sunderland
+URL:https://www.espn.com/soccer/match/_/gameId/401878738/crystal-palace-sun
+ derland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878735@sports-teams-calendar
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:C Palace vs Arsenal (NBC / Peacock)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878735
+ /arsenal-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-pa
+ lace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879193@sports-teams-calendar
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:C Palace vs Bournemouth (Peacock)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-cr
+ ystal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879184@sports-teams-calendar
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:C Palace @ Brentford
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879184/crystal-palace-brentfo
+ rd
+URL:https://www.espn.com/soccer/match/_/gameId/401879184/crystal-palace-bre
+ ntford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879175@sports-teams-calendar
+DTSTART:20270106T193000Z
+DTEND:20270106T213000Z
+SUMMARY:C Palace vs Chelsea
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879175/chelsea-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879175/chelsea-crystal-pa
+ lace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401939111@sports-teams-calendar
+DTSTART:20270109T174500Z
+DTEND:20270109T194500Z
+SUMMARY:C Palace @ Leeds (ESPN+)
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401939111/crystal-palace-leeds-un
+ ited
+URL:https://www.espn.com/soccer/match/_/gameId/401939111/crystal-palace-lee
+ ds-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945378@sports-teams-calendar
+DTSTART:20270113T200000Z
+DTEND:20270113T220000Z
+SUMMARY:C Palace @ Liverpool
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/4019453
+ 78/crystal-palace-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401945378/crystal-palace-liv
+ erpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879166@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:C Palace @ Liverpool
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879166/crystal-palace-liverpo
+ ol
+URL:https://www.espn.com/soccer/match/_/gameId/401879166/crystal-palace-liv
+ erpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915472@sports-teams-calendar
+DTSTART:20270121T200000Z
+DTEND:20270121T220000Z
+SUMMARY:C Palace vs Sparta (Paramount+)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Europ
+ a League\nhttps://www.espn.com/soccer/match/_/gameId/401915472/sparta-prag
+ ue-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401915472/sparta-prague-crys
+ tal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879163@sports-teams-calendar
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:C Palace vs Spurs
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879163/tottenham-hotspur-crys
+ tal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879163/tottenham-hotspur-
+ crystal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915466@sports-teams-calendar
+DTSTART:20270128T200000Z
+DTEND:20270128T220000Z
+SUMMARY:C Palace @ RB Salzburg (Paramount+)
+LOCATION:Red Bull Arena Salzburg\, Salzburg
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Europ
+ a League\nhttps://www.espn.com/soccer/match/_/gameId/401915466/crystal-pal
+ ace-rb-salzburg
+URL:https://www.espn.com/soccer/match/_/gameId/401915466/crystal-palace-rb-
+ salzburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879156@sports-teams-calendar
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:C Palace @ Hull
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879156/crystal-palace-hull-ci
+ ty
+URL:https://www.espn.com/soccer/match/_/gameId/401879156/crystal-palace-hul
+ l-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945376@sports-teams-calendar
+DTSTART:20270203T200000Z
+DTEND:20270203T220000Z
+SUMMARY:C Palace vs Liverpool
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401945376/liverpool-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401945376/liverpool-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879152@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:C Palace vs Coventry
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879152/coventry-city-crystal-
+ palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879152/coventry-city-crys
+ tal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878708@sports-teams-calendar
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
+SUMMARY:C Palace vs Brentford
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878708/brentford-crystal-pala
+ ce
+URL:https://www.espn.com/soccer/match/_/gameId/401878708/brentford-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879139@sports-teams-calendar
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:C Palace @ Bournemouth
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879139/crystal-palace-afc-bou
+ rnemouth
+URL:https://www.espn.com/soccer/match/_/gameId/401879139/crystal-palace-afc
+ -bournemouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878701@sports-teams-calendar
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:C Palace vs Sunderland
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878701/sunderland-crystal-pal
+ ace
+URL:https://www.espn.com/soccer/match/_/gameId/401878701/sunderland-crystal
+ -palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878696@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:C Palace @ Arsenal
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878696/crystal-palace-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878696/crystal-palace-ars
+ enal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878691@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:C Palace vs Fulham
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878691/fulham-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401878691/fulham-crystal-pal
+ ace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879109@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:C Palace @ Ipswich
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879109/crystal-palace-ipswich
+ -town
+URL:https://www.espn.com/soccer/match/_/gameId/401879109/crystal-palace-ips
+ wich-town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879102@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:C Palace vs Everton
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879102/everton-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879102/everton-crystal-pa
+ lace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879095@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:C Palace @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879095/crystal-palace-manches
+ ter-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879095/crystal-palace-man
+ chester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879091@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:C Palace @ Man Utd
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879091/crystal-palace-manches
+ ter-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879091/crystal-palace-man
+ chester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879087@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:C Palace vs Aston Villa
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879087/aston-villa-crystal-pa
+ lace
+URL:https://www.espn.com/soccer/match/_/gameId/401879087/aston-villa-crysta
+ l-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878667@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:C Palace @ Nottm Forest
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878667/crystal-palace-notting
+ ham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878667/crystal-palace-not
+ tingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878664@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:C Palace vs Brighton
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878664/brighton-hove-albion-c
+ rystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401878664/brighton-hove-albi
+ on-crystal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879066@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:C Palace @ Newcastle
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879066/crystal-palace-newcast
+ le-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879066/crystal-palace-new
+ castle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879062@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:C Palace vs Leeds
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879062/leeds-united-crystal-p
+ alace
+URL:https://www.espn.com/soccer/match/_/gameId/401879062/leeds-united-cryst
+ al-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

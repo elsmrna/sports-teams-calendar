@@ -1,0 +1,649 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rip City Remix
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914521@sports-teams-calendar
+DTSTART:20261110T173000Z
+DTEND:20261110T194500Z
+SUMMARY:Remix @ Stars (ESPN+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nStars broadcast: Jazz+\n\nNBA 
+ G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/game/_/g
+ ameId/401914521/remix-stars
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914521/remix-stars
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914529@sports-teams-calendar
+DTSTART:20261111T173000Z
+DTEND:20261111T194500Z
+SUMMARY:Remix @ Stars (NBA App)
+LOCATION:Maverik Center\, West Valley City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nStars broadcast: Jazz+\n\nNB
+ A G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-league/game/_
+ /gameId/401914529/remix-stars
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914529/remix-stars
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914543@sports-teams-calendar
+DTSTART:20261114T030000Z
+DTEND:20261114T051500Z
+SUMMARY:Remix @ Kings (NBA App)
+LOCATION:Adventist Health Arena\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914543/remix-
+ kings
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914543/remix-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914555@sports-teams-calendar
+DTSTART:20261115T230000Z
+DTEND:20261116T011500Z
+SUMMARY:Remix @ Kings (NBA App)
+LOCATION:Adventist Health Arena\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914555/remix-
+ kings
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914555/remix-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914580@sports-teams-calendar
+DTSTART:20261121T010000Z
+DTEND:20261121T031500Z
+SUMMARY:Remix vs Warriors (NBA App / Roku)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\, Roku\nWarriors broadcast: N
+ BC Sports Bay Area\n\nNBA G League · Tip-Off Tournament\nhttps://www.espn
+ .com/nba-g-league/game/_/gameId/401914580/warriors-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914580/warriors-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914584@sports-teams-calendar
+DTSTART:20261121T230000Z
+DTEND:20261122T011500Z
+SUMMARY:Remix vs Warriors (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nWarriors broadcast: NBC Spor
+ ts Bay Area\n\nNBA G League · Tip-Off Tournament\nhttps://www.espn.com/nb
+ a-g-league/game/_/gameId/401914584/warriors-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914584/warriors-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914626@sports-teams-calendar
+DTSTART:20261129T230000Z
+DTEND:20261130T011500Z
+SUMMARY:Remix @ Lakers (NBA App)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nLakers broadcast: SportsNet 
+ LA\n\nNBA G League · Tip-Off Tournament\nhttps://www.espn.com/nba-g-leagu
+ e/game/_/gameId/401914626/remix-lakers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914626/remix-lakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914639@sports-teams-calendar
+DTSTART:20261204T010000Z
+DTEND:20261204T031500Z
+SUMMARY:Remix vs Suns (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914639/suns-rem
+ ix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914639/suns-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914648@sports-teams-calendar
+DTSTART:20261205T213000Z
+DTEND:20261205T234500Z
+SUMMARY:Remix vs Suns (Prime Video)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA G League · Tip-Of
+ f Tournament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914648/su
+ ns-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914648/suns-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914660@sports-teams-calendar
+DTSTART:20261206T230000Z
+DTEND:20261207T011500Z
+SUMMARY:Remix vs Lakers (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914660/lakers
+ -remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914660/lakers-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914669@sports-teams-calendar
+DTSTART:20261209T020000Z
+DTEND:20261209T041500Z
+SUMMARY:Remix vs Lakers (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League · Tip-Off Tour
+ nament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914669/lakers-r
+ emix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914669/lakers-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914683@sports-teams-calendar
+DTSTART:20261212T030000Z
+DTEND:20261212T051500Z
+SUMMARY:Remix @ Clippers (NBA App)
+LOCATION:Frontwave Arena\, Oceanside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914683/remix-
+ clippers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914683/remix-clipper
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914690@sports-teams-calendar
+DTSTART:20261213T030000Z
+DTEND:20261213T051500Z
+SUMMARY:Remix @ Clippers (NBA App)
+LOCATION:Frontwave Arena\, Oceanside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914690/remix-
+ clippers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914690/remix-clipper
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914700@sports-teams-calendar
+DTSTART:20261215T183000Z
+DTEND:20261215T204500Z
+SUMMARY:Remix vs Clippers (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League · Tip-Off To
+ urnament\nhttps://www.espn.com/nba-g-league/game/_/gameId/401914700/clippe
+ rs-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914700/clippers-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401932983@sports-teams-calendar
+DTSTART:20261220T010000Z
+DTEND:20261220T031500Z
+SUMMARY:Remix vs Go-Go (NBA App / Roku)
+LOCATION:Orange County Convention Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\, Roku\n\nNBA G League\nhttps
+ ://www.espn.com/nba-g-league/game/_/gameId/401932983/remix-go-go
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401932983/remix-go-go
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401932998@sports-teams-calendar
+DTSTART:20261221T220000Z
+DTEND:20261222T001500Z
+SUMMARY:Remix vs Nets (ESPNU / ESPN app)
+LOCATION:Orange County Convention Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nNBA
+  G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401932998/nets-
+ remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401932998/nets-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914736@sports-teams-calendar
+DTSTART:20261229T230000Z
+DTEND:20261230T011500Z
+SUMMARY:Remix vs Skyforce (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401914736/skyforce-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914736/skyforce-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914750@sports-teams-calendar
+DTSTART:20261231T200000Z
+DTEND:20261231T221500Z
+SUMMARY:Remix vs Skyforce (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914750/skyforce-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914750/skyforce-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914785@sports-teams-calendar
+DTSTART:20270107T020000Z
+DTEND:20270107T041500Z
+SUMMARY:Remix @ Capitanes (NBA App)
+LOCATION:Mexico City Arena\, Mexico City\, Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914785/remix-capitanes
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914785/remix-capitan
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914799@sports-teams-calendar
+DTSTART:20270109T020000Z
+DTEND:20270109T041500Z
+SUMMARY:Remix @ Capitanes (NBA App)
+LOCATION:Mexico City Arena\, Mexico City\, Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914799/remix-capitanes
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914799/remix-capitan
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914817@sports-teams-calendar
+DTSTART:20270112T020000Z
+DTEND:20270112T041500Z
+SUMMARY:Remix vs Legends (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914817/legends-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914817/legends-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914830@sports-teams-calendar
+DTSTART:20270114T010000Z
+DTEND:20270114T031500Z
+SUMMARY:Remix vs Legends (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914830/legends-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914830/legends-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914839@sports-teams-calendar
+DTSTART:20270116T010000Z
+DTEND:20270116T031500Z
+SUMMARY:Remix @ Spurs (NBA App)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914839/remix-spurs
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914839/remix-spurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914856@sports-teams-calendar
+DTSTART:20270118T210000Z
+DTEND:20270118T231500Z
+SUMMARY:Remix @ Spurs (Prime Video)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA G League\nhttps://
+ www.espn.com/nba-g-league/game/_/gameId/401914856/remix-spurs
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914856/remix-spurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914870@sports-teams-calendar
+DTSTART:20270121T163000Z
+DTEND:20270121T184500Z
+SUMMARY:Remix @ Hustle (NBA App)
+LOCATION:Landers Center\, Southaven\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914870/remix-hustle
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914870/remix-hustle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914883@sports-teams-calendar
+DTSTART:20270123T010000Z
+DTEND:20270123T031500Z
+SUMMARY:Remix @ Hustle (NBA App)
+LOCATION:Landers Center\, Southaven\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914883/remix-hustle
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914883/remix-hustle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914906@sports-teams-calendar
+DTSTART:20270127T010000Z
+DTEND:20270127T031500Z
+SUMMARY:Remix vs Clippers (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401914906/clippers-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914906/clippers-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914925@sports-teams-calendar
+DTSTART:20270130T020000Z
+DTEND:20270130T041500Z
+SUMMARY:Remix vs Clippers (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401914925/clippers-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914925/clippers-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914944@sports-teams-calendar
+DTSTART:20270202T020000Z
+DTEND:20270202T041500Z
+SUMMARY:Remix vs Wolves (Prime Video)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA G League\nhttps://
+ www.espn.com/nba-g-league/game/_/gameId/401914944/wolves-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914944/wolves-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914950@sports-teams-calendar
+DTSTART:20270203T010000Z
+DTEND:20270203T031500Z
+SUMMARY:Remix vs Wolves (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401914950/wolves-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914950/wolves-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914982@sports-teams-calendar
+DTSTART:20270207T210000Z
+DTEND:20270207T231500Z
+SUMMARY:Remix @ Suns (NBA App / Roku)
+LOCATION:Mullett Arena\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\, Roku\, Samsung TV Plus\nSun
+ s broadcast: AZ Family Sports Net\n\nNBA G League\nhttps://www.espn.com/nb
+ a-g-league/game/_/gameId/401914982/remix-suns
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914982/remix-suns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401914991@sports-teams-calendar
+DTSTART:20270209T190000Z
+DTEND:20270209T211500Z
+SUMMARY:Remix @ Suns (ESPN+)
+LOCATION:Mullett Arena\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nSuns broadcast: AZ Family Spor
+ ts Net\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/40
+ 1914991/remix-suns
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401914991/remix-suns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915002@sports-teams-calendar
+DTSTART:20270212T030000Z
+DTEND:20270212T051500Z
+SUMMARY:Remix @ Warriors (ESPN+)
+LOCATION:Kaiser Permanente Arena\, Santa Cruz\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nWarriors broadcast: NBC Sports
+  Bay Area\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId
+ /401915002/remix-warriors
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915002/remix-warrior
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915017@sports-teams-calendar
+DTSTART:20270214T013000Z
+DTEND:20270214T034500Z
+SUMMARY:Remix @ Warriors (Prime Video)
+LOCATION:Kaiser Permanente Arena\, Santa Cruz\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nWarriors broadcast: NBC 
+ Sports Bay Area\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/
+ gameId/401915017/remix-warriors
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915017/remix-warrior
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915022@sports-teams-calendar
+DTSTART:20270215T210000Z
+DTEND:20270215T231500Z
+SUMMARY:Remix @ Lakers (Prime Video)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nLakers broadcast: Spectr
+ um SportsNet\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gam
+ eId/401915022/remix-lakers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915022/remix-lakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915033@sports-teams-calendar
+DTSTART:20270217T030000Z
+DTEND:20270217T051500Z
+SUMMARY:Remix @ Lakers (ESPN+)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nLakers broadcast: SportsNet LA
+ \n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/40191503
+ 3/remix-lakers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915033/remix-lakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915050@sports-teams-calendar
+DTSTART:20270225T170000Z
+DTEND:20270225T191500Z
+SUMMARY:Remix @ Blue (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915050/remix-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915050/remix-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915080@sports-teams-calendar
+DTSTART:20270228T230000Z
+DTEND:20270301T011500Z
+SUMMARY:Remix vs Blue (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915080/blue-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915080/blue-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915084@sports-teams-calendar
+DTSTART:20270302T020000Z
+DTEND:20270302T041500Z
+SUMMARY:Remix vs Blue (Prime Video)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA G League\nhttps://
+ www.espn.com/nba-g-league/game/_/gameId/401915084/blue-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915084/blue-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915096@sports-teams-calendar
+DTSTART:20270304T030000Z
+DTEND:20270304T051500Z
+SUMMARY:Remix @ Kings (NBA App)
+LOCATION:Adventist Health Arena\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915096/remix-kings
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915096/remix-kings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915117@sports-teams-calendar
+DTSTART:20270307T230000Z
+DTEND:20270308T011500Z
+SUMMARY:Remix vs Warriors (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nWarriors broadcast: NBC Spor
+ ts BA +\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/4
+ 01915117/warriors-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915117/warriors-remi
+ x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915124@sports-teams-calendar
+DTSTART:20270310T010000Z
+DTEND:20270310T031500Z
+SUMMARY:Remix @ Blue (ESPN+)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915124/remix-blue
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915124/remix-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915136@sports-teams-calendar
+DTSTART:20270312T010000Z
+DTEND:20270312T031500Z
+SUMMARY:Remix @ Vipers (ESPN+)
+LOCATION:Bert Ogden Arena\, Edinburg\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nVipers broadcast: Space City H
+ ome Network 2\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/_/ga
+ meId/401915136/remix-vipers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915136/remix-vipers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915148@sports-teams-calendar
+DTSTART:20270314T013000Z
+DTEND:20270314T034500Z
+SUMMARY:Remix @ Vipers (Prime Video)
+LOCATION:Bert Ogden Arena\, Edinburg\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nVipers broadcast: Space 
+ City Home Network\n\nNBA G League\nhttps://www.espn.com/nba-g-league/game/
+ _/gameId/401915148/remix-vipers
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915148/remix-vipers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915161@sports-teams-calendar
+DTSTART:20270316T010000Z
+DTEND:20270316T031500Z
+SUMMARY:Remix vs Stars (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nStars broadcast: Jazz+\n\nNB
+ A G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915161/star
+ s-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915161/stars-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915173@sports-teams-calendar
+DTSTART:20270318T000000Z
+DTEND:20270318T021500Z
+SUMMARY:Remix vs Stars (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\nStars broadcast: Jazz+\n\nNB
+ A G League\nhttps://www.espn.com/nba-g-league/game/_/gameId/401915173/star
+ s-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915173/stars-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915183@sports-teams-calendar
+DTSTART:20270320T010000Z
+DTEND:20270320T031500Z
+SUMMARY:Remix vs Hustle (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915183/hustle-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915183/hustle-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915199@sports-teams-calendar
+DTSTART:20270321T220000Z
+DTEND:20270322T001500Z
+SUMMARY:Remix vs Hustle (NBA TV)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\n\nNBA G League\nhttps://www.e
+ spn.com/nba-g-league/game/_/gameId/401915199/hustle-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915199/hustle-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915204@sports-teams-calendar
+DTSTART:20270323T000000Z
+DTEND:20270323T021500Z
+SUMMARY:Remix vs Spurs (NBA App)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA App\n\nNBA G League\nhttps://www.
+ espn.com/nba-g-league/game/_/gameId/401915204/spurs-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915204/spurs-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-gleague-401915218@sports-teams-calendar
+DTSTART:20270325T010000Z
+DTEND:20270325T031500Z
+SUMMARY:Remix vs Spurs (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNBA G League\nhttps://www.es
+ pn.com/nba-g-league/game/_/gameId/401915218/spurs-remix
+URL:https://www.espn.com/nba-g-league/game/_/gameId/401915218/spurs-remix
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

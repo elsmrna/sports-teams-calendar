@@ -1,0 +1,407 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hull City
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878760@sports-teams-calendar
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:Hull @ Arsenal (Peacock / Universo)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, Universo\n\nPremier League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878760/hull-city-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878760/hull-city-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879234@sports-teams-calendar
+DTSTART:20261122T140000Z
+DTEND:20261122T160000Z
+SUMMARY:Hull vs Brighton (USA Network / Telemundo)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401879234/brighton-hove-a
+ lbion-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879234/brighton-hove-albi
+ on-hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879230@sports-teams-calendar
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Hull @ C Palace (Peacock)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879230/hull-city-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879230/hull-city-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879220@sports-teams-calendar
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Hull vs Nottm Forest (Peacock)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-
+ hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879216@sports-teams-calendar
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Hull @ Bournemouth (USA Network / Universo)
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879216/hull-city-afc-bo
+ urnemouth
+URL:https://www.espn.com/soccer/match/_/gameId/401879216/hull-city-afc-bour
+ nemouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879205@sports-teams-calendar
+DTSTART:20261214T200000Z
+DTEND:20261214T220000Z
+SUMMARY:Hull vs Spurs (USA Network / Universo)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspu
+ r-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-
+ hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879199@sports-teams-calendar
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Hull @ Man City (Peacock)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchest
+ er-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878733@sports-teams-calendar
+DTSTART:20261226T173000Z
+DTEND:20261226T193000Z
+SUMMARY:Hull vs Liverpool (NBC / Peacock)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Universo\, Telemundo\nStreaming
+  app: Peacock\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401878733/liverpool-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-cit
+ y
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879190@sports-teams-calendar
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:Hull vs Leeds (Peacock)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-
+ city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879178@sports-teams-calendar
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Hull @ Sunderland
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879178/hull-city-sunderland
+URL:https://www.espn.com/soccer/match/_/gameId/401879178/hull-city-sunderla
+ nd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879169@sports-teams-calendar
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Hull @ Nottm Forest
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879169/hull-city-nottingham-f
+ orest
+URL:https://www.espn.com/soccer/match/_/gameId/401879169/hull-city-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401938984@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Hull @ Brentford (ESPN+)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401938984/hull-city-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401938984/hull-city-brentfor
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878723@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Hull vs Arsenal
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878723/arsenal-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878723/arsenal-hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879161@sports-teams-calendar
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Hull @ Ipswich
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879161/hull-city-ipswich-town
+URL:https://www.espn.com/soccer/match/_/gameId/401879161/hull-city-ipswich-
+ town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879156@sports-teams-calendar
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Hull vs C Palace
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879156/crystal-palace-hull-ci
+ ty
+URL:https://www.espn.com/soccer/match/_/gameId/401879156/crystal-palace-hul
+ l-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878711@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Hull @ Brighton
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878711/hull-city-brighton-hov
+ e-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401878711/hull-city-brighton
+ -hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879143@sports-teams-calendar
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
+SUMMARY:Hull vs Sunderland
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879143/sunderland-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879143/sunderland-hull-ci
+ ty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878703@sports-teams-calendar
+DTSTART:20270221T140000Z
+DTEND:20270221T160000Z
+SUMMARY:Hull @ Liverpool
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878703/hull-city-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878703/hull-city-liverpoo
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878698@sports-teams-calendar
+DTSTART:20270227T123000Z
+DTEND:20270227T143000Z
+SUMMARY:Hull vs Man City
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878698/manchester-city-hull-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401878698/manchester-city-hu
+ ll-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878694@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Hull @ Leeds
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878694/hull-city-leeds-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878694/hull-city-leeds-un
+ ited
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879120@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Hull @ Aston Villa
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879120/hull-city-aston-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401879120/hull-city-aston-vi
+ lla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879110@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Hull vs Chelsea
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879110/chelsea-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879110/chelsea-hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879100@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Hull @ Man Utd
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879100/hull-city-manchester-u
+ nited
+URL:https://www.espn.com/soccer/match/_/gameId/401879100/hull-city-manchest
+ er-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878683@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Hull vs Coventry
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878683/coventry-city-hull-cit
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401878683/coventry-city-hull
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878677@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Hull @ Spurs
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878677/hull-city-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401878677/hull-city-tottenha
+ m-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879085@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Hull vs Bournemouth
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879085/afc-bournemouth-hull-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401879085/afc-bournemouth-hu
+ ll-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878670@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Hull @ Everton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878670/hull-city-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401878670/hull-city-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879076@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Hull vs Fulham
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879076/fulham-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879076/fulham-hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879071@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Hull @ Brentford
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879071/hull-city-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879071/hull-city-brentfor
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879061@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Hull vs Newcastle
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879061/newcastle-united-hull-
+ city
+URL:https://www.espn.com/soccer/match/_/gameId/401879061/newcastle-united-h
+ ull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

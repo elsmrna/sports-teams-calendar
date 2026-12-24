@@ -1,0 +1,378 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Cologne
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884750@sports-teams-calendar
+DTSTART:20261101T143000Z
+DTEND:20261101T163000Z
+SUMMARY:Cologne @ Union Berlin (Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884750/fc-cologne-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884750/fc-cologne-1-fc-un
+ ion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884738@sports-teams-calendar
+DTSTART:20261108T143000Z
+DTEND:20261108T163000Z
+SUMMARY:Cologne vs Leverkusen (Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884738/bayer-leverkusen-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884738/bayer-leverkusen-f
+ c-cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884736@sports-teams-calendar
+DTSTART:20261120T193000Z
+DTEND:20261120T213000Z
+SUMMARY:Cologne @ Bayern (USA Network)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884736/fc-cologne-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884736/fc-cologne-bayern-
+ munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884721@sports-teams-calendar
+DTSTART:20261128T143000Z
+DTEND:20261128T163000Z
+SUMMARY:Cologne vs Elversberg (Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884721/sv-elversberg-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884721/sv-elversberg-fc-c
+ ologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884713@sports-teams-calendar
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:Cologne @ Augsburg (Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884713/fc-cologne-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884713/fc-cologne-fc-augs
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884703@sports-teams-calendar
+DTSTART:20261212T143000Z
+DTEND:20261212T163000Z
+SUMMARY:Cologne vs RB Leipzig (Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884703/rb-leipzig-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884703/rb-leipzig-fc-colo
+ gne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884695@sports-teams-calendar
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:Cologne @ Mainz (Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884695/fc-cologne-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884695/fc-cologne-mainz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884685@sports-teams-calendar
+DTSTART:20270109T143000Z
+DTEND:20270109T163000Z
+SUMMARY:Cologne vs Freiburg (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884685/sc-freiburg-fc-colo
+ gne
+URL:https://www.espn.com/soccer/match/_/gameId/401884685/sc-freiburg-fc-col
+ ogne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884676@sports-teams-calendar
+DTSTART:20270112T193000Z
+DTEND:20270112T213000Z
+SUMMARY:Cologne vs Dortmund (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884676/borussia-dortmund-f
+ c-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884676/borussia-dortmund-
+ fc-cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884665@sports-teams-calendar
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:Cologne @ Paderborn (USA Network or Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884665/fc-cologne-sc-pader
+ born-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884665/fc-cologne-sc-pade
+ rborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884663@sports-teams-calendar
+DTSTART:20270124T183000Z
+DTEND:20270124T203000Z
+SUMMARY:Cologne @ Hoffenheim (USA Network or Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884663/fc-cologne-tsg-hoff
+ enheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884663/fc-cologne-tsg-hof
+ fenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884648@sports-teams-calendar
+DTSTART:20270131T183000Z
+DTEND:20270131T203000Z
+SUMMARY:Cologne vs Stuttgart (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884648/vfb-stuttgart-fc-co
+ logne
+URL:https://www.espn.com/soccer/match/_/gameId/401884648/vfb-stuttgart-fc-c
+ ologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884640@sports-teams-calendar
+DTSTART:20270205T193000Z
+DTEND:20270205T213000Z
+SUMMARY:Cologne @ Bremen (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884640/fc-cologne-werder-b
+ remen
+URL:https://www.espn.com/soccer/match/_/gameId/401884640/fc-cologne-werder-
+ bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884630@sports-teams-calendar
+DTSTART:20270213T173000Z
+DTEND:20270213T193000Z
+SUMMARY:Cologne vs Hamburg (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884630/hamburg-sv-fc-colog
+ ne
+URL:https://www.espn.com/soccer/match/_/gameId/401884630/hamburg-sv-fc-colo
+ gne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884624@sports-teams-calendar
+DTSTART:20270221T143000Z
+DTEND:20270221T163000Z
+SUMMARY:Cologne @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884624/fc-cologne-borussia
+ -monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884624/fc-cologne-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884612@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Cologne vs Frankfurt (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884612/eintracht-frankfurt-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884612/eintracht-frankfur
+ t-fc-cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884603@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Cologne @ Schalke (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884603/fc-cologne-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884603/fc-cologne-schalke
+ -04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884594@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Cologne vs Union Berlin (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884594/1-fc-union-berlin-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884594/1-fc-union-berlin-
+ fc-cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884591@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Cologne @ Leverkusen (USA Network or Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884591/fc-cologne-bayer-leverkusen
+URL:https://www.espn.com/soccer/match/_/gameId/401884591/fc-cologne-bayer-l
+ everkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884576@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Cologne vs Bayern (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884576/bayern-munich-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884576/bayern-munich-fc-c
+ ologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884566@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Cologne @ Elversberg (USA Network or Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884566/fc-cologne-sv-elversberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884566/fc-cologne-sv-elve
+ rsberg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884559@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Cologne vs Augsburg (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884559/fc-augsburg-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884559/fc-augsburg-fc-col
+ ogne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884555@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Cologne @ RB Leipzig (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884555/fc-cologne-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884555/fc-cologne-rb-leip
+ zig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884541@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Cologne vs Mainz (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884541/mainz-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884541/mainz-fc-cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884535@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Cologne @ Freiburg (USA Network or Fandango)
+LOCATION:Europa-Park Stadion\, Freiburg im Breisgau
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884535/fc-cologne-sc-freiburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884535/fc-cologne-sc-frei
+ burg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884529@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Cologne @ Dortmund (USA Network or Fandango)
+LOCATION:Signal Iduna Park\, Aue
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884529/fc-cologne-borussia-dortmund
+URL:https://www.espn.com/soccer/match/_/gameId/401884529/fc-cologne-borussi
+ a-dortmund
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884494@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Cologne vs Paderborn (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884494/sc-paderborn-07-fc-
+ cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884494/sc-paderborn-07-fc
+ -cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Roma
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401915308@sports-teams-calendar
+DTSTART:20261103T200000Z
+DTEND:20261103T220000Z
+SUMMARY:AS Roma @ Man Utd (Paramount+)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915308/as-roma-manches
+ ter-united
+URL:https://www.espn.com/soccer/match/_/gameId/401915308/as-roma-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874803@sports-teams-calendar
+DTSTART:20261107T194500Z
+DTEND:20261107T214500Z
+SUMMARY:AS Roma vs Sassuolo (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874803/sassuolo-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874803/sassuolo-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874967@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T190000Z
+SUMMARY:AS Roma @ Parma (Paramount+)
+LOCATION:Ennio Tardini\, Parma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874967/as-roma-parma
+URL:https://www.espn.com/soccer/match/_/gameId/401874967/as-roma-parma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401915374@sports-teams-calendar
+DTSTART:20261125T200000Z
+DTEND:20261125T220000Z
+SUMMARY:AS Roma @ PSG (Paramount+)
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915374/as-roma-paris-s
+ aint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401915374/as-roma-paris-sain
+ t-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874769@sports-teams-calendar
+DTSTART:20261129T170000Z
+DTEND:20261129T190000Z
+SUMMARY:AS Roma vs Monza (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874769/monza-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874769/monza-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874984@sports-teams-calendar
+DTSTART:20261204T194500Z
+DTEND:20261204T214500Z
+SUMMARY:AS Roma @ Bologna (Paramount+)
+LOCATION:Renato Dall'Ara\, Bologna
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874984/as-roma-bologna
+URL:https://www.espn.com/soccer/match/_/gameId/401874984/as-roma-bologna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401915288@sports-teams-calendar
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:AS Roma vs Sporting (CBS Sports Network / Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nSe
+ rie A · Champions League\nhttps://www.espn.com/soccer/match/_/gameId/4019
+ 15288/sporting-cp-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401915288/sporting-cp-as-rom
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875007@sports-teams-calendar
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:AS Roma @ Lazio (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875007/as-roma-lazio
+URL:https://www.espn.com/soccer/match/_/gameId/401875007/as-roma-lazio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874813@sports-teams-calendar
+DTSTART:20261219T194500Z
+DTEND:20261219T214500Z
+SUMMARY:AS Roma vs Juventus (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874813/juventus-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875076@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:AS Roma vs Frosinone (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875076/frosinone-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401875076/frosinone-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875099@sports-teams-calendar
+DTSTART:20270105T173000Z
+DTEND:20270105T193000Z
+SUMMARY:AS Roma @ Venezia (Paramount+)
+LOCATION:Stadio Pier Luigi Penzo\, Venezia
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875099/as-roma-venezia
+URL:https://www.espn.com/soccer/match/_/gameId/401875099/as-roma-venezia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875089@sports-teams-calendar
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:AS Roma vs Milan (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875089/ac-milan-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401875089/ac-milan-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401912496@sports-teams-calendar
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+SUMMARY:AS Roma vs Verona (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A · Coppa Italia
+ \nhttps://www.espn.com/soccer/match/_/gameId/401912496/hellas-verona-as-ro
+ ma
+URL:https://www.espn.com/soccer/match/_/gameId/401912496/hellas-verona-as-r
+ oma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875030@sports-teams-calendar
+DTSTART:20270115T194500Z
+DTEND:20270115T214500Z
+SUMMARY:AS Roma @ Atalanta (Paramount+)
+LOCATION:New Balance Arena\, Bergamo
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875030/as-roma-atalanta
+URL:https://www.espn.com/soccer/match/_/gameId/401875030/as-roma-atalanta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401915362@sports-teams-calendar
+DTSTART:20270119T200000Z
+DTEND:20270119T220000Z
+SUMMARY:AS Roma @ AEK Athens (Paramount+)
+LOCATION:OPAP Arena\, Athens
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915362/as-roma-aek-ath
+ ens
+URL:https://www.espn.com/soccer/match/_/gameId/401915362/as-roma-aek-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874824@sports-teams-calendar
+DTSTART:20270123T194500Z
+DTEND:20270123T214500Z
+SUMMARY:AS Roma vs Udinese (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874824/udinese-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874824/udinese-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401915354@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:AS Roma vs Lille (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915354/lille-as-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401915354/lille-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875043@sports-teams-calendar
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:AS Roma @ Monza (Paramount+)
+LOCATION:U-Power Stadium\, Monza
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875043/as-roma-m
+ onza
+URL:https://www.espn.com/soccer/match/_/gameId/401875043/as-roma-monza
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875025@sports-teams-calendar
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:AS Roma vs Torino (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875025/torino-as
+ -roma
+URL:https://www.espn.com/soccer/match/_/gameId/401875025/torino-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874998@sports-teams-calendar
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:AS Roma vs Parma (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874998/parma-as-
+ roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874998/parma-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875146@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:AS Roma @ Sassuolo (Paramount+)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875146/as-roma-s
+ assuolo
+URL:https://www.espn.com/soccer/match/_/gameId/401875146/as-roma-sassuolo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874823@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:AS Roma vs Venezia (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874823/venezia-a
+ s-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874823/venezia-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874834@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:AS Roma @ Juventus (Paramount+)
+LOCATION:Allianz Stadium\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874834/as-roma-j
+ uventus
+URL:https://www.espn.com/soccer/match/_/gameId/401874834/as-roma-juventus
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874837@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:AS Roma @ Genoa (Paramount+)
+LOCATION:Stadio Luigi Ferraris\, Genova
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874837/as-roma-g
+ enoa
+URL:https://www.espn.com/soccer/match/_/gameId/401874837/as-roma-genoa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875049@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:AS Roma vs Lecce (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875049/lecce-as-
+ roma
+URL:https://www.espn.com/soccer/match/_/gameId/401875049/lecce-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874864@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:AS Roma vs Bologna (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874864/bologna-a
+ s-roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874864/bologna-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874822@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:AS Roma @ Inter Milan (Paramount+)
+LOCATION:San Siro\, Milano
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874822/as-roma-i
+ nternazionale
+URL:https://www.espn.com/soccer/match/_/gameId/401874822/as-roma-internazio
+ nale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875148@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:AS Roma vs Lazio (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875148/lazio-as-
+ roma
+URL:https://www.espn.com/soccer/match/_/gameId/401875148/lazio-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874853@sports-teams-calendar
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:AS Roma @ Frosinone (Paramount+)
+LOCATION:Stadio Benito Stirpe\, Frosinone
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874853/as-roma-f
+ rosinone
+URL:https://www.espn.com/soccer/match/_/gameId/401874853/as-roma-frosinone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874828@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:AS Roma vs Napoli (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874828/napoli-as
+ -roma
+URL:https://www.espn.com/soccer/match/_/gameId/401874828/napoli-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874885@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:AS Roma @ Fiorentina (Paramount+)
+LOCATION:Stadio Artemio Franchi\, Firenze
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874885/as-roma-f
+ iorentina
+URL:https://www.espn.com/soccer/match/_/gameId/401874885/as-roma-fiorentina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875110@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:AS Roma @ Milan (Paramount+)
+LOCATION:San Siro\, Milano
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875110/as-roma-a
+ c-milan
+URL:https://www.espn.com/soccer/match/_/gameId/401875110/as-roma-ac-milan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874887@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:AS Roma vs Como (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874887/como-as-r
+ oma
+URL:https://www.espn.com/soccer/match/_/gameId/401874887/como-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874888@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:AS Roma @ Cagliari (Paramount+)
+LOCATION:Unipol Domus\, Cagliari
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874888/as-roma-c
+ agliari
+URL:https://www.espn.com/soccer/match/_/gameId/401874888/as-roma-cagliari
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

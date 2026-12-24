@@ -1,0 +1,402 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alavés
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882809@sports-teams-calendar
+DTSTART:20261106T200000Z
+DTEND:20261106T220000Z
+SUMMARY:Alavés @ Sevilla (ESPN+ / ESPN Deportes)
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882809/alaves-sevilla
+URL:https://www.espn.com/soccer/match/_/gameId/401882809/alaves-sevilla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401928514@sports-teams-calendar
+DTSTART:20261110T180000Z
+DTEND:20261110T200000Z
+SUMMARY:Alavés @ Anaitasuna (ESPN+)
+LOCATION:Txerloia\, Azkoitia
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401928514/alaves-anaitasuna
+URL:https://www.espn.com/soccer/match/_/gameId/401928514/alaves-anaitasuna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882806@sports-teams-calendar
+DTSTART:20261121T130000Z
+DTEND:20261121T150000Z
+SUMMARY:Alavés vs Deportivo (ESPN+ / ESPN Deportes)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882806/deportivo-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882806/deportivo-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882789@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T220000Z
+SUMMARY:Alavés @ Real Madrid (ESPN+ / ESPN Deportes)
+LOCATION:Santiago Bernabéu\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882789/alaves-real-madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882789/alaves-real-madrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401936397@sports-teams-calendar
+DTSTART:20261201T200000Z
+DTEND:20261201T220000Z
+SUMMARY:Alavés @ Gim. Torrelavega (ESPN+)
+LOCATION:El Malecon\, Torrelavega
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401936397/alaves-gimnastica-torrel
+ avega
+URL:https://www.espn.com/soccer/match/_/gameId/401936397/alaves-gimnastica-
+ torrelavega
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882786@sports-teams-calendar
+DTSTART:20261204T200000Z
+DTEND:20261204T220000Z
+SUMMARY:Alavés vs Espanyol (ESPN+ / ESPN Deportes)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882771@sports-teams-calendar
+DTSTART:20261212T130000Z
+DTEND:20261212T150000Z
+SUMMARY:Alavés @ Levante (ESPN+ / ESPN Deportes)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882771/alaves-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882771/alaves-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401938085@sports-teams-calendar
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:Alavés @ Girona (ESPN+)
+LOCATION:Estadi Montilivi\, Girona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401938085/alaves-girona
+URL:https://www.espn.com/soccer/match/_/gameId/401938085/alaves-girona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882766@sports-teams-calendar
+DTSTART:20261220T173000Z
+DTEND:20261220T193000Z
+SUMMARY:Alavés vs Elche (ESPN+ / ESPN Deportes)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882766/elche-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882766/elche-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882756@sports-teams-calendar
+DTSTART:20270104T200000Z
+DTEND:20270104T220000Z
+SUMMARY:Alavés @ Betis (ESPN+ / ESPN Deportes)
+LOCATION:Estadio La Cartuja\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882756/alaves-real-betis
+URL:https://www.espn.com/soccer/match/_/gameId/401882756/alaves-real-betis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401945505@sports-teams-calendar
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Alavés @ Valencia (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401945505/alaves-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401945505/alaves-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882746@sports-teams-calendar
+DTSTART:20270110T130000Z
+DTEND:20270110T150000Z
+SUMMARY:Alavés vs Real Sociedad (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882746/real-sociedad-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882746/real-sociedad-alav
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882727@sports-teams-calendar
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Alavés @ Villarreal (ESPN+)
+LOCATION:Estadio de la Cerámica\, Villarreal
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882727/alaves-villarr
+ eal
+URL:https://www.espn.com/soccer/match/_/gameId/401882727/alaves-villarreal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882726@sports-teams-calendar
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Alavés vs Barcelona (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882726/barcelona-alav
+ es
+URL:https://www.espn.com/soccer/match/_/gameId/401882726/barcelona-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882711@sports-teams-calendar
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Alavés @ Málaga (ESPN+)
+LOCATION:La Rosaleda\, Malaga
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882711/alaves-malaga
+URL:https://www.espn.com/soccer/match/_/gameId/401882711/alaves-malaga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882706@sports-teams-calendar
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Alavés vs Celta Vigo (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882706/celta-vigo-ala
+ ves
+URL:https://www.espn.com/soccer/match/_/gameId/401882706/celta-vigo-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882688@sports-teams-calendar
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Alavés @ Valencia (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882688/alaves-valenci
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401882688/alaves-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882686@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Alavés vs Racing (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882686/racing-santand
+ er-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882686/racing-santander-a
+ laves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882673@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Alavés @ Getafe (ESPN+)
+LOCATION:Estadio Coliseum\, Getafe
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882673/alaves-getafe
+URL:https://www.espn.com/soccer/match/_/gameId/401882673/alaves-getafe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882666@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Alavés vs Athletic (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882666/athletic-club-
+ alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882666/athletic-club-alav
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882656@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Alavés vs Sevilla (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882656/sevilla-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882656/sevilla-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882640@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Alavés @ Real Sociedad (ESPN+)
+LOCATION:Reale Arena\, San Sebastian
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882640/alaves-real-so
+ ciedad
+URL:https://www.espn.com/soccer/match/_/gameId/401882640/alaves-real-socied
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882633@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Alavés @ Elche (ESPN+)
+LOCATION:Estadio Martínez Valero\, Elche
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882633/alaves-elche
+URL:https://www.espn.com/soccer/match/_/gameId/401882633/alaves-elche
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882626@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Alavés vs Betis (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882626/real-betis-ala
+ ves
+URL:https://www.espn.com/soccer/match/_/gameId/401882626/real-betis-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882616@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Alavés vs Rayo (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882616/rayo-vallecano
+ -alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882616/rayo-vallecano-ala
+ ves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882602@sports-teams-calendar
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Alavés @ Osasuna (ESPN+)
+LOCATION:El Sadar\, Pamplona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882602/alaves-osasuna
+URL:https://www.espn.com/soccer/match/_/gameId/401882602/alaves-osasuna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882596@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Alavés @ Atlético (ESPN+)
+LOCATION:Riyadh Air Metropolitano\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882596/alaves-atletic
+ o-madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882596/alaves-atletico-ma
+ drid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882586@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Alavés vs Levante (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882586/levante-alaves
+URL:https://www.espn.com/soccer/match/_/gameId/401882586/levante-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882575@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Alavés @ Deportivo (ESPN+)
+LOCATION:Riazor\, La Coruña
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882575/alaves-deporti
+ vo
+URL:https://www.espn.com/soccer/match/_/gameId/401882575/alaves-deportivo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882566@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Alavés vs Real Madrid (ESPN+)
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882566/real-madrid-al
+ aves
+URL:https://www.espn.com/soccer/match/_/gameId/401882566/real-madrid-alaves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882553@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Alavés @ Espanyol (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882553/alaves-espanyo
+ l
+URL:https://www.espn.com/soccer/match/_/gameId/401882553/alaves-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

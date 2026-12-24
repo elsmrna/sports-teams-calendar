@@ -1,0 +1,380 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. FC Union Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884750@sports-teams-calendar
+DTSTART:20261101T143000Z
+DTEND:20261101T163000Z
+SUMMARY:Union Berlin vs Cologne (Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884750/fc-cologne-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884750/fc-cologne-1-fc-un
+ ion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884741@sports-teams-calendar
+DTSTART:20261108T163000Z
+DTEND:20261108T183000Z
+SUMMARY:Union Berlin @ Freiburg (Fandango)
+LOCATION:Europa-Park Stadion\, Freiburg im Breisgau
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884741/1-fc-union-berlin-sc-freiburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884741/1-fc-union-berlin-
+ sc-freiburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884732@sports-teams-calendar
+DTSTART:20261121T143000Z
+DTEND:20261121T163000Z
+SUMMARY:Union Berlin vs RB Leipzig (Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884732/rb-leipzig-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884732/rb-leipzig-1-fc-un
+ ion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884723@sports-teams-calendar
+DTSTART:20261128T143000Z
+DTEND:20261128T163000Z
+SUMMARY:Union Berlin @ Mainz (Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884723/1-fc-union-berlin-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884723/1-fc-union-berlin-
+ mainz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884712@sports-teams-calendar
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:Union Berlin vs Hamburg (Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884712/hamburg-sv-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884712/hamburg-sv-1-fc-un
+ ion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884708@sports-teams-calendar
+DTSTART:20261212T143000Z
+DTEND:20261212T163000Z
+SUMMARY:Union Berlin @ Stuttgart (Fandango)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884708/1-fc-union-berlin-vfb-stuttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884708/1-fc-union-berlin-
+ vfb-stuttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884694@sports-teams-calendar
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:Union Berlin vs Hoffenheim (Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884694/tsg-hoffenheim-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884694/tsg-hoffenheim-1-f
+ c-union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884684@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Union Berlin @ Bremen (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884684/1-fc-union-berlin-w
+ erder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884684/1-fc-union-berlin-
+ werder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884677@sports-teams-calendar
+DTSTART:20270113T193000Z
+DTEND:20270113T213000Z
+SUMMARY:Union Berlin vs Paderborn (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884677/sc-paderborn-07-1-f
+ c-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884677/sc-paderborn-07-1-
+ fc-union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884668@sports-teams-calendar
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:Union Berlin @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884668/1-fc-union-berlin-b
+ orussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884668/1-fc-union-berlin-
+ borussia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884661@sports-teams-calendar
+DTSTART:20270124T143000Z
+DTEND:20270124T163000Z
+SUMMARY:Union Berlin @ Frankfurt (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884661/1-fc-union-berlin-e
+ intracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884661/1-fc-union-berlin-
+ eintracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884649@sports-teams-calendar
+DTSTART:20270131T143000Z
+DTEND:20270131T163000Z
+SUMMARY:Union Berlin vs Leverkusen (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884649/bayer-leverkusen-1-
+ fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884649/bayer-leverkusen-1
+ -fc-union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884639@sports-teams-calendar
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
+SUMMARY:Union Berlin @ Schalke (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884639/1-fc-union-berlin-s
+ chalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884639/1-fc-union-berlin-
+ schalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884631@sports-teams-calendar
+DTSTART:20270213T143000Z
+DTEND:20270213T163000Z
+SUMMARY:Union Berlin vs Bayern (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884631/bayern-munich-1-fc-
+ union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884631/bayern-munich-1-fc
+ -union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884620@sports-teams-calendar
+DTSTART:20270220T143000Z
+DTEND:20270220T163000Z
+SUMMARY:Union Berlin @ Elversberg (USA Network or Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884620/1-fc-union-berlin-s
+ v-elversberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884620/1-fc-union-berlin-
+ sv-elversberg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884619@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Union Berlin @ Dortmund (USA Network or Fandango)
+LOCATION:Signal Iduna Park\, Aue
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884619/1-fc-union-berlin-borussia-dortmund
+URL:https://www.espn.com/soccer/match/_/gameId/401884619/1-fc-union-berlin-
+ borussia-dortmund
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884607@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Union Berlin vs Augsburg (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884607/fc-augsburg-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884607/fc-augsburg-1-fc-u
+ nion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884594@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Union Berlin @ Cologne (USA Network or Fandango)
+LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884594/1-fc-union-berlin-fc-cologne
+URL:https://www.espn.com/soccer/match/_/gameId/401884594/1-fc-union-berlin-
+ fc-cologne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884588@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Union Berlin vs Freiburg (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884588/sc-freiburg-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884588/sc-freiburg-1-fc-u
+ nion-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884582@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Union Berlin @ RB Leipzig (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884582/1-fc-union-berlin-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884582/1-fc-union-berlin-
+ rb-leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884569@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Union Berlin vs Mainz (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884569/mainz-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884569/mainz-1-fc-union-b
+ erlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884560@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Union Berlin @ Hamburg (USA Network or Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884560/1-fc-union-berlin-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884560/1-fc-union-berlin-
+ hamburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884550@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Union Berlin vs Stuttgart (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884550/vfb-stuttgart-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884550/vfb-stuttgart-1-fc
+ -union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884545@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Union Berlin @ Hoffenheim (USA Network or Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884545/1-fc-union-berlin-tsg-hoffenheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884545/1-fc-union-berlin-
+ tsg-hoffenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884532@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Union Berlin vs Bremen (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884532/werder-bremen-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884532/werder-bremen-1-fc
+ -union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884501@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Union Berlin @ Paderborn (USA Network or Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884501/1-fc-union-berlin-sc-paderborn-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884501/1-fc-union-berlin-
+ sc-paderborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884495@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Union Berlin vs Gladbach (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884495/borussia-monchengla
+ dbach-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884495/borussia-monchengl
+ adbach-1-fc-union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

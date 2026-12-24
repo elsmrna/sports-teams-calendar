@@ -1,0 +1,207 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Las Vegas Desert Dogs
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931360@sports-teams-calendar
+DTSTART:20261206T030000Z
+DTEND:20261206T053000Z
+SUMMARY:Desert Dogs vs Mammoth (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931363@sports-teams-calendar
+DTSTART:20261219T033000Z
+DTEND:20261219T060000Z
+SUMMARY:Desert Dogs vs Knighthawks (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931378@sports-teams-calendar
+DTSTART:20270110T030000Z
+DTEND:20270110T053000Z
+SUMMARY:Desert Dogs vs FireWolves (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931385@sports-teams-calendar
+DTSTART:20270123T003000Z
+DTEND:20270123T030000Z
+SUMMARY:Desert Dogs @ Rock (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931386@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T023000Z
+SUMMARY:Desert Dogs @ FireWolves (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931393@sports-teams-calendar
+DTSTART:20270131T030000Z
+DTEND:20270131T053000Z
+SUMMARY:Desert Dogs vs Bandits (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931397@sports-teams-calendar
+DTSTART:20270207T010000Z
+DTEND:20270207T033000Z
+SUMMARY:Desert Dogs @ Rush (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931403@sports-teams-calendar
+DTSTART:20270213T033000Z
+DTEND:20270213T060000Z
+SUMMARY:Desert Dogs vs Swarm (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931410@sports-teams-calendar
+DTSTART:20270221T040000Z
+DTEND:20270221T063000Z
+SUMMARY:Desert Dogs vs Warriors (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931416@sports-teams-calendar
+DTSTART:20270306T030000Z
+DTEND:20270306T053000Z
+SUMMARY:Desert Dogs @ Warriors (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931423@sports-teams-calendar
+DTSTART:20270314T020000Z
+DTEND:20270314T043000Z
+SUMMARY:Desert Dogs @ Roughnecks (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931425@sports-teams-calendar
+DTSTART:20270319T020000Z
+DTEND:20270319T043000Z
+SUMMARY:Desert Dogs vs Roughnecks (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931431@sports-teams-calendar
+DTSTART:20270321T010000Z
+DTEND:20270321T033000Z
+SUMMARY:Desert Dogs @ Mammoth (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931435@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T013000Z
+SUMMARY:Desert Dogs @ Knighthawks (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931440@sports-teams-calendar
+DTSTART:20270403T023000Z
+DTEND:20270403T050000Z
+SUMMARY:Desert Dogs vs Seals (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931450@sports-teams-calendar
+DTSTART:20270411T020000Z
+DTEND:20270411T043000Z
+SUMMARY:Desert Dogs @ Seals (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931451@sports-teams-calendar
+DTSTART:20270417T220000Z
+DTEND:20270418T003000Z
+SUMMARY:Desert Dogs @ Thunderbirds (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-nll-401931460@sports-teams-calendar
+DTSTART:20270425T020000Z
+DTEND:20270425T043000Z
+SUMMARY:Desert Dogs vs Rush (FloSports)
+DESCRIPTION:WHERE TO WATCH\nNational: FloSports\n\nNLL\nhttps://www.nll.com
+ /schedule/full-schedule/
+URL:https://www.nll.com/schedule/full-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

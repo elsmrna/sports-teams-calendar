@@ -1,0 +1,368 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Schalke 04
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884742@sports-teams-calendar
+DTSTART:20261108T183000Z
+DTEND:20261108T203000Z
+SUMMARY:Schalke @ Hoffenheim (Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884742/schalke-04-tsg-hoffenheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884742/schalke-04-tsg-hof
+ fenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884729@sports-teams-calendar
+DTSTART:20261121T173000Z
+DTEND:20261121T193000Z
+SUMMARY:Schalke vs Stuttgart (Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884729/vfb-stuttgart-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884729/vfb-stuttgart-scha
+ lke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884719@sports-teams-calendar
+DTSTART:20261128T143000Z
+DTEND:20261128T163000Z
+SUMMARY:Schalke @ Paderborn (Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884719/schalke-04-sc-paderborn-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884719/schalke-04-sc-pade
+ rborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884711@sports-teams-calendar
+DTSTART:20261206T143000Z
+DTEND:20261206T163000Z
+SUMMARY:Schalke vs Dortmund (USA Network / Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Fandango\n\nBundesliga\
+ nhttps://www.espn.com/soccer/match/_/gameId/401884711/borussia-dortmund-sc
+ halke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884711/borussia-dortmund-
+ schalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884704@sports-teams-calendar
+DTSTART:20261211T193000Z
+DTEND:20261211T213000Z
+SUMMARY:Schalke @ Hamburg (USA Network)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401884704/schalke-04-hamburg-sv
+URL:https://www.espn.com/soccer/match/_/gameId/401884704/schalke-04-hamburg
+ -sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884693@sports-teams-calendar
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:Schalke vs Gladbach (Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884693/borussia-monchengladbach-schalke-0
+ 4
+URL:https://www.espn.com/soccer/match/_/gameId/401884693/borussia-monchengl
+ adbach-schalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884688@sports-teams-calendar
+DTSTART:20270109T143000Z
+DTEND:20270109T163000Z
+SUMMARY:Schalke @ Frankfurt (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884688/schalke-04-eintrach
+ t-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884688/schalke-04-eintrac
+ ht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884675@sports-teams-calendar
+DTSTART:20270114T193000Z
+DTEND:20270114T213000Z
+SUMMARY:Schalke vs Bremen (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884675/werder-bremen-schal
+ ke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884675/werder-bremen-scha
+ lke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884670@sports-teams-calendar
+DTSTART:20270117T163000Z
+DTEND:20270117T183000Z
+SUMMARY:Schalke @ Leverkusen (USA Network or Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884670/schalke-04-bayer-le
+ verkusen
+URL:https://www.espn.com/soccer/match/_/gameId/401884670/schalke-04-bayer-l
+ everkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884657@sports-teams-calendar
+DTSTART:20270123T143000Z
+DTEND:20270123T163000Z
+SUMMARY:Schalke vs Augsburg (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884657/fc-augsburg-schalke
+ -04
+URL:https://www.espn.com/soccer/match/_/gameId/401884657/fc-augsburg-schalk
+ e-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884655@sports-teams-calendar
+DTSTART:20270130T173000Z
+DTEND:20270130T193000Z
+SUMMARY:Schalke @ Bayern (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884655/schalke-04-bayern-m
+ unich
+URL:https://www.espn.com/soccer/match/_/gameId/401884655/schalke-04-bayern-
+ munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884639@sports-teams-calendar
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
+SUMMARY:Schalke vs Union Berlin (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884639/1-fc-union-berlin-s
+ chalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884639/1-fc-union-berlin-
+ schalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884629@sports-teams-calendar
+DTSTART:20270212T193000Z
+DTEND:20270212T213000Z
+SUMMARY:Schalke @ Elversberg (USA Network or Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884629/schalke-04-sv-elver
+ sberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884629/schalke-04-sv-elve
+ rsberg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884621@sports-teams-calendar
+DTSTART:20270219T193000Z
+DTEND:20270219T213000Z
+SUMMARY:Schalke vs Freiburg (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884621/sc-freiburg-schalke
+ -04
+URL:https://www.espn.com/soccer/match/_/gameId/401884621/sc-freiburg-schalk
+ e-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884613@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Schalke @ Mainz (USA Network or Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884613/schalke-04-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884613/schalke-04-mainz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884603@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Schalke vs Cologne (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884603/fc-cologne-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884603/fc-cologne-schalke
+ -04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884600@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Schalke @ RB Leipzig (USA Network or Fandango)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884600/schalke-04-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401884600/schalke-04-rb-leip
+ zig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884585@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Schalke vs Hoffenheim (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884585/tsg-hoffenheim-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884585/tsg-hoffenheim-sch
+ alke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884581@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Schalke @ Stuttgart (USA Network or Fandango)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884581/schalke-04-vfb-stuttgart
+URL:https://www.espn.com/soccer/match/_/gameId/401884581/schalke-04-vfb-stu
+ ttgart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884567@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Schalke vs Paderborn (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884567/sc-paderborn-07-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884567/sc-paderborn-07-sc
+ halke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884565@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Schalke @ Dortmund (USA Network or Fandango)
+LOCATION:Signal Iduna Park\, Aue
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884565/schalke-04-borussia-dortmund
+URL:https://www.espn.com/soccer/match/_/gameId/401884565/schalke-04-borussi
+ a-dortmund
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884549@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Schalke vs Hamburg (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884549/hamburg-sv-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884549/hamburg-sv-schalke
+ -04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884543@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Schalke @ Gladbach (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884543/schalke-04-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884543/schalke-04-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884531@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Schalke vs Frankfurt (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884531/eintracht-frankfurt-schalke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884531/eintracht-frankfur
+ t-schalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884502@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Schalke @ Bremen (USA Network or Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884502/schalke-04-werder-bremen
+URL:https://www.espn.com/soccer/match/_/gameId/401884502/schalke-04-werder-
+ bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884493@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Schalke vs Leverkusen (USA Network or Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884493/bayer-leverkusen-sc
+ halke-04
+URL:https://www.espn.com/soccer/match/_/gameId/401884493/bayer-leverkusen-s
+ chalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

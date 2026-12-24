@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tottenham Hotspur
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902877@sports-teams-calendar
+DTSTART:20261101T140000Z
+DTEND:20261101T160000Z
+SUMMARY:Spurs @ Birmingham (Paramount+)
+LOCATION:St. Andrew's Stadium\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902877/tottenham-hotspur-bi
+ rmingham-city
+URL:https://www.espn.com/soccer/match/_/gameId/401902877/tottenham-hotspur-
+ birmingham-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902866@sports-teams-calendar
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:Spurs vs Brighton (Paramount+)
+LOCATION:Gaughan Group Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902866/brighton-hove-albion
+ -tottenham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902866/brighton-hove-albi
+ on-tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902861@sports-teams-calendar
+DTSTART:20261114T150000Z
+DTEND:20261114T170000Z
+SUMMARY:Spurs vs Everton (Paramount+)
+LOCATION:Gaughan Group Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902861/everton-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902861/everton-tottenham-
+ hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902852@sports-teams-calendar
+DTSTART:20261122T120000Z
+DTEND:20261122T140000Z
+SUMMARY:Spurs @ Man City (Paramount+)
+LOCATION:Joie Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902852/tottenham-hotspur-ma
+ nchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401902852/tottenham-hotspur-
+ manchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902846@sports-teams-calendar
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
+SUMMARY:Spurs vs Charlton (Paramount+)
+LOCATION:Gaughan Group Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902846/charlton-athletic-to
+ ttenham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902846/charlton-athletic-
+ tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902842@sports-teams-calendar
+DTSTART:20261220T143000Z
+DTEND:20261220T163000Z
+SUMMARY:Spurs @ Man Utd (Paramount+)
+LOCATION:Leigh Sports Village\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902842/tottenham-hotspur-ma
+ nchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401902842/tottenham-hotspur-
+ manchester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902831@sports-teams-calendar
+DTSTART:20270110T124500Z
+DTEND:20270110T144500Z
+SUMMARY:Spurs vs Liverpool (Paramount+)
+LOCATION:Gaughan Group Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902831/liverpool-tottenham-
+ hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902831/liverpool-tottenha
+ m-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902825@sports-teams-calendar
+DTSTART:20270120T190000Z
+DTEND:20270120T210000Z
+SUMMARY:Spurs @ Brighton (Paramount+)
+LOCATION:Broadfield Stadium\, Crawley
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902825/tottenham-hotspur-br
+ ighton-hove-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401902825/tottenham-hotspur-
+ brighton-hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902822@sports-teams-calendar
+DTSTART:20270123T124500Z
+DTEND:20270123T144500Z
+SUMMARY:Spurs @ Aston Villa (Paramount+)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902822/tottenham-hotspur-as
+ ton-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401902822/tottenham-hotspur-
+ aston-villa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902810@sports-teams-calendar
+DTSTART:20270129T190000Z
+DTEND:20270129T210000Z
+SUMMARY:Spurs vs Chelsea (Paramount+)
+LOCATION:Gaughan Group Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902810/chelsea-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902810/chelsea-tottenham-
+ hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902804@sports-teams-calendar
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:Spurs vs Man Utd (Paramount+)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902804/manchester-united-to
+ ttenham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902804/manchester-united-
+ tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902799@sports-teams-calendar
+DTSTART:20270214T140000Z
+DTEND:20270214T160000Z
+SUMMARY:Spurs @ Everton (Paramount+)
+LOCATION:Goodison Park\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902799/tottenham-hotspur-ev
+ erton
+URL:https://www.espn.com/soccer/match/_/gameId/401902799/tottenham-hotspur-
+ everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902794@sports-teams-calendar
+DTSTART:20270313T173000Z
+DTEND:20270313T193000Z
+SUMMARY:Spurs @ Arsenal (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902794/tottenham-hotspur-ar
+ senal
+URL:https://www.espn.com/soccer/match/_/gameId/401902794/tottenham-hotspur-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902784@sports-teams-calendar
+DTSTART:20270317T193000Z
+DTEND:20270317T213000Z
+SUMMARY:Spurs vs Man City (Paramount+)
+LOCATION:Gaughan Group Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902784/manchester-city-tott
+ enham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902784/manchester-city-to
+ ttenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902775@sports-teams-calendar
+DTSTART:20270328T130000Z
+DTEND:20270328T150000Z
+SUMMARY:Spurs @ West Ham (Paramount+)
+LOCATION:Victoria Road\, Dagenham
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902775/tottenham-hotspur-we
+ st-ham-united
+URL:https://www.espn.com/soccer/match/_/gameId/401902775/tottenham-hotspur-
+ west-ham-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902768@sports-teams-calendar
+DTSTART:20270404T130000Z
+DTEND:20270404T150000Z
+SUMMARY:Spurs vs C Palace (Paramount+)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902768/crystal-palace-totte
+ nham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902768/crystal-palace-tot
+ tenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902764@sports-teams-calendar
+DTSTART:20270502T130000Z
+DTEND:20270502T150000Z
+SUMMARY:Spurs @ London City (Paramount+)
+LOCATION:RELOC8 EM Community Stadium\, Bromley
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902764/tottenham-hotspur-lo
+ ndon-city-lionesses
+URL:https://www.espn.com/soccer/match/_/gameId/401902764/tottenham-hotspur-
+ london-city-lionesses
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902757@sports-teams-calendar
+DTSTART:20270509T130000Z
+DTEND:20270509T150000Z
+SUMMARY:Spurs @ Charlton (Paramount+)
+LOCATION:The Valley\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902757/tottenham-hotspur-ch
+ arlton-athletic
+URL:https://www.espn.com/soccer/match/_/gameId/401902757/tottenham-hotspur-
+ charlton-athletic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902748@sports-teams-calendar
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Spurs vs Birmingham (Paramount+)
+LOCATION:Gaughan Group Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nWomen’s Super League\nhttps://www.espn.com/soccer/match/_/gameId/4019
+ 02748/birmingham-city-tottenham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401902748/birmingham-city-to
+ ttenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

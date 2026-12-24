@@ -1,0 +1,427 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valencia
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882823@sports-teams-calendar
+DTSTART:20261101T173000Z
+DTEND:20261101T193000Z
+SUMMARY:Valencia @ Elche (ESPN+ / ESPN Deportes)
+LOCATION:Estadio Martínez Valero\, Elche
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882823/valencia-elche
+URL:https://www.espn.com/soccer/match/_/gameId/401882823/valencia-elche
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882808@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T220000Z
+SUMMARY:Valencia vs Real Madrid (ESPN+ / ESPN Deportes)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882808/real-madrid-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882808/real-madrid-valenc
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401928504@sports-teams-calendar
+DTSTART:20261110T200000Z
+DTEND:20261110T220000Z
+SUMMARY:Valencia @ UE Tavernes (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401928504/valencia-tavernes-de-la-
+ valldigna
+URL:https://www.espn.com/soccer/match/_/gameId/401928504/valencia-tavernes-
+ de-la-valldigna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882799@sports-teams-calendar
+DTSTART:20261121T151500Z
+DTEND:20261121T171500Z
+SUMMARY:Valencia @ Rayo (ESPN+ / ESPN Deportes)
+LOCATION:Estadio de Vallecas\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882799/valencia-rayo-vallecano
+URL:https://www.espn.com/soccer/match/_/gameId/401882799/valencia-rayo-vall
+ ecano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882787@sports-teams-calendar
+DTSTART:20261129T130000Z
+DTEND:20261129T150000Z
+SUMMARY:Valencia vs Osasuna (ESPN+ / ESPN Deportes)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882787/osasuna-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882787/osasuna-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401936410@sports-teams-calendar
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Valencia @ Real Jaen CF (ESPN+)
+LOCATION:Nuevo Estadio Municipal de La Victoria\, Jaén
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401936410/valencia-real-jaen-cf
+URL:https://www.espn.com/soccer/match/_/gameId/401936410/valencia-real-jaen
+ -cf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882782@sports-teams-calendar
+DTSTART:20261206T173000Z
+DTEND:20261206T193000Z
+SUMMARY:Valencia @ Getafe (ESPN+ / ESPN Deportes)
+LOCATION:Estadio Coliseum\, Getafe
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882782/valencia-getafe
+URL:https://www.espn.com/soccer/match/_/gameId/401882782/valencia-getafe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882776@sports-teams-calendar
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
+SUMMARY:Valencia @ Atlético (ESPN+ / ESPN Deportes)
+LOCATION:Riyadh Air Metropolitano\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882776/valencia-atletico-madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882776/valencia-atletico-
+ madrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401938069@sports-teams-calendar
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+SUMMARY:Valencia @ Sant Andreu (ESPN+)
+LOCATION:Narcís Sala\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401938069/valencia-sant-andreu
+URL:https://www.espn.com/soccer/match/_/gameId/401938069/valencia-sant-andr
+ eu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882757@sports-teams-calendar
+DTSTART:20261219T151500Z
+DTEND:20261219T171500Z
+SUMMARY:Valencia vs Espanyol (ESPN+ / ESPN Deportes)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882753@sports-teams-calendar
+DTSTART:20270102T151500Z
+DTEND:20270102T171500Z
+SUMMARY:Valencia @ Levante (ESPN+ / ESPN Deportes)
+LOCATION:Estadi Ciutat de València\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882753/valencia-levante
+URL:https://www.espn.com/soccer/match/_/gameId/401882753/valencia-levante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401945505@sports-teams-calendar
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Valencia vs Alavés (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401945505/alaves-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401945505/alaves-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882737@sports-teams-calendar
+DTSTART:20270110T151500Z
+DTEND:20270110T171500Z
+SUMMARY:Valencia vs Málaga (ESPN+ / ESPN Deportes)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401882737/malaga-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882737/malaga-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882734@sports-teams-calendar
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Valencia @ Celta Vigo (ESPN+)
+LOCATION:Balaidos\, Vigo
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882734/valencia-celta
+ -vigo
+URL:https://www.espn.com/soccer/match/_/gameId/401882734/valencia-celta-vig
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882717@sports-teams-calendar
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Valencia vs Sevilla (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882717/sevilla-valenc
+ ia
+URL:https://www.espn.com/soccer/match/_/gameId/401882717/sevilla-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882713@sports-teams-calendar
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Valencia @ Barcelona (ESPN+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882713/valencia-barce
+ lona
+URL:https://www.espn.com/soccer/match/_/gameId/401882713/valencia-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882697@sports-teams-calendar
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Valencia vs Racing (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882697/racing-santand
+ er-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882697/racing-santander-v
+ alencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882688@sports-teams-calendar
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valencia vs Alavés (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882688/alaves-valenci
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401882688/alaves-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882677@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Valencia @ Villarreal (ESPN+)
+LOCATION:Estadio de la Cerámica\, Villarreal
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882677/valencia-villa
+ rreal
+URL:https://www.espn.com/soccer/match/_/gameId/401882677/valencia-villarrea
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882668@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Valencia @ Real Madrid (ESPN+)
+LOCATION:Santiago Bernabéu\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882668/valencia-real-
+ madrid
+URL:https://www.espn.com/soccer/match/_/gameId/401882668/valencia-real-madr
+ id
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882658@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Valencia vs Levante (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882658/levante-valenc
+ ia
+URL:https://www.espn.com/soccer/match/_/gameId/401882658/levante-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882655@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Valencia @ Athletic (ESPN+)
+LOCATION:San Mamés\, Bilbao
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882655/valencia-athle
+ tic-club
+URL:https://www.espn.com/soccer/match/_/gameId/401882655/valencia-athletic-
+ club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882638@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Valencia vs Deportivo (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882638/deportivo-vale
+ ncia
+URL:https://www.espn.com/soccer/match/_/gameId/401882638/deportivo-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882627@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Valencia @ Real Sociedad (ESPN+)
+LOCATION:Reale Arena\, San Sebastian
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882627/valencia-real-
+ sociedad
+URL:https://www.espn.com/soccer/match/_/gameId/401882627/valencia-real-soci
+ edad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882618@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Valencia vs Getafe (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882618/getafe-valenci
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401882618/getafe-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882608@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Valencia @ Málaga (ESPN+)
+LOCATION:La Rosaleda\, Malaga
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882608/valencia-malag
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401882608/valencia-malaga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882598@sports-teams-calendar
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Valencia vs Rayo (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882598/rayo-vallecano
+ -valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882598/rayo-vallecano-val
+ encia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882595@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Valencia @ Betis (ESPN+)
+LOCATION:Estadio La Cartuja\, Sevilla
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882595/valencia-real-
+ betis
+URL:https://www.espn.com/soccer/match/_/gameId/401882595/valencia-real-beti
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882578@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Valencia vs Atlético (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882578/atletico-madri
+ d-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882578/atletico-madrid-va
+ lencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882573@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Valencia @ Espanyol (ESPN+)
+LOCATION:RCDE Stadium\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882573/valencia-espan
+ yol
+URL:https://www.espn.com/soccer/match/_/gameId/401882573/valencia-espanyol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882558@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Valencia vs Elche (ESPN+)
+LOCATION:Mestalla Stadium\, Manises
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882558/elche-valencia
+URL:https://www.espn.com/soccer/match/_/gameId/401882558/elche-valencia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-laliga-401882549@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Valencia @ Osasuna (ESPN+)
+LOCATION:El Sadar\, Pamplona
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
+  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882549/valencia-osasu
+ na
+URL:https://www.espn.com/soccer/match/_/gameId/401882549/valencia-osasuna
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

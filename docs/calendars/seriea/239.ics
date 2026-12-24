@@ -1,0 +1,377 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Torino
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874782@sports-teams-calendar
+DTSTART:20261101T140000Z
+DTEND:20261101T160000Z
+SUMMARY:Torino @ Frosinone (Paramount+)
+LOCATION:Stadio Benito Stirpe\, Frosinone
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874782/torino-frosinone
+URL:https://www.espn.com/soccer/match/_/gameId/401874782/torino-frosinone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874811@sports-teams-calendar
+DTSTART:20261107T140000Z
+DTEND:20261107T160000Z
+SUMMARY:Torino vs Lecce (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874811/lecce-torino
+URL:https://www.espn.com/soccer/match/_/gameId/401874811/lecce-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875067@sports-teams-calendar
+DTSTART:20261121T194500Z
+DTEND:20261121T214500Z
+SUMMARY:Torino @ Napoli (Paramount+)
+LOCATION:Stadio Diego Armando Maradona\, Napoli
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875067/torino-napoli
+URL:https://www.espn.com/soccer/match/_/gameId/401875067/torino-napoli
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874826@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T190000Z
+SUMMARY:Torino vs Lazio (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874826/lazio-torino
+URL:https://www.espn.com/soccer/match/_/gameId/401874826/lazio-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875017@sports-teams-calendar
+DTSTART:20261206T113000Z
+DTEND:20261206T133000Z
+SUMMARY:Torino @ Genoa (CBS Sports Network)
+LOCATION:Stadio Luigi Ferraris\, Genova
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nSerie A\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401875017/torino-genoa
+URL:https://www.espn.com/soccer/match/_/gameId/401875017/torino-genoa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874766@sports-teams-calendar
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Torino @ Inter Milan (CBS Sports Network / Paramount+)
+LOCATION:San Siro\, Milano
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nSe
+ rie A\nhttps://www.espn.com/soccer/match/_/gameId/401874766/torino-interna
+ zionale
+URL:https://www.espn.com/soccer/match/_/gameId/401874766/torino-internazion
+ ale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874785@sports-teams-calendar
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Torino vs Cagliari (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874785/cagliari-torino
+URL:https://www.espn.com/soccer/match/_/gameId/401874785/cagliari-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875042@sports-teams-calendar
+DTSTART:20270102T140000Z
+DTEND:20270102T160000Z
+SUMMARY:Torino vs Venezia (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875042/venezia-torino
+URL:https://www.espn.com/soccer/match/_/gameId/401875042/venezia-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875070@sports-teams-calendar
+DTSTART:20270106T113000Z
+DTEND:20270106T133000Z
+SUMMARY:Torino @ Juventus (Paramount+)
+LOCATION:Allianz Stadium\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875070/torino-juventus
+URL:https://www.espn.com/soccer/match/_/gameId/401875070/torino-juventus
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875015@sports-teams-calendar
+DTSTART:20270110T170000Z
+DTEND:20270110T190000Z
+SUMMARY:Torino vs Atalanta (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875015/atalanta-torino
+URL:https://www.espn.com/soccer/match/_/gameId/401875015/atalanta-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875010@sports-teams-calendar
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+SUMMARY:Torino @ Milan (Paramount+)
+LOCATION:San Siro\, Milano
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401875010/torino-ac-milan
+URL:https://www.espn.com/soccer/match/_/gameId/401875010/torino-ac-milan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874790@sports-teams-calendar
+DTSTART:20270123T140000Z
+DTEND:20270123T160000Z
+SUMMARY:Torino @ Lecce (Paramount+)
+LOCATION:Via Del Mare\, Lecce
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
+ pn.com/soccer/match/_/gameId/401874790/torino-lecce
+URL:https://www.espn.com/soccer/match/_/gameId/401874790/torino-lecce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874867@sports-teams-calendar
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Torino vs Frosinone (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874867/frosinone
+ -torino
+URL:https://www.espn.com/soccer/match/_/gameId/401874867/frosinone-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875025@sports-teams-calendar
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Torino @ AS Roma (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875025/torino-as
+ -roma
+URL:https://www.espn.com/soccer/match/_/gameId/401875025/torino-as-roma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875027@sports-teams-calendar
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Torino vs Sassuolo (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875027/sassuolo-
+ torino
+URL:https://www.espn.com/soccer/match/_/gameId/401875027/sassuolo-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875143@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Torino @ Como (Paramount+)
+LOCATION:Giuseppe Sinigaglia\, Como
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875143/torino-co
+ mo
+URL:https://www.espn.com/soccer/match/_/gameId/401875143/torino-como
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874844@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Torino vs Fiorentina (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874844/fiorentin
+ a-torino
+URL:https://www.espn.com/soccer/match/_/gameId/401874844/fiorentina-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874855@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Torino @ Atalanta (Paramount+)
+LOCATION:New Balance Arena\, Bergamo
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874855/torino-at
+ alanta
+URL:https://www.espn.com/soccer/match/_/gameId/401874855/torino-atalanta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874851@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Torino vs Inter Milan (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874851/internazi
+ onale-torino
+URL:https://www.espn.com/soccer/match/_/gameId/401874851/internazionale-tor
+ ino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875055@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Torino @ Udinese (Paramount+)
+LOCATION:Stadio Friuli\, Udine
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875055/torino-ud
+ inese
+URL:https://www.espn.com/soccer/match/_/gameId/401875055/torino-udinese
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874814@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Torino vs Juventus (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874814/juventus-
+ torino
+URL:https://www.espn.com/soccer/match/_/gameId/401874814/juventus-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875153@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Torino @ Lazio (Paramount+)
+LOCATION:Olimpico\, Roma
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875153/torino-la
+ zio
+URL:https://www.espn.com/soccer/match/_/gameId/401875153/torino-lazio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874884@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Torino vs Genoa (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874884/genoa-tor
+ ino
+URL:https://www.espn.com/soccer/match/_/gameId/401874884/genoa-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875108@sports-teams-calendar
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Torino @ Venezia (Paramount+)
+LOCATION:Stadio Pier Luigi Penzo\, Venezia
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875108/torino-ve
+ nezia
+URL:https://www.espn.com/soccer/match/_/gameId/401875108/torino-venezia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875104@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Torino vs Parma (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875104/parma-tor
+ ino
+URL:https://www.espn.com/soccer/match/_/gameId/401875104/parma-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875117@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Torino vs Bologna (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875117/bologna-t
+ orino
+URL:https://www.espn.com/soccer/match/_/gameId/401875117/bologna-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401875062@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Torino @ Cagliari (Paramount+)
+LOCATION:Unipol Domus\, Cagliari
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401875062/torino-ca
+ gliari
+URL:https://www.espn.com/soccer/match/_/gameId/401875062/torino-cagliari
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874858@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Torino vs Napoli (Paramount+)
+LOCATION:Stadio Olimpico Grande Torino\, Torino
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874858/napoli-to
+ rino
+URL:https://www.espn.com/soccer/match/_/gameId/401874858/napoli-torino
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-seriea-401874879@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Torino @ Monza (Paramount+)
+LOCATION:U-Power Stadium\, Monza
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nSerie A\nhttps://www.espn.com/soccer/match/_/gameId/401874879/torino-mo
+ nza
+URL:https://www.espn.com/soccer/match/_/gameId/401874879/torino-monza
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

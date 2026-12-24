@@ -1,0 +1,497 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Manchester United
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915308@sports-teams-calendar
+DTSTART:20261103T200000Z
+DTEND:20261103T220000Z
+SUMMARY:Man Utd vs AS Roma (Paramount+)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915308/as-roma-
+ manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401915308/as-roma-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879240@sports-teams-calendar
+DTSTART:20261108T163000Z
+DTEND:20261108T183000Z
+SUMMARY:Man Utd vs Aston Villa (USA Network / Telemundo)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401879240/aston-villa-man
+ chester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879240/aston-villa-manche
+ ster-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878755@sports-teams-calendar
+DTSTART:20261122T163000Z
+DTEND:20261122T183000Z
+SUMMARY:Man Utd @ Liverpool (USA Network / Telemundo)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401878755/manchester-unit
+ ed-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878755/manchester-united-
+ liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915373@sports-teams-calendar
+DTSTART:20261125T200000Z
+DTEND:20261125T220000Z
+SUMMARY:Man Utd @ Sporting (Paramount+)
+LOCATION:Estádio José Alvalade\, Lisbon
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915373/manchest
+ er-united-sporting-cp
+URL:https://www.espn.com/soccer/match/_/gameId/401915373/manchester-united-
+ sporting-cp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879226@sports-teams-calendar
+DTSTART:20261128T150000Z
+DTEND:20261128T170000Z
+SUMMARY:Man Utd vs Brentford (Peacock)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchest
+ er-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879217@sports-teams-calendar
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Man Utd @ Newcastle (Peacock)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-
+ newcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879210@sports-teams-calendar
+DTSTART:20261205T163500Z
+DTEND:20261205T183500Z
+SUMMARY:Man Utd vs Coventry (Peacock)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manc
+ hester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915371@sports-teams-calendar
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Man Utd vs RB Leipzig (Paramount+)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915371/rb-leipz
+ ig-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manches
+ ter-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879207@sports-teams-calendar
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Man Utd @ C Palace (USA Network)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nPremier League\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401879207/manchester-united-crystal-p
+ alace
+URL:https://www.espn.com/soccer/match/_/gameId/401879207/manchester-united-
+ crystal-palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879204@sports-teams-calendar
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:Man Utd @ Arsenal (NBC / Peacock)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401879204
+ /manchester-united-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879195@sports-teams-calendar
+DTSTART:20261227T163000Z
+DTEND:20261227T183000Z
+SUMMARY:Man Utd vs Nottm Forest (USA Network / Telemundo)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401879195/nottingham-fore
+ st-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-
+ manchester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879188@sports-teams-calendar
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Man Utd vs Sunderland
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-
+ united
+URL:https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manches
+ ter-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878728@sports-teams-calendar
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+SUMMARY:Man Utd @ Brighton
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brig
+ hton-hove-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-
+ brighton-hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879170@sports-teams-calendar
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Man Utd vs Newcastle
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879170/newcastle-united-manch
+ ester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879170/newcastle-united-m
+ anchester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401938986@sports-teams-calendar
+DTSTART:20270110T163000Z
+DTEND:20270110T183000Z
+SUMMARY:Man Utd @ Chelsea (ESPN+)
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401938986/manchester-united-chels
+ ea
+URL:https://www.espn.com/soccer/match/_/gameId/401938986/manchester-united-
+ chelsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878725@sports-teams-calendar
+DTSTART:20270116T173000Z
+DTEND:20270116T193000Z
+SUMMARY:Man Utd @ Aston Villa
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878725/manchester-united-asto
+ n-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401878725/manchester-united-
+ aston-villa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915357@sports-teams-calendar
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Man Utd vs Bayern (Paramount+)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915357/bayern-m
+ unich-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401915357/bayern-munich-manc
+ hester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878718@sports-teams-calendar
+DTSTART:20270124T163000Z
+DTEND:20270124T183000Z
+SUMMARY:Man Utd vs Liverpool
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878718/liverpool-manchester-u
+ nited
+URL:https://www.espn.com/soccer/match/_/gameId/401878718/liverpool-manchest
+ er-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915349@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Man Utd @ Villarreal (Paramount+)
+LOCATION:Estadio de la Cerámica\, Villarreal
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915349/manchest
+ er-united-villarreal
+URL:https://www.espn.com/soccer/match/_/gameId/401915349/manchester-united-
+ villarreal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878715@sports-teams-calendar
+DTSTART:20270201T200000Z
+DTEND:20270201T220000Z
+SUMMARY:Man Utd @ Brentford
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878715/manchester-united-bren
+ tford
+URL:https://www.espn.com/soccer/match/_/gameId/401878715/manchester-united-
+ brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879148@sports-teams-calendar
+DTSTART:20270206T173000Z
+DTEND:20270206T193000Z
+SUMMARY:Man Utd vs Chelsea
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879148/chelsea-manchester-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401879148/chelsea-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879142@sports-teams-calendar
+DTSTART:20270209T201500Z
+DTEND:20270209T221500Z
+SUMMARY:Man Utd vs Brighton
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879142/brighton-hove-albion-m
+ anchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879142/brighton-hove-albi
+ on-manchester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879134@sports-teams-calendar
+DTSTART:20270221T163000Z
+DTEND:20270221T183000Z
+SUMMARY:Man Utd @ Nottm Forest
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879134/manchester-united-nott
+ ingham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879134/manchester-united-
+ nottingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878697@sports-teams-calendar
+DTSTART:20270228T163000Z
+DTEND:20270228T183000Z
+SUMMARY:Man Utd vs Arsenal
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878697/arsenal-manchester-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401878697/arsenal-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879122@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Man Utd @ Sunderland
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879122/manchester-united-sund
+ erland
+URL:https://www.espn.com/soccer/match/_/gameId/401879122/manchester-united-
+ sunderland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879118@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Man Utd vs Everton
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879118/everton-manchester-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401879118/everton-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879108@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Man Utd @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879108/manchester-united-manc
+ hester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879108/manchester-united-
+ manchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879100@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Man Utd vs Hull
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879100/hull-city-manchester-u
+ nited
+URL:https://www.espn.com/soccer/match/_/gameId/401879100/hull-city-manchest
+ er-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879096@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Man Utd @ Ipswich
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879096/manchester-united-ipsw
+ ich-town
+URL:https://www.espn.com/soccer/match/_/gameId/401879096/manchester-united-
+ ipswich-town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879091@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Man Utd vs C Palace
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879091/crystal-palace-manches
+ ter-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879091/crystal-palace-man
+ chester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878675@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Man Utd @ Coventry
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878675/manchester-united-cove
+ ntry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878675/manchester-united-
+ coventry-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878672@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Man Utd @ Bournemouth
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878672/manchester-united-afc-
+ bournemouth
+URL:https://www.espn.com/soccer/match/_/gameId/401878672/manchester-united-
+ afc-bournemouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879074@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Man Utd vs Leeds
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879074/leeds-united-mancheste
+ r-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879074/leeds-united-manch
+ ester-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879065@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Man Utd @ Spurs
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879065/manchester-united-tott
+ enham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879065/manchester-united-
+ tottenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879058@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Man Utd vs Fulham
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879058/fulham-manchester-unit
+ ed
+URL:https://www.espn.com/soccer/match/_/gameId/401879058/fulham-manchester-
+ united
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

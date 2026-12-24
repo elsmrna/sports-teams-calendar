@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Everton
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878762@sports-teams-calendar
+DTSTART:20261102T200000Z
+DTEND:20261102T220000Z
+SUMMARY:Everton @ Newcastle (USA Network / Universo)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastl
+ e-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastle-
+ united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879242@sports-teams-calendar
+DTSTART:20261106T200000Z
+DTEND:20261106T220000Z
+SUMMARY:Everton vs Coventry (USA Network / Universo)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879242/coventry-city-ev
+ erton
+URL:https://www.espn.com/soccer/match/_/gameId/401879242/coventry-city-ever
+ ton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879237@sports-teams-calendar
+DTSTART:20261123T200000Z
+DTEND:20261123T220000Z
+SUMMARY:Everton @ Brentford (USA Network)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nPremier League\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879229@sports-teams-calendar
+DTSTART:20261129T120000Z
+DTEND:20261129T140000Z
+SUMMARY:Everton vs Liverpool (USA Network / Universo)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everto
+ n
+URL:https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878751@sports-teams-calendar
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Everton @ Aston Villa (Peacock)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-vill
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879212@sports-teams-calendar
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:Everton vs Fulham (Peacock)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879212/fulham-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879212/fulham-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878745@sports-teams-calendar
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Everton @ Brighton (USA Network)
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nPremier League\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401878745/everton-brighton-hove-albio
+ n
+URL:https://www.espn.com/soccer/match/_/gameId/401878745/everton-brighton-h
+ ove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401932186@sports-teams-calendar
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
+SUMMARY:Everton @ Fleetwood Town (Paramount+)
+LOCATION:Highbury Stadium\, Fleetwood
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Leagu
+ e Cup\nhttps://www.espn.com/soccer/match/_/gameId/401932186/everton-fleetw
+ ood-town
+URL:https://www.espn.com/soccer/match/_/gameId/401932186/everton-fleetwood-
+ town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879198@sports-teams-calendar
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Everton @ Nottm Forest (Peacock)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879198/everton-nottingham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401879198/everton-nottingham
+ -forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879197@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Everton vs Sunderland (USA Network / Universo)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879197/sunderland-evert
+ on
+URL:https://www.espn.com/soccer/match/_/gameId/401879197/sunderland-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879192@sports-teams-calendar
+DTSTART:20261229T201500Z
+DTEND:20261229T221500Z
+SUMMARY:Everton vs Man City (USA Network / Universo)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-
+ everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-ev
+ erton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879182@sports-teams-calendar
+DTSTART:20270101T200000Z
+DTEND:20270101T220000Z
+SUMMARY:Everton @ Leeds
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-unit
+ ed
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879174@sports-teams-calendar
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Everton vs Aston Villa
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879174/aston-villa-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879174/aston-villa-everto
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401939110@sports-teams-calendar
+DTSTART:20270108T193000Z
+DTEND:20270108T213000Z
+SUMMARY:Everton @ Wolves (ESPN+)
+LOCATION:Molineux Stadium\, Wolverhampton
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401939110/everton-wolverhampton-w
+ anderers
+URL:https://www.espn.com/soccer/match/_/gameId/401939110/everton-wolverhamp
+ ton-wanderers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945365@sports-teams-calendar
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+SUMMARY:Everton vs Man City
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/4019453
+ 65/manchester-city-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401945365/manchester-city-ev
+ erton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878724@sports-teams-calendar
+DTSTART:20270116T123000Z
+DTEND:20270116T143000Z
+SUMMARY:Everton @ Coventry
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878724/everton-coventry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878724/everton-coventry-c
+ ity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879162@sports-teams-calendar
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Everton vs Brentford
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879162/brentford-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879162/brentford-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879155@sports-teams-calendar
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:Everton @ Liverpool
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879155/everton-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401879155/everton-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945377@sports-teams-calendar
+DTSTART:20270204T200000Z
+DTEND:20270204T220000Z
+SUMMARY:Everton @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401945377/everton-manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401945377/everton-manchester
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879151@sports-teams-calendar
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:Everton vs Newcastle
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879151/newcastle-united-evert
+ on
+URL:https://www.espn.com/soccer/match/_/gameId/401879151/newcastle-united-e
+ verton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878707@sports-teams-calendar
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:Everton vs Leeds
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878707/leeds-united-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401878707/leeds-united-evert
+ on
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878702@sports-teams-calendar
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Everton @ Sunderland
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878702/everton-sunderland
+URL:https://www.espn.com/soccer/match/_/gameId/401878702/everton-sunderland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878700@sports-teams-calendar
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Everton vs Nottm Forest
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878700/nottingham-forest-ever
+ ton
+URL:https://www.espn.com/soccer/match/_/gameId/401878700/nottingham-forest-
+ everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879124@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Everton @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879124/everton-manchester-cit
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401879124/everton-manchester
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879118@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Everton @ Man Utd
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879118/everton-manchester-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401879118/everton-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879112@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Everton vs Spurs
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879112/tottenham-hotspur-ever
+ ton
+URL:https://www.espn.com/soccer/match/_/gameId/401879112/tottenham-hotspur-
+ everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879102@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Everton @ C Palace
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879102/everton-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879102/everton-crystal-pa
+ lace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878684@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Everton vs Bournemouth
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878684/afc-bournemouth-everto
+ n
+URL:https://www.espn.com/soccer/match/_/gameId/401878684/afc-bournemouth-ev
+ erton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879093@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Everton vs Brighton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879093/brighton-hove-albion-e
+ verton
+URL:https://www.espn.com/soccer/match/_/gameId/401879093/brighton-hove-albi
+ on-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879086@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Everton @ Fulham
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879086/everton-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879086/everton-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878670@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Everton vs Hull
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878670/hull-city-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401878670/hull-city-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879078@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Everton @ Chelsea
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879078/everton-chelsea
+URL:https://www.espn.com/soccer/match/_/gameId/401879078/everton-chelsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879070@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Everton vs Arsenal
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879070/arsenal-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879070/arsenal-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879060@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Everton @ Ipswich
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879060/everton-ipswich-town
+URL:https://www.espn.com/soccer/match/_/gameId/401879060/everton-ipswich-to
+ wn
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

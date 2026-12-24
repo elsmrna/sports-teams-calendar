@@ -1,0 +1,537 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Manchester City
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915306@sports-teams-calendar
+DTSTART:20261104T200000Z
+DTEND:20261104T220000Z
+SUMMARY:Man City @ RB Leipzig (Paramount+)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915306/manchest
+ er-city-rb-leipzig
+URL:https://www.espn.com/soccer/match/_/gameId/401915306/manchester-city-rb
+ -leipzig
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878757@sports-teams-calendar
+DTSTART:20261107T173000Z
+DTEND:20261107T193000Z
+SUMMARY:Man City @ Nottm Forest (NBC / Peacock)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878757
+ /manchester-city-nottingham-forest
+URL:https://www.espn.com/soccer/match/_/gameId/401878757/manchester-city-no
+ ttingham-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879233@sports-teams-calendar
+DTSTART:20261121T123000Z
+DTEND:20261121T143000Z
+SUMMARY:Man City vs Fulham (USA Network / Universo)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879233/fulham-mancheste
+ r-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879233/fulham-manchester-
+ city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915379@sports-teams-calendar
+DTSTART:20261124T200000Z
+DTEND:20261124T220000Z
+SUMMARY:Man City vs Napoli (Paramount+)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915379/napoli-m
+ anchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401915379/napoli-manchester-
+ city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878753@sports-teams-calendar
+DTSTART:20261129T163000Z
+DTEND:20261129T183000Z
+SUMMARY:Man City @ Arsenal (USA Network / Telemundo)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401878753/manchester-city
+ -arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878753/manchester-city-ar
+ senal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879218@sports-teams-calendar
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Man City vs Leeds (Peacock)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manch
+ ester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879214@sports-teams-calendar
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:Man City @ Brentford (Peacock)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879214/manchester-city-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879214/manchester-city-br
+ entford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915285@sports-teams-calendar
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Man City @ Barcelona (Paramount+)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915285/manchest
+ er-city-barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-ba
+ rcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878742@sports-teams-calendar
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Man City vs Chelsea (NBC / Peacock)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878742
+ /chelsea-manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878742/chelsea-manchester
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401932185@sports-teams-calendar
+DTSTART:20261215T200000Z
+DTEND:20261215T220000Z
+SUMMARY:Man City vs Bradford (Paramount+)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Leagu
+ e Cup\nhttps://www.espn.com/soccer/match/_/gameId/401932185/bradford-city-
+ manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401932185/bradford-city-manc
+ hester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879199@sports-teams-calendar
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Man City vs Hull (Peacock)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchest
+ er-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878732@sports-teams-calendar
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Man City @ Newcastle (NBC / Peacock)
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\, Universo\nStreaming
+  app: Peacock\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401878732/manchester-city-newcastle-united
+URL:https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-ne
+ wcastle-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879192@sports-teams-calendar
+DTSTART:20261229T201500Z
+DTEND:20261229T221500Z
+SUMMARY:Man City @ Everton (USA Network / Universo)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-
+ everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-ev
+ erton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879180@sports-teams-calendar
+DTSTART:20270103T163000Z
+DTEND:20270103T183000Z
+SUMMARY:Man City vs Spurs
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879180/tottenham-hotspur-manc
+ hester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879180/tottenham-hotspur-
+ manchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879171@sports-teams-calendar
+DTSTART:20270106T201500Z
+DTEND:20270106T221500Z
+SUMMARY:Man City @ Leeds
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879171/manchester-city-leeds-
+ united
+URL:https://www.espn.com/soccer/match/_/gameId/401879171/manchester-city-le
+ eds-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401938981@sports-teams-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:Man City @ Exeter (ESPN+)
+LOCATION:St James Park\, Exeter
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401938981/manchester-city-exeter-
+ city
+URL:https://www.espn.com/soccer/match/_/gameId/401938981/manchester-city-ex
+ eter-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945365@sports-teams-calendar
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+SUMMARY:Man City @ Everton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/4019453
+ 65/manchester-city-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401945365/manchester-city-ev
+ erton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878722@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Man City vs Nottm Forest
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878722/nottingham-forest-manc
+ hester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878722/nottingham-forest-
+ manchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915274@sports-teams-calendar
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Man City @ Lens (Paramount+)
+LOCATION:Stade Bollaert-Delelis\, Lens
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915274/manchest
+ er-city-lens
+URL:https://www.espn.com/soccer/match/_/gameId/401915274/manchester-city-le
+ ns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879164@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T220000Z
+SUMMARY:Man City @ Brighton
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879164/manchester-city-bright
+ on-hove-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401879164/manchester-city-br
+ ighton-hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915352@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Man City vs Sporting (Paramount+)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915352/sporting
+ -cp-manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401915352/sporting-cp-manche
+ ster-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879154@sports-teams-calendar
+DTSTART:20270131T163000Z
+DTEND:20270131T183000Z
+SUMMARY:Man City vs Arsenal
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879154/arsenal-manchester-cit
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401879154/arsenal-manchester
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945377@sports-teams-calendar
+DTSTART:20270204T200000Z
+DTEND:20270204T220000Z
+SUMMARY:Man City vs Everton
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401945377/everton-manchester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401945377/everton-manchester
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879150@sports-teams-calendar
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:Man City @ Fulham
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879150/manchester-city-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879150/manchester-city-fu
+ lham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879140@sports-teams-calendar
+DTSTART:20270210T201500Z
+DTEND:20270210T221500Z
+SUMMARY:Man City @ Spurs
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879140/manchester-city-totten
+ ham-hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879140/manchester-city-to
+ ttenham-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879135@sports-teams-calendar
+DTSTART:20270220T173000Z
+DTEND:20270220T193000Z
+SUMMARY:Man City vs Newcastle
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879135/newcastle-united-manch
+ ester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879135/newcastle-united-m
+ anchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878698@sports-teams-calendar
+DTSTART:20270227T123000Z
+DTEND:20270227T143000Z
+SUMMARY:Man City @ Hull
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878698/manchester-city-hull-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401878698/manchester-city-hu
+ ll-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879124@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Man City vs Everton
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879124/everton-manchester-cit
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401879124/everton-manchester
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878692@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Man City @ Coventry
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878692/manchester-city-covent
+ ry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878692/manchester-city-co
+ ventry-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879108@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Man City vs Man Utd
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879108/manchester-united-manc
+ hester-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879108/manchester-united-
+ manchester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879106@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Man City @ Bournemouth
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879106/manchester-city-afc-bo
+ urnemouth
+URL:https://www.espn.com/soccer/match/_/gameId/401879106/manchester-city-af
+ c-bournemouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879095@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Man City vs C Palace
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879095/crystal-palace-manches
+ ter-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879095/crystal-palace-man
+ chester-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879094@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Man City @ Chelsea
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879094/manchester-city-chelse
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401879094/manchester-city-ch
+ elsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879083@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Man City vs Brentford
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879083/brentford-manchester-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401879083/brentford-manchest
+ er-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878668@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Man City vs Liverpool
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878668/liverpool-manchester-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401878668/liverpool-manchest
+ er-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879075@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Man City @ Ipswich
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879075/manchester-city-ipswic
+ h-town
+URL:https://www.espn.com/soccer/match/_/gameId/401879075/manchester-city-ip
+ swich-town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879067@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Man City vs Aston Villa
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879067/aston-villa-manchester
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401879067/aston-villa-manche
+ ster-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878658@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Man City @ Sunderland
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878658/manchester-city-sunder
+ land
+URL:https://www.espn.com/soccer/match/_/gameId/401878658/manchester-city-su
+ nderland
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

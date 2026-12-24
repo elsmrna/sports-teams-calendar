@@ -1,0 +1,403 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brentford
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879244@sports-teams-calendar
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:Brentford @ Brighton (Peacock)
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879244/brentford-brighton-hove-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401879244/brentford-brighton
+ -hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879237@sports-teams-calendar
+DTSTART:20261123T200000Z
+DTEND:20261123T220000Z
+SUMMARY:Brentford vs Everton (USA Network)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nPremier League\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879226@sports-teams-calendar
+DTSTART:20261128T150000Z
+DTEND:20261128T170000Z
+SUMMARY:Brentford @ Man Utd (Peacock)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchest
+ er-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878750@sports-teams-calendar
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Brentford vs Arsenal (Peacock)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879214@sports-teams-calendar
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:Brentford vs Man City (Peacock)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879214/manchester-city-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879214/manchester-city-br
+ entford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879206@sports-teams-calendar
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Brentford @ Fulham (Peacock)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879206/brentford-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879206/brentford-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879203@sports-teams-calendar
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Brentford vs Newcastle (USA Network / Universo)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united
+ -brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-b
+ rentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879196@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Brentford @ Ipswich (Peacock)
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-town
+URL:https://www.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-
+ town
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878730@sports-teams-calendar
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Brentford @ Coventry (Peacock)
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878730/brentford-coventry-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878730/brentford-coventry
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879184@sports-teams-calendar
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Brentford vs C Palace
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879184/crystal-palace-brentfo
+ rd
+URL:https://www.espn.com/soccer/match/_/gameId/401879184/crystal-palace-bre
+ ntford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879177@sports-teams-calendar
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Brentford @ Arsenal
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879177/brentford-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401879177/brentford-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401938984@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Brentford vs Hull (ESPN+)
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401938984/hull-city-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401938984/hull-city-brentfor
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879168@sports-teams-calendar
+DTSTART:20270118T200000Z
+DTEND:20270118T220000Z
+SUMMARY:Brentford vs Brighton
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879168/brighton-hove-albion-b
+ rentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879168/brighton-hove-albi
+ on-brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879162@sports-teams-calendar
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Brentford @ Everton
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879162/brentford-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879162/brentford-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878715@sports-teams-calendar
+DTSTART:20270201T200000Z
+DTEND:20270201T220000Z
+SUMMARY:Brentford vs Man Utd
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878715/manchester-united-bren
+ tford
+URL:https://www.espn.com/soccer/match/_/gameId/401878715/manchester-united-
+ brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879147@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Brentford @ Nottm Forest
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879147/brentford-nottingham-f
+ orest
+URL:https://www.espn.com/soccer/match/_/gameId/401879147/brentford-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878708@sports-teams-calendar
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
+SUMMARY:Brentford @ C Palace
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878708/brentford-crystal-pala
+ ce
+URL:https://www.espn.com/soccer/match/_/gameId/401878708/brentford-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879138@sports-teams-calendar
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Brentford vs Coventry
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879138/coventry-city-brentfor
+ d
+URL:https://www.espn.com/soccer/match/_/gameId/401879138/coventry-city-bren
+ tford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879130@sports-teams-calendar
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Brentford @ Newcastle
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879130/brentford-newcastle-un
+ ited
+URL:https://www.espn.com/soccer/match/_/gameId/401879130/brentford-newcastl
+ e-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879127@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Brentford vs Ipswich
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879127/ipswich-town-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879127/ipswich-town-brent
+ ford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879117@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Brentford @ Sunderland
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879117/brentford-sunderland
+URL:https://www.espn.com/soccer/match/_/gameId/401879117/brentford-sunderla
+ nd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879114@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Brentford vs Bournemouth
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879114/afc-bournemouth-brentf
+ ord
+URL:https://www.espn.com/soccer/match/_/gameId/401879114/afc-bournemouth-br
+ entford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879099@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Brentford @ Spurs
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879099/brentford-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879099/brentford-tottenha
+ m-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879098@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Brentford vs Leeds
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879098/leeds-united-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879098/leeds-united-brent
+ ford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878678@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Brentford vs Fulham
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878678/fulham-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401878678/fulham-brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879083@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Brentford @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879083/brentford-manchester-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401879083/brentford-manchest
+ er-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879082@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Brentford vs Aston Villa
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879082/aston-villa-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879082/aston-villa-brentf
+ ord
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878663@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Brentford @ Liverpool
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878663/brentford-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878663/brentford-liverpoo
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879071@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Brentford vs Hull
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879071/hull-city-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401879071/hull-city-brentfor
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879063@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Brentford @ Chelsea
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879063/brentford-chelsea
+URL:https://www.espn.com/soccer/match/_/gameId/401879063/brentford-chelsea
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

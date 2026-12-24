@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Borussia Mönchengladbach
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884739@sports-teams-calendar
+DTSTART:20261106T193000Z
+DTEND:20261106T213000Z
+SUMMARY:Gladbach @ Hamburg (Fandango)
+LOCATION:Volksparkstadion\, Hamburg Norderstedt
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884739/borussia-monchengladbach-hamburg-s
+ v
+URL:https://www.espn.com/soccer/match/_/gameId/401884739/borussia-monchengl
+ adbach-hamburg-sv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884731@sports-teams-calendar
+DTSTART:20261121T143000Z
+DTEND:20261121T163000Z
+SUMMARY:Gladbach vs Dortmund (Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884731/borussia-dortmund-borussia-monchen
+ gladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884731/borussia-dortmund-
+ borussia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884720@sports-teams-calendar
+DTSTART:20261127T193000Z
+DTEND:20261127T213000Z
+SUMMARY:Gladbach @ Bremen (Fandango)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884720/borussia-monchengladbach-werder-br
+ emen
+URL:https://www.espn.com/soccer/match/_/gameId/401884720/borussia-monchengl
+ adbach-werder-bremen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884716@sports-teams-calendar
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:Gladbach @ Leverkusen (Fandango)
+LOCATION:BayArena\, Leverkusen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884716/borussia-monchengladbach-bayer-lev
+ erkusen
+URL:https://www.espn.com/soccer/match/_/gameId/401884716/borussia-monchengl
+ adbach-bayer-leverkusen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884705@sports-teams-calendar
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Gladbach vs Frankfurt (Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884705/eintracht-frankfurt-borussia-monch
+ engladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884705/eintracht-frankfur
+ t-borussia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884693@sports-teams-calendar
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:Gladbach @ Schalke (Fandango)
+LOCATION:Veltins Arena\, Gelsenkirchen
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401884693/borussia-monchengladbach-schalke-0
+ 4
+URL:https://www.espn.com/soccer/match/_/gameId/401884693/borussia-monchengl
+ adbach-schalke-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884687@sports-teams-calendar
+DTSTART:20270109T173000Z
+DTEND:20270109T193000Z
+SUMMARY:Gladbach vs Bayern (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884687/bayern-munich-borus
+ sia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884687/bayern-munich-boru
+ ssia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884679@sports-teams-calendar
+DTSTART:20270112T193000Z
+DTEND:20270112T213000Z
+SUMMARY:Gladbach @ Augsburg (USA Network or Fandango)
+LOCATION:WWK Arena\, Augsburg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884679/borussia-monchengla
+ dbach-fc-augsburg
+URL:https://www.espn.com/soccer/match/_/gameId/401884679/borussia-monchengl
+ adbach-fc-augsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884668@sports-teams-calendar
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:Gladbach vs Union Berlin (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884668/1-fc-union-berlin-b
+ orussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884668/1-fc-union-berlin-
+ borussia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884660@sports-teams-calendar
+DTSTART:20270123T143000Z
+DTEND:20270123T163000Z
+SUMMARY:Gladbach vs RB Leipzig (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884660/rb-leipzig-borussia
+ -monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884660/rb-leipzig-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884647@sports-teams-calendar
+DTSTART:20270130T143000Z
+DTEND:20270130T163000Z
+SUMMARY:Gladbach @ Elversberg (USA Network or Fandango)
+LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884647/borussia-monchengla
+ dbach-sv-elversberg
+URL:https://www.espn.com/soccer/match/_/gameId/401884647/borussia-monchengl
+ adbach-sv-elversberg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884642@sports-teams-calendar
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
+SUMMARY:Gladbach vs Freiburg (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884642/sc-freiburg-borussi
+ a-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884642/sc-freiburg-boruss
+ ia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884632@sports-teams-calendar
+DTSTART:20270213T143000Z
+DTEND:20270213T163000Z
+SUMMARY:Gladbach @ Mainz (USA Network or Fandango)
+LOCATION:MEWA ARENA\, Mainz
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884632/borussia-monchengla
+ dbach-mainz
+URL:https://www.espn.com/soccer/match/_/gameId/401884632/borussia-monchengl
+ adbach-mainz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884624@sports-teams-calendar
+DTSTART:20270221T143000Z
+DTEND:20270221T163000Z
+SUMMARY:Gladbach vs Cologne (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884624/fc-cologne-borussia
+ -monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884624/fc-cologne-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884616@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Gladbach @ Hoffenheim (USA Network or Fandango)
+LOCATION:PreZero Arena\, Sinsheim
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884616/borussia-monchengladbach-tsg-hoffenheim
+URL:https://www.espn.com/soccer/match/_/gameId/401884616/borussia-monchengl
+ adbach-tsg-hoffenheim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884606@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Gladbach vs Stuttgart (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884606/vfb-stuttgart-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884606/vfb-stuttgart-boru
+ ssia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884593@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Gladbach @ Paderborn (USA Network or Fandango)
+LOCATION:Home Deluxe Arena\, Paderborn
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884593/borussia-monchengladbach-sc-paderborn-07
+URL:https://www.espn.com/soccer/match/_/gameId/401884593/borussia-monchengl
+ adbach-sc-paderborn-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884587@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Gladbach vs Hamburg (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884587/hamburg-sv-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884587/hamburg-sv-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884583@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Gladbach @ Dortmund (USA Network or Fandango)
+LOCATION:Signal Iduna Park\, Aue
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884583/borussia-monchengladbach-borussia-dortmund
+URL:https://www.espn.com/soccer/match/_/gameId/401884583/borussia-monchengl
+ adbach-borussia-dortmund
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884568@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Gladbach vs Bremen (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884568/werder-bremen-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884568/werder-bremen-boru
+ ssia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884561@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Gladbach vs Leverkusen (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884561/bayer-leverkusen-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884561/bayer-leverkusen-b
+ orussia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884552@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Gladbach @ Frankfurt (USA Network or Fandango)
+LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884552/borussia-monchengladbach-eintracht-frankfurt
+URL:https://www.espn.com/soccer/match/_/gameId/401884552/borussia-monchengl
+ adbach-eintracht-frankfurt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884543@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Gladbach vs Schalke (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884543/schalke-04-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884543/schalke-04-borussi
+ a-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884538@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Gladbach @ Bayern (USA Network or Fandango)
+LOCATION:Allianz Arena\, München
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884538/borussia-monchengladbach-bayern-munich
+URL:https://www.espn.com/soccer/match/_/gameId/401884538/borussia-monchengl
+ adbach-bayern-munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884524@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Gladbach vs Augsburg (USA Network or Fandango)
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nStart time
+  not set yet\n\nBundesliga\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 884524/fc-augsburg-borussia-monchengladbach
+URL:https://www.espn.com/soccer/match/_/gameId/401884524/fc-augsburg-boruss
+ ia-monchengladbach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-bundesliga-401884495@sports-teams-calendar
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:Gladbach @ Union Berlin (USA Network or Fandango)
+LOCATION:Stadion An der Alten Försterei\, Berlin
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network or Fandango\n\nBundesliga
+ \nhttps://www.espn.com/soccer/match/_/gameId/401884495/borussia-monchengla
+ dbach-1-fc-union-berlin
+URL:https://www.espn.com/soccer/match/_/gameId/401884495/borussia-monchengl
+ adbach-1-fc-union-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

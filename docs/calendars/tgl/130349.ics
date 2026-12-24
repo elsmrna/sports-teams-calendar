@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlanta Drive GC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401931991@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:Atlanta vs The Bay (ESPN2 / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nTGL
+ \nhttps://www.espn.com/golf/leaderboard?tournamentId=401931991&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401931991&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401931992@sports-teams-calendar
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:Atlanta vs New York (ABC / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nTGL\n
+ https://www.espn.com/golf/leaderboard?tournamentId=401931992&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401931992&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932002@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T020000Z
+SUMMARY:Atlanta vs Los Angeles (ESPN / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nTGL\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401932002&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932002&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

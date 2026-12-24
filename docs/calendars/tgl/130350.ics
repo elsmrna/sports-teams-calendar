@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boston Common Golf
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401931988@sports-teams-calendar
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:Boston vs Motor City (ESPN / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nTGL\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401931988&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401931988&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932008@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:Boston vs Jupiter (ESPN / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nTGL\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401932008&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932008&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-tgl-401932001@sports-teams-calendar
+DTSTART:20270223T220000Z
+DTEND:20270224T000000Z
+SUMMARY:Boston vs The Bay (ESPN / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nTGL\
+ nhttps://www.espn.com/golf/leaderboard?tournamentId=401932001&tour=tgl
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932001&tour=tgl
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

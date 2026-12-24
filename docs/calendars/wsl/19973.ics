@@ -1,0 +1,332 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arsenal
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902878@sports-teams-calendar
+DTSTART:20261101T120000Z
+DTEND:20261101T140000Z
+SUMMARY:Arsenal vs Aston Villa (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902878/aston-villa-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401902878/aston-villa-arsena
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902871@sports-teams-calendar
+DTSTART:20261108T120000Z
+DTEND:20261108T140000Z
+SUMMARY:Arsenal @ Liverpool (CBS Sports Network / Paramount+)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nWo
+ men’s Super League\nhttps://www.espn.com/soccer/match/_/gameId/401902871
+ /arsenal-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401902871/arsenal-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401916986@sports-teams-calendar
+DTSTART:20261112T174500Z
+DTEND:20261112T194500Z
+SUMMARY:Arsenal @ Barcelona (Paramount+ / ESPN Deportes)
+LOCATION:Spotify Camp Nou\, Barcelona
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\, ESPN Deportes\n\nWomen
+ ’s Super League · Women’s Champions League\nhttps://www.espn.com/socc
+ er/match/_/gameId/401916986/arsenal-barcelona
+URL:https://www.espn.com/soccer/match/_/gameId/401916986/arsenal-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902864@sports-teams-calendar
+DTSTART:20261115T163000Z
+DTEND:20261115T183000Z
+SUMMARY:Arsenal vs London City (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902864/london-city-lionesse
+ s-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401902864/london-city-liones
+ ses-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401916976@sports-teams-calendar
+DTSTART:20261119T200000Z
+DTEND:20261119T220000Z
+SUMMARY:Arsenal vs Lyonnes (ESPN+ / Paramount+)
+LOCATION:Meadow Park\, Borehamwood
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, Paramount+\n\nWomen’s Super
+  League · Women’s Champions League\nhttps://www.espn.com/soccer/match/_
+ /gameId/401916976/ol-lyonnes-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401916976/ol-lyonnes-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902858@sports-teams-calendar
+DTSTART:20261122T143000Z
+DTEND:20261122T163000Z
+SUMMARY:Arsenal vs West Ham (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902858/west-ham-united-arse
+ nal
+URL:https://www.espn.com/soccer/match/_/gameId/401902858/west-ham-united-ar
+ senal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902851@sports-teams-calendar
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
+SUMMARY:Arsenal @ Everton (Paramount+)
+LOCATION:Goodison Park\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902851/arsenal-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401902851/arsenal-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401916971@sports-teams-calendar
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+SUMMARY:Arsenal @ Inter Milan (ESPN+ / Paramount+)
+LOCATION:U-Power Stadium\, Monza
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, Paramount+\n\nWomen’s Super
+  League · Women’s Champions League\nhttps://www.espn.com/soccer/match/_
+ /gameId/401916971/arsenal-internazionale
+URL:https://www.espn.com/soccer/match/_/gameId/401916971/arsenal-internazio
+ nale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902843@sports-teams-calendar
+DTSTART:20261220T120000Z
+DTEND:20261220T140000Z
+SUMMARY:Arsenal @ Charlton (Paramount+)
+LOCATION:The Valley\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902843/arsenal-charlton-ath
+ letic
+URL:https://www.espn.com/soccer/match/_/gameId/401902843/arsenal-charlton-a
+ thletic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902837@sports-teams-calendar
+DTSTART:20270110T140000Z
+DTEND:20270110T160000Z
+SUMMARY:Arsenal vs Brighton (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902837/brighton-hove-albion
+ -arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401902837/brighton-hove-albi
+ on-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902824@sports-teams-calendar
+DTSTART:20270120T191500Z
+DTEND:20270120T211500Z
+SUMMARY:Arsenal vs Liverpool (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902824/liverpool-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401902824/liverpool-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902819@sports-teams-calendar
+DTSTART:20270123T124500Z
+DTEND:20270123T144500Z
+SUMMARY:Arsenal @ London City (Paramount+)
+LOCATION:RELOC8 EM Community Stadium\, Bromley
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902819/arsenal-london-city-
+ lionesses
+URL:https://www.espn.com/soccer/match/_/gameId/401902819/arsenal-london-cit
+ y-lionesses
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902816@sports-teams-calendar
+DTSTART:20270130T124500Z
+DTEND:20270130T144500Z
+SUMMARY:Arsenal vs Man City (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902816/manchester-city-arse
+ nal
+URL:https://www.espn.com/soccer/match/_/gameId/401902816/manchester-city-ar
+ senal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401945489@sports-teams-calendar
+DTSTART:20270204T200000Z
+DTEND:20270204T220000Z
+SUMMARY:Arsenal @ PSG
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s Super L
+ eague · Women’s Champions League · 1st Leg\nhttps://www.espn.com/socce
+ r/match/_/gameId/401945489/arsenal-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401945489/arsenal-paris-sain
+ t-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902808@sports-teams-calendar
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:Arsenal @ Birmingham (Paramount+)
+LOCATION:St. Andrew's Stadium\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902808/arsenal-birmingham-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401902808/arsenal-birmingham
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401945508@sports-teams-calendar
+DTSTART:20270211T200000Z
+DTEND:20270211T220000Z
+SUMMARY:Arsenal vs PSG
+LOCATION:Meadow Park\, Borehamwood
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s Super L
+ eague · Women’s Champions League · 2nd Leg - Tied on aggregate\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401945508/paris-saint-germain-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401945508/paris-saint-germai
+ n-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902800@sports-teams-calendar
+DTSTART:20270214T140000Z
+DTEND:20270214T160000Z
+SUMMARY:Arsenal @ C Palace (Paramount+)
+LOCATION:VBS Community Stadium\, Sutton Coldfield
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902800/arsenal-crystal-pala
+ ce
+URL:https://www.espn.com/soccer/match/_/gameId/401902800/arsenal-crystal-pa
+ lace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902794@sports-teams-calendar
+DTSTART:20270313T173000Z
+DTEND:20270313T193000Z
+SUMMARY:Arsenal vs Spurs (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902794/tottenham-hotspur-ar
+ senal
+URL:https://www.espn.com/soccer/match/_/gameId/401902794/tottenham-hotspur-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902785@sports-teams-calendar
+DTSTART:20270317T193000Z
+DTEND:20270317T213000Z
+SUMMARY:Arsenal @ Aston Villa (Paramount+)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902785/arsenal-aston-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401902785/arsenal-aston-vill
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902779@sports-teams-calendar
+DTSTART:20270328T130000Z
+DTEND:20270328T150000Z
+SUMMARY:Arsenal vs Chelsea (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902779/chelsea-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401902779/chelsea-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902774@sports-teams-calendar
+DTSTART:20270404T130000Z
+DTEND:20270404T150000Z
+SUMMARY:Arsenal vs Everton (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902774/everton-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401902774/everton-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902762@sports-teams-calendar
+DTSTART:20270502T130000Z
+DTEND:20270502T150000Z
+SUMMARY:Arsenal @ West Ham (Paramount+)
+LOCATION:Victoria Road\, Dagenham
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902762/arsenal-west-ham-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401902762/arsenal-west-ham-u
+ nited
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902760@sports-teams-calendar
+DTSTART:20270509T120000Z
+DTEND:20270509T140000Z
+SUMMARY:Arsenal @ Man Utd (Paramount+)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401902760/arsenal-manchester-u
+ nited
+URL:https://www.espn.com/soccer/match/_/gameId/401902760/arsenal-manchester
+ -united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-wsl-401902753@sports-teams-calendar
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Arsenal vs Charlton (Paramount+)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nStart time not set yet\
+ n\nWomen’s Super League\nhttps://www.espn.com/soccer/match/_/gameId/4019
+ 02753/charlton-athletic-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401902753/charlton-athletic-
+ arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

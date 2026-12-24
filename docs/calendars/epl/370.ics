@@ -1,0 +1,399 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fulham
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879241@sports-teams-calendar
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:Fulham vs Newcastle (USA Network / Peacock)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Peacock\n\nPremier Leag
+ ue\nhttps://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-
+ fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-f
+ ulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879233@sports-teams-calendar
+DTSTART:20261121T123000Z
+DTEND:20261121T143000Z
+SUMMARY:Fulham @ Man City (USA Network / Universo)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879233/fulham-mancheste
+ r-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879233/fulham-manchester-
+ city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879228@sports-teams-calendar
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Fulham vs Bournemouth (Peacock)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879228/afc-bournemouth-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879228/afc-bournemouth-fu
+ lham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878749@sports-teams-calendar
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Fulham @ Spurs (USA Network / Universo)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401878749/fulham-tottenham
+ -hotspur
+URL:https://www.espn.com/soccer/match/_/gameId/401878749/fulham-tottenham-h
+ otspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879212@sports-teams-calendar
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:Fulham @ Everton (Peacock)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879212/fulham-everton
+URL:https://www.espn.com/soccer/match/_/gameId/401879212/fulham-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879206@sports-teams-calendar
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Fulham vs Brentford (Peacock)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879206/brentford-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879206/brentford-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879201@sports-teams-calendar
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Fulham @ Leeds (USA Network / Universo)
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879201/fulham-leeds-uni
+ ted
+URL:https://www.espn.com/soccer/match/_/gameId/401879201/fulham-leeds-unite
+ d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878734@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Fulham vs Brighton (Peacock)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401878734/brighton-hove-albion-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401878734/brighton-hove-albi
+ on-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879191@sports-teams-calendar
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Fulham vs Arsenal
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879179@sports-teams-calendar
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Fulham @ Nottm Forest
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879179/fulham-nottingham-fore
+ st
+URL:https://www.espn.com/soccer/match/_/gameId/401879179/fulham-nottingham-
+ forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879173@sports-teams-calendar
+DTSTART:20270106T193000Z
+DTEND:20270106T213000Z
+SUMMARY:Fulham vs Spurs
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879173/tottenham-hotspur-fulh
+ am
+URL:https://www.espn.com/soccer/match/_/gameId/401879173/tottenham-hotspur-
+ fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401938987@sports-teams-calendar
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:Fulham vs Brighton (ESPN+)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401938987/brighton-hove-albion-fu
+ lham
+URL:https://www.espn.com/soccer/match/_/gameId/401938987/brighton-hove-albi
+ on-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878721@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Fulham @ Newcastle
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878721/fulham-newcastle-unite
+ d
+URL:https://www.espn.com/soccer/match/_/gameId/401878721/fulham-newcastle-u
+ nited
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878719@sports-teams-calendar
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Fulham vs Aston Villa
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878719/aston-villa-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401878719/aston-villa-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879158@sports-teams-calendar
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Fulham @ Bournemouth
+LOCATION:Vitality Stadium\, Bournemouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879158/fulham-afc-bournemouth
+URL:https://www.espn.com/soccer/match/_/gameId/401879158/fulham-afc-bournem
+ outh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879150@sports-teams-calendar
+DTSTART:20270207T140000Z
+DTEND:20270207T160000Z
+SUMMARY:Fulham vs Man City
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879150/manchester-city-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879150/manchester-city-fu
+ lham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879144@sports-teams-calendar
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:Fulham vs Nottm Forest
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879144/nottingham-forest-fulh
+ am
+URL:https://www.espn.com/soccer/match/_/gameId/401879144/nottingham-forest-
+ fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878705@sports-teams-calendar
+DTSTART:20270220T123000Z
+DTEND:20270220T143000Z
+SUMMARY:Fulham @ Arsenal
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878705/fulham-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878705/fulham-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878699@sports-teams-calendar
+DTSTART:20270226T200000Z
+DTEND:20270226T220000Z
+SUMMARY:Fulham vs Leeds
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878699/leeds-united-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401878699/leeds-united-fulha
+ m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878695@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Fulham @ Brighton
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878695/fulham-brighton-hove-a
+ lbion
+URL:https://www.espn.com/soccer/match/_/gameId/401878695/fulham-brighton-ho
+ ve-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878691@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Fulham @ C Palace
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878691/fulham-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401878691/fulham-crystal-pal
+ ace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879111@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Fulham vs Liverpool
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879111/liverpool-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879111/liverpool-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879104@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Fulham @ Chelsea
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879104/fulham-chelsea
+URL:https://www.espn.com/soccer/match/_/gameId/401879104/fulham-chelsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879097@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Fulham vs Sunderland
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879097/sunderland-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879097/sunderland-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878678@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Fulham @ Brentford
+LOCATION:Gtech Community Stadium\, Brentford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878678/fulham-brentford
+URL:https://www.espn.com/soccer/match/_/gameId/401878678/fulham-brentford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879086@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Fulham vs Everton
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879086/everton-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879086/everton-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878669@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Fulham vs Ipswich
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878669/ipswich-town-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401878669/ipswich-town-fulha
+ m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879076@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Fulham @ Hull
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879076/fulham-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879076/fulham-hull-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879069@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Fulham vs Coventry
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879069/coventry-city-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879069/coventry-city-fulh
+ am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879058@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Fulham @ Man Utd
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879058/fulham-manchester-unit
+ ed
+URL:https://www.espn.com/soccer/match/_/gameId/401879058/fulham-manchester-
+ united
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

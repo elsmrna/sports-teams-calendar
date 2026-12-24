@@ -1,0 +1,533 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liverpool
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879246@sports-teams-calendar
+DTSTART:20261101T163000Z
+DTEND:20261101T183000Z
+SUMMARY:Liverpool vs Arsenal (NBCSN / Peacock)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\, Peacock\, Telemundo\n\nPremie
+ r League\nhttps://www.espn.com/soccer/match/_/gameId/401879246/arsenal-liv
+ erpool
+URL:https://www.espn.com/soccer/match/_/gameId/401879246/arsenal-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915382@sports-teams-calendar
+DTSTART:20261104T174500Z
+DTEND:20261104T194500Z
+SUMMARY:Liverpool @ Fenerbahce (Paramount+)
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915382/liverpoo
+ l-fenerbahce
+URL:https://www.espn.com/soccer/match/_/gameId/401915382/liverpool-fenerbah
+ ce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879243@sports-teams-calendar
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:Liverpool @ C Palace (Peacock)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879243/liverpool-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401879243/liverpool-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878755@sports-teams-calendar
+DTSTART:20261122T163000Z
+DTEND:20261122T183000Z
+SUMMARY:Liverpool vs Man Utd (USA Network / Telemundo)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401878755/manchester-unit
+ ed-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878755/manchester-united-
+ liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915292@sports-teams-calendar
+DTSTART:20261125T200000Z
+DTEND:20261125T220000Z
+SUMMARY:Liverpool @ Club Brugge (Paramount+)
+LOCATION:Jan Breydel Stadium\, Brugge
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915292/liverpoo
+ l-club-brugge
+URL:https://www.espn.com/soccer/match/_/gameId/401915292/liverpool-club-bru
+ gge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879229@sports-teams-calendar
+DTSTART:20261129T120000Z
+DTEND:20261129T140000Z
+SUMMARY:Liverpool @ Everton (USA Network / Universo)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everto
+ n
+URL:https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879219@sports-teams-calendar
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Liverpool vs Sunderland (USA Network / Universo)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
+ gue\nhttps://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liver
+ pool
+URL:https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpo
+ ol
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879213@sports-teams-calendar
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+SUMMARY:Liverpool @ Chelsea (Peacock)
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
+ w.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea
+URL:https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915369@sports-teams-calendar
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:Liverpool vs FC Porto (Paramount+)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915369/fc-porto
+ -liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401915369/fc-porto-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878743@sports-teams-calendar
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Liverpool vs Leeds (USA Network / Telemundo)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401878743/leeds-united-li
+ verpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878743/leeds-united-liver
+ pool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401932187@sports-teams-calendar
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+SUMMARY:Liverpool vs Bournemouth (Paramount+)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Leagu
+ e Cup\nhttps://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemout
+ h-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemouth-li
+ verpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879200@sports-teams-calendar
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liverpool vs Spurs (NBC / Peacock)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
+ ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401879200
+ /tottenham-hotspur-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401879200/tottenham-hotspur-
+ liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878733@sports-teams-calendar
+DTSTART:20261226T173000Z
+DTEND:20261226T193000Z
+SUMMARY:Liverpool @ Hull (NBC / Peacock)
+LOCATION:The MKM Stadium\, Hull
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Universo\, Telemundo\nStreaming
+  app: Peacock\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401878733/liverpool-hull-city
+URL:https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-cit
+ y
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879194@sports-teams-calendar
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:Liverpool @ Aston Villa
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-vi
+ lla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879181@sports-teams-calendar
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Liverpool vs Coventry
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879181/coventry-city-liverpoo
+ l
+URL:https://www.espn.com/soccer/match/_/gameId/401879181/coventry-city-live
+ rpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878727@sports-teams-calendar
+DTSTART:20270105T201500Z
+DTEND:20270105T221500Z
+SUMMARY:Liverpool @ Sunderland
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878727/liverpool-sunderland
+URL:https://www.espn.com/soccer/match/_/gameId/401878727/liverpool-sunderla
+ nd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401939112@sports-teams-calendar
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
+SUMMARY:Liverpool @ Nottm Forest (ESPN+)
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nPremier League · FA Cup\nht
+ tps://www.espn.com/soccer/match/_/gameId/401939112/liverpool-nottingham-fo
+ rest
+URL:https://www.espn.com/soccer/match/_/gameId/401939112/liverpool-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945378@sports-teams-calendar
+DTSTART:20270113T200000Z
+DTEND:20270113T220000Z
+SUMMARY:Liverpool vs C Palace
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/4019453
+ 78/crystal-palace-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401945378/crystal-palace-liv
+ erpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879166@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Liverpool vs C Palace
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879166/crystal-palace-liverpo
+ ol
+URL:https://www.espn.com/soccer/match/_/gameId/401879166/crystal-palace-liv
+ erpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915360@sports-teams-calendar
+DTSTART:20270119T200000Z
+DTEND:20270119T220000Z
+SUMMARY:Liverpool @ Inter Milan (Paramount+)
+LOCATION:San Siro\, Milano
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915360/liverpoo
+ l-internazionale
+URL:https://www.espn.com/soccer/match/_/gameId/401915360/liverpool-internaz
+ ionale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878718@sports-teams-calendar
+DTSTART:20270124T163000Z
+DTEND:20270124T183000Z
+SUMMARY:Liverpool @ Man Utd
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878718/liverpool-manchester-u
+ nited
+URL:https://www.espn.com/soccer/match/_/gameId/401878718/liverpool-manchest
+ er-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401915353@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:Liverpool vs Lens (Paramount+)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
+ ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915353/lens-liv
+ erpool
+URL:https://www.espn.com/soccer/match/_/gameId/401915353/lens-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879155@sports-teams-calendar
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:Liverpool vs Everton
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879155/everton-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401879155/everton-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401945376@sports-teams-calendar
+DTSTART:20270203T200000Z
+DTEND:20270203T220000Z
+SUMMARY:Liverpool @ C Palace
+LOCATION:Selhurst Park\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League ·
+  League Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401945376/liverpool-crystal-palace
+URL:https://www.espn.com/soccer/match/_/gameId/401945376/liverpool-crystal-
+ palace
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878712@sports-teams-calendar
+DTSTART:20270207T163000Z
+DTEND:20270207T183000Z
+SUMMARY:Liverpool @ Arsenal
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878712/liverpool-arsenal
+URL:https://www.espn.com/soccer/match/_/gameId/401878712/liverpool-arsenal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879145@sports-teams-calendar
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:Liverpool @ Coventry
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879145/liverpool-coventry-cit
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401879145/liverpool-coventry
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878703@sports-teams-calendar
+DTSTART:20270221T140000Z
+DTEND:20270221T160000Z
+SUMMARY:Liverpool vs Hull
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878703/hull-city-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878703/hull-city-liverpoo
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879129@sports-teams-calendar
+DTSTART:20270227T173000Z
+DTEND:20270227T193000Z
+SUMMARY:Liverpool @ Spurs
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879129/liverpool-tottenham-ho
+ tspur
+URL:https://www.espn.com/soccer/match/_/gameId/401879129/liverpool-tottenha
+ m-hotspur
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879125@sports-teams-calendar
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Liverpool vs Aston Villa
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879125/aston-villa-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401879125/aston-villa-liverp
+ ool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878690@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Liverpool vs Ipswich
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878690/ipswich-town-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878690/ipswich-town-liver
+ pool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879111@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Liverpool @ Fulham
+LOCATION:Craven Cottage\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879111/liverpool-fulham
+URL:https://www.espn.com/soccer/match/_/gameId/401879111/liverpool-fulham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879101@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Liverpool vs Newcastle
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879101/newcastle-united-liver
+ pool
+URL:https://www.espn.com/soccer/match/_/gameId/401879101/newcastle-united-l
+ iverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878681@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Liverpool @ Nottm Forest
+LOCATION:The City Ground\, Nottingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878681/liverpool-nottingham-f
+ orest
+URL:https://www.espn.com/soccer/match/_/gameId/401878681/liverpool-nottingh
+ am-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879092@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Liverpool @ Leeds
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879092/liverpool-leeds-united
+URL:https://www.espn.com/soccer/match/_/gameId/401879092/liverpool-leeds-un
+ ited
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878674@sports-teams-calendar
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Liverpool vs Chelsea
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878674/chelsea-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878674/chelsea-liverpool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878668@sports-teams-calendar
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Liverpool @ Man City
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878668/liverpool-manchester-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401878668/liverpool-manchest
+ er-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878663@sports-teams-calendar
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Liverpool vs Brentford
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878663/brentford-liverpool
+URL:https://www.espn.com/soccer/match/_/gameId/401878663/brentford-liverpoo
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401878662@sports-teams-calendar
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Liverpool @ Brighton
+LOCATION:American Express Stadium\, Falmer
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401878662/liverpool-brighton-hov
+ e-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401878662/liverpool-brighton
+ -hove-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170223Z
+UID:espn-epl-401879059@sports-teams-calendar
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Liverpool vs Bournemouth
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPremier League\nh
+ ttps://www.espn.com/soccer/match/_/gameId/401879059/afc-bournemouth-liverp
+ ool
+URL:https://www.espn.com/soccer/match/_/gameId/401879059/afc-bournemouth-li
+ verpool
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
