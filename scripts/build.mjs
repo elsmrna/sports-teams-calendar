@@ -21,7 +21,7 @@ async function buildLeague(key) {
     for (const team of teams) {
       const file = `calendars/${key}/${team.id}.ics`;
       const events = games.filter(g => g.home.id === team.id || g.away.id === team.id).map(g => ({
-        uid: `espn-${key}-${g.id}@team-calendars`, ...g, hours, ...describe(g, team.id, name),
+        uid: `espn-${key}-${g.id}@sports-teams-calendar`, ...g, hours, ...describe(g, team.id, name),
       }));
       await writeFile(new URL(file, OUT), toICS(team.name, events, await read(file), now));
       const upcoming = events.filter(e => !e.postponed && Date.parse(e.start) + hours * 3600e3 > now);

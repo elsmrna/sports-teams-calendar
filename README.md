@@ -1,4 +1,4 @@
-# Team calendars
+# Sports teams calendar
 
 Pick a team, get its games in your calendar with where to watch each one.
 Covers the NFL, NBA, MLB, NHL, WNBA, MLS and NWSL (plus MLS and NWSL cup games).
@@ -6,21 +6,14 @@ Covers the NFL, NBA, MLB, NHL, WNBA, MLS and NWSL (plus MLS and NWSL cup games).
 Twice a day, GitHub Actions reads ESPN's schedule feed, writes one calendar file
 per team into `docs/`, and publishes `docs/` as a website. There is no server.
 
-## Set up
+## Where it runs
 
-1. Create an empty **public** GitHub repository called `team-calendars`.
-2. In it, open **Settings > Pages** and set **Source** to **GitHub Actions**.
-3. Move the schedule file into place and push this folder:
+The site is at <https://elsmrna.github.io/sports-teams-calendar/>. The schedule is in
+`.github/workflows/update.yml`; to update right away, open the **Actions** tab, pick
+**Update calendars** and choose **Run workflow**.
 
-   ```sh
-   mkdir -p .github/workflows && mv update.yml .github/workflows/
-   git add -A && git commit -m "Add update schedule"
-   git remote add origin https://github.com/YOUR_NAME/team-calendars.git
-   git push -u origin main
-   ```
-
-4. Watch the **Actions** tab. When the run finishes, the site is at
-   `https://YOUR_NAME.github.io/team-calendars/`.
+To host your own copy, push it to a public GitHub repository and set
+**Settings > Pages > Source** to **GitHub Actions**.
 
 ## Keep it working
 
