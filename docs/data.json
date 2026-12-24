@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T17:49:55.763Z",
+ "updated": "2026-12-24T22:04:02.159Z",
  "leagues": [
   {
    "key": "nfl",
    "name": "NFL",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "22",
@@ -907,7 +907,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "1",
@@ -1934,7 +1934,7 @@
   {
    "key": "mlb",
    "name": "MLB",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "29",
@@ -2961,7 +2961,7 @@
   {
    "key": "nhl",
    "name": "NHL",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "25",
@@ -4056,7 +4056,7 @@
   {
    "key": "wnba",
    "name": "WNBA",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "20",
@@ -4573,7 +4573,7 @@
   {
    "key": "mls",
    "name": "MLS",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "18418",
@@ -5600,7 +5600,7 @@
   {
    "key": "nwsl",
    "name": "NWSL",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "21422",
@@ -6151,7 +6151,7 @@
   {
    "key": "unrivaled",
    "name": "Unrivaled",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "breeze",
@@ -6430,14 +6430,14 @@
   {
    "key": "pwhl",
    "name": "PWHL",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "135279",
      "name": "Boston Fleet",
      "short": "Fleet",
      "abbr": "BOS",
-     "color": "444444",
+     "color": "173F35",
      "games": 24,
      "next": [
       {
@@ -6471,7 +6471,7 @@
      "name": "Detroit Clutch",
      "short": "Clutch",
      "abbr": "DET",
-     "color": "444444",
+     "color": "000000",
      "games": 26,
      "next": [
       {
@@ -6505,7 +6505,7 @@
      "name": "Hamilton Havoc",
      "short": "Havoc",
      "abbr": "HAM",
-     "color": "444444",
+     "color": "F2A900",
      "games": 26,
      "next": [
       {
@@ -6539,7 +6539,7 @@
      "name": "Minnesota Frost",
      "short": "Frost",
      "abbr": "MIN",
-     "color": "444444",
+     "color": "250E62",
      "games": 25,
      "next": [
       {
@@ -6573,7 +6573,7 @@
      "name": "Montréal Victoire",
      "short": "Victoire",
      "abbr": "MTL",
-     "color": "444444",
+     "color": "862633",
      "games": 26,
      "next": [
       {
@@ -6607,7 +6607,7 @@
      "name": "New York Sirens",
      "short": "Sirens",
      "abbr": "NY",
-     "color": "444444",
+     "color": "00BAB3",
      "games": 26,
      "next": [
       {
@@ -6641,7 +6641,7 @@
      "name": "Ottawa Charge",
      "short": "Charge",
      "abbr": "OTT",
-     "color": "444444",
+     "color": "A6192E",
      "games": 24,
      "next": [
       {
@@ -6675,7 +6675,7 @@
      "name": "San Jose Sea Lions",
      "short": "Sea Lions",
      "abbr": "SJ",
-     "color": "444444",
+     "color": "FF8F1C",
      "games": 24,
      "next": [
       {
@@ -6709,7 +6709,7 @@
      "name": "Seattle Torrent",
      "short": "Torrent",
      "abbr": "SEA",
-     "color": "444444",
+     "color": "0A5458",
      "games": 25,
      "next": [
       {
@@ -6743,7 +6743,7 @@
      "name": "Toronto Sceptres",
      "short": "Sceptres",
      "abbr": "TOR",
-     "color": "444444",
+     "color": "0067B9",
      "games": 25,
      "next": [
       {
@@ -6777,7 +6777,7 @@
      "name": "Vancouver Goldeneyes",
      "short": "Goldeneyes",
      "abbr": "VAN",
-     "color": "444444",
+     "color": "10457F",
      "games": 25,
      "next": [
       {
@@ -6811,7 +6811,7 @@
      "name": "Vegas Vanguards",
      "short": "Vanguards",
      "abbr": "VGS",
-     "color": "444444",
+     "color": "707236",
      "games": 26,
      "next": [
       {
@@ -6845,7 +6845,7 @@
   {
    "key": "tgl",
    "name": "TGL",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "130349",
@@ -7079,7 +7079,7 @@
    "key": "golf",
    "name": "Golf tours",
    "noun": "tournament",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "dpworld",
@@ -7238,7 +7238,7 @@
   {
    "key": "gleague",
    "name": "NBA G League",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "2",
@@ -8299,7 +8299,7 @@
   {
    "key": "nll",
    "name": "NLL",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "125429",
@@ -8714,7 +8714,7 @@
   {
    "key": "pll",
    "name": "Premier Lacrosse League",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "122997",
@@ -8793,7 +8793,7 @@
   {
    "key": "ufl",
    "name": "UFL",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "126073",
@@ -8872,7 +8872,7 @@
   {
    "key": "epl",
    "name": "Premier League",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "349",
@@ -9559,7 +9559,7 @@
   {
    "key": "wsl",
    "name": "Women’s Super League",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "19973",
@@ -10042,7 +10042,7 @@
   {
    "key": "laliga",
    "name": "La Liga",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "96",
@@ -10729,7 +10729,7 @@
   {
    "key": "seriea",
    "name": "Serie A",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "103",
@@ -11416,7 +11416,7 @@
   {
    "key": "bundesliga",
    "name": "Bundesliga",
-   "updated": "2026-12-24T17:49:55.763Z",
+   "updated": "2026-12-24T22:04:02.159Z",
    "teams": [
     {
      "id": "598",
