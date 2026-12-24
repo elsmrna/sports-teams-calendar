@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Detroit Lions
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873030@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Lions vs Vikings (Fox / Fox One)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73030
+URL:https://www.espn.com/nfl/game/_/gameId/401873030
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873042@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T211500Z
+SUMMARY:Lions @ Dolphins (CBS / Paramount+)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873042
+URL:https://www.espn.com/nfl/game/_/gameId/401873042
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873053@sports-teams-calendar
+DTSTART:20261115T143000Z
+DTEND:20261115T174500Z
+SUMMARY:Lions vs Patriots (Fox / Fox One)
+LOCATION:FC Bayern Munich Stadium\, Munich
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL · NFL Munich Game\nhttps://www.espn.com/nfl
+ /game/_/gameId/401873053
+URL:https://www.espn.com/nfl/game/_/gameId/401873053
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873072@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T211500Z
+SUMMARY:Lions vs Buccaneers (Fox / Fox One)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73072
+URL:https://www.espn.com/nfl/game/_/gameId/401873072
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873081@sports-teams-calendar
+DTSTART:20261126T180000Z
+DTEND:20261126T211500Z
+SUMMARY:Lions vs Bears (CBS / Paramount+)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873081
+URL:https://www.espn.com/nfl/game/_/gameId/401873081
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873098@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T211500Z
+SUMMARY:Lions @ Falcons (CBS / Paramount+)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873098
+URL:https://www.espn.com/nfl/game/_/gameId/401873098
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873117@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T211500Z
+SUMMARY:Lions vs Titans (Fox / Fox One)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73117
+URL:https://www.espn.com/nfl/game/_/gameId/401873117
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873138@sports-teams-calendar
+DTSTART:20261221T012000Z
+DTEND:20261221T043500Z
+SUMMARY:Lions @ Vikings (NBC / Peacock)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873138
+URL:https://www.espn.com/nfl/game/_/gameId/401873138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873155@sports-teams-calendar
+DTSTART:20261229T011500Z
+DTEND:20261229T043000Z
+SUMMARY:Lions vs Giants (ESPN / ESPN app)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ABC\nStreaming app: ESPN app\n
+ \nNFL\nhttps://www.espn.com/nfl/game/_/gameId/401873155
+URL:https://www.espn.com/nfl/game/_/gameId/401873155
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873169@sports-teams-calendar
+DTSTART:20270103T212500Z
+DTEND:20270104T004000Z
+SUMMARY:Lions @ Bears (Fox / Fox One)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73169
+URL:https://www.espn.com/nfl/game/_/gameId/401873169
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873176@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Lions @ Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873176
+URL:https://www.espn.com/nfl/game/_/gameId/401873176
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

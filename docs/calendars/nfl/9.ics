@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Green Bay Packers
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873049@sports-teams-calendar
+DTSTART:20261108T212500Z
+DTEND:20261109T004000Z
+SUMMARY:Packers @ Patriots (Fox / Fox One)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73049
+URL:https://www.espn.com/nfl/game/_/gameId/401873049
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873060@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T211500Z
+SUMMARY:Packers vs Vikings (Fox / Fox One)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73060
+URL:https://www.espn.com/nfl/game/_/gameId/401873060
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873079@sports-teams-calendar
+DTSTART:20261126T010000Z
+DTEND:20261126T041500Z
+SUMMARY:Packers @ Rams (Netflix)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Netflix\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873079
+URL:https://www.espn.com/nfl/game/_/gameId/401873079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873099@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T211500Z
+SUMMARY:Packers @ Saints (Fox / Fox One)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73099
+URL:https://www.espn.com/nfl/game/_/gameId/401873099
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873122@sports-teams-calendar
+DTSTART:20261214T012000Z
+DTEND:20261214T043500Z
+SUMMARY:Packers vs Bills (NBC / Peacock)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873122
+URL:https://www.espn.com/nfl/game/_/gameId/401873122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873133@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T211500Z
+SUMMARY:Packers vs Dolphins (Fox / Fox One)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73133
+URL:https://www.espn.com/nfl/game/_/gameId/401873133
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873141@sports-teams-calendar
+DTSTART:20261225T180000Z
+DTEND:20261225T211500Z
+SUMMARY:Packers @ Bears (Netflix)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Netflix\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873141
+URL:https://www.espn.com/nfl/game/_/gameId/401873141
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873171@sports-teams-calendar
+DTSTART:20270105T011500Z
+DTEND:20270105T043000Z
+SUMMARY:Packers vs Texans (ESPN / ESPN app)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
+ nhttps://www.espn.com/nfl/game/_/gameId/401873171
+URL:https://www.espn.com/nfl/game/_/gameId/401873171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873176@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Packers vs Lions
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873176
+URL:https://www.espn.com/nfl/game/_/gameId/401873176
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

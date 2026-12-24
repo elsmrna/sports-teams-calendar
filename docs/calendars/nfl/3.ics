@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Bears
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873036@sports-teams-calendar
+DTSTART:20261103T011500Z
+DTEND:20261103T043000Z
+SUMMARY:Bears @ Seahawks (ESPN / ESPN app)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
+ nhttps://www.espn.com/nfl/game/_/gameId/401873036
+URL:https://www.espn.com/nfl/game/_/gameId/401873036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873050@sports-teams-calendar
+DTSTART:20261109T012000Z
+DTEND:20261109T043500Z
+SUMMARY:Bears vs Buccaneers (NBC / Peacock)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873050
+URL:https://www.espn.com/nfl/game/_/gameId/401873050
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873071@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T211500Z
+SUMMARY:Bears vs Saints (Fox / Fox One)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73071
+URL:https://www.espn.com/nfl/game/_/gameId/401873071
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873081@sports-teams-calendar
+DTSTART:20261126T180000Z
+DTEND:20261126T211500Z
+SUMMARY:Bears @ Lions (CBS / Paramount+)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873081
+URL:https://www.espn.com/nfl/game/_/gameId/401873081
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873100@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T211500Z
+SUMMARY:Bears vs Jaguars (Fox / Fox One)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73100
+URL:https://www.espn.com/nfl/game/_/gameId/401873100
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873111@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T211500Z
+SUMMARY:Bears @ Dolphins (CBS / Paramount+)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873111
+URL:https://www.espn.com/nfl/game/_/gameId/401873111
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873126@sports-teams-calendar
+DTSTART:20261220T012000Z
+DTEND:20261220T043500Z
+SUMMARY:Bears @ Bills (CBS / Paramount+)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873126
+URL:https://www.espn.com/nfl/game/_/gameId/401873126
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873141@sports-teams-calendar
+DTSTART:20261225T180000Z
+DTEND:20261225T211500Z
+SUMMARY:Bears vs Packers (Netflix)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Netflix\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873141
+URL:https://www.espn.com/nfl/game/_/gameId/401873141
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873169@sports-teams-calendar
+DTSTART:20270103T212500Z
+DTEND:20270104T004000Z
+SUMMARY:Bears vs Lions (Fox / Fox One)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73169
+URL:https://www.espn.com/nfl/game/_/gameId/401873169
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873173@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Bears @ Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873173
+URL:https://www.espn.com/nfl/game/_/gameId/401873173
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

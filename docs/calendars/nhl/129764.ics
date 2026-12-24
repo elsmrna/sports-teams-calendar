@@ -1,0 +1,926 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Utah Mammoth
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892626@sports-teams-calendar
+DTSTART:20261101T210000Z
+DTEND:20261101T234500Z
+SUMMARY:Mammoth @ Flyers (Utah 16 / Mammoth+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nFlyers b
+ roadcast: NBC Sports Philadelphia\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892626
+URL:https://www.espn.com/nhl/game/_/gameId/401892626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892633@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T024500Z
+SUMMARY:Mammoth @ Maple Leafs (Utah 16 / Mammoth+)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nMaple Le
+ afs broadcast: usually TSN4\, Sportsnet Ontario (not confirmed for this ga
+ me)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401892633
+URL:https://www.espn.com/nhl/game/_/gameId/401892633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892648@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T024500Z
+SUMMARY:Mammoth @ Canadiens (Utah 16 / Mammoth+)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nCanadien
+ s broadcast: usually TSN2\, RDS (not confirmed for this game)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892648
+URL:https://www.espn.com/nhl/game/_/gameId/401892648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892666@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T024500Z
+SUMMARY:Mammoth @ Senators (Mammoth+ / NHL Network)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nMammoth broadcast: Mammo
+ th+\nSenators broadcast: Utah 16\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892666
+URL:https://www.espn.com/nhl/game/_/gameId/401892666
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892693@sports-teams-calendar
+DTSTART:20261112T023000Z
+DTEND:20261112T051500Z
+SUMMARY:Mammoth @ Golden Knights (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892693
+URL:https://www.espn.com/nhl/game/_/gameId/401892693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892704@sports-teams-calendar
+DTSTART:20261113T020000Z
+DTEND:20261113T044500Z
+SUMMARY:Mammoth vs Blues (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlues br
+ oadcast: Blues App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401892704
+URL:https://www.espn.com/nhl/game/_/gameId/401892704
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892718@sports-teams-calendar
+DTSTART:20261115T020000Z
+DTEND:20261115T044500Z
+SUMMARY:Mammoth vs Sharks (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nSharks b
+ roadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401892718
+URL:https://www.espn.com/nhl/game/_/gameId/401892718
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892727@sports-teams-calendar
+DTSTART:20261117T023000Z
+DTEND:20261117T051500Z
+SUMMARY:Mammoth vs Canucks (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nCanucks 
+ broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892727
+URL:https://www.espn.com/nhl/game/_/gameId/401892727
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892741@sports-teams-calendar
+DTSTART:20261119T030000Z
+DTEND:20261119T054500Z
+SUMMARY:Mammoth vs Avalanche (Utah 16 / TNT)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\nMammoth 
+ broadcast: Utah 16\, Mammoth+\, Altitude Sports\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401892741
+URL:https://www.espn.com/nhl/game/_/gameId/401892741
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892765@sports-teams-calendar
+DTSTART:20261122T020000Z
+DTEND:20261122T044500Z
+SUMMARY:Mammoth vs Ducks (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nDucks br
+ oadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892765
+URL:https://www.espn.com/nhl/game/_/gameId/401892765
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892777@sports-teams-calendar
+DTSTART:20261124T003000Z
+DTEND:20261124T031500Z
+SUMMARY:Mammoth @ Jets (Utah 16 / Mammoth+)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nJets bro
+ adcast: usually TSN3 (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892777
+URL:https://www.espn.com/nhl/game/_/gameId/401892777
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892791@sports-teams-calendar
+DTSTART:20261126T010000Z
+DTEND:20261126T034500Z
+SUMMARY:Mammoth @ Wild (Utah 16 / Mammoth+)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nWild bro
+ adcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401892791
+URL:https://www.espn.com/nhl/game/_/gameId/401892791
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892797@sports-teams-calendar
+DTSTART:20261127T180000Z
+DTEND:20261127T204500Z
+SUMMARY:Mammoth @ Predators (Utah 16 / Mammoth+)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nPredator
+ s broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401892797
+URL:https://www.espn.com/nhl/game/_/gameId/401892797
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892819@sports-teams-calendar
+DTSTART:20261129T010000Z
+DTEND:20261129T034500Z
+SUMMARY:Mammoth @ Stars (Utah 16 / Mammoth+)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nStars br
+ oadcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401892819
+URL:https://www.espn.com/nhl/game/_/gameId/401892819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892830@sports-teams-calendar
+DTSTART:20261201T023000Z
+DTEND:20261201T051500Z
+SUMMARY:Mammoth vs Canadiens (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nCanadien
+ s broadcast: usually TSN2\, RDS (not confirmed for this game)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892830
+URL:https://www.espn.com/nhl/game/_/gameId/401892830
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892842@sports-teams-calendar
+DTSTART:20261203T023000Z
+DTEND:20261203T051500Z
+SUMMARY:Mammoth vs Jets (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nJets bro
+ adcast: usually TSN3 (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892842
+URL:https://www.espn.com/nhl/game/_/gameId/401892842
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892853@sports-teams-calendar
+DTSTART:20261204T030000Z
+DTEND:20261204T054500Z
+SUMMARY:Mammoth @ Golden Knights (Utah 16 / Mammoth+)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nGolden K
+ nights broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892853
+URL:https://www.espn.com/nhl/game/_/gameId/401892853
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892869@sports-teams-calendar
+DTSTART:20261206T030000Z
+DTEND:20261206T054500Z
+SUMMARY:Mammoth @ Kings (Utah 16 / Mammoth+)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nKings br
+ oadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892869
+URL:https://www.espn.com/nhl/game/_/gameId/401892869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892902@sports-teams-calendar
+DTSTART:20261211T020000Z
+DTEND:20261211T044500Z
+SUMMARY:Mammoth vs Blues (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlues br
+ oadcast: Blues App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401892902
+URL:https://www.espn.com/nhl/game/_/gameId/401892902
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892917@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T024500Z
+SUMMARY:Mammoth @ Blackhawks (Utah 16 / Mammoth+)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlackhaw
+ ks broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892917
+URL:https://www.espn.com/nhl/game/_/gameId/401892917
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892929@sports-teams-calendar
+DTSTART:20261215T020000Z
+DTEND:20261215T044500Z
+SUMMARY:Mammoth @ Avalanche (Utah 16 / Mammoth+)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nAvalanch
+ e broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401892929
+URL:https://www.espn.com/nhl/game/_/gameId/401892929
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892940@sports-teams-calendar
+DTSTART:20261216T020000Z
+DTEND:20261216T044500Z
+SUMMARY:Mammoth vs Islanders (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nIslander
+ s broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892940
+URL:https://www.espn.com/nhl/game/_/gameId/401892940
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892953@sports-teams-calendar
+DTSTART:20261218T020000Z
+DTEND:20261218T044500Z
+SUMMARY:Mammoth vs Hurricanes (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nHurrican
+ es broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401892953
+URL:https://www.espn.com/nhl/game/_/gameId/401892953
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892963@sports-teams-calendar
+DTSTART:20261219T203000Z
+DTEND:20261219T231500Z
+SUMMARY:Mammoth @ Oilers (Utah 16 / Mammoth+)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nOilers b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401892963
+URL:https://www.espn.com/nhl/game/_/gameId/401892963
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892981@sports-teams-calendar
+DTSTART:20261222T020000Z
+DTEND:20261222T044500Z
+SUMMARY:Mammoth @ Canucks (Utah 16 / Mammoth+)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nCanucks 
+ broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892981
+URL:https://www.espn.com/nhl/game/_/gameId/401892981
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893003@sports-teams-calendar
+DTSTART:20261227T030000Z
+DTEND:20261227T054500Z
+SUMMARY:Mammoth @ Kings (Utah 16 / Mammoth+)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nKings br
+ oadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893003
+URL:https://www.espn.com/nhl/game/_/gameId/401893003
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893027@sports-teams-calendar
+DTSTART:20261230T020000Z
+DTEND:20261230T044500Z
+SUMMARY:Mammoth vs Devils (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nDevils b
+ roadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://ww
+ w.espn.com/nhl/game/_/gameId/401893027
+URL:https://www.espn.com/nhl/game/_/gameId/401893027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401891812@sports-teams-calendar
+DTSTART:20261231T230000Z
+DTEND:20270101T014500Z
+SUMMARY:Mammoth vs Avalanche (TNT / HBO Max)
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL · NHL Winter Classic\nhttps://www.espn.com/nhl/game/_/gameId/401891
+ 812
+URL:https://www.espn.com/nhl/game/_/gameId/401891812
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893058@sports-teams-calendar
+DTSTART:20270103T030000Z
+DTEND:20270103T054500Z
+SUMMARY:Mammoth vs Canucks (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nCanucks 
+ broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401893058
+URL:https://www.espn.com/nhl/game/_/gameId/401893058
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893078@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T044500Z
+SUMMARY:Mammoth vs Senators (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nSenators
+  broadcast: usually TSN5\, RDS (not confirmed for this game)\nOutside both
+  teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/
+ 401893078
+URL:https://www.espn.com/nhl/game/_/gameId/401893078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893086@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T024500Z
+SUMMARY:Mammoth @ Red Wings (Utah 16 / Mammoth+)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nRed Wing
+ s broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893086
+URL:https://www.espn.com/nhl/game/_/gameId/401893086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893108@sports-teams-calendar
+DTSTART:20270110T000000Z
+DTEND:20270110T024500Z
+SUMMARY:Mammoth @ Jets (Utah 16 / Mammoth+)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nJets bro
+ adcast: usually TSN3 (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893108
+URL:https://www.espn.com/nhl/game/_/gameId/401893108
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893124@sports-teams-calendar
+DTSTART:20270113T010000Z
+DTEND:20270113T034500Z
+SUMMARY:Mammoth @ Blackhawks (Utah 16 / Mammoth+)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlackhaw
+ ks broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893124
+URL:https://www.espn.com/nhl/game/_/gameId/401893124
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893132@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T044500Z
+SUMMARY:Mammoth vs Red Wings (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nRed Wing
+ s broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893132
+URL:https://www.espn.com/nhl/game/_/gameId/401893132
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893149@sports-teams-calendar
+DTSTART:20270116T020000Z
+DTEND:20270116T044500Z
+SUMMARY:Mammoth vs Kings (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nKings br
+ oadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893149
+URL:https://www.espn.com/nhl/game/_/gameId/401893149
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893173@sports-teams-calendar
+DTSTART:20270118T210000Z
+DTEND:20270118T234500Z
+SUMMARY:Mammoth @ Sharks (Utah 16 / Mammoth+)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nSharks b
+ roadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401893173
+URL:https://www.espn.com/nhl/game/_/gameId/401893173
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893214@sports-teams-calendar
+DTSTART:20270124T020000Z
+DTEND:20270124T044500Z
+SUMMARY:Mammoth vs Bruins (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBruins b
+ roadcast: NESN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893214
+URL:https://www.espn.com/nhl/game/_/gameId/401893214
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893225@sports-teams-calendar
+DTSTART:20270126T020000Z
+DTEND:20270126T044500Z
+SUMMARY:Mammoth vs Wild (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nWild bro
+ adcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893225
+URL:https://www.espn.com/nhl/game/_/gameId/401893225
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893240@sports-teams-calendar
+DTSTART:20270128T020000Z
+DTEND:20270128T044500Z
+SUMMARY:Mammoth vs Sabres (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nSabres b
+ roadcast: MSGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893240
+URL:https://www.espn.com/nhl/game/_/gameId/401893240
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893255@sports-teams-calendar
+DTSTART:20270130T020000Z
+DTEND:20270130T044500Z
+SUMMARY:Mammoth vs Capitals (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nCapitals
+  broadcast: Monumental Sports Network\nOutside both teams' local areas: ES
+ PN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893255
+URL:https://www.espn.com/nhl/game/_/gameId/401893255
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893272@sports-teams-calendar
+DTSTART:20270201T010000Z
+DTEND:20270201T034500Z
+SUMMARY:Mammoth vs Predators (Utah 16 / NHL Network)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nMammoth broadcast: Utah 
+ 16\, Mammoth+\nPredators broadcast: Scripps Sports\n\nNHL\nhttps://www.esp
+ n.com/nhl/game/_/gameId/401893272
+URL:https://www.espn.com/nhl/game/_/gameId/401893272
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893278@sports-teams-calendar
+DTSTART:20270203T020000Z
+DTEND:20270203T044500Z
+SUMMARY:Mammoth vs Predators (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nPredator
+ s broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893278
+URL:https://www.espn.com/nhl/game/_/gameId/401893278
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893283@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T044500Z
+SUMMARY:Mammoth @ Flames (Utah 16 / Mammoth+)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nFlames b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893283
+URL:https://www.espn.com/nhl/game/_/gameId/401893283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893303@sports-teams-calendar
+DTSTART:20270213T020000Z
+DTEND:20270213T044500Z
+SUMMARY:Mammoth vs Flames (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nFlames b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893303
+URL:https://www.espn.com/nhl/game/_/gameId/401893303
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893320@sports-teams-calendar
+DTSTART:20270214T180000Z
+DTEND:20270214T204500Z
+SUMMARY:Mammoth @ Capitals (Utah 16 / Mammoth+)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nCapitals
+  broadcast: Monumental Sports Network\nOutside both teams' local areas: ES
+ PN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893320
+URL:https://www.espn.com/nhl/game/_/gameId/401893320
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893322@sports-teams-calendar
+DTSTART:20270215T200000Z
+DTEND:20270215T224500Z
+SUMMARY:Mammoth @ Islanders (Utah 16 / Mammoth+)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nIslander
+ s broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893322
+URL:https://www.espn.com/nhl/game/_/gameId/401893322
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893339@sports-teams-calendar
+DTSTART:20270218T020000Z
+DTEND:20270218T044500Z
+SUMMARY:Mammoth vs Blue Jackets (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlue Jac
+ kets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893339
+URL:https://www.espn.com/nhl/game/_/gameId/401893339
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893358@sports-teams-calendar
+DTSTART:20270220T020000Z
+DTEND:20270220T044500Z
+SUMMARY:Mammoth vs Kraken (ESPN / ESPN app)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893358
+URL:https://www.espn.com/nhl/game/_/gameId/401893358
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893373@sports-teams-calendar
+DTSTART:20270221T230000Z
+DTEND:20270222T014500Z
+SUMMARY:Mammoth @ Blues (Utah 16 / Mammoth+)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlues br
+ oadcast: Blues App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893373
+URL:https://www.espn.com/nhl/game/_/gameId/401893373
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893391@sports-teams-calendar
+DTSTART:20270225T010000Z
+DTEND:20270225T034500Z
+SUMMARY:Mammoth vs Flames (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nFlames b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893391
+URL:https://www.espn.com/nhl/game/_/gameId/401893391
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893408@sports-teams-calendar
+DTSTART:20270227T020000Z
+DTEND:20270227T044500Z
+SUMMARY:Mammoth vs Panthers (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nPanthers
+  broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893408
+URL:https://www.espn.com/nhl/game/_/gameId/401893408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893425@sports-teams-calendar
+DTSTART:20270301T000000Z
+DTEND:20270301T024500Z
+SUMMARY:Mammoth @ Lightning (Utah 16 / Mammoth+)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nLightnin
+ g broadcast: The Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893425
+URL:https://www.espn.com/nhl/game/_/gameId/401893425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893435@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T024500Z
+SUMMARY:Mammoth @ Panthers (Utah 16 / Mammoth+)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nPanthers
+  broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893435
+URL:https://www.espn.com/nhl/game/_/gameId/401893435
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893453@sports-teams-calendar
+DTSTART:20270305T010000Z
+DTEND:20270305T034500Z
+SUMMARY:Mammoth @ Predators (Utah 16 / Mammoth+)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nPredator
+ s broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893453
+URL:https://www.espn.com/nhl/game/_/gameId/401893453
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893473@sports-teams-calendar
+DTSTART:20270307T180000Z
+DTEND:20270307T204500Z
+SUMMARY:Mammoth @ Hurricanes (Utah 16 / Mammoth+)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nHurrican
+ es broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893473
+URL:https://www.espn.com/nhl/game/_/gameId/401893473
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893493@sports-teams-calendar
+DTSTART:20270310T020000Z
+DTEND:20270310T044500Z
+SUMMARY:Mammoth vs Rangers (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nRangers 
+ broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893493
+URL:https://www.espn.com/nhl/game/_/gameId/401893493
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893513@sports-teams-calendar
+DTSTART:20270313T220000Z
+DTEND:20270314T004500Z
+SUMMARY:Mammoth vs Flyers (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nFlyers b
+ roadcast: NBC Sports Philadelphia\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893513
+URL:https://www.espn.com/nhl/game/_/gameId/401893513
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893533@sports-teams-calendar
+DTSTART:20270316T010000Z
+DTEND:20270316T034500Z
+SUMMARY:Mammoth vs Stars (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nStars br
+ oadcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893533
+URL:https://www.espn.com/nhl/game/_/gameId/401893533
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893560@sports-teams-calendar
+DTSTART:20270319T020000Z
+DTEND:20270319T044500Z
+SUMMARY:Mammoth @ Ducks (Disney+ / ESPN+)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893560
+URL:https://www.espn.com/nhl/game/_/gameId/401893560
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893563@sports-teams-calendar
+DTSTART:20270320T020000Z
+DTEND:20270320T044500Z
+SUMMARY:Mammoth vs Blackhawks (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlackhaw
+ ks broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893563
+URL:https://www.espn.com/nhl/game/_/gameId/401893563
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893577@sports-teams-calendar
+DTSTART:20270321T180000Z
+DTEND:20270321T204500Z
+SUMMARY:Mammoth @ Wild (Utah 16 / Mammoth+)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nWild bro
+ adcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893577
+URL:https://www.espn.com/nhl/game/_/gameId/401893577
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893595@sports-teams-calendar
+DTSTART:20270324T013000Z
+DTEND:20270324T041500Z
+SUMMARY:Mammoth @ Avalanche (Disney+ / ESPN+)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893595
+URL:https://www.espn.com/nhl/game/_/gameId/401893595
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893617@sports-teams-calendar
+DTSTART:20270327T010000Z
+DTEND:20270327T034500Z
+SUMMARY:Mammoth vs Sharks (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nSharks b
+ roadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401893617
+URL:https://www.espn.com/nhl/game/_/gameId/401893617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893648@sports-teams-calendar
+DTSTART:20270331T014000Z
+DTEND:20270331T042500Z
+SUMMARY:Mammoth @ Kraken (Utah 16 / Mammoth+)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nKraken b
+ roadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893648
+URL:https://www.espn.com/nhl/game/_/gameId/401893648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893662@sports-teams-calendar
+DTSTART:20270402T010000Z
+DTEND:20270402T034500Z
+SUMMARY:Mammoth vs Ducks (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nDucks br
+ oadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893662
+URL:https://www.espn.com/nhl/game/_/gameId/401893662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893677@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T044500Z
+SUMMARY:Mammoth vs Golden Knights (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nGolden K
+ nights broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893677
+URL:https://www.espn.com/nhl/game/_/gameId/401893677
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893691@sports-teams-calendar
+DTSTART:20270406T013000Z
+DTEND:20270406T041500Z
+SUMMARY:Mammoth vs Jets (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nJets bro
+ adcast: usually TSN3 (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893691
+URL:https://www.espn.com/nhl/game/_/gameId/401893691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893706@sports-teams-calendar
+DTSTART:20270408T010000Z
+DTEND:20270408T034500Z
+SUMMARY:Mammoth vs Stars (Utah 16 / Mammoth+)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nStars br
+ oadcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893706
+URL:https://www.espn.com/nhl/game/_/gameId/401893706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893719@sports-teams-calendar
+DTSTART:20270410T000000Z
+DTEND:20270410T024500Z
+SUMMARY:Mammoth @ Stars (Utah 16 / Mammoth+)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nStars br
+ oadcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893719
+URL:https://www.espn.com/nhl/game/_/gameId/401893719
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893731@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T014500Z
+SUMMARY:Mammoth @ Blues (Utah 16 / Mammoth+)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nMammoth broadcast: Utah 16\, Mammoth+\nBlues br
+ oadcast: Blues App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893731
+URL:https://www.espn.com/nhl/game/_/gameId/401893731
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

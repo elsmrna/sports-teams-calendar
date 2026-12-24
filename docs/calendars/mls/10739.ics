@@ -1,0 +1,250 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Philadelphia Union
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761941@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:Philadelphia vs Toronto (Apple TV)
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761941
+URL:https://www.espn.com/soccer/match/_/gameId/761941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933733@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T210000Z
+SUMMARY:Philadelphia @ New England (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · NE lea
+ ds series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933733
+URL:https://www.espn.com/soccer/match/_/gameId/401933733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933723@sports-teams-calendar
+DTSTART:20261128T213000Z
+DTEND:20261128T233000Z
+SUMMARY:Philadelphia vs New England (Apple TV)
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Series
+  tied 1-1\nhttps://www.espn.com/soccer/match/_/gameId/401933723
+URL:https://www.espn.com/soccer/match/_/gameId/401933723
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933719@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T020000Z
+SUMMARY:Philadelphia @ New England (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · NE win
+  series 2-1\nhttps://www.espn.com/soccer/match/_/gameId/401933719
+URL:https://www.espn.com/soccer/match/_/gameId/401933719
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932554@sports-teams-calendar
+DTSTART:20270220T180000Z
+DTEND:20270220T200000Z
+SUMMARY:Philadelphia vs Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932554
+URL:https://www.espn.com/soccer/match/_/gameId/401932554
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932541@sports-teams-calendar
+DTSTART:20270227T180000Z
+DTEND:20270227T200000Z
+SUMMARY:Philadelphia @ Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932541
+URL:https://www.espn.com/soccer/match/_/gameId/401932541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932517@sports-teams-calendar
+DTSTART:20270306T200000Z
+DTEND:20270306T220000Z
+SUMMARY:Philadelphia @ NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932517
+URL:https://www.espn.com/soccer/match/_/gameId/401932517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932499@sports-teams-calendar
+DTSTART:20270313T220000Z
+DTEND:20270314T000000Z
+SUMMARY:Philadelphia vs New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932499
+URL:https://www.espn.com/soccer/match/_/gameId/401932499
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932488@sports-teams-calendar
+DTSTART:20270317T230000Z
+DTEND:20270318T010000Z
+SUMMARY:Philadelphia vs CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932488
+URL:https://www.espn.com/soccer/match/_/gameId/401932488
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932485@sports-teams-calendar
+DTSTART:20270320T170000Z
+DTEND:20270320T190000Z
+SUMMARY:Philadelphia @ Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932485
+URL:https://www.espn.com/soccer/match/_/gameId/401932485
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932464@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+SUMMARY:Philadelphia vs Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932464
+URL:https://www.espn.com/soccer/match/_/gameId/401932464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932452@sports-teams-calendar
+DTSTART:20270403T210000Z
+DTEND:20270403T230000Z
+SUMMARY:Philadelphia vs Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932452
+URL:https://www.espn.com/soccer/match/_/gameId/401932452
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932437@sports-teams-calendar
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+SUMMARY:Philadelphia @ Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932437
+URL:https://www.espn.com/soccer/match/_/gameId/401932437
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932424@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:Philadelphia @ D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932424
+URL:https://www.espn.com/soccer/match/_/gameId/401932424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932397@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:Philadelphia vs Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932397
+URL:https://www.espn.com/soccer/match/_/gameId/401932397
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932385@sports-teams-calendar
+DTSTART:20270424T230000Z
+DTEND:20270425T010000Z
+SUMMARY:Philadelphia @ Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932385
+URL:https://www.espn.com/soccer/match/_/gameId/401932385
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932369@sports-teams-calendar
+DTSTART:20270501T230000Z
+DTEND:20270502T010000Z
+SUMMARY:Philadelphia vs Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932369
+URL:https://www.espn.com/soccer/match/_/gameId/401932369
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932360@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:Philadelphia @ Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932360
+URL:https://www.espn.com/soccer/match/_/gameId/401932360
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941659@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Philadelphia vs Juárez
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941659
+URL:https://www.espn.com/soccer/match/_/gameId/401941659
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941650@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Philadelphia vs Tijuana
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941650
+URL:https://www.espn.com/soccer/match/_/gameId/401941650
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941598@sports-teams-calendar
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Philadelphia @ Toluca
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941598
+URL:https://www.espn.com/soccer/match/_/gameId/401941598
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

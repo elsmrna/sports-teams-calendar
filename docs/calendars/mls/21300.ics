@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charlotte FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761938@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:Charlotte @ Miami (Apple TV)
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761938
+URL:https://www.espn.com/soccer/match/_/gameId/761938
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933730@sports-teams-calendar
+DTSTART:20261122T233000Z
+DTEND:20261123T013000Z
+SUMMARY:Charlotte @ Chicago (FS1 / Fox One)
+LOCATION:SeatGeek Stadium\, Bridgeview\, Illinois
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · CLT leads series 1-0\nhttps://www.espn.com/soccer/
+ match/_/gameId/401933730
+URL:https://www.espn.com/soccer/match/_/gameId/401933730
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933737@sports-teams-calendar
+DTSTART:20261128T173000Z
+DTEND:20261128T193000Z
+SUMMARY:Charlotte vs Chicago (Apple TV)
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · CLT wi
+ n series 2-0\nhttps://www.espn.com/soccer/match/_/gameId/401933737
+URL:https://www.espn.com/soccer/match/_/gameId/401933737
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401937455@sports-teams-calendar
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Charlotte vs Cincinnati (Apple TV)
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401937455
+URL:https://www.espn.com/soccer/match/_/gameId/401937455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401938766@sports-teams-calendar
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:Charlotte @ New England (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401938766
+URL:https://www.espn.com/soccer/match/_/gameId/401938766
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932544@sports-teams-calendar
+DTSTART:20270221T200000Z
+DTEND:20270221T220000Z
+SUMMARY:Charlotte vs CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932544
+URL:https://www.espn.com/soccer/match/_/gameId/401932544
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932527@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T020000Z
+SUMMARY:Charlotte vs Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932527
+URL:https://www.espn.com/soccer/match/_/gameId/401932527
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932518@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T210000Z
+SUMMARY:Charlotte @ New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932518
+URL:https://www.espn.com/soccer/match/_/gameId/401932518
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932502@sports-teams-calendar
+DTSTART:20270313T200000Z
+DTEND:20270313T220000Z
+SUMMARY:Charlotte vs Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932502
+URL:https://www.espn.com/soccer/match/_/gameId/401932502
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932482@sports-teams-calendar
+DTSTART:20270320T230000Z
+DTEND:20270321T010000Z
+SUMMARY:Charlotte @ Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932482
+URL:https://www.espn.com/soccer/match/_/gameId/401932482
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932464@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+SUMMARY:Charlotte @ Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932464
+URL:https://www.espn.com/soccer/match/_/gameId/401932464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932451@sports-teams-calendar
+DTSTART:20270403T230000Z
+DTEND:20270404T010000Z
+SUMMARY:Charlotte vs Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932451
+URL:https://www.espn.com/soccer/match/_/gameId/401932451
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932436@sports-teams-calendar
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+SUMMARY:Charlotte @ Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932436
+URL:https://www.espn.com/soccer/match/_/gameId/401932436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932423@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:Charlotte @ Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932423
+URL:https://www.espn.com/soccer/match/_/gameId/401932423
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932412@sports-teams-calendar
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+SUMMARY:Charlotte vs Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932412
+URL:https://www.espn.com/soccer/match/_/gameId/401932412
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932400@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:Charlotte vs D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932400
+URL:https://www.espn.com/soccer/match/_/gameId/401932400
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932384@sports-teams-calendar
+DTSTART:20270424T230000Z
+DTEND:20270425T010000Z
+SUMMARY:Charlotte @ NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932384
+URL:https://www.espn.com/soccer/match/_/gameId/401932384
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932373@sports-teams-calendar
+DTSTART:20270501T210000Z
+DTEND:20270501T230000Z
+SUMMARY:Charlotte @ Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932373
+URL:https://www.espn.com/soccer/match/_/gameId/401932373
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932359@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:Charlotte vs Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932359
+URL:https://www.espn.com/soccer/match/_/gameId/401932359
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941608@sports-teams-calendar
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Charlotte vs Necaxa
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941608
+URL:https://www.espn.com/soccer/match/_/gameId/401941608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941643@sports-teams-calendar
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Charlotte vs Tigres
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941643
+URL:https://www.espn.com/soccer/match/_/gameId/401941643
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941634@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Charlotte @ Pachuca
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941634
+URL:https://www.espn.com/soccer/match/_/gameId/401941634
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

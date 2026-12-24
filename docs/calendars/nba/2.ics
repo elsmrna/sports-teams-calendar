@@ -1,0 +1,1068 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boston Celtics
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909903@sports-teams-calendar
+DTSTART:20261101T203000Z
+DTEND:20261101T230000Z
+SUMMARY:Celtics @ Magic (usually NBC Sports Boston)
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nMagic broadcast: usually Mag
+ icTV 27\, DAZN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909
+ 903
+URL:https://www.espn.com/nba/game/_/gameId/401909903
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909916@sports-teams-calendar
+DTSTART:20261103T013000Z
+DTEND:20261103T040000Z
+SUMMARY:Celtics @ Rockets (usually NBC Sports Boston)
+LOCATION:Toyota Center (Houston)\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nRockets broadcast: usually S
+ pace City Home Network\, SCHN+ (not confirmed for this game)\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401909916
+URL:https://www.espn.com/nba/game/_/gameId/401909916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909924@sports-teams-calendar
+DTSTART:20261105T003000Z
+DTEND:20261105T030000Z
+SUMMARY:Celtics vs Bucks (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nBucks broadcast: MyMi\, Buck
+ s App\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://ww
+ w.espn.com/nba/game/_/gameId/401909924
+URL:https://www.espn.com/nba/game/_/gameId/401909924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909288@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T023000Z
+SUMMARY:Celtics @ Hornets (usually NBC Sports Boston)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nHornets broadcast: usually T
+ V 64 Charlotte\, DAZN (not confirmed for this game)\nOutside both teams' l
+ ocal areas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhttps://www.es
+ pn.com/nba/game/_/gameId/401909288
+URL:https://www.espn.com/nba/game/_/gameId/401909288
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909949@sports-teams-calendar
+DTSTART:20261109T010000Z
+DTEND:20261109T033000Z
+SUMMARY:Celtics @ Bucks (usually NBC Sports Boston)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nBucks broadcast: MyMi\, Buck
+ s App\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://ww
+ w.espn.com/nba/game/_/gameId/401909949
+URL:https://www.espn.com/nba/game/_/gameId/401909949
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909961@sports-teams-calendar
+DTSTART:20261111T010000Z
+DTEND:20261111T033000Z
+SUMMARY:Celtics @ 76ers (NBC / Peacock)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401909961
+URL:https://www.espn.com/nba/game/_/gameId/401909961
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909968@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T023000Z
+SUMMARY:Celtics @ Raptors (usually NBC Sports Boston)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nRaptors broadcast: usually S
+ portsnet\, TSN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909
+ 968
+URL:https://www.espn.com/nba/game/_/gameId/401909968
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909989@sports-teams-calendar
+DTSTART:20261115T230000Z
+DTEND:20261116T013000Z
+SUMMARY:Celtics vs Mavericks (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nMavericks broadcast: KFAA-TV
+ \, MavsTV\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps:
+ //www.espn.com/nba/game/_/gameId/401909989
+URL:https://www.espn.com/nba/game/_/gameId/401909989
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909994@sports-teams-calendar
+DTSTART:20261117T000000Z
+DTEND:20261117T023000Z
+SUMMARY:Celtics vs Magic (NBCSN / Peacock)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401909994
+URL:https://www.espn.com/nba/game/_/gameId/401909994
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910015@sports-teams-calendar
+DTSTART:20261119T023000Z
+DTEND:20261119T050000Z
+SUMMARY:Celtics @ Nuggets (ESPN / ESPN app)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910015
+URL:https://www.espn.com/nba/game/_/gameId/401910015
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910028@sports-teams-calendar
+DTSTART:20261122T030000Z
+DTEND:20261122T053000Z
+SUMMARY:Celtics @ Kings (NBA TV)
+LOCATION:Golden 1 Center\, Sacramento\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nCeltics broadcast: usually NB
+ C Sports Boston\, Peacock add-on (not confirmed for this game)\nKings broa
+ dcast: usually NBC Sports California\, Kings+\, Peacock add-on (not confir
+ med for this game)\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40191002
+ 8
+URL:https://www.espn.com/nba/game/_/gameId/401910028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910035@sports-teams-calendar
+DTSTART:20261123T013000Z
+DTEND:20261123T040000Z
+SUMMARY:Celtics @ Warriors (usually NBC Sports Boston)
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nWarriors broadcast: usually 
+ NBC Sports Bay Area\, Peacock add-on (not confirmed for this game)\nOutsid
+ e both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nb
+ a/game/_/gameId/401910035
+URL:https://www.espn.com/nba/game/_/gameId/401910035
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909315@sports-teams-calendar
+DTSTART:20261125T010000Z
+DTEND:20261125T033000Z
+SUMMARY:Celtics @ Wizards (NBC / Peacock)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA ·
+  NBA Cup - Group Play\nhttps://www.espn.com/nba/game/_/gameId/401909315
+URL:https://www.espn.com/nba/game/_/gameId/401909315
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909330@sports-teams-calendar
+DTSTART:20261128T010000Z
+DTEND:20261128T033000Z
+SUMMARY:Celtics vs Hawks (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nHawks broadcast: usually Atl
+ anta News First\, Peachtree TV\, Prime Video (not confirmed for this game)
+ \nOutside both teams' local areas: NBA League Pass\n\nNBA · NBA Cup - Gro
+ up Play\nhttps://www.espn.com/nba/game/_/gameId/401909330
+URL:https://www.espn.com/nba/game/_/gameId/401909330
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910052@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T233000Z
+SUMMARY:Celtics @ Spurs (NBA TV)
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nCeltics broadcast: usually NB
+ C Sports Boston\, Peacock add-on (not confirmed for this game)\nSpurs broa
+ dcast: DAZN SAS\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910052
+URL:https://www.espn.com/nba/game/_/gameId/401910052
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910065@sports-teams-calendar
+DTSTART:20261201T010000Z
+DTEND:20261201T033000Z
+SUMMARY:Celtics @ Mavericks (usually NBC Sports Boston)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nMavericks broadcast: KFAA-TV
+ \, MavsTV\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps:
+ //www.espn.com/nba/game/_/gameId/401910065
+URL:https://www.espn.com/nba/game/_/gameId/401910065
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910078@sports-teams-calendar
+DTSTART:20261203T003000Z
+DTEND:20261203T030000Z
+SUMMARY:Celtics vs Hornets (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nHornets broadcast: usually T
+ V 64 Charlotte\, DAZN (not confirmed for this game)\nOutside both teams' l
+ ocal areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId
+ /401910078
+URL:https://www.espn.com/nba/game/_/gameId/401910078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909452@sports-teams-calendar
+DTSTART:20261206T003000Z
+DTEND:20261206T030000Z
+SUMMARY:Celtics @ Pistons (Prime Video)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA · NBA Cup - Quart
+ erfinals\nhttps://www.espn.com/nba/game/_/gameId/401909452
+URL:https://www.espn.com/nba/game/_/gameId/401909452
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401937079@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T023000Z
+SUMMARY:Celtics @ Hawks (Prime Video)
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA · NBA Cup - Semif
+ inals\nhttps://www.espn.com/nba/game/_/gameId/401937079
+URL:https://www.espn.com/nba/game/_/gameId/401937079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909456@sports-teams-calendar
+DTSTART:20261212T010000Z
+DTEND:20261212T033000Z
+SUMMARY:Celtics vs Spurs (Prime Video)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA · NBA Cup Champio
+ nship\nhttps://www.espn.com/nba/game/_/gameId/401909456
+URL:https://www.espn.com/nba/game/_/gameId/401909456
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910098@sports-teams-calendar
+DTSTART:20261213T200000Z
+DTEND:20261213T223000Z
+SUMMARY:Celtics @ Nets (usually NBC Sports Boston)
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nNets broadcast: DAZN (YES)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910098
+URL:https://www.espn.com/nba/game/_/gameId/401910098
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910107@sports-teams-calendar
+DTSTART:20261215T003000Z
+DTEND:20261215T030000Z
+SUMMARY:Celtics vs Wizards (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nWizards broadcast: Monumenta
+ l Sports Network\nOutside both teams' local areas: NBA League Pass\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910107
+URL:https://www.espn.com/nba/game/_/gameId/401910107
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910117@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T023000Z
+SUMMARY:Celtics vs Wizards (ESPN / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\nWizard
+ s broadcast: Monumental Sports Network\n\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910117
+URL:https://www.espn.com/nba/game/_/gameId/401910117
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910136@sports-teams-calendar
+DTSTART:20261219T003000Z
+DTEND:20261219T030000Z
+SUMMARY:Celtics vs Jazz (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nJazz broadcast: KJZZ-TV\, Ja
+ zz+\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.
+ espn.com/nba/game/_/gameId/401910136
+URL:https://www.espn.com/nba/game/_/gameId/401910136
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910156@sports-teams-calendar
+DTSTART:20261221T010000Z
+DTEND:20261221T033000Z
+SUMMARY:Celtics vs Pistons (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nPistons broadcast: usually T
+ V 20 Detroit\, DAZN (not confirmed for this game)\nOutside both teams' loc
+ al areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/4
+ 01910156
+URL:https://www.espn.com/nba/game/_/gameId/401910156
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910175@sports-teams-calendar
+DTSTART:20261224T003000Z
+DTEND:20261224T030000Z
+SUMMARY:Celtics vs Trail Blazers (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nTrail Blazers broadcast: Bla
+ zerVision\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps:
+ //www.espn.com/nba/game/_/gameId/401910175
+URL:https://www.espn.com/nba/game/_/gameId/401910175
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909098@sports-teams-calendar
+DTSTART:20261225T193000Z
+DTEND:20261225T220000Z
+SUMMARY:Celtics vs Heat (ABC / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN\nStreaming app: ESPN app\n
+ \nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909098
+URL:https://www.espn.com/nba/game/_/gameId/401909098
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910208@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T033000Z
+SUMMARY:Celtics vs Cavaliers (NBC / Peacock)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910208
+URL:https://www.espn.com/nba/game/_/gameId/401910208
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910222@sports-teams-calendar
+DTSTART:20261231T010000Z
+DTEND:20261231T033000Z
+SUMMARY:Celtics @ Bulls (usually NBC Sports Boston)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nBulls broadcast: usually Chi
+ cago Sports Network (not confirmed for this game)\nOutside both teams' loc
+ al areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/4
+ 01910222
+URL:https://www.espn.com/nba/game/_/gameId/401910222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910240@sports-teams-calendar
+DTSTART:20270102T023000Z
+DTEND:20270102T050000Z
+SUMMARY:Celtics @ Jazz (usually NBC Sports Boston)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nJazz broadcast: KJZZ-TV\, Ja
+ zz+\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.
+ espn.com/nba/game/_/gameId/401910240
+URL:https://www.espn.com/nba/game/_/gameId/401910240
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910250@sports-teams-calendar
+DTSTART:20270103T030000Z
+DTEND:20270103T053000Z
+SUMMARY:Celtics @ Trail Blazers (NBA TV)
+LOCATION:Moda Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nCeltics broadcast: usually NB
+ C Sports Boston\, Peacock add-on (not confirmed for this game)\nTrail Blaz
+ ers broadcast: KUNP 16\, BlazerVision\n\nNBA\nhttps://www.espn.com/nba/gam
+ e/_/gameId/401910250
+URL:https://www.espn.com/nba/game/_/gameId/401910250
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910262@sports-teams-calendar
+DTSTART:20270105T020000Z
+DTEND:20270105T043000Z
+SUMMARY:Celtics @ Suns (usually NBC Sports Boston)
+LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nSuns broadcast: Suns Live\, 
+ Arizona's Family 3TV\nOutside both teams' local areas: NBA League Pass\n\n
+ NBA\nhttps://www.espn.com/nba/game/_/gameId/401910262
+URL:https://www.espn.com/nba/game/_/gameId/401910262
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910289@sports-teams-calendar
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:Celtics @ Lakers (Prime Video)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nLakers broadcast: Spectr
+ um SportsNet\, Spectrum SportsNet+\n\nNBA\nhttps://www.espn.com/nba/game/_
+ /gameId/401910289
+URL:https://www.espn.com/nba/game/_/gameId/401910289
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910304@sports-teams-calendar
+DTSTART:20270110T033000Z
+DTEND:20270110T060000Z
+SUMMARY:Celtics @ Clippers (usually NBC Sports Boston)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nClippers broadcast: ClipperV
+ ision\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://ww
+ w.espn.com/nba/game/_/gameId/401910304
+URL:https://www.espn.com/nba/game/_/gameId/401910304
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910315@sports-teams-calendar
+DTSTART:20270112T003000Z
+DTEND:20270112T030000Z
+SUMMARY:Celtics vs Rockets (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nRockets broadcast: usually S
+ pace City Home Network\, SCHN+ (not confirmed for this game)\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401910315
+URL:https://www.espn.com/nba/game/_/gameId/401910315
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910328@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T023000Z
+SUMMARY:Celtics vs Knicks (ESPN / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910328
+URL:https://www.espn.com/nba/game/_/gameId/401910328
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910352@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T023000Z
+SUMMARY:Celtics vs Nets (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nNets broadcast: DAZN (YES)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910352
+URL:https://www.espn.com/nba/game/_/gameId/401910352
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910365@sports-teams-calendar
+DTSTART:20270118T200000Z
+DTEND:20270118T223000Z
+SUMMARY:Celtics @ Wizards (usually NBC Sports Boston)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nWizards broadcast: Monumenta
+ l Sports Network\nOutside both teams' local areas: NBA League Pass\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910365
+URL:https://www.espn.com/nba/game/_/gameId/401910365
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910377@sports-teams-calendar
+DTSTART:20270121T003000Z
+DTEND:20270121T030000Z
+SUMMARY:Celtics vs Pacers (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nPacers broadcast: DAZN IND\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910377
+URL:https://www.espn.com/nba/game/_/gameId/401910377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910385@sports-teams-calendar
+DTSTART:20270122T003000Z
+DTEND:20270122T030000Z
+SUMMARY:Celtics vs 76ers (Prime Video)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910385
+URL:https://www.espn.com/nba/game/_/gameId/401910385
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910402@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T023000Z
+SUMMARY:Celtics vs Hornets (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nHornets broadcast: usually T
+ V 64 Charlotte\, DAZN (not confirmed for this game)\nOutside both teams' l
+ ocal areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId
+ /401910402
+URL:https://www.espn.com/nba/game/_/gameId/401910402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910413@sports-teams-calendar
+DTSTART:20270126T000000Z
+DTEND:20270126T023000Z
+SUMMARY:Celtics vs Raptors (NBCSN / Peacock)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910413
+URL:https://www.espn.com/nba/game/_/gameId/401910413
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910430@sports-teams-calendar
+DTSTART:20270128T003000Z
+DTEND:20270128T030000Z
+SUMMARY:Celtics vs Clippers (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nClippers broadcast: ClipperV
+ ision\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://ww
+ w.espn.com/nba/game/_/gameId/401910430
+URL:https://www.espn.com/nba/game/_/gameId/401910430
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910446@sports-teams-calendar
+DTSTART:20270130T003000Z
+DTEND:20270130T030000Z
+SUMMARY:Celtics vs Suns (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nSuns broadcast: Suns Live\, 
+ Arizona's Family 3TV\nOutside both teams' local areas: NBA League Pass\n\n
+ NBA\nhttps://www.espn.com/nba/game/_/gameId/401910446
+URL:https://www.espn.com/nba/game/_/gameId/401910446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910461@sports-teams-calendar
+DTSTART:20270131T230000Z
+DTEND:20270201T013000Z
+SUMMARY:Celtics @ Raptors (usually NBC Sports Boston)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nRaptors broadcast: usually S
+ portsnet\, TSN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910
+ 461
+URL:https://www.espn.com/nba/game/_/gameId/401910461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910477@sports-teams-calendar
+DTSTART:20270203T010000Z
+DTEND:20270203T033000Z
+SUMMARY:Celtics vs Lakers (NBC / Peacock)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910477
+URL:https://www.espn.com/nba/game/_/gameId/401910477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910490@sports-teams-calendar
+DTSTART:20270205T003000Z
+DTEND:20270205T030000Z
+SUMMARY:Celtics @ Hornets (Prime Video)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910490
+URL:https://www.espn.com/nba/game/_/gameId/401910490
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910498@sports-teams-calendar
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:Celtics @ Hawks (usually NBC Sports Boston)
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nHawks broadcast: usually Atl
+ anta News First\, Peachtree TV\, Prime Video (not confirmed for this game)
+ \nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.esp
+ n.com/nba/game/_/gameId/401910498
+URL:https://www.espn.com/nba/game/_/gameId/401910498
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910518@sports-teams-calendar
+DTSTART:20270208T000000Z
+DTEND:20270208T023000Z
+SUMMARY:Celtics @ 76ers (NBC / Peacock)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910518
+URL:https://www.espn.com/nba/game/_/gameId/401910518
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910529@sports-teams-calendar
+DTSTART:20270210T003000Z
+DTEND:20270210T030000Z
+SUMMARY:Celtics vs Nuggets (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nNuggets broadcast: usually A
+ ltitude Sports\, Altitude+\, KTVD 20 (not confirmed for this game)\nOutsid
+ e both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nb
+ a/game/_/gameId/401910529
+URL:https://www.espn.com/nba/game/_/gameId/401910529
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910541@sports-teams-calendar
+DTSTART:20270211T003000Z
+DTEND:20270211T030000Z
+SUMMARY:Celtics vs Warriors (ESPN / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910541
+URL:https://www.espn.com/nba/game/_/gameId/401910541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910556@sports-teams-calendar
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:Celtics vs Timberwolves (Prime Video)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910556
+URL:https://www.espn.com/nba/game/_/gameId/401910556
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910568@sports-teams-calendar
+DTSTART:20270214T180000Z
+DTEND:20270214T203000Z
+SUMMARY:Celtics vs Raptors (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nRaptors broadcast: usually S
+ portsnet\, TSN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910
+ 568
+URL:https://www.espn.com/nba/game/_/gameId/401910568
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910592@sports-teams-calendar
+DTSTART:20270218T023000Z
+DTEND:20270218T050000Z
+SUMMARY:Celtics @ Thunder (ESPN / ESPN app)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\nThunde
+ r broadcast: KSBI\, Thunder App\n\nNBA\nhttps://www.espn.com/nba/game/_/ga
+ meId/401910592
+URL:https://www.espn.com/nba/game/_/gameId/401910592
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910597@sports-teams-calendar
+DTSTART:20270219T010000Z
+DTEND:20270219T033000Z
+SUMMARY:Celtics @ Grizzlies (usually NBC Sports Boston)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nGrizzlies broadcast: DAZN ME
+ M\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.es
+ pn.com/nba/game/_/gameId/401910597
+URL:https://www.espn.com/nba/game/_/gameId/401910597
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910610@sports-teams-calendar
+DTSTART:20270227T003000Z
+DTEND:20270227T030000Z
+SUMMARY:Celtics vs Cavaliers (ESPN / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\nCavali
+ ers broadcast: DAZN CLE\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401
+ 910610
+URL:https://www.espn.com/nba/game/_/gameId/401910610
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910628@sports-teams-calendar
+DTSTART:20270301T000000Z
+DTEND:20270301T023000Z
+SUMMARY:Celtics @ Timberwolves (NBC / Peacock)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910628
+URL:https://www.espn.com/nba/game/_/gameId/401910628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910638@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T023000Z
+SUMMARY:Celtics @ Pacers (usually NBC Sports Boston)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nPacers broadcast: DAZN IND\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910638
+URL:https://www.espn.com/nba/game/_/gameId/401910638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910662@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T023000Z
+SUMMARY:Celtics @ Pistons (ESPN / ESPN app)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910662
+URL:https://www.espn.com/nba/game/_/gameId/401910662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910675@sports-teams-calendar
+DTSTART:20270307T180000Z
+DTEND:20270307T203000Z
+SUMMARY:Celtics vs 76ers (ABC / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNBA\n
+ https://www.espn.com/nba/game/_/gameId/401910675
+URL:https://www.espn.com/nba/game/_/gameId/401910675
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910692@sports-teams-calendar
+DTSTART:20270310T010000Z
+DTEND:20270310T033000Z
+SUMMARY:Celtics @ Bulls (usually NBC Sports Boston)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nBulls broadcast: usually Chi
+ cago Sports Network (not confirmed for this game)\nOutside both teams' loc
+ al areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/4
+ 01910692
+URL:https://www.espn.com/nba/game/_/gameId/401910692
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910706@sports-teams-calendar
+DTSTART:20270312T003000Z
+DTEND:20270312T030000Z
+SUMMARY:Celtics vs Grizzlies (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nGrizzlies broadcast: DAZN ME
+ M\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.es
+ pn.com/nba/game/_/gameId/401910706
+URL:https://www.espn.com/nba/game/_/gameId/401910706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910713@sports-teams-calendar
+DTSTART:20270313T003000Z
+DTEND:20270313T030000Z
+SUMMARY:Celtics vs Thunder (Prime Video)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nThunder broadcast: KSBI\
+ , Thunder App\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910713
+URL:https://www.espn.com/nba/game/_/gameId/401910713
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910727@sports-teams-calendar
+DTSTART:20270314T160000Z
+DTEND:20270314T183000Z
+SUMMARY:Celtics @ Knicks (ABC / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNBA\n
+ https://www.espn.com/nba/game/_/gameId/401910727
+URL:https://www.espn.com/nba/game/_/gameId/401910727
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910740@sports-teams-calendar
+DTSTART:20270316T233000Z
+DTEND:20270317T020000Z
+SUMMARY:Celtics vs Kings (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nKings broadcast: usually NBC
+  Sports California\, Kings+\, Peacock add-on (not confirmed for this game)
+ \nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.esp
+ n.com/nba/game/_/gameId/401910740
+URL:https://www.espn.com/nba/game/_/gameId/401910740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910759@sports-teams-calendar
+DTSTART:20270318T233000Z
+DTEND:20270319T020000Z
+SUMMARY:Celtics vs Magic (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nMagic broadcast: usually Mag
+ icTV 27\, DAZN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910
+ 759
+URL:https://www.espn.com/nba/game/_/gameId/401910759
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910779@sports-teams-calendar
+DTSTART:20270321T190000Z
+DTEND:20270321T213000Z
+SUMMARY:Celtics vs Pelicans (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nPelicans broadcast: GCSEN\, 
+ Pelicans.com\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401910779
+URL:https://www.espn.com/nba/game/_/gameId/401910779
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910794@sports-teams-calendar
+DTSTART:20270323T233000Z
+DTEND:20270324T020000Z
+SUMMARY:Celtics @ Nets (usually NBC Sports Boston)
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nNets broadcast: DAZN (YES)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910794
+URL:https://www.espn.com/nba/game/_/gameId/401910794
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910803@sports-teams-calendar
+DTSTART:20270324T233000Z
+DTEND:20270325T020000Z
+SUMMARY:Celtics vs Spurs (ESPN / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910803
+URL:https://www.espn.com/nba/game/_/gameId/401910803
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910827@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T023000Z
+SUMMARY:Celtics @ Heat (NBA TV)
+LOCATION:Kaseya Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nCeltics broadcast: usually NB
+ C Sports Boston\, Peacock add-on (not confirmed for this game)\nHeat broad
+ cast: usually Local 10 Miami\, Local10+ Platinum (not confirmed for this g
+ ame)\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910827
+URL:https://www.espn.com/nba/game/_/gameId/401910827
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910836@sports-teams-calendar
+DTSTART:20270328T230000Z
+DTEND:20270329T013000Z
+SUMMARY:Celtics @ Pelicans (usually NBC Sports Boston)
+LOCATION:Smoothie King Center\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nPelicans broadcast: GCSEN\, 
+ Pelicans.com\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401910836
+URL:https://www.espn.com/nba/game/_/gameId/401910836
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910849@sports-teams-calendar
+DTSTART:20270331T000000Z
+DTEND:20270331T023000Z
+SUMMARY:Celtics @ Pacers (usually NBC Sports Boston)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nPacers broadcast: DAZN IND\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910849
+URL:https://www.espn.com/nba/game/_/gameId/401910849
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910864@sports-teams-calendar
+DTSTART:20270401T230000Z
+DTEND:20270402T013000Z
+SUMMARY:Celtics @ Cavaliers (Prime Video)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910864
+URL:https://www.espn.com/nba/game/_/gameId/401910864
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910869@sports-teams-calendar
+DTSTART:20270402T233000Z
+DTEND:20270403T020000Z
+SUMMARY:Celtics vs Heat (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nHeat broadcast: usually Loca
+ l 10 Miami\, Local10+ Platinum (not confirmed for this game)\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401910869
+URL:https://www.espn.com/nba/game/_/gameId/401910869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910893@sports-teams-calendar
+DTSTART:20270404T233000Z
+DTEND:20270405T020000Z
+SUMMARY:Celtics @ Knicks (NBC / Peacock)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910893
+URL:https://www.espn.com/nba/game/_/gameId/401910893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910910@sports-teams-calendar
+DTSTART:20270407T230000Z
+DTEND:20270408T013000Z
+SUMMARY:Celtics @ Magic (usually NBC Sports Boston)
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nMagic broadcast: usually Mag
+ icTV 27\, DAZN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910
+ 910
+URL:https://www.espn.com/nba/game/_/gameId/401910910
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910923@sports-teams-calendar
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+SUMMARY:Celtics @ Hawks (usually NBC Sports Boston)
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nHawks broadcast: usually Atl
+ anta News First\, Peachtree TV\, Prime Video (not confirmed for this game)
+ \nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.esp
+ n.com/nba/game/_/gameId/401910923
+URL:https://www.espn.com/nba/game/_/gameId/401910923
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910937@sports-teams-calendar
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:Celtics vs Bucks (usually NBC Sports Boston)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCeltics broadcast: usually NBC Sports Boston\, 
+ Peacock add-on (not confirmed for this game)\nBucks broadcast: MyMi\, Buck
+ s App\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://ww
+ w.espn.com/nba/game/_/gameId/401910937
+URL:https://www.espn.com/nba/game/_/gameId/401910937
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

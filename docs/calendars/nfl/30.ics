@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jacksonville Jaguars
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873028@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Jaguars vs Colts (CBS / Paramount+)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873028
+URL:https://www.espn.com/nfl/game/_/gameId/401873028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873037@sports-teams-calendar
+DTSTART:20261106T011500Z
+DTEND:20261106T043000Z
+SUMMARY:Jaguars @ Ravens (Prime Video)
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873037
+URL:https://www.espn.com/nfl/game/_/gameId/401873037
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873057@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T211500Z
+SUMMARY:Jaguars @ Titans (Fox / Fox One)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73057
+URL:https://www.espn.com/nfl/game/_/gameId/401873057
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873069@sports-teams-calendar
+DTSTART:20261122T212500Z
+DTEND:20261123T004000Z
+SUMMARY:Jaguars @ Giants (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873069
+URL:https://www.espn.com/nfl/game/_/gameId/401873069
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873090@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T211500Z
+SUMMARY:Jaguars vs Titans (Fox / Fox One)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73090
+URL:https://www.espn.com/nfl/game/_/gameId/401873090
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873100@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T211500Z
+SUMMARY:Jaguars @ Bears (Fox / Fox One)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73100
+URL:https://www.espn.com/nfl/game/_/gameId/401873100
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873123@sports-teams-calendar
+DTSTART:20261215T011500Z
+DTEND:20261215T043000Z
+SUMMARY:Jaguars vs Steelers (ESPN / ESPN app)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
+ nhttps://www.espn.com/nfl/game/_/gameId/401873123
+URL:https://www.espn.com/nfl/game/_/gameId/401873123
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873132@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T211500Z
+SUMMARY:Jaguars @ Texans (CBS / Paramount+)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873132
+URL:https://www.espn.com/nfl/game/_/gameId/401873132
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873154@sports-teams-calendar
+DTSTART:20261228T012000Z
+DTEND:20261228T043500Z
+SUMMARY:Jaguars @ Cowboys (NBC / Peacock)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873154
+URL:https://www.espn.com/nfl/game/_/gameId/401873154
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873160@sports-teams-calendar
+DTSTART:20270102T213000Z
+DTEND:20270103T004500Z
+SUMMARY:Jaguars vs Commanders (NBC / Peacock)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873160
+URL:https://www.espn.com/nfl/game/_/gameId/401873160
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873177@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Jaguars @ Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873177
+URL:https://www.espn.com/nfl/game/_/gameId/401873177
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

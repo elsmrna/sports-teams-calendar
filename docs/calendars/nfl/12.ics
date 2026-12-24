@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kansas City Chiefs
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873033@sports-teams-calendar
+DTSTART:20261101T212500Z
+DTEND:20261102T004000Z
+SUMMARY:Chiefs @ Broncos (CBS / Paramount+)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873033
+URL:https://www.espn.com/nfl/game/_/gameId/401873033
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873045@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T211500Z
+SUMMARY:Chiefs vs Jets (CBS / Paramount+)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873045
+URL:https://www.espn.com/nfl/game/_/gameId/401873045
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873058@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T211500Z
+SUMMARY:Chiefs @ Falcons (CBS / Paramount+)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873058
+URL:https://www.espn.com/nfl/game/_/gameId/401873058
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873067@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T211500Z
+SUMMARY:Chiefs vs Cardinals (CBS / Paramount+)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873067
+URL:https://www.espn.com/nfl/game/_/gameId/401873067
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873082@sports-teams-calendar
+DTSTART:20261127T012000Z
+DTEND:20261127T043500Z
+SUMMARY:Chiefs @ Bills (NBC / Peacock)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873082
+URL:https://www.espn.com/nfl/game/_/gameId/401873082
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873096@sports-teams-calendar
+DTSTART:20261204T011500Z
+DTEND:20261204T043000Z
+SUMMARY:Chiefs @ Rams (Prime Video)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873096
+URL:https://www.espn.com/nfl/game/_/gameId/401873096
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873119@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T211500Z
+SUMMARY:Chiefs @ Bengals (Fox / Fox One)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73119
+URL:https://www.espn.com/nfl/game/_/gameId/401873119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873139@sports-teams-calendar
+DTSTART:20261222T011500Z
+DTEND:20261222T043000Z
+SUMMARY:Chiefs vs Patriots (ESPN / ESPN app)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ABC\nStreaming app: ESPN app\n
+ \nNFL\nhttps://www.espn.com/nfl/game/_/gameId/401873139
+URL:https://www.espn.com/nfl/game/_/gameId/401873139
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873153@sports-teams-calendar
+DTSTART:20261227T212500Z
+DTEND:20261228T004000Z
+SUMMARY:Chiefs vs 49ers (CBS / Paramount+)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873153
+URL:https://www.espn.com/nfl/game/_/gameId/401873153
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873158@sports-teams-calendar
+DTSTART:20270103T010000Z
+DTEND:20270103T041500Z
+SUMMARY:Chiefs @ Chargers (Peacock)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873158
+URL:https://www.espn.com/nfl/game/_/gameId/401873158
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873178@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Chiefs vs Raiders
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873178
+URL:https://www.espn.com/nfl/game/_/gameId/401873178
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

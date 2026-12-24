@@ -1,0 +1,910 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vegas Golden Knights
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892629@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T024500Z
+SUMMARY:Golden Knights @ Bruins (NHL Network)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nBruins broadcast: Scripp
+ s Sports\, NESN\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892629
+URL:https://www.espn.com/nhl/game/_/gameId/401892629
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892639@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T024500Z
+SUMMARY:Golden Knights @ Penguins (Scripps Sports)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nPengu
+ ins broadcast: usually SportsNet Pittsburgh (not confirmed for this game)\
+ nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/g
+ ame/_/gameId/401892639
+URL:https://www.espn.com/nhl/game/_/gameId/401892639
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892649@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T024500Z
+SUMMARY:Golden Knights @ Red Wings (Scripps Sports)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nRed W
+ ings broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892649
+URL:https://www.espn.com/nhl/game/_/gameId/401892649
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892675@sports-teams-calendar
+DTSTART:20261108T203000Z
+DTEND:20261108T231500Z
+SUMMARY:Golden Knights @ Sabres (Scripps Sports)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nSabre
+ s broadcast: MSGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401892675
+URL:https://www.espn.com/nhl/game/_/gameId/401892675
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892693@sports-teams-calendar
+DTSTART:20261112T023000Z
+DTEND:20261112T051500Z
+SUMMARY:Golden Knights vs Mammoth (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892693
+URL:https://www.espn.com/nhl/game/_/gameId/401892693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892707@sports-teams-calendar
+DTSTART:20261114T030000Z
+DTEND:20261114T054500Z
+SUMMARY:Golden Knights vs Predators
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nPredators broadcast: Scripps Sports\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401892707
+URL:https://www.espn.com/nhl/game/_/gameId/401892707
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892724@sports-teams-calendar
+DTSTART:20261116T020000Z
+DTEND:20261116T044500Z
+SUMMARY:Golden Knights vs Canucks (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nCanuc
+ ks broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401892724
+URL:https://www.espn.com/nhl/game/_/gameId/401892724
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892737@sports-teams-calendar
+DTSTART:20261118T030000Z
+DTEND:20261118T054500Z
+SUMMARY:Golden Knights vs Stars (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892737
+URL:https://www.espn.com/nhl/game/_/gameId/401892737
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892753@sports-teams-calendar
+DTSTART:20261120T030000Z
+DTEND:20261120T054500Z
+SUMMARY:Golden Knights vs Stars (Disney+ / ESPN+)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892753
+URL:https://www.espn.com/nhl/game/_/gameId/401892753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892764@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T024500Z
+SUMMARY:Golden Knights @ Jets (Scripps Sports)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nJets 
+ broadcast: usually TSN3 (not confirmed for this game)\nOutside both teams'
+  local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018927
+ 64
+URL:https://www.espn.com/nhl/game/_/gameId/401892764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892780@sports-teams-calendar
+DTSTART:20261125T010000Z
+DTEND:20261125T034500Z
+SUMMARY:Golden Knights @ Oilers (TNT / HBO Max)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401892780
+URL:https://www.espn.com/nhl/game/_/gameId/401892780
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892805@sports-teams-calendar
+DTSTART:20261127T210000Z
+DTEND:20261127T234500Z
+SUMMARY:Golden Knights @ Sharks (Scripps Sports)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nShark
+ s broadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892805
+URL:https://www.espn.com/nhl/game/_/gameId/401892805
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892810@sports-teams-calendar
+DTSTART:20261128T210000Z
+DTEND:20261128T234500Z
+SUMMARY:Golden Knights vs Canadiens (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nCanad
+ iens broadcast: usually TSN2\, RDS (not confirmed for this game)\nOutside 
+ both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gam
+ eId/401892810
+URL:https://www.espn.com/nhl/game/_/gameId/401892810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892839@sports-teams-calendar
+DTSTART:20261202T030000Z
+DTEND:20261202T054500Z
+SUMMARY:Golden Knights @ Kings (Scripps Sports)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nKings
+  broadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401892839
+URL:https://www.espn.com/nhl/game/_/gameId/401892839
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892853@sports-teams-calendar
+DTSTART:20261204T030000Z
+DTEND:20261204T054500Z
+SUMMARY:Golden Knights vs Mammoth (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nMammo
+ th broadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892853
+URL:https://www.espn.com/nhl/game/_/gameId/401892853
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892867@sports-teams-calendar
+DTSTART:20261206T000000Z
+DTEND:20261206T024500Z
+SUMMARY:Golden Knights vs Jets (Scripps Sports / NHL Network)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nGolden Knights broadcast
+ : Scripps Sports\nJets broadcast: usually TSN3 (not confirmed for this gam
+ e)\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892867
+URL:https://www.espn.com/nhl/game/_/gameId/401892867
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892881@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T024500Z
+SUMMARY:Golden Knights @ Canadiens (Scripps Sports)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nCanad
+ iens broadcast: usually TSN2\, RDS (not confirmed for this game)\nOutside 
+ both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gam
+ eId/401892881
+URL:https://www.espn.com/nhl/game/_/gameId/401892881
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892896@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T024500Z
+SUMMARY:Golden Knights @ Senators (Scripps Sports)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nSenat
+ ors broadcast: usually TSN5\, RDS (not confirmed for this game)\nOutside b
+ oth teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/game
+ Id/401892896
+URL:https://www.espn.com/nhl/game/_/gameId/401892896
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892914@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T024500Z
+SUMMARY:Golden Knights @ Maple Leafs (Scripps Sports)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nMaple
+  Leafs broadcast: usually TSN4\, Sportsnet Ontario (not confirmed for this
+  game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.co
+ m/nhl/game/_/gameId/401892914
+URL:https://www.espn.com/nhl/game/_/gameId/401892914
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892945@sports-teams-calendar
+DTSTART:20261217T030000Z
+DTEND:20261217T054500Z
+SUMMARY:Golden Knights vs Sharks (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892945
+URL:https://www.espn.com/nhl/game/_/gameId/401892945
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892960@sports-teams-calendar
+DTSTART:20261219T030000Z
+DTEND:20261219T054500Z
+SUMMARY:Golden Knights vs Islanders (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nIslan
+ ders broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401892960
+URL:https://www.espn.com/nhl/game/_/gameId/401892960
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892982@sports-teams-calendar
+DTSTART:20261222T030000Z
+DTEND:20261222T054500Z
+SUMMARY:Golden Knights vs Hurricanes (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nHurri
+ canes broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nht
+ tps://www.espn.com/nhl/game/_/gameId/401892982
+URL:https://www.espn.com/nhl/game/_/gameId/401892982
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892993@sports-teams-calendar
+DTSTART:20261223T023000Z
+DTEND:20261223T051500Z
+SUMMARY:Golden Knights @ Ducks (TNT / HBO Max)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892993
+URL:https://www.espn.com/nhl/game/_/gameId/401892993
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893004@sports-teams-calendar
+DTSTART:20261227T030000Z
+DTEND:20261227T054500Z
+SUMMARY:Golden Knights @ Sharks (Scripps Sports)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nShark
+ s broadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893004
+URL:https://www.espn.com/nhl/game/_/gameId/401893004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893012@sports-teams-calendar
+DTSTART:20261228T190000Z
+DTEND:20261228T214500Z
+SUMMARY:Golden Knights @ Wild (Scripps Sports)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nWild 
+ broadcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893012
+URL:https://www.espn.com/nhl/game/_/gameId/401893012
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893024@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T034500Z
+SUMMARY:Golden Knights @ Blackhawks (Scripps Sports)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nBlack
+ hawks broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893024
+URL:https://www.espn.com/nhl/game/_/gameId/401893024
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893039@sports-teams-calendar
+DTSTART:20261231T200000Z
+DTEND:20261231T224500Z
+SUMMARY:Golden Knights vs Blues (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nBlues
+  broadcast: Blues App\, BN+\, ABC32\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893039
+URL:https://www.espn.com/nhl/game/_/gameId/401893039
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893059@sports-teams-calendar
+DTSTART:20270103T030000Z
+DTEND:20270103T054500Z
+SUMMARY:Golden Knights vs Avalanche (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nAvala
+ nche broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893059
+URL:https://www.espn.com/nhl/game/_/gameId/401893059
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893070@sports-teams-calendar
+DTSTART:20270105T020000Z
+DTEND:20270105T044500Z
+SUMMARY:Golden Knights @ Avalanche (Scripps Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nAvala
+ nche broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893070
+URL:https://www.espn.com/nhl/game/_/gameId/401893070
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893095@sports-teams-calendar
+DTSTART:20270108T023000Z
+DTEND:20270108T051500Z
+SUMMARY:Golden Knights vs Wild (ESPN / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893095
+URL:https://www.espn.com/nhl/game/_/gameId/401893095
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893112@sports-teams-calendar
+DTSTART:20270110T030000Z
+DTEND:20270110T054500Z
+SUMMARY:Golden Knights vs Kraken (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nKrake
+ n broadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893112
+URL:https://www.espn.com/nhl/game/_/gameId/401893112
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893123@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T024500Z
+SUMMARY:Golden Knights @ Capitals (Scripps Sports)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nCapit
+ als broadcast: Monumental Sports Network\nOutside both teams' local areas:
+  ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893123
+URL:https://www.espn.com/nhl/game/_/gameId/401893123
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893139@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T024500Z
+SUMMARY:Golden Knights @ Lightning (Scripps Sports)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nLight
+ ning broadcast: The Spot - MTN\nOutside both teams' local areas: ESPN+\n\n
+ NHL\nhttps://www.espn.com/nhl/game/_/gameId/401893139
+URL:https://www.espn.com/nhl/game/_/gameId/401893139
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893152@sports-teams-calendar
+DTSTART:20270116T230000Z
+DTEND:20270117T014500Z
+SUMMARY:Golden Knights @ Panthers
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nPanthers broadcast: Scripps Sports\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401893152
+URL:https://www.espn.com/nhl/game/_/gameId/401893152
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893166@sports-teams-calendar
+DTSTART:20270117T230000Z
+DTEND:20270118T014500Z
+SUMMARY:Golden Knights @ Hurricanes (Scripps Sports / NHL Network)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nGolden Knights broadcast
+ : Scripps Sports\nHurricanes broadcast: CARNHL\n\nNHL\nhttps://www.espn.co
+ m/nhl/game/_/gameId/401893166
+URL:https://www.espn.com/nhl/game/_/gameId/401893166
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893189@sports-teams-calendar
+DTSTART:20270121T030000Z
+DTEND:20270121T054500Z
+SUMMARY:Golden Knights vs Oilers (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893189
+URL:https://www.espn.com/nhl/game/_/gameId/401893189
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893203@sports-teams-calendar
+DTSTART:20270123T030000Z
+DTEND:20270123T054500Z
+SUMMARY:Golden Knights vs Bruins (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nBruin
+ s broadcast: NESN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893203
+URL:https://www.espn.com/nhl/game/_/gameId/401893203
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893221@sports-teams-calendar
+DTSTART:20270125T000000Z
+DTEND:20270125T024500Z
+SUMMARY:Golden Knights @ Blackhawks (Scripps Sports)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nBlack
+ hawks broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893221
+URL:https://www.espn.com/nhl/game/_/gameId/401893221
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893234@sports-teams-calendar
+DTSTART:20270127T010000Z
+DTEND:20270127T034500Z
+SUMMARY:Golden Knights @ Predators
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nPredators broadcast: Scripps Sports\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893234
+URL:https://www.espn.com/nhl/game/_/gameId/401893234
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893250@sports-teams-calendar
+DTSTART:20270129T030000Z
+DTEND:20270129T054500Z
+SUMMARY:Golden Knights vs Sabres (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nSabre
+ s broadcast: MSGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893250
+URL:https://www.espn.com/nhl/game/_/gameId/401893250
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893268@sports-teams-calendar
+DTSTART:20270131T030000Z
+DTEND:20270131T054500Z
+SUMMARY:Golden Knights vs Capitals (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nCapit
+ als broadcast: MNMT2\, Monumental Sports Network\nOutside both teams' loca
+ l areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893268
+URL:https://www.espn.com/nhl/game/_/gameId/401893268
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893274@sports-teams-calendar
+DTSTART:20270202T003000Z
+DTEND:20270202T031500Z
+SUMMARY:Golden Knights @ Flames (Scripps Sports)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nFlame
+ s broadcast: usually Sportsnet West (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893274
+URL:https://www.espn.com/nhl/game/_/gameId/401893274
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893284@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T044500Z
+SUMMARY:Golden Knights @ Oilers (Scripps Sports)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nOiler
+ s broadcast: usually Sportsnet West (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893284
+URL:https://www.espn.com/nhl/game/_/gameId/401893284
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893317@sports-teams-calendar
+DTSTART:20270214T030000Z
+DTEND:20270214T054500Z
+SUMMARY:Golden Knights vs Flames (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nFlame
+ s broadcast: usually Sportsnet West (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893317
+URL:https://www.espn.com/nhl/game/_/gameId/401893317
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893329@sports-teams-calendar
+DTSTART:20270216T030000Z
+DTEND:20270216T054500Z
+SUMMARY:Golden Knights vs Red Wings (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nRed W
+ ings broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893329
+URL:https://www.espn.com/nhl/game/_/gameId/401893329
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893352@sports-teams-calendar
+DTSTART:20270219T030000Z
+DTEND:20270219T054500Z
+SUMMARY:Golden Knights vs Blue Jackets (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nBlue 
+ Jackets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893352
+URL:https://www.espn.com/nhl/game/_/gameId/401893352
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401891813@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T034500Z
+SUMMARY:Golden Knights @ Stars (ABC / ESPN app)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL 
+ · Navy Federal Credit Union Stadium Series\nhttps://www.espn.com/nhl/game
+ /_/gameId/401891813
+URL:https://www.espn.com/nhl/game/_/gameId/401891813
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893380@sports-teams-calendar
+DTSTART:20270223T020000Z
+DTEND:20270223T044500Z
+SUMMARY:Golden Knights @ Avalanche (Scripps Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nAvala
+ nche broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893380
+URL:https://www.espn.com/nhl/game/_/gameId/401893380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893392@sports-teams-calendar
+DTSTART:20270225T023000Z
+DTEND:20270225T051500Z
+SUMMARY:Golden Knights vs Panthers (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893392
+URL:https://www.espn.com/nhl/game/_/gameId/401893392
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893409@sports-teams-calendar
+DTSTART:20270227T020000Z
+DTEND:20270227T044500Z
+SUMMARY:Golden Knights vs Ducks (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nDucks
+  broadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' 
+ local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189340
+ 9
+URL:https://www.espn.com/nhl/game/_/gameId/401893409
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893437@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T024500Z
+SUMMARY:Golden Knights @ Flyers (Scripps Sports)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nFlyer
+ s broadcast: NBC Sports Philadelphia\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893437
+URL:https://www.espn.com/nhl/game/_/gameId/401893437
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893452@sports-teams-calendar
+DTSTART:20270305T000000Z
+DTEND:20270305T024500Z
+SUMMARY:Golden Knights @ Islanders (Scripps Sports)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nIslan
+ ders broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893452
+URL:https://www.espn.com/nhl/game/_/gameId/401893452
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893454@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T024500Z
+SUMMARY:Golden Knights @ Devils (Scripps Sports)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nDevil
+ s broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893454
+URL:https://www.espn.com/nhl/game/_/gameId/401893454
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893477@sports-teams-calendar
+DTSTART:20270308T000000Z
+DTEND:20270308T024500Z
+SUMMARY:Golden Knights @ Rangers (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893477
+URL:https://www.espn.com/nhl/game/_/gameId/401893477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893494@sports-teams-calendar
+DTSTART:20270310T033000Z
+DTEND:20270310T061500Z
+SUMMARY:Golden Knights vs Sharks (Disney+ / ESPN+)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893494
+URL:https://www.espn.com/nhl/game/_/gameId/401893494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893507@sports-teams-calendar
+DTSTART:20270312T030000Z
+DTEND:20270312T054500Z
+SUMMARY:Golden Knights vs Flyers (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nFlyer
+ s broadcast: NBC Sports Philadelphia+\nOutside both teams' local areas: ES
+ PN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893507
+URL:https://www.espn.com/nhl/game/_/gameId/401893507
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893523@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T054500Z
+SUMMARY:Golden Knights vs Rangers (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nRange
+ rs broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893523
+URL:https://www.espn.com/nhl/game/_/gameId/401893523
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893537@sports-teams-calendar
+DTSTART:20270316T020000Z
+DTEND:20270316T044500Z
+SUMMARY:Golden Knights vs Jets (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nJets 
+ broadcast: usually TSN3 (not confirmed for this game)\nOutside both teams'
+  local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018935
+ 37
+URL:https://www.espn.com/nhl/game/_/gameId/401893537
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893550@sports-teams-calendar
+DTSTART:20270318T020000Z
+DTEND:20270318T044500Z
+SUMMARY:Golden Knights vs Kraken (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nKrake
+ n broadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893550
+URL:https://www.espn.com/nhl/game/_/gameId/401893550
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893575@sports-teams-calendar
+DTSTART:20270321T023000Z
+DTEND:20270321T051500Z
+SUMMARY:Golden Knights @ Ducks (Scripps Sports)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nDucks
+  broadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' 
+ local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189357
+ 5
+URL:https://www.espn.com/nhl/game/_/gameId/401893575
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893597@sports-teams-calendar
+DTSTART:20270324T014000Z
+DTEND:20270324T042500Z
+SUMMARY:Golden Knights @ Kraken (Scripps Sports)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nKrake
+ n broadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893597
+URL:https://www.espn.com/nhl/game/_/gameId/401893597
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893614@sports-teams-calendar
+DTSTART:20270326T020000Z
+DTEND:20270326T044500Z
+SUMMARY:Golden Knights @ Canucks (Scripps Sports)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nCanuc
+ ks broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401893614
+URL:https://www.espn.com/nhl/game/_/gameId/401893614
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893630@sports-teams-calendar
+DTSTART:20270328T020000Z
+DTEND:20270328T044500Z
+SUMMARY:Golden Knights @ Flames (Scripps Sports)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nFlame
+ s broadcast: usually Sportsnet West (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893630
+URL:https://www.espn.com/nhl/game/_/gameId/401893630
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893653@sports-teams-calendar
+DTSTART:20270401T023000Z
+DTEND:20270401T051500Z
+SUMMARY:Golden Knights vs Canucks (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nCanuc
+ ks broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401893653
+URL:https://www.espn.com/nhl/game/_/gameId/401893653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893667@sports-teams-calendar
+DTSTART:20270403T020000Z
+DTEND:20270403T044500Z
+SUMMARY:Golden Knights vs Oilers (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nOiler
+ s broadcast: usually Sportsnet West (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893667
+URL:https://www.espn.com/nhl/game/_/gameId/401893667
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893677@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T044500Z
+SUMMARY:Golden Knights @ Mammoth (Scripps Sports)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nMammo
+ th broadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893677
+URL:https://www.espn.com/nhl/game/_/gameId/401893677
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893701@sports-teams-calendar
+DTSTART:20270407T023000Z
+DTEND:20270407T051500Z
+SUMMARY:Golden Knights vs Blues (ESPN / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893701
+URL:https://www.espn.com/nhl/game/_/gameId/401893701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893715@sports-teams-calendar
+DTSTART:20270409T020000Z
+DTEND:20270409T044500Z
+SUMMARY:Golden Knights @ Kings (Scripps Sports)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nKings
+  broadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893715
+URL:https://www.espn.com/nhl/game/_/gameId/401893715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893735@sports-teams-calendar
+DTSTART:20270411T023000Z
+DTEND:20270411T051500Z
+SUMMARY:Golden Knights vs Kings (Scripps Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nGolden Knights broadcast: Scripps Sports\nKings
+  broadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893735
+URL:https://www.espn.com/nhl/game/_/gameId/401893735
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

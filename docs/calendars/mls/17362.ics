@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minnesota United FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761921@sports-teams-calendar
+DTSTART:20261102T013000Z
+DTEND:20261102T033000Z
+SUMMARY:Minnesota @ LAFC (Apple TV)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761921
+URL:https://www.espn.com/soccer/match/_/gameId/761921
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761945@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:Minnesota vs San Jose (Apple TV)
+LOCATION:Allianz Field\, Saint Paul\, Minnesota
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761945
+URL:https://www.espn.com/soccer/match/_/gameId/761945
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932528@sports-teams-calendar
+DTSTART:20270228T200000Z
+DTEND:20270228T220000Z
+SUMMARY:Minnesota vs Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932528
+URL:https://www.espn.com/soccer/match/_/gameId/401932528
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932511@sports-teams-calendar
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Minnesota @ Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932511
+URL:https://www.espn.com/soccer/match/_/gameId/401932511
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932503@sports-teams-calendar
+DTSTART:20270313T180000Z
+DTEND:20270313T200000Z
+SUMMARY:Minnesota vs LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932503
+URL:https://www.espn.com/soccer/match/_/gameId/401932503
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932486@sports-teams-calendar
+DTSTART:20270318T020000Z
+DTEND:20270318T040000Z
+SUMMARY:Minnesota @ San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932486
+URL:https://www.espn.com/soccer/match/_/gameId/401932486
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932477@sports-teams-calendar
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+SUMMARY:Minnesota @ Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932477
+URL:https://www.espn.com/soccer/match/_/gameId/401932477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932470@sports-teams-calendar
+DTSTART:20270327T190000Z
+DTEND:20270327T210000Z
+SUMMARY:Minnesota vs San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932470
+URL:https://www.espn.com/soccer/match/_/gameId/401932470
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932441@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T040000Z
+SUMMARY:Minnesota @ LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932441
+URL:https://www.espn.com/soccer/match/_/gameId/401932441
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932434@sports-teams-calendar
+DTSTART:20270408T000000Z
+DTEND:20270408T020000Z
+SUMMARY:Minnesota vs Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932434
+URL:https://www.espn.com/soccer/match/_/gameId/401932434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932427@sports-teams-calendar
+DTSTART:20270410T210000Z
+DTEND:20270410T230000Z
+SUMMARY:Minnesota vs St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932427
+URL:https://www.espn.com/soccer/match/_/gameId/401932427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932406@sports-teams-calendar
+DTSTART:20270418T010000Z
+DTEND:20270418T030000Z
+SUMMARY:Minnesota @ Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932406
+URL:https://www.espn.com/soccer/match/_/gameId/401932406
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932389@sports-teams-calendar
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:Minnesota @ Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932389
+URL:https://www.espn.com/soccer/match/_/gameId/401932389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932381@sports-teams-calendar
+DTSTART:20270425T000000Z
+DTEND:20270425T020000Z
+SUMMARY:Minnesota vs Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932381
+URL:https://www.espn.com/soccer/match/_/gameId/401932381
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932364@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:Minnesota @ Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932364
+URL:https://www.espn.com/soccer/match/_/gameId/401932364
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932351@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:Minnesota vs Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932351
+URL:https://www.espn.com/soccer/match/_/gameId/401932351
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

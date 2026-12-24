@@ -1,0 +1,302 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Louis CITY SC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761944@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:St. Louis @ Houston (Apple TV)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761944
+URL:https://www.espn.com/soccer/match/_/gameId/761944
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933728@sports-teams-calendar
+DTSTART:20261124T011500Z
+DTEND:20261124T031500Z
+SUMMARY:St. Louis vs LAFC (FS1 / Fox One)
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · STL leads series 1-0\nhttps://www.espn.com/soccer/
+ match/_/gameId/401933728
+URL:https://www.espn.com/soccer/match/_/gameId/401933728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933726@sports-teams-calendar
+DTSTART:20261129T013000Z
+DTEND:20261129T033000Z
+SUMMARY:St. Louis @ LAFC (Apple TV)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Series
+  tied 1-1\nhttps://www.espn.com/soccer/match/_/gameId/401933726
+URL:https://www.espn.com/soccer/match/_/gameId/401933726
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933735@sports-teams-calendar
+DTSTART:20261203T013000Z
+DTEND:20261203T033000Z
+SUMMARY:St. Louis vs LAFC (Apple TV)
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · STL wi
+ n series 2-1\nhttps://www.espn.com/soccer/match/_/gameId/401933735
+URL:https://www.espn.com/soccer/match/_/gameId/401933735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401937600@sports-teams-calendar
+DTSTART:20261206T203000Z
+DTEND:20261206T223000Z
+SUMMARY:St. Louis @ Dallas (FS1 / Fox One)
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401937600
+URL:https://www.espn.com/soccer/match/_/gameId/401937600
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401938810@sports-teams-calendar
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:St. Louis @ Vancouver (Apple TV)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401938810
+URL:https://www.espn.com/soccer/match/_/gameId/401938810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950287@sports-teams-calendar
+DTSTART:20270218T030000Z
+DTEND:20270218T050000Z
+SUMMARY:St. Louis @ Motagua
+LOCATION:Estadio José de la Paz Herrera Uclés\, Estadio Nacional Chelato 
+ Uclés
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/401950
+ 287
+URL:https://www.espn.com/soccer/match/_/gameId/401950287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932546@sports-teams-calendar
+DTSTART:20270221T030000Z
+DTEND:20270221T050000Z
+SUMMARY:St. Louis @ LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932546
+URL:https://www.espn.com/soccer/match/_/gameId/401932546
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950306@sports-teams-calendar
+DTSTART:20270225T010000Z
+DTEND:20270225T030000Z
+SUMMARY:St. Louis vs Motagua
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/m
+ atch/_/gameId/401950306
+URL:https://www.espn.com/soccer/match/_/gameId/401950306
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932534@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:St. Louis vs Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932534
+URL:https://www.espn.com/soccer/match/_/gameId/401932534
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932519@sports-teams-calendar
+DTSTART:20270304T030000Z
+DTEND:20270304T050000Z
+SUMMARY:St. Louis @ Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932519
+URL:https://www.espn.com/soccer/match/_/gameId/401932519
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932510@sports-teams-calendar
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:St. Louis vs Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932510
+URL:https://www.espn.com/soccer/match/_/gameId/401932510
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932483@sports-teams-calendar
+DTSTART:20270320T210000Z
+DTEND:20270320T230000Z
+SUMMARY:St. Louis vs LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932483
+URL:https://www.espn.com/soccer/match/_/gameId/401932483
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932459@sports-teams-calendar
+DTSTART:20270328T010000Z
+DTEND:20270328T030000Z
+SUMMARY:St. Louis @ Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932459
+URL:https://www.espn.com/soccer/match/_/gameId/401932459
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932454@sports-teams-calendar
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:St. Louis vs Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932454
+URL:https://www.espn.com/soccer/match/_/gameId/401932454
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932445@sports-teams-calendar
+DTSTART:20270404T000000Z
+DTEND:20270404T020000Z
+SUMMARY:St. Louis @ Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932445
+URL:https://www.espn.com/soccer/match/_/gameId/401932445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932427@sports-teams-calendar
+DTSTART:20270410T210000Z
+DTEND:20270410T230000Z
+SUMMARY:St. Louis @ Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932427
+URL:https://www.espn.com/soccer/match/_/gameId/401932427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932408@sports-teams-calendar
+DTSTART:20270418T000000Z
+DTEND:20270418T020000Z
+SUMMARY:St. Louis vs Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932408
+URL:https://www.espn.com/soccer/match/_/gameId/401932408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932393@sports-teams-calendar
+DTSTART:20270422T000000Z
+DTEND:20270422T020000Z
+SUMMARY:St. Louis vs San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932393
+URL:https://www.espn.com/soccer/match/_/gameId/401932393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932377@sports-teams-calendar
+DTSTART:20270425T020000Z
+DTEND:20270425T040000Z
+SUMMARY:St. Louis @ San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932377
+URL:https://www.espn.com/soccer/match/_/gameId/401932377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932365@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:St. Louis @ Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932365
+URL:https://www.espn.com/soccer/match/_/gameId/401932365
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932347@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:St. Louis vs Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932347
+URL:https://www.espn.com/soccer/match/_/gameId/401932347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941661@sports-teams-calendar
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:St. Louis vs León
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941661
+URL:https://www.espn.com/soccer/match/_/gameId/401941661
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941653@sports-teams-calendar
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:St. Louis @ UNAM
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941653
+URL:https://www.espn.com/soccer/match/_/gameId/401941653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941600@sports-teams-calendar
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:St. Louis vs Atl. San Luis
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941600
+URL:https://www.espn.com/soccer/match/_/gameId/401941600
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

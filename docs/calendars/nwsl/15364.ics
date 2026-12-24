@@ -1,0 +1,417 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gotham FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854034@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Gotham vs Utah (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNWSL
+ \nhttps://www.espn.com/soccer/match/_/gameId/401854034
+URL:https://www.espn.com/soccer/match/_/gameId/401854034
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932958@sports-teams-calendar
+DTSTART:20261108T173000Z
+DTEND:20261108T193000Z
+SUMMARY:Gotham vs Seattle (ABC / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
+ SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1932958
+URL:https://www.espn.com/soccer/match/_/gameId/401932958
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401933740@sports-teams-calendar
+DTSTART:20261115T200000Z
+DTEND:20261115T220000Z
+SUMMARY:Gotham vs Kansas City (ABC / ESPN app)
+LOCATION:Icahn Stadium\, New York City\, New York
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
+ SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1933740
+URL:https://www.espn.com/soccer/match/_/gameId/401933740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401938975@sports-teams-calendar
+DTSTART:20270207T013000Z
+DTEND:20270207T033000Z
+SUMMARY:Gotham @ Kansas City (Prime Video)
+LOCATION:Q2 Stadium\, Austin\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL · NWSL Challenge
+  Cup\nhttps://www.espn.com/soccer/match/_/gameId/401938975
+URL:https://www.espn.com/soccer/match/_/gameId/401938975
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943799@sports-teams-calendar
+DTSTART:20270213T030000Z
+DTEND:20270213T050000Z
+SUMMARY:Gotham @ San Diego (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943799
+URL:https://www.espn.com/soccer/match/_/gameId/401943799
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943836@sports-teams-calendar
+DTSTART:20270220T233000Z
+DTEND:20270221T013000Z
+SUMMARY:Gotham vs North Carolina (ION)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943836
+URL:https://www.espn.com/soccer/match/_/gameId/401943836
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943830@sports-teams-calendar
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+SUMMARY:Gotham @ Washington (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943830
+URL:https://www.espn.com/soccer/match/_/gameId/401943830
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943823@sports-teams-calendar
+DTSTART:20270321T163000Z
+DTEND:20270321T183000Z
+SUMMARY:Gotham vs San Diego (ESPN2 / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943823
+URL:https://www.espn.com/soccer/match/_/gameId/401943823
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943821@sports-teams-calendar
+DTSTART:20270327T003000Z
+DTEND:20270327T023000Z
+SUMMARY:Gotham @ Houston (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943821
+URL:https://www.espn.com/soccer/match/_/gameId/401943821
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943783@sports-teams-calendar
+DTSTART:20270331T230000Z
+DTEND:20270401T010000Z
+SUMMARY:Gotham @ North Carolina (NWSL+)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943783
+URL:https://www.espn.com/soccer/match/_/gameId/401943783
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943814@sports-teams-calendar
+DTSTART:20270403T223000Z
+DTEND:20270404T003000Z
+SUMMARY:Gotham vs Boston (ION)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943814
+URL:https://www.espn.com/soccer/match/_/gameId/401943814
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943779@sports-teams-calendar
+DTSTART:20270410T223000Z
+DTEND:20270411T003000Z
+SUMMARY:Gotham vs Utah (ION)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943779
+URL:https://www.espn.com/soccer/match/_/gameId/401943779
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943773@sports-teams-calendar
+DTSTART:20270502T163000Z
+DTEND:20270502T183000Z
+SUMMARY:Gotham vs Seattle (ESPN2 / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943773
+URL:https://www.espn.com/soccer/match/_/gameId/401943773
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943748@sports-teams-calendar
+DTSTART:20270505T230000Z
+DTEND:20270506T010000Z
+SUMMARY:Gotham vs Houston (NWSL+)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943748
+URL:https://www.espn.com/soccer/match/_/gameId/401943748
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943746@sports-teams-calendar
+DTSTART:20270508T170000Z
+DTEND:20270508T190000Z
+SUMMARY:Gotham @ Boston (CBS / Paramount+)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943746
+URL:https://www.espn.com/soccer/match/_/gameId/401943746
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943763@sports-teams-calendar
+DTSTART:20270514T230000Z
+DTEND:20270515T010000Z
+SUMMARY:Gotham @ Louisville (NWSL+)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943763
+URL:https://www.espn.com/soccer/match/_/gameId/401943763
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943742@sports-teams-calendar
+DTSTART:20270518T230000Z
+DTEND:20270519T010000Z
+SUMMARY:Gotham vs Chicago (NWSL+)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943742
+URL:https://www.espn.com/soccer/match/_/gameId/401943742
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943738@sports-teams-calendar
+DTSTART:20270522T000000Z
+DTEND:20270522T020000Z
+SUMMARY:Gotham vs Denver (Prime Video)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943738
+URL:https://www.espn.com/soccer/match/_/gameId/401943738
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943730@sports-teams-calendar
+DTSTART:20270529T010000Z
+DTEND:20270529T030000Z
+SUMMARY:Gotham @ Utah (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943730
+URL:https://www.espn.com/soccer/match/_/gameId/401943730
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943724@sports-teams-calendar
+DTSTART:20270602T230000Z
+DTEND:20270603T010000Z
+SUMMARY:Gotham @ Orlando (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943724
+URL:https://www.espn.com/soccer/match/_/gameId/401943724
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943705@sports-teams-calendar
+DTSTART:20270605T160000Z
+DTEND:20270605T180000Z
+SUMMARY:Gotham vs Portland (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943705
+URL:https://www.espn.com/soccer/match/_/gameId/401943705
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943699@sports-teams-calendar
+DTSTART:20270731T020000Z
+DTEND:20270731T040000Z
+SUMMARY:Gotham @ Bay (CBS Sports Network)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943699
+URL:https://www.espn.com/soccer/match/_/gameId/401943699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943693@sports-teams-calendar
+DTSTART:20270807T180000Z
+DTEND:20270807T200000Z
+SUMMARY:Gotham @ Denver (ABC / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Unlimited\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943693
+URL:https://www.espn.com/soccer/match/_/gameId/401943693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943689@sports-teams-calendar
+DTSTART:20270814T200000Z
+DTEND:20270814T220000Z
+SUMMARY:Gotham @ Angel City (CBS / Paramount+)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943689
+URL:https://www.espn.com/soccer/match/_/gameId/401943689
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943685@sports-teams-calendar
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Gotham vs Washington (CBS Sports Network)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nStart time not 
+ set yet\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943685
+URL:https://www.espn.com/soccer/match/_/gameId/401943685
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943673@sports-teams-calendar
+DTSTART:20270829T180000Z
+DTEND:20270829T200000Z
+SUMMARY:Gotham vs Kansas City (CBS / Paramount+)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943673
+URL:https://www.espn.com/soccer/match/_/gameId/401943673
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943653@sports-teams-calendar
+DTSTART:20270905T180000Z
+DTEND:20270905T200000Z
+SUMMARY:Gotham @ Chicago (NWSL+)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943653
+URL:https://www.espn.com/soccer/match/_/gameId/401943653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943646@sports-teams-calendar
+DTSTART:20270912T004500Z
+DTEND:20270912T024500Z
+SUMMARY:Gotham @ Portland (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943646
+URL:https://www.espn.com/soccer/match/_/gameId/401943646
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943640@sports-teams-calendar
+DTSTART:20270919T004500Z
+DTEND:20270919T024500Z
+SUMMARY:Gotham @ Seattle (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943640
+URL:https://www.espn.com/soccer/match/_/gameId/401943640
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943633@sports-teams-calendar
+DTSTART:20270926T210000Z
+DTEND:20270926T230000Z
+SUMMARY:Gotham vs Angel City (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943633
+URL:https://www.espn.com/soccer/match/_/gameId/401943633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943628@sports-teams-calendar
+DTSTART:20271003T230000Z
+DTEND:20271004T010000Z
+SUMMARY:Gotham vs Louisville (Roku)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943628
+URL:https://www.espn.com/soccer/match/_/gameId/401943628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943623@sports-teams-calendar
+DTSTART:20271017T210000Z
+DTEND:20271017T230000Z
+SUMMARY:Gotham vs Orlando (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943623
+URL:https://www.espn.com/soccer/match/_/gameId/401943623
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943588@sports-teams-calendar
+DTSTART:20271023T223000Z
+DTEND:20271024T003000Z
+SUMMARY:Gotham @ Kansas City (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943588
+URL:https://www.espn.com/soccer/match/_/gameId/401943588
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943617@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Gotham vs Bay
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943617
+URL:https://www.espn.com/soccer/match/_/gameId/401943617
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

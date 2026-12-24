@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Denver Broncos
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873033@sports-teams-calendar
+DTSTART:20261101T212500Z
+DTEND:20261102T004000Z
+SUMMARY:Broncos vs Chiefs (CBS / Paramount+)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873033
+URL:https://www.espn.com/nfl/game/_/gameId/401873033
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873041@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T211500Z
+SUMMARY:Broncos @ Panthers (CBS / Paramount+)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873041
+URL:https://www.espn.com/nfl/game/_/gameId/401873041
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873075@sports-teams-calendar
+DTSTART:20261122T212500Z
+DTEND:20261123T004000Z
+SUMMARY:Broncos vs Raiders (CBS / Paramount+)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873075
+URL:https://www.espn.com/nfl/game/_/gameId/401873075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873083@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T231500Z
+SUMMARY:Broncos @ Steelers (Prime Video)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873083
+URL:https://www.espn.com/nfl/game/_/gameId/401873083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873103@sports-teams-calendar
+DTSTART:20261206T210500Z
+DTEND:20261207T002000Z
+SUMMARY:Broncos vs Dolphins (Fox / Fox One)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73103
+URL:https://www.espn.com/nfl/game/_/gameId/401873103
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873112@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T211500Z
+SUMMARY:Broncos @ Jets (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873112
+URL:https://www.espn.com/nfl/game/_/gameId/401873112
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873137@sports-teams-calendar
+DTSTART:20261220T212500Z
+DTEND:20261221T004000Z
+SUMMARY:Broncos @ Raiders (CBS / Paramount+)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873137
+URL:https://www.espn.com/nfl/game/_/gameId/401873137
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873142@sports-teams-calendar
+DTSTART:20261225T213000Z
+DTEND:20261226T004500Z
+SUMMARY:Broncos vs Bills (Netflix)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: Netflix\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873142
+URL:https://www.espn.com/nfl/game/_/gameId/401873142
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873157@sports-teams-calendar
+DTSTART:20270104T012000Z
+DTEND:20270104T043500Z
+SUMMARY:Broncos @ Patriots (NBC / Peacock)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873157
+URL:https://www.espn.com/nfl/game/_/gameId/401873157
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873179@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Broncos vs Chargers
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873179
+URL:https://www.espn.com/nfl/game/_/gameId/401873179
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

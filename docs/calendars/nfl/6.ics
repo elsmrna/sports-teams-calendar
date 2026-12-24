@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dallas Cowboys
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873024@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Cowboys vs Cardinals (Fox / Fox One)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73024
+URL:https://www.espn.com/nfl/game/_/gameId/401873024
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873040@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T211500Z
+SUMMARY:Cowboys @ Colts (Fox / Fox One)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73040
+URL:https://www.espn.com/nfl/game/_/gameId/401873040
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873063@sports-teams-calendar
+DTSTART:20261115T212500Z
+DTEND:20261116T004000Z
+SUMMARY:Cowboys vs 49ers (Fox / Fox One)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73063
+URL:https://www.espn.com/nfl/game/_/gameId/401873063
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873073@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T211500Z
+SUMMARY:Cowboys vs Titans (Fox / Fox One)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73073
+URL:https://www.espn.com/nfl/game/_/gameId/401873073
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873080@sports-teams-calendar
+DTSTART:20261126T213000Z
+DTEND:20261127T004500Z
+SUMMARY:Cowboys vs Eagles (Fox / Fox One)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73080
+URL:https://www.espn.com/nfl/game/_/gameId/401873080
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873108@sports-teams-calendar
+DTSTART:20261208T011500Z
+DTEND:20261208T043000Z
+SUMMARY:Cowboys @ Seahawks (ESPN / ESPN app)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ABC\nStreaming app: ESPN app\n
+ \nNFL\nhttps://www.espn.com/nfl/game/_/gameId/401873108
+URL:https://www.espn.com/nfl/game/_/gameId/401873108
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873136@sports-teams-calendar
+DTSTART:20261220T212500Z
+DTEND:20261221T004000Z
+SUMMARY:Cowboys @ Rams (CBS / Paramount+)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873136
+URL:https://www.espn.com/nfl/game/_/gameId/401873136
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873154@sports-teams-calendar
+DTSTART:20261228T012000Z
+DTEND:20261228T043500Z
+SUMMARY:Cowboys vs Jaguars (NBC / Peacock)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873154
+URL:https://www.espn.com/nfl/game/_/gameId/401873154
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873165@sports-teams-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T211500Z
+SUMMARY:Cowboys vs Giants (Fox / Fox One)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73165
+URL:https://www.espn.com/nfl/game/_/gameId/401873165
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873175@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Cowboys @ Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873175
+URL:https://www.espn.com/nfl/game/_/gameId/401873175
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

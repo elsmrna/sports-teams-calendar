@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Diego FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761947@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:San Diego vs Kansas City (Apple TV)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761947
+URL:https://www.espn.com/soccer/match/_/gameId/761947
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932542@sports-teams-calendar
+DTSTART:20270222T000000Z
+DTEND:20270222T020000Z
+SUMMARY:San Diego @ LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932542
+URL:https://www.espn.com/soccer/match/_/gameId/401932542
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932529@sports-teams-calendar
+DTSTART:20270228T030000Z
+DTEND:20270228T050000Z
+SUMMARY:San Diego vs Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932529
+URL:https://www.espn.com/soccer/match/_/gameId/401932529
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932334@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T050000Z
+SUMMARY:San Diego vs Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932334
+URL:https://www.espn.com/soccer/match/_/gameId/401932334
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932504@sports-teams-calendar
+DTSTART:20270311T030000Z
+DTEND:20270311T050000Z
+SUMMARY:San Diego @ Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932504
+URL:https://www.espn.com/soccer/match/_/gameId/401932504
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932492@sports-teams-calendar
+DTSTART:20270314T020000Z
+DTEND:20270314T040000Z
+SUMMARY:San Diego @ Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932492
+URL:https://www.espn.com/soccer/match/_/gameId/401932492
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932474@sports-teams-calendar
+DTSTART:20270321T020000Z
+DTEND:20270321T040000Z
+SUMMARY:San Diego vs Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932474
+URL:https://www.espn.com/soccer/match/_/gameId/401932474
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932470@sports-teams-calendar
+DTSTART:20270327T190000Z
+DTEND:20270327T210000Z
+SUMMARY:San Diego @ Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932470
+URL:https://www.espn.com/soccer/match/_/gameId/401932470
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932433@sports-teams-calendar
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+SUMMARY:San Diego vs Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932433
+URL:https://www.espn.com/soccer/match/_/gameId/401932433
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932506@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:San Diego vs Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nStart time not set yet\n\
+ nMLS\nhttps://www.espn.com/soccer/match/_/gameId/401932506
+URL:https://www.espn.com/soccer/match/_/gameId/401932506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932404@sports-teams-calendar
+DTSTART:20270418T020000Z
+DTEND:20270418T040000Z
+SUMMARY:San Diego @ San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932404
+URL:https://www.espn.com/soccer/match/_/gameId/401932404
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932395@sports-teams-calendar
+DTSTART:20270422T000000Z
+DTEND:20270422T020000Z
+SUMMARY:San Diego @ Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932395
+URL:https://www.espn.com/soccer/match/_/gameId/401932395
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932377@sports-teams-calendar
+DTSTART:20270425T020000Z
+DTEND:20270425T040000Z
+SUMMARY:San Diego vs St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932377
+URL:https://www.espn.com/soccer/match/_/gameId/401932377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932361@sports-teams-calendar
+DTSTART:20270502T020000Z
+DTEND:20270502T040000Z
+SUMMARY:San Diego vs LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932361
+URL:https://www.espn.com/soccer/match/_/gameId/401932361
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932353@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:San Diego @ Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932353
+URL:https://www.espn.com/soccer/match/_/gameId/401932353
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

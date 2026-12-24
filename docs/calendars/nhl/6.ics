@@ -1,0 +1,956 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Edmonton Oilers
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892627@sports-teams-calendar
+DTSTART:20261101T230000Z
+DTEND:20261102T014500Z
+SUMMARY:Oilers @ Rangers (NHL Network)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nOilers broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nRangers broadcast: MSG\n\n
+ NHL\nhttps://www.espn.com/nhl/game/_/gameId/401892627
+URL:https://www.espn.com/nhl/game/_/gameId/401892627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892636@sports-teams-calendar
+DTSTART:20261104T003000Z
+DTEND:20261104T031500Z
+SUMMARY:Oilers @ Devils (Disney+ / ESPN+)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892636
+URL:https://www.espn.com/nhl/game/_/gameId/401892636
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892657@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T034500Z
+SUMMARY:Oilers vs Ducks (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nDucks broadcast: Prime Video (Local)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892657
+URL:https://www.espn.com/nhl/game/_/gameId/401892657
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892673@sports-teams-calendar
+DTSTART:20261108T030000Z
+DTEND:20261108T054500Z
+SUMMARY:Oilers vs Canucks (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nCanucks broadcast: usually Sportsnet Pacific (not
+  confirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401892673
+URL:https://www.espn.com/nhl/game/_/gameId/401892673
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892680@sports-teams-calendar
+DTSTART:20261110T010000Z
+DTEND:20261110T034500Z
+SUMMARY:Oilers vs Rangers (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nRangers broadcast: MSG\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892680
+URL:https://www.espn.com/nhl/game/_/gameId/401892680
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892692@sports-teams-calendar
+DTSTART:20261112T020000Z
+DTEND:20261112T044500Z
+SUMMARY:Oilers vs Flyers (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nFlyers broadcast: NBC Sports Philadelphia\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892692
+URL:https://www.espn.com/nhl/game/_/gameId/401892692
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892710@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T024500Z
+SUMMARY:Oilers @ Maple Leafs (NHL Network)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nOilers broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nMaple Leafs broadcast: usu
+ ally TSN4\, Sportsnet Ontario (not confirmed for this game)\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892710
+URL:https://www.espn.com/nhl/game/_/gameId/401892710
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892721@sports-teams-calendar
+DTSTART:20261116T003000Z
+DTEND:20261116T031500Z
+SUMMARY:Oilers @ Flyers (usually Sportsnet West)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nFlyers broadcast: NBC Sports Philadelphia\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892721
+URL:https://www.espn.com/nhl/game/_/gameId/401892721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892730@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T024500Z
+SUMMARY:Oilers @ Panthers (usually Sportsnet West)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nPanthers broadcast: Scripps Sports\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01892730
+URL:https://www.espn.com/nhl/game/_/gameId/401892730
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892744@sports-teams-calendar
+DTSTART:20261120T003000Z
+DTEND:20261120T031500Z
+SUMMARY:Oilers @ Lightning (Disney+ / ESPN+)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892744
+URL:https://www.espn.com/nhl/game/_/gameId/401892744
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892754@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T204500Z
+SUMMARY:Oilers @ Hurricanes (NHL Network)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nOilers broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nHurricanes broadcast: CARN
+ HL\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892754
+URL:https://www.espn.com/nhl/game/_/gameId/401892754
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892770@sports-teams-calendar
+DTSTART:20261123T000000Z
+DTEND:20261123T024500Z
+SUMMARY:Oilers @ Blues (usually Sportsnet West)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlues broadcast: Blues App\, BN+\nOutside both te
+ ams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401
+ 892770
+URL:https://www.espn.com/nhl/game/_/gameId/401892770
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892780@sports-teams-calendar
+DTSTART:20261125T010000Z
+DTEND:20261125T034500Z
+SUMMARY:Oilers vs Golden Knights (TNT / HBO Max)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401892780
+URL:https://www.espn.com/nhl/game/_/gameId/401892780
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892809@sports-teams-calendar
+DTSTART:20261128T010000Z
+DTEND:20261128T034500Z
+SUMMARY:Oilers vs Kraken (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nKraken broadcast: KONG\, Prime Video (Local)\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401892809
+URL:https://www.espn.com/nhl/game/_/gameId/401892809
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892822@sports-teams-calendar
+DTSTART:20261129T030000Z
+DTEND:20261129T054500Z
+SUMMARY:Oilers @ Kraken (usually Sportsnet West)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nKraken broadcast: KONG\, Prime Video (Local)\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401892822
+URL:https://www.espn.com/nhl/game/_/gameId/401892822
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892836@sports-teams-calendar
+DTSTART:20261202T010000Z
+DTEND:20261202T034500Z
+SUMMARY:Oilers vs Sabres (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nSabres broadcast: MSGB\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892836
+URL:https://www.espn.com/nhl/game/_/gameId/401892836
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892851@sports-teams-calendar
+DTSTART:20261204T010000Z
+DTEND:20261204T034500Z
+SUMMARY:Oilers vs Capitals (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nCapitals broadcast: Monumental Sports Network\, M
+ NMT2\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/
+ nhl/game/_/gameId/401892851
+URL:https://www.espn.com/nhl/game/_/gameId/401892851
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892874@sports-teams-calendar
+DTSTART:20261207T000000Z
+DTEND:20261207T024500Z
+SUMMARY:Oilers @ Blackhawks (usually Sportsnet West)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlackhawks broadcast: CHSN\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892874
+URL:https://www.espn.com/nhl/game/_/gameId/401892874
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892889@sports-teams-calendar
+DTSTART:20261209T010000Z
+DTEND:20261209T034500Z
+SUMMARY:Oilers @ Wild (TNT / HBO Max)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401892889
+URL:https://www.espn.com/nhl/game/_/gameId/401892889
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892894@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T024500Z
+SUMMARY:Oilers @ Sabres (usually Sportsnet West)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nSabres broadcast: MSGB\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892894
+URL:https://www.espn.com/nhl/game/_/gameId/401892894
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892915@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T024500Z
+SUMMARY:Oilers @ Senators (NHL Network)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nOilers broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nSenators broadcast: usuall
+ y TSN5\, RDS (not confirmed for this game)\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401892915
+URL:https://www.espn.com/nhl/game/_/gameId/401892915
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892928@sports-teams-calendar
+DTSTART:20261215T003000Z
+DTEND:20261215T031500Z
+SUMMARY:Oilers @ Canadiens (usually Sportsnet West)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nCanadiens broadcast: usually TSN2\, RDS (not conf
+ irmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401892928
+URL:https://www.espn.com/nhl/game/_/gameId/401892928
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892952@sports-teams-calendar
+DTSTART:20261218T010000Z
+DTEND:20261218T034500Z
+SUMMARY:Oilers vs Stars (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nStars broadcast: Prime Video (Local)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892952
+URL:https://www.espn.com/nhl/game/_/gameId/401892952
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892963@sports-teams-calendar
+DTSTART:20261219T203000Z
+DTEND:20261219T231500Z
+SUMMARY:Oilers vs Mammoth (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nMammoth broadcast: Utah 16\, Mammoth+\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401892963
+URL:https://www.espn.com/nhl/game/_/gameId/401892963
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892976@sports-teams-calendar
+DTSTART:20261221T000000Z
+DTEND:20261221T024500Z
+SUMMARY:Oilers vs Ducks (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nDucks broadcast: KCOP\, Prime Video (Local)\, Fox
+  11 Plus\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.
+ com/nhl/game/_/gameId/401892976
+URL:https://www.espn.com/nhl/game/_/gameId/401892976
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893006@sports-teams-calendar
+DTSTART:20261227T230000Z
+DTEND:20261228T014500Z
+SUMMARY:Oilers @ Blue Jackets (usually Sportsnet West)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlue Jackets broadcast: CBJNHL\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 3006
+URL:https://www.espn.com/nhl/game/_/gameId/401893006
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893015@sports-teams-calendar
+DTSTART:20261229T000000Z
+DTEND:20261229T024500Z
+SUMMARY:Oilers @ Capitals (usually Sportsnet West)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nCapitals broadcast: Monumental Sports Network\nOu
+ tside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game
+ /_/gameId/401893015
+URL:https://www.espn.com/nhl/game/_/gameId/401893015
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893032@sports-teams-calendar
+DTSTART:20261231T003000Z
+DTEND:20261231T031500Z
+SUMMARY:Oilers @ Bruins (usually Sportsnet West)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBruins broadcast: NESN\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893032
+URL:https://www.espn.com/nhl/game/_/gameId/401893032
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893047@sports-teams-calendar
+DTSTART:20270102T203000Z
+DTEND:20270102T231500Z
+SUMMARY:Oilers @ Red Wings (usually Sportsnet West)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nRed Wings broadcast: DSN\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893047
+URL:https://www.espn.com/nhl/game/_/gameId/401893047
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893061@sports-teams-calendar
+DTSTART:20270103T200000Z
+DTEND:20270103T224500Z
+SUMMARY:Oilers @ Penguins (usually Sportsnet West)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nPenguins broadcast: usually SportsNet Pittsburgh 
+ (not confirmed for this game)\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401893061
+URL:https://www.espn.com/nhl/game/_/gameId/401893061
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893076@sports-teams-calendar
+DTSTART:20270106T003000Z
+DTEND:20270106T031500Z
+SUMMARY:Oilers @ Predators (Disney+ / ESPN+)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893076
+URL:https://www.espn.com/nhl/game/_/gameId/401893076
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893093@sports-teams-calendar
+DTSTART:20270108T010000Z
+DTEND:20270108T034500Z
+SUMMARY:Oilers vs Panthers (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nPanthers broadcast: Scripps Sports\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893093
+URL:https://www.espn.com/nhl/game/_/gameId/401893093
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893103@sports-teams-calendar
+DTSTART:20270109T203000Z
+DTEND:20270109T231500Z
+SUMMARY:Oilers vs Islanders (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nIslanders broadcast: MSGSN\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893103
+URL:https://www.espn.com/nhl/game/_/gameId/401893103
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893118@sports-teams-calendar
+DTSTART:20270112T013000Z
+DTEND:20270112T041500Z
+SUMMARY:Oilers vs Lightning (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nLightning broadcast: The Spot - MTN\nOutside both
+  teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/
+ 401893118
+URL:https://www.espn.com/nhl/game/_/gameId/401893118
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893133@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T044500Z
+SUMMARY:Oilers vs Sharks (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nSharks broadcast: NBC Sports Bay Area\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893133
+URL:https://www.espn.com/nhl/game/_/gameId/401893133
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893148@sports-teams-calendar
+DTSTART:20270116T010000Z
+DTEND:20270116T034500Z
+SUMMARY:Oilers vs Blue Jackets (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlue Jackets broadcast: CBJNHL\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 3148
+URL:https://www.espn.com/nhl/game/_/gameId/401893148
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893167@sports-teams-calendar
+DTSTART:20270118T000000Z
+DTEND:20270118T024500Z
+SUMMARY:Oilers vs Jets (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nJets broadcast: usually TSN3 (not confirmed for t
+ his game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401893167
+URL:https://www.espn.com/nhl/game/_/gameId/401893167
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893189@sports-teams-calendar
+DTSTART:20270121T030000Z
+DTEND:20270121T054500Z
+SUMMARY:Oilers @ Golden Knights (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893189
+URL:https://www.espn.com/nhl/game/_/gameId/401893189
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893199@sports-teams-calendar
+DTSTART:20270122T030000Z
+DTEND:20270122T054500Z
+SUMMARY:Oilers @ Kings (usually Sportsnet West)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nKings broadcast: ABTV\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893199
+URL:https://www.espn.com/nhl/game/_/gameId/401893199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893215@sports-teams-calendar
+DTSTART:20270124T030000Z
+DTEND:20270124T054500Z
+SUMMARY:Oilers @ Sharks (usually Sportsnet West)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nSharks broadcast: NBC Sports Bay Area\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893215
+URL:https://www.espn.com/nhl/game/_/gameId/401893215
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893237@sports-teams-calendar
+DTSTART:20270127T020000Z
+DTEND:20270127T044500Z
+SUMMARY:Oilers @ Avalanche (usually Sportsnet West)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nAvalanche broadcast: Altitude Sports\, KTVD-TV (M
+ y20)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/
+ nhl/game/_/gameId/401893237
+URL:https://www.espn.com/nhl/game/_/gameId/401893237
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893248@sports-teams-calendar
+DTSTART:20270129T020000Z
+DTEND:20270129T044500Z
+SUMMARY:Oilers vs Devils (Sportsnet East / TNT)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ Oilers broadcast: Sportsnet East\, Sportsnet Oilers\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893248
+URL:https://www.espn.com/nhl/game/_/gameId/401893248
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893266@sports-teams-calendar
+DTSTART:20270131T000000Z
+DTEND:20270131T024500Z
+SUMMARY:Oilers vs Canadiens (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nCanadiens broadcast: usually TSN2\, RDS (not conf
+ irmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893266
+URL:https://www.espn.com/nhl/game/_/gameId/401893266
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893284@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T044500Z
+SUMMARY:Oilers vs Golden Knights (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nGolden Knights broadcast: Scripps Sports\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893284
+URL:https://www.espn.com/nhl/game/_/gameId/401893284
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893302@sports-teams-calendar
+DTSTART:20270213T010000Z
+DTEND:20270213T034500Z
+SUMMARY:Oilers vs Blues (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlues broadcast: Blues App\, BN+\nOutside both te
+ ams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401
+ 893302
+URL:https://www.espn.com/nhl/game/_/gameId/401893302
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893314@sports-teams-calendar
+DTSTART:20270214T000000Z
+DTEND:20270214T024500Z
+SUMMARY:Oilers vs Penguins (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nPenguins broadcast: usually SportsNet Pittsburgh 
+ (not confirmed for this game)\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401893314
+URL:https://www.espn.com/nhl/game/_/gameId/401893314
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893341@sports-teams-calendar
+DTSTART:20270218T020000Z
+DTEND:20270218T044500Z
+SUMMARY:Oilers vs Avalanche (TNT / HBO Max)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\nAvalanch
+ e broadcast: Altitude Sports\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893341
+URL:https://www.espn.com/nhl/game/_/gameId/401893341
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893357@sports-teams-calendar
+DTSTART:20270220T010000Z
+DTEND:20270220T034500Z
+SUMMARY:Oilers vs Bruins (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nht
+ tps://www.espn.com/nhl/game/_/gameId/401893357
+URL:https://www.espn.com/nhl/game/_/gameId/401893357
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893379@sports-teams-calendar
+DTSTART:20270223T003000Z
+DTEND:20270223T031500Z
+SUMMARY:Oilers vs Senators (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nSenators broadcast: usually TSN5\, RDS (not confi
+ rmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893379
+URL:https://www.espn.com/nhl/game/_/gameId/401893379
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893400@sports-teams-calendar
+DTSTART:20270226T010000Z
+DTEND:20270226T034500Z
+SUMMARY:Oilers @ Predators (usually Sportsnet West)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nPredators broadcast: Scripps Sports\nOutside both
+  teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/
+ 401893400
+URL:https://www.espn.com/nhl/game/_/gameId/401893400
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893411@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T224500Z
+SUMMARY:Oilers @ Stars (usually Sportsnet West)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nStars broadcast: Prime Video (Local)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401893411
+URL:https://www.espn.com/nhl/game/_/gameId/401893411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893431@sports-teams-calendar
+DTSTART:20270302T013000Z
+DTEND:20270302T041500Z
+SUMMARY:Oilers @ Blackhawks (usually Sportsnet West)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlackhawks broadcast: CHSN\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893431
+URL:https://www.espn.com/nhl/game/_/gameId/401893431
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893443@sports-teams-calendar
+DTSTART:20270304T013000Z
+DTEND:20270304T041500Z
+SUMMARY:Oilers @ Flames (usually Sportsnet West)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nFlames broadcast: usually Sportsnet West (not con
+ firmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893443
+URL:https://www.espn.com/nhl/game/_/gameId/401893443
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893469@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T054500Z
+SUMMARY:Oilers vs Blackhawks (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlackhawks broadcast: CHSN\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893469
+URL:https://www.espn.com/nhl/game/_/gameId/401893469
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893491@sports-teams-calendar
+DTSTART:20270310T010000Z
+DTEND:20270310T034500Z
+SUMMARY:Oilers vs Kings (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nKings broadcast: ABTV\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893491
+URL:https://www.espn.com/nhl/game/_/gameId/401893491
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893504@sports-teams-calendar
+DTSTART:20270312T010000Z
+DTEND:20270312T034500Z
+SUMMARY:Oilers vs Predators (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nPredators broadcast: Scripps Sports\nOutside both
+  teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/
+ 401893504
+URL:https://www.espn.com/nhl/game/_/gameId/401893504
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893524@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T054500Z
+SUMMARY:Oilers @ Kraken (usually Sportsnet West)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nKraken broadcast: KONG\, Prime Video (Local)\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401893524
+URL:https://www.espn.com/nhl/game/_/gameId/401893524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893534@sports-teams-calendar
+DTSTART:20270316T013000Z
+DTEND:20270316T041500Z
+SUMMARY:Oilers @ Avalanche (ESPN / ESPN app)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893534
+URL:https://www.espn.com/nhl/game/_/gameId/401893534
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893559@sports-teams-calendar
+DTSTART:20270319T010000Z
+DTEND:20270319T034500Z
+SUMMARY:Oilers vs Blues (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nBlues broadcast: Blues App\, BN+\nOutside both te
+ ams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401
+ 893559
+URL:https://www.espn.com/nhl/game/_/gameId/401893559
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893568@sports-teams-calendar
+DTSTART:20270320T193000Z
+DTEND:20270320T221500Z
+SUMMARY:Oilers vs Stars (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nStars broadcast: Prime Video (Local)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401893568
+URL:https://www.espn.com/nhl/game/_/gameId/401893568
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893583@sports-teams-calendar
+DTSTART:20270322T010000Z
+DTEND:20270322T034500Z
+SUMMARY:Oilers @ Canucks (usually Sportsnet West)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nCanucks broadcast: usually Sportsnet Pacific (not
+  confirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893583
+URL:https://www.espn.com/nhl/game/_/gameId/401893583
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893596@sports-teams-calendar
+DTSTART:20270324T010000Z
+DTEND:20270324T034500Z
+SUMMARY:Oilers @ Flames (usually Sportsnet West)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nFlames broadcast: usually Sportsnet West (not con
+ firmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893596
+URL:https://www.espn.com/nhl/game/_/gameId/401893596
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893611@sports-teams-calendar
+DTSTART:20270326T010000Z
+DTEND:20270326T034500Z
+SUMMARY:Oilers @ Wild (ESPN / ESPN app)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893611
+URL:https://www.espn.com/nhl/game/_/gameId/401893611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893618@sports-teams-calendar
+DTSTART:20270327T193000Z
+DTEND:20270327T221500Z
+SUMMARY:Oilers vs Kings (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nKings broadcast: ABTV\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893618
+URL:https://www.espn.com/nhl/game/_/gameId/401893618
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893651@sports-teams-calendar
+DTSTART:20270401T003000Z
+DTEND:20270401T031500Z
+SUMMARY:Oilers vs Sharks (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nSharks broadcast: NBC Sports Bay Area\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893651
+URL:https://www.espn.com/nhl/game/_/gameId/401893651
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893667@sports-teams-calendar
+DTSTART:20270403T020000Z
+DTEND:20270403T044500Z
+SUMMARY:Oilers @ Golden Knights (usually Sportsnet West)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nGolden Knights broadcast: Scripps Sports\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893667
+URL:https://www.espn.com/nhl/game/_/gameId/401893667
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893679@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T044500Z
+SUMMARY:Oilers @ Ducks (usually Sportsnet West)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nDucks broadcast: KCOP\, Prime Video (Local)\, Fox
+  11 Plus\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.
+ com/nhl/game/_/gameId/401893679
+URL:https://www.espn.com/nhl/game/_/gameId/401893679
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893692@sports-teams-calendar
+DTSTART:20270406T013000Z
+DTEND:20270406T041500Z
+SUMMARY:Oilers vs Flames (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nFlames broadcast: usually Sportsnet West (not con
+ firmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893692
+URL:https://www.espn.com/nhl/game/_/gameId/401893692
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893705@sports-teams-calendar
+DTSTART:20270408T000000Z
+DTEND:20270408T024500Z
+SUMMARY:Oilers @ Jets (usually Sportsnet West)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nJets broadcast: usually TSN3 (not confirmed for t
+ his game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401893705
+URL:https://www.espn.com/nhl/game/_/gameId/401893705
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893734@sports-teams-calendar
+DTSTART:20270411T020000Z
+DTEND:20270411T044500Z
+SUMMARY:Oilers vs Jets (usually Sportsnet West)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nOilers broadcast: usually Sportsnet West (not c
+ onfirmed for this game)\nJets broadcast: usually TSN3 (not confirmed for t
+ his game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401893734
+URL:https://www.espn.com/nhl/game/_/gameId/401893734
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

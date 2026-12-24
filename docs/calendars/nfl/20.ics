@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New York Jets
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873029@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Jets vs Raiders (Fox / Fox One)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73029
+URL:https://www.espn.com/nfl/game/_/gameId/401873029
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873045@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T211500Z
+SUMMARY:Jets @ Chiefs (CBS / Paramount+)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873045
+URL:https://www.espn.com/nfl/game/_/gameId/401873045
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873054@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T211500Z
+SUMMARY:Jets vs Bills (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873054
+URL:https://www.espn.com/nfl/game/_/gameId/401873054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873074@sports-teams-calendar
+DTSTART:20261122T210500Z
+DTEND:20261123T002000Z
+SUMMARY:Jets @ Chargers (Fox / Fox One)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73074
+URL:https://www.espn.com/nfl/game/_/gameId/401873074
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873089@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T211500Z
+SUMMARY:Jets @ Dolphins (CBS / Paramount+)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873089
+URL:https://www.espn.com/nfl/game/_/gameId/401873089
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873112@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T211500Z
+SUMMARY:Jets vs Broncos (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873112
+URL:https://www.espn.com/nfl/game/_/gameId/401873112
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873135@sports-teams-calendar
+DTSTART:20261220T210500Z
+DTEND:20261221T002000Z
+SUMMARY:Jets @ Cardinals (Fox / Fox One)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73135
+URL:https://www.espn.com/nfl/game/_/gameId/401873135
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873151@sports-teams-calendar
+DTSTART:20261227T180000Z
+DTEND:20261227T211500Z
+SUMMARY:Jets vs Patriots (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873151
+URL:https://www.espn.com/nfl/game/_/gameId/401873151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873163@sports-teams-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T211500Z
+SUMMARY:Jets vs Vikings (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873163
+URL:https://www.espn.com/nfl/game/_/gameId/401873163
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873181@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Jets @ Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873181
+URL:https://www.espn.com/nfl/game/_/gameId/401873181
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,958 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Montreal Canadiens
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892634@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T024500Z
+SUMMARY:Canadiens vs Jets (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nJets broadcast: usually TSN3 (not confirmed for th
+ is game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.
+ com/nhl/game/_/gameId/401892634
+URL:https://www.espn.com/nhl/game/_/gameId/401892634
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892648@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T024500Z
+SUMMARY:Canadiens vs Mammoth (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nMammoth broadcast: Utah 16\, Mammoth+\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892648
+URL:https://www.espn.com/nhl/game/_/gameId/401892648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892665@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T024500Z
+SUMMARY:Canadiens @ Maple Leafs (usually TSN2)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nMaple Leafs broadcast: usually TSN4\, Sportsnet On
+ tario (not confirmed for this game)\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892665
+URL:https://www.espn.com/nhl/game/_/gameId/401892665
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892684@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T024500Z
+SUMMARY:Canadiens vs Wild (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nWild broadcast: MINNHL\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892684
+URL:https://www.espn.com/nhl/game/_/gameId/401892684
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892696@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T024500Z
+SUMMARY:Canadiens @ Bruins (usually TSN2)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nBruins broadcast: NESN\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892696
+URL:https://www.espn.com/nhl/game/_/gameId/401892696
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892711@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T024500Z
+SUMMARY:Canadiens vs Avalanche (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nAvalanche broadcast: Altitude 2 Sports\, KTVD-TV (
+ My20)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com
+ /nhl/game/_/gameId/401892711
+URL:https://www.espn.com/nhl/game/_/gameId/401892711
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892726@sports-teams-calendar
+DTSTART:20261117T003000Z
+DTEND:20261117T031500Z
+SUMMARY:Canadiens @ Rangers (TNT / HBO Max)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892726
+URL:https://www.espn.com/nhl/game/_/gameId/401892726
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892740@sports-teams-calendar
+DTSTART:20261119T003000Z
+DTEND:20261119T031500Z
+SUMMARY:Canadiens @ Devils (usually TSN2)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nDevils broadcast: MSGSN\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892740
+URL:https://www.espn.com/nhl/game/_/gameId/401892740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892747@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T024500Z
+SUMMARY:Canadiens @ Hurricanes (usually TSN2)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nHurricanes broadcast: CARNHL\nOutside both teams' 
+ local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189274
+ 7
+URL:https://www.espn.com/nhl/game/_/gameId/401892747
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892760@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T024500Z
+SUMMARY:Canadiens vs Flyers (NBC Sports Philadelphia / NHL Network)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nCanadiens broadcast: NBC
+  Sports Philadelphia\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892
+ 760
+URL:https://www.espn.com/nhl/game/_/gameId/401892760
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892774@sports-teams-calendar
+DTSTART:20261124T003000Z
+DTEND:20261124T031500Z
+SUMMARY:Canadiens vs Kings (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nKings broadcast: ABTV\nOutside both teams' local a
+ reas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892774
+URL:https://www.espn.com/nhl/game/_/gameId/401892774
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892792@sports-teams-calendar
+DTSTART:20261126T023000Z
+DTEND:20261126T051500Z
+SUMMARY:Canadiens @ Avalanche (usually TSN2)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nAvalanche broadcast: Altitude Sports\, KTVD-TV (My
+ 20)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401892792
+URL:https://www.espn.com/nhl/game/_/gameId/401892792
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892810@sports-teams-calendar
+DTSTART:20261128T210000Z
+DTEND:20261128T234500Z
+SUMMARY:Canadiens @ Golden Knights (usually TSN2)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nGolden Knights broadcast: Scripps Sports\nOutside 
+ both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gam
+ eId/401892810
+URL:https://www.espn.com/nhl/game/_/gameId/401892810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892830@sports-teams-calendar
+DTSTART:20261201T023000Z
+DTEND:20261201T051500Z
+SUMMARY:Canadiens @ Mammoth (usually TSN2)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nMammoth broadcast: Utah 16\, Mammoth+\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892830
+URL:https://www.espn.com/nhl/game/_/gameId/401892830
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892840@sports-teams-calendar
+DTSTART:20261203T003000Z
+DTEND:20261203T031500Z
+SUMMARY:Canadiens vs Lightning (TNT / HBO Max)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892840
+URL:https://www.espn.com/nhl/game/_/gameId/401892840
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892860@sports-teams-calendar
+DTSTART:20261205T180000Z
+DTEND:20261205T204500Z
+SUMMARY:Canadiens vs Panthers (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nPanthers broadcast: Scripps Sports\nOutside both t
+ eams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40
+ 1892860
+URL:https://www.espn.com/nhl/game/_/gameId/401892860
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892873@sports-teams-calendar
+DTSTART:20261207T000000Z
+DTEND:20261207T024500Z
+SUMMARY:Canadiens vs Senators (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nSenators broadcast: usually TSN5\, RDS (not confir
+ med for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892873
+URL:https://www.espn.com/nhl/game/_/gameId/401892873
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892881@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T024500Z
+SUMMARY:Canadiens vs Golden Knights (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nGolden Knights broadcast: Scripps Sports\nOutside 
+ both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gam
+ eId/401892881
+URL:https://www.espn.com/nhl/game/_/gameId/401892881
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892895@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T024500Z
+SUMMARY:Canadiens vs Ducks (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nDucks broadcast: KCOP\, Prime Video (Local)\, Fox 
+ 11 Plus\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401892895
+URL:https://www.espn.com/nhl/game/_/gameId/401892895
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892910@sports-teams-calendar
+DTSTART:20261212T180000Z
+DTEND:20261212T204500Z
+SUMMARY:Canadiens @ Blue Jackets (usually TSN2)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nBlue Jackets broadcast: CBJNHL\nOutside both teams
+ ' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892
+ 910
+URL:https://www.espn.com/nhl/game/_/gameId/401892910
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892928@sports-teams-calendar
+DTSTART:20261215T003000Z
+DTEND:20261215T031500Z
+SUMMARY:Canadiens vs Oilers (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nOilers broadcast: usually Sportsnet West (not conf
+ irmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401892928
+URL:https://www.espn.com/nhl/game/_/gameId/401892928
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892954@sports-teams-calendar
+DTSTART:20261219T003000Z
+DTEND:20261219T031500Z
+SUMMARY:Canadiens @ Sabres (Disney+ / ESPN+)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892954
+URL:https://www.espn.com/nhl/game/_/gameId/401892954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892967@sports-teams-calendar
+DTSTART:20261220T000000Z
+DTEND:20261220T024500Z
+SUMMARY:Canadiens @ Wild (usually TSN2)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nWild broadcast: MINNHL\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892967
+URL:https://www.espn.com/nhl/game/_/gameId/401892967
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892987@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T024500Z
+SUMMARY:Canadiens @ Blue Jackets (usually TSN2)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nBlue Jackets broadcast: CBJNHL\nOutside both teams
+ ' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892
+ 987
+URL:https://www.espn.com/nhl/game/_/gameId/401892987
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892997@sports-teams-calendar
+DTSTART:20261227T000000Z
+DTEND:20261227T024500Z
+SUMMARY:Canadiens vs Maple Leafs (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nMaple Leafs broadcast: usually TSN4\, Sportsnet On
+ tario (not confirmed for this game)\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892997
+URL:https://www.espn.com/nhl/game/_/gameId/401892997
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893008@sports-teams-calendar
+DTSTART:20261228T000000Z
+DTEND:20261228T024500Z
+SUMMARY:Canadiens vs Stars (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nStars broadcast: Prime Video (Local)\nOutside both
+  teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/
+ 401893008
+URL:https://www.espn.com/nhl/game/_/gameId/401893008
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893019@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T024500Z
+SUMMARY:Canadiens vs Blue Jackets (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nBlue Jackets broadcast: CBJNHL\nOutside both teams
+ ' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893
+ 019
+URL:https://www.espn.com/nhl/game/_/gameId/401893019
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893037@sports-teams-calendar
+DTSTART:20261231T190000Z
+DTEND:20261231T214500Z
+SUMMARY:Canadiens @ Lightning (usually TSN2)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nLightning broadcast: The Spot - MTN\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893037
+URL:https://www.espn.com/nhl/game/_/gameId/401893037
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893048@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T204500Z
+SUMMARY:Canadiens @ Panthers (usually TSN2)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nPanthers broadcast: Scripps Sports\nOutside both t
+ eams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40
+ 1893048
+URL:https://www.espn.com/nhl/game/_/gameId/401893048
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893067@sports-teams-calendar
+DTSTART:20270105T003000Z
+DTEND:20270105T031500Z
+SUMMARY:Canadiens vs Blackhawks (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nBlackhawks broadcast: CHSN\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893067
+URL:https://www.espn.com/nhl/game/_/gameId/401893067
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893082@sports-teams-calendar
+DTSTART:20270107T003000Z
+DTEND:20270107T031500Z
+SUMMARY:Canadiens vs Bruins (TNT / HBO Max)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893082
+URL:https://www.espn.com/nhl/game/_/gameId/401893082
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893106@sports-teams-calendar
+DTSTART:20270110T000000Z
+DTEND:20270110T024500Z
+SUMMARY:Canadiens vs Penguins (NHL Network)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nCanadiens broadcast: usu
+ ally TSN2\, RDS (not confirmed for this game)\nPenguins broadcast: usually
+  SportsNet Pittsburgh (not confirmed for this game)\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893106
+URL:https://www.espn.com/nhl/game/_/gameId/401893106
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893130@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T024500Z
+SUMMARY:Canadiens vs Devils (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nDevils broadcast: MSGSN\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893130
+URL:https://www.espn.com/nhl/game/_/gameId/401893130
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893141@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T034500Z
+SUMMARY:Canadiens @ Predators (usually TSN2)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nPredators broadcast: Scripps Sports\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893141
+URL:https://www.espn.com/nhl/game/_/gameId/401893141
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893156@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T024500Z
+SUMMARY:Canadiens @ Flyers (NHL Network)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nCanadiens broadcast: usu
+ ally TSN2\, RDS (not confirmed for this game)\nFlyers broadcast: NBC Sport
+ s Philadelphia\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893156
+URL:https://www.espn.com/nhl/game/_/gameId/401893156
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893168@sports-teams-calendar
+DTSTART:20270118T190000Z
+DTEND:20270118T214500Z
+SUMMARY:Canadiens @ Sabres (usually TSN2)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nSabres broadcast: MSGB\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893168
+URL:https://www.espn.com/nhl/game/_/gameId/401893168
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893181@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T024500Z
+SUMMARY:Canadiens @ Capitals (usually TSN2)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nCapitals broadcast: Monumental Sports Network\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401893181
+URL:https://www.espn.com/nhl/game/_/gameId/401893181
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893191@sports-teams-calendar
+DTSTART:20270122T000000Z
+DTEND:20270122T024500Z
+SUMMARY:Canadiens vs Blues (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nBlues broadcast: Blues App\, BN+\, ABC32\nOutside 
+ both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gam
+ eId/401893191
+URL:https://www.espn.com/nhl/game/_/gameId/401893191
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893207@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T024500Z
+SUMMARY:Canadiens vs Flames (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nFlames broadcast: usually Sportsnet West (not conf
+ irmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893207
+URL:https://www.espn.com/nhl/game/_/gameId/401893207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893228@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T024500Z
+SUMMARY:Canadiens vs Hurricanes (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nHurricanes broadcast: CARNHL\nOutside both teams' 
+ local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189322
+ 8
+URL:https://www.espn.com/nhl/game/_/gameId/401893228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893247@sports-teams-calendar
+DTSTART:20270129T010000Z
+DTEND:20270129T034500Z
+SUMMARY:Canadiens @ Flames (usually TSN2)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nFlames broadcast: usually Sportsnet West (not conf
+ irmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893247
+URL:https://www.espn.com/nhl/game/_/gameId/401893247
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893266@sports-teams-calendar
+DTSTART:20270131T000000Z
+DTEND:20270131T024500Z
+SUMMARY:Canadiens @ Oilers (usually TSN2)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nOilers broadcast: usually Sportsnet West (not conf
+ irmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893266
+URL:https://www.espn.com/nhl/game/_/gameId/401893266
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893275@sports-teams-calendar
+DTSTART:20270202T013000Z
+DTEND:20270202T041500Z
+SUMMARY:Canadiens @ Canucks (usually TSN2)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nCanucks broadcast: usually Sportsnet Pacific (not 
+ confirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893275
+URL:https://www.espn.com/nhl/game/_/gameId/401893275
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893286@sports-teams-calendar
+DTSTART:20270204T024000Z
+DTEND:20270204T052500Z
+SUMMARY:Canadiens @ Kraken (usually TSN2)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nKraken broadcast: KONG\, Prime Video (Local)\nOuts
+ ide both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_
+ /gameId/401893286
+URL:https://www.espn.com/nhl/game/_/gameId/401893286
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893304@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T204500Z
+SUMMARY:Canadiens vs Capitals (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nCapitals broadcast: Monumental Sports Network\nOut
+ side both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/
+ _/gameId/401893304
+URL:https://www.espn.com/nhl/game/_/gameId/401893304
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893319@sports-teams-calendar
+DTSTART:20270214T180000Z
+DTEND:20270214T204500Z
+SUMMARY:Canadiens vs Rangers (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nRangers broadcast: MSG\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893319
+URL:https://www.espn.com/nhl/game/_/gameId/401893319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893344@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T024500Z
+SUMMARY:Canadiens @ Red Wings (usually TSN2)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nRed Wings broadcast: DSN\nOutside both teams' loca
+ l areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893344
+URL:https://www.espn.com/nhl/game/_/gameId/401893344
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893364@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T024500Z
+SUMMARY:Canadiens vs Islanders (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nIslanders broadcast: MSGSN\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893364
+URL:https://www.espn.com/nhl/game/_/gameId/401893364
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893377@sports-teams-calendar
+DTSTART:20270222T190000Z
+DTEND:20270222T214500Z
+SUMMARY:Canadiens @ Flyers (usually TSN2)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nFlyers broadcast: NBC Sports Philadelphia\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893377
+URL:https://www.espn.com/nhl/game/_/gameId/401893377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893394@sports-teams-calendar
+DTSTART:20270225T030000Z
+DTEND:20270225T054500Z
+SUMMARY:Canadiens @ Kings (usually TSN2)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nKings broadcast: ABTV\nOutside both teams' local a
+ reas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893394
+URL:https://www.espn.com/nhl/game/_/gameId/401893394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893418@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T024500Z
+SUMMARY:Canadiens @ Ducks (usually TSN2)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nDucks broadcast: KCOP\, Prime Video (Local)\, Fox 
+ 11 Plus\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401893418
+URL:https://www.espn.com/nhl/game/_/gameId/401893418
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893433@sports-teams-calendar
+DTSTART:20270302T030000Z
+DTEND:20270302T054500Z
+SUMMARY:Canadiens @ Sharks (usually TSN2)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nSharks broadcast: NBC Sports Bay Area\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401893433
+URL:https://www.espn.com/nhl/game/_/gameId/401893433
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893448@sports-teams-calendar
+DTSTART:20270305T000000Z
+DTEND:20270305T024500Z
+SUMMARY:Canadiens vs Kraken (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nKraken broadcast: KONG\, Prime Video (Local)\nOuts
+ ide both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_
+ /gameId/401893448
+URL:https://www.espn.com/nhl/game/_/gameId/401893448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893465@sports-teams-calendar
+DTSTART:20270307T000000Z
+DTEND:20270307T024500Z
+SUMMARY:Canadiens vs Canucks (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nCanucks broadcast: usually Sportsnet Pacific (not 
+ confirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893465
+URL:https://www.espn.com/nhl/game/_/gameId/401893465
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893485@sports-teams-calendar
+DTSTART:20270310T000000Z
+DTEND:20270310T024500Z
+SUMMARY:Canadiens @ Islanders (usually TSN2)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nIslanders broadcast: MSGSN\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893485
+URL:https://www.espn.com/nhl/game/_/gameId/401893485
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893495@sports-teams-calendar
+DTSTART:20270311T003000Z
+DTEND:20270311T031500Z
+SUMMARY:Canadiens vs Bruins (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893495
+URL:https://www.espn.com/nhl/game/_/gameId/401893495
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893518@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T024500Z
+SUMMARY:Canadiens @ Senators (usually TSN2)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nSenators broadcast: usually TSN5\, RDS (not confir
+ med for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893518
+URL:https://www.espn.com/nhl/game/_/gameId/401893518
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893538@sports-teams-calendar
+DTSTART:20270316T230000Z
+DTEND:20270317T014500Z
+SUMMARY:Canadiens vs Panthers (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nPanthers broadcast: Scripps Sports\nOutside both t
+ eams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40
+ 1893538
+URL:https://www.espn.com/nhl/game/_/gameId/401893538
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893552@sports-teams-calendar
+DTSTART:20270318T230000Z
+DTEND:20270319T014500Z
+SUMMARY:Canadiens vs Lightning (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nLightning broadcast: The Spot - MTN\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893552
+URL:https://www.espn.com/nhl/game/_/gameId/401893552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893566@sports-teams-calendar
+DTSTART:20270320T163000Z
+DTEND:20270320T191500Z
+SUMMARY:Canadiens @ Red Wings (usually TSN2)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nRed Wings broadcast: DSN\nOutside both teams' loca
+ l areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893566
+URL:https://www.espn.com/nhl/game/_/gameId/401893566
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893585@sports-teams-calendar
+DTSTART:20270322T233000Z
+DTEND:20270323T021500Z
+SUMMARY:Canadiens vs Maple Leafs (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nMaple Leafs broadcast: usually TSN4\, Sportsnet On
+ tario (not confirmed for this game)\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893585
+URL:https://www.espn.com/nhl/game/_/gameId/401893585
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893599@sports-teams-calendar
+DTSTART:20270324T233000Z
+DTEND:20270325T021500Z
+SUMMARY:Canadiens vs Senators (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nSenators broadcast: usually TSN5\, RDS (not confir
+ med for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893599
+URL:https://www.espn.com/nhl/game/_/gameId/401893599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893623@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T014500Z
+SUMMARY:Canadiens vs Devils (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nDevils broadcast: MSG2\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893623
+URL:https://www.espn.com/nhl/game/_/gameId/401893623
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893633@sports-teams-calendar
+DTSTART:20270328T220000Z
+DTEND:20270329T004500Z
+SUMMARY:Canadiens vs Red Wings (ESPN / ESPN app)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893633
+URL:https://www.espn.com/nhl/game/_/gameId/401893633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893639@sports-teams-calendar
+DTSTART:20270330T230000Z
+DTEND:20270331T014500Z
+SUMMARY:Canadiens @ Bruins (usually TSN2)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893639
+URL:https://www.espn.com/nhl/game/_/gameId/401893639
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893654@sports-teams-calendar
+DTSTART:20270401T230000Z
+DTEND:20270402T014500Z
+SUMMARY:Canadiens vs Rangers (usually TSN2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nRangers broadcast: MSG2\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893654
+URL:https://www.espn.com/nhl/game/_/gameId/401893654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893685@sports-teams-calendar
+DTSTART:20270404T233000Z
+DTEND:20270405T021500Z
+SUMMARY:Canadiens @ Islanders (usually TSN2)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nIslanders broadcast: MSGSN\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893685
+URL:https://www.espn.com/nhl/game/_/gameId/401893685
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893693@sports-teams-calendar
+DTSTART:20270406T231500Z
+DTEND:20270407T020000Z
+SUMMARY:Canadiens @ Panthers (usually TSN2)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nPanthers broadcast: Scripps Sports\nOutside both t
+ eams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40
+ 1893693
+URL:https://www.espn.com/nhl/game/_/gameId/401893693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893708@sports-teams-calendar
+DTSTART:20270408T230000Z
+DTEND:20270409T014500Z
+SUMMARY:Canadiens @ Lightning (usually TSN2)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nLightning broadcast: The Spot - MTN\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893708
+URL:https://www.espn.com/nhl/game/_/gameId/401893708
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893729@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T014500Z
+SUMMARY:Canadiens @ Senators (usually TSN2)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nCanadiens broadcast: usually TSN2\, RDS (not co
+ nfirmed for this game)\nSenators broadcast: usually TSN5\, RDS (not confir
+ med for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893729
+URL:https://www.espn.com/nhl/game/_/gameId/401893729
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

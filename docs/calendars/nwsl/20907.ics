@@ -1,0 +1,430 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kansas City Current
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854036@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Kansas City @ Louisville (ESPN+)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854036
+URL:https://www.espn.com/soccer/match/_/gameId/401854036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932976@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T190000Z
+SUMMARY:Kansas City vs Angel City (CBS / Paramount+)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nNWS
+ L · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401932976
+URL:https://www.espn.com/soccer/match/_/gameId/401932976
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401933740@sports-teams-calendar
+DTSTART:20261115T200000Z
+DTEND:20261115T220000Z
+SUMMARY:Kansas City @ Gotham (ABC / ESPN app)
+LOCATION:Icahn Stadium\, New York City\, New York
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
+ SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1933740
+URL:https://www.espn.com/soccer/match/_/gameId/401933740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401934232@sports-teams-calendar
+DTSTART:20261122T010000Z
+DTEND:20261122T030000Z
+SUMMARY:Kansas City @ Washington (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL · Playoffs\
+ nhttps://www.espn.com/soccer/match/_/gameId/401934232
+URL:https://www.espn.com/soccer/match/_/gameId/401934232
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401938975@sports-teams-calendar
+DTSTART:20270207T013000Z
+DTEND:20270207T033000Z
+SUMMARY:Kansas City vs Gotham (Prime Video)
+LOCATION:Q2 Stadium\, Austin\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL · NWSL Challenge
+  Cup\nhttps://www.espn.com/soccer/match/_/gameId/401938975
+URL:https://www.espn.com/soccer/match/_/gameId/401938975
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943796@sports-teams-calendar
+DTSTART:20270214T014500Z
+DTEND:20270214T034500Z
+SUMMARY:Kansas City @ Portland (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943796
+URL:https://www.espn.com/soccer/match/_/gameId/401943796
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943795@sports-teams-calendar
+DTSTART:20270220T030000Z
+DTEND:20270220T050000Z
+SUMMARY:Kansas City @ San Diego (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943795
+URL:https://www.espn.com/soccer/match/_/gameId/401943795
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943829@sports-teams-calendar
+DTSTART:20270313T173000Z
+DTEND:20270313T193000Z
+SUMMARY:Kansas City vs Orlando (ABC / ESPN app)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Unlimited\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943829
+URL:https://www.espn.com/soccer/match/_/gameId/401943829
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943826@sports-teams-calendar
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Kansas City vs Denver (Prime Video)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943826
+URL:https://www.espn.com/soccer/match/_/gameId/401943826
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943785@sports-teams-calendar
+DTSTART:20270327T223000Z
+DTEND:20270328T003000Z
+SUMMARY:Kansas City @ Boston (ION)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943785
+URL:https://www.espn.com/soccer/match/_/gameId/401943785
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943782@sports-teams-calendar
+DTSTART:20270403T000000Z
+DTEND:20270403T020000Z
+SUMMARY:Kansas City vs Louisville (Prime Video)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943782
+URL:https://www.espn.com/soccer/match/_/gameId/401943782
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943808@sports-teams-calendar
+DTSTART:20270407T020000Z
+DTEND:20270407T040000Z
+SUMMARY:Kansas City @ Bay (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943808
+URL:https://www.espn.com/soccer/match/_/gameId/401943808
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943807@sports-teams-calendar
+DTSTART:20270410T000000Z
+DTEND:20270410T020000Z
+SUMMARY:Kansas City @ Houston (Prime Video)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943807
+URL:https://www.espn.com/soccer/match/_/gameId/401943807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943775@sports-teams-calendar
+DTSTART:20270501T170000Z
+DTEND:20270501T190000Z
+SUMMARY:Kansas City vs Portland (CBS / Paramount+)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943775
+URL:https://www.espn.com/soccer/match/_/gameId/401943775
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943750@sports-teams-calendar
+DTSTART:20270505T000000Z
+DTEND:20270505T020000Z
+SUMMARY:Kansas City vs Boston (NWSL+)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943750
+URL:https://www.espn.com/soccer/match/_/gameId/401943750
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943767@sports-teams-calendar
+DTSTART:20270509T163000Z
+DTEND:20270509T183000Z
+SUMMARY:Kansas City vs San Diego (ESPN / ESPN app)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943767
+URL:https://www.espn.com/soccer/match/_/gameId/401943767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943762@sports-teams-calendar
+DTSTART:20270515T000000Z
+DTEND:20270515T020000Z
+SUMMARY:Kansas City @ Washington (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943762
+URL:https://www.espn.com/soccer/match/_/gameId/401943762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943759@sports-teams-calendar
+DTSTART:20270519T010000Z
+DTEND:20270519T030000Z
+SUMMARY:Kansas City @ Utah (CBS Sports Network)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943759
+URL:https://www.espn.com/soccer/match/_/gameId/401943759
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943736@sports-teams-calendar
+DTSTART:20270523T004500Z
+DTEND:20270523T024500Z
+SUMMARY:Kansas City @ Angel City (ION)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943736
+URL:https://www.espn.com/soccer/match/_/gameId/401943736
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943753@sports-teams-calendar
+DTSTART:20270529T000000Z
+DTEND:20270529T020000Z
+SUMMARY:Kansas City vs Houston (Prime Video)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943753
+URL:https://www.espn.com/soccer/match/_/gameId/401943753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943726@sports-teams-calendar
+DTSTART:20270601T233000Z
+DTEND:20270602T013000Z
+SUMMARY:Kansas City vs North Carolina (CBS Sports Network)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943726
+URL:https://www.espn.com/soccer/match/_/gameId/401943726
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943704@sports-teams-calendar
+DTSTART:20270605T200000Z
+DTEND:20270605T220000Z
+SUMMARY:Kansas City vs Bay (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943704
+URL:https://www.espn.com/soccer/match/_/gameId/401943704
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943719@sports-teams-calendar
+DTSTART:20270731T230000Z
+DTEND:20270801T010000Z
+SUMMARY:Kansas City @ North Carolina (NWSL+)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943719
+URL:https://www.espn.com/soccer/match/_/gameId/401943719
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943697@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Kansas City vs Washington (CBS Sports Network)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nStart time not 
+ set yet\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943697
+URL:https://www.espn.com/soccer/match/_/gameId/401943697
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943690@sports-teams-calendar
+DTSTART:20270814T180000Z
+DTEND:20270814T200000Z
+SUMMARY:Kansas City @ Denver (CBS / Paramount+)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943690
+URL:https://www.espn.com/soccer/match/_/gameId/401943690
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943706@sports-teams-calendar
+DTSTART:20270821T223000Z
+DTEND:20270822T003000Z
+SUMMARY:Kansas City @ Louisville (ION)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943706
+URL:https://www.espn.com/soccer/match/_/gameId/401943706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943673@sports-teams-calendar
+DTSTART:20270829T180000Z
+DTEND:20270829T200000Z
+SUMMARY:Kansas City @ Gotham (CBS / Paramount+)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943673
+URL:https://www.espn.com/soccer/match/_/gameId/401943673
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943668@sports-teams-calendar
+DTSTART:20270904T223000Z
+DTEND:20270905T003000Z
+SUMMARY:Kansas City vs Angel City (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943668
+URL:https://www.espn.com/soccer/match/_/gameId/401943668
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943647@sports-teams-calendar
+DTSTART:20270911T223000Z
+DTEND:20270912T003000Z
+SUMMARY:Kansas City vs Seattle (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943647
+URL:https://www.espn.com/soccer/match/_/gameId/401943647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943641@sports-teams-calendar
+DTSTART:20270918T223000Z
+DTEND:20270919T003000Z
+SUMMARY:Kansas City vs Chicago (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943641
+URL:https://www.espn.com/soccer/match/_/gameId/401943641
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943657@sports-teams-calendar
+DTSTART:20270924T230000Z
+DTEND:20270925T010000Z
+SUMMARY:Kansas City @ Orlando (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943657
+URL:https://www.espn.com/soccer/match/_/gameId/401943657
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943596@sports-teams-calendar
+DTSTART:20271002T000000Z
+DTEND:20271002T020000Z
+SUMMARY:Kansas City vs Utah (Prime Video)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943596
+URL:https://www.espn.com/soccer/match/_/gameId/401943596
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943626@sports-teams-calendar
+DTSTART:20271016T020000Z
+DTEND:20271016T040000Z
+SUMMARY:Kansas City @ Seattle (Prime Video)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943626
+URL:https://www.espn.com/soccer/match/_/gameId/401943626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943588@sports-teams-calendar
+DTSTART:20271023T223000Z
+DTEND:20271024T003000Z
+SUMMARY:Kansas City vs Gotham (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943588
+URL:https://www.espn.com/soccer/match/_/gameId/401943588
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943618@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Kansas City @ Chicago
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943618
+URL:https://www.espn.com/soccer/match/_/gameId/401943618
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

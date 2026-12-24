@@ -1,0 +1,916 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New York Islanders
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892652@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T024500Z
+SUMMARY:Islanders vs Hurricanes (Disney+ / ESPN+)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892652
+URL:https://www.espn.com/nhl/game/_/gameId/401892652
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892667@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T024500Z
+SUMMARY:Islanders vs Devils (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nDevils broadcast: M
+ SG2\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401892667
+URL:https://www.espn.com/nhl/game/_/gameId/401892667
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892682@sports-teams-calendar
+DTSTART:20261110T030000Z
+DTEND:20261110T054500Z
+SUMMARY:Islanders @ Sharks (MSGSN)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nSharks broadcast: N
+ BC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892682
+URL:https://www.espn.com/nhl/game/_/gameId/401892682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892705@sports-teams-calendar
+DTSTART:20261113T030000Z
+DTEND:20261113T054500Z
+SUMMARY:Islanders @ Kings (Disney+ / ESPN+)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892705
+URL:https://www.espn.com/nhl/game/_/gameId/401892705
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892719@sports-teams-calendar
+DTSTART:20261115T030000Z
+DTEND:20261115T054500Z
+SUMMARY:Islanders @ Ducks (MSGSN)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nDucks broadcast: KC
+ OP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' local areas: E
+ SPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892719
+URL:https://www.espn.com/nhl/game/_/gameId/401892719
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892731@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T024500Z
+SUMMARY:Islanders vs Blue Jackets (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBlue Jackets broadc
+ ast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401892731
+URL:https://www.espn.com/nhl/game/_/gameId/401892731
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892749@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T024500Z
+SUMMARY:Islanders @ Jets (MSGSN)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nJets broadcast: usu
+ ally TSN3 (not confirmed for this game)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892749
+URL:https://www.espn.com/nhl/game/_/gameId/401892749
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892762@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T024500Z
+SUMMARY:Islanders @ Red Wings (MSG2)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nRed Wings broadcast:
+  DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/
+ nhl/game/_/gameId/401892762
+URL:https://www.espn.com/nhl/game/_/gameId/401892762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892776@sports-teams-calendar
+DTSTART:20261124T003000Z
+DTEND:20261124T031500Z
+SUMMARY:Islanders vs Maple Leafs (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nMaple Leafs broadca
+ st: usually TSN4\, Sportsnet Ontario (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892776
+URL:https://www.espn.com/nhl/game/_/gameId/401892776
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892785@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T024500Z
+SUMMARY:Islanders vs Blues (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBlues broadcast: Bl
+ ues App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892785
+URL:https://www.espn.com/nhl/game/_/gameId/401892785
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892807@sports-teams-calendar
+DTSTART:20261128T003000Z
+DTEND:20261128T031500Z
+SUMMARY:Islanders vs Jets (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nJets broadcast: usu
+ ally TSN3 (not confirmed for this game)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892807
+URL:https://www.espn.com/nhl/game/_/gameId/401892807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892818@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T031500Z
+SUMMARY:Islanders @ Flyers (MSG2)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nFlyers broadcast: NB
+ C Sports Philadelphia\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401892818
+URL:https://www.espn.com/nhl/game/_/gameId/401892818
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892833@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T024500Z
+SUMMARY:Islanders vs Panthers (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nPanthers broadcast:
+  Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://ww
+ w.espn.com/nhl/game/_/gameId/401892833
+URL:https://www.espn.com/nhl/game/_/gameId/401892833
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892847@sports-teams-calendar
+DTSTART:20261204T003000Z
+DTEND:20261204T031500Z
+SUMMARY:Islanders @ Flyers (Disney+ / ESPN+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892847
+URL:https://www.espn.com/nhl/game/_/gameId/401892847
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892855@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T024500Z
+SUMMARY:Islanders vs Sharks (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nSharks broadcast: N
+ BC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892855
+URL:https://www.espn.com/nhl/game/_/gameId/401892855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892877@sports-teams-calendar
+DTSTART:20261207T180000Z
+DTEND:20261207T204500Z
+SUMMARY:Islanders vs Avalanche (MSGSN / NHL Network)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nIslanders broadcast: MSG
+ SN\, Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401892877
+URL:https://www.espn.com/nhl/game/_/gameId/401892877
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892899@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T024500Z
+SUMMARY:Islanders vs Flames (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nFlames broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892899
+URL:https://www.espn.com/nhl/game/_/gameId/401892899
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892907@sports-teams-calendar
+DTSTART:20261212T000000Z
+DTEND:20261212T024500Z
+SUMMARY:Islanders @ Hurricanes (MSGSN)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nHurricanes broadcas
+ t: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401892907
+URL:https://www.espn.com/nhl/game/_/gameId/401892907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892940@sports-teams-calendar
+DTSTART:20261216T020000Z
+DTEND:20261216T044500Z
+SUMMARY:Islanders @ Mammoth (MSGSN)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nMammoth broadcast: 
+ Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892940
+URL:https://www.espn.com/nhl/game/_/gameId/401892940
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892943@sports-teams-calendar
+DTSTART:20261217T020000Z
+DTEND:20261217T044500Z
+SUMMARY:Islanders @ Avalanche (MSGSN)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nAvalanche broadcast
+ : Altitude Sports\, KTVD-TV (My20)\, KUSA-TV (9NEWS)\nOutside both teams' 
+ local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189294
+ 3
+URL:https://www.espn.com/nhl/game/_/gameId/401892943
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892960@sports-teams-calendar
+DTSTART:20261219T030000Z
+DTEND:20261219T054500Z
+SUMMARY:Islanders @ Golden Knights (MSGSN)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nGolden Knights broa
+ dcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401892960
+URL:https://www.espn.com/nhl/game/_/gameId/401892960
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892975@sports-teams-calendar
+DTSTART:20261221T000000Z
+DTEND:20261221T024500Z
+SUMMARY:Islanders vs Rangers (MSG2)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nRangers broadcast: M
+ SG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401892975
+URL:https://www.espn.com/nhl/game/_/gameId/401892975
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892984@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T024500Z
+SUMMARY:Islanders vs Bruins (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBruins broadcast: N
+ ESN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401892984
+URL:https://www.espn.com/nhl/game/_/gameId/401892984
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892995@sports-teams-calendar
+DTSTART:20261227T000000Z
+DTEND:20261227T024500Z
+SUMMARY:Islanders @ Bruins (MSGSN)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBruins broadcast: N
+ ESN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401892995
+URL:https://www.espn.com/nhl/game/_/gameId/401892995
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893010@sports-teams-calendar
+DTSTART:20261228T000000Z
+DTEND:20261228T024500Z
+SUMMARY:Islanders vs Senators (MSG2)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nSenators broadcast: 
+ usually TSN5\, RDS (not confirmed for this game)\nOutside both teams' loca
+ l areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893010
+URL:https://www.espn.com/nhl/game/_/gameId/401893010
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893030@sports-teams-calendar
+DTSTART:20261230T210000Z
+DTEND:20261230T234500Z
+SUMMARY:Islanders vs Capitals (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nCapitals broadcast:
+  Monumental Sports Network\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893030
+URL:https://www.espn.com/nhl/game/_/gameId/401893030
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893060@sports-teams-calendar
+DTSTART:20270103T030000Z
+DTEND:20270103T054500Z
+SUMMARY:Islanders @ Kraken (MSGSN)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nKraken broadcast: K
+ ONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893060
+URL:https://www.espn.com/nhl/game/_/gameId/401893060
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893079@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T044500Z
+SUMMARY:Islanders @ Canucks (MSGSN)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nCanucks broadcast: 
+ usually Sportsnet Pacific (not confirmed for this game)\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 3079
+URL:https://www.espn.com/nhl/game/_/gameId/401893079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893092@sports-teams-calendar
+DTSTART:20270108T010000Z
+DTEND:20270108T034500Z
+SUMMARY:Islanders @ Flames (MSGSN)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nFlames broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893092
+URL:https://www.espn.com/nhl/game/_/gameId/401893092
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893103@sports-teams-calendar
+DTSTART:20270109T203000Z
+DTEND:20270109T231500Z
+SUMMARY:Islanders @ Oilers (MSGSN)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nOilers broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893103
+URL:https://www.espn.com/nhl/game/_/gameId/401893103
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893131@sports-teams-calendar
+DTSTART:20270114T003000Z
+DTEND:20270114T031500Z
+SUMMARY:Islanders vs Penguins (TNT / HBO Max)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893131
+URL:https://www.espn.com/nhl/game/_/gameId/401893131
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893146@sports-teams-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T024500Z
+SUMMARY:Islanders vs Stars (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nStars broadcast: Pr
+ ime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893146
+URL:https://www.espn.com/nhl/game/_/gameId/401893146
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893155@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T024500Z
+SUMMARY:Islanders @ Devils (MSG2)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nDevils broadcast: MS
+ GSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893155
+URL:https://www.espn.com/nhl/game/_/gameId/401893155
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893170@sports-teams-calendar
+DTSTART:20270118T200000Z
+DTEND:20270118T224500Z
+SUMMARY:Islanders vs Predators (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nPredators broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893170
+URL:https://www.espn.com/nhl/game/_/gameId/401893170
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893185@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T024500Z
+SUMMARY:Islanders vs Sabres (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nSabres broadcast: M
+ SGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893185
+URL:https://www.espn.com/nhl/game/_/gameId/401893185
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893200@sports-teams-calendar
+DTSTART:20270123T000000Z
+DTEND:20270123T024500Z
+SUMMARY:Islanders @ Capitals (MSGSN / NHL Network)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nIslanders broadcast: MSG
+ SN\nCapitals broadcast: Monumental Sports Network\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401893200
+URL:https://www.espn.com/nhl/game/_/gameId/401893200
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893211@sports-teams-calendar
+DTSTART:20270124T003000Z
+DTEND:20270124T031500Z
+SUMMARY:Islanders vs Kraken (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nKraken broadcast: K
+ ONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893211
+URL:https://www.espn.com/nhl/game/_/gameId/401893211
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893232@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T024500Z
+SUMMARY:Islanders @ Penguins (MSG2)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nPenguins broadcast: 
+ usually SportsNet Pittsburgh (not confirmed for this game)\nOutside both t
+ eams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40
+ 1893232
+URL:https://www.espn.com/nhl/game/_/gameId/401893232
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893243@sports-teams-calendar
+DTSTART:20270128T233000Z
+DTEND:20270129T021500Z
+SUMMARY:Islanders @ Hurricanes (TNT / HBO Max)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893243
+URL:https://www.espn.com/nhl/game/_/gameId/401893243
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893263@sports-teams-calendar
+DTSTART:20270131T000000Z
+DTEND:20270131T024500Z
+SUMMARY:Islanders @ Lightning (MSGSN)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nLightning broadcast
+ : The Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893263
+URL:https://www.espn.com/nhl/game/_/gameId/401893263
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893273@sports-teams-calendar
+DTSTART:20270201T190000Z
+DTEND:20270201T214500Z
+SUMMARY:Islanders @ Panthers (MSGSN)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nPanthers broadcast:
+  Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://ww
+ w.espn.com/nhl/game/_/gameId/401893273
+URL:https://www.espn.com/nhl/game/_/gameId/401893273
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893279@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T024500Z
+SUMMARY:Islanders @ Sabres (MSGSN)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nSabres broadcast: M
+ SGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893279
+URL:https://www.espn.com/nhl/game/_/gameId/401893279
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893301@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T024500Z
+SUMMARY:Islanders @ Rangers (MSGSN)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nRangers broadcast: 
+ MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893301
+URL:https://www.espn.com/nhl/game/_/gameId/401893301
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893312@sports-teams-calendar
+DTSTART:20270214T000000Z
+DTEND:20270214T024500Z
+SUMMARY:Islanders vs Wild (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nWild broadcast: MIN
+ NHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893312
+URL:https://www.espn.com/nhl/game/_/gameId/401893312
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893322@sports-teams-calendar
+DTSTART:20270215T200000Z
+DTEND:20270215T224500Z
+SUMMARY:Islanders vs Mammoth (MSG)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG\nMammoth broadcast: Ut
+ ah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893322
+URL:https://www.espn.com/nhl/game/_/gameId/401893322
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893347@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T024500Z
+SUMMARY:Islanders vs Rangers (MSG2)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nRangers broadcast: M
+ SG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401893347
+URL:https://www.espn.com/nhl/game/_/gameId/401893347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893364@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T024500Z
+SUMMARY:Islanders @ Canadiens (MSGSN)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nCanadiens broadcast
+ : usually TSN2\, RDS (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893364
+URL:https://www.espn.com/nhl/game/_/gameId/401893364
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893378@sports-teams-calendar
+DTSTART:20270223T000000Z
+DTEND:20270223T024500Z
+SUMMARY:Islanders @ Blue Jackets (MSGSN)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBlue Jackets broadc
+ ast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893378
+URL:https://www.espn.com/nhl/game/_/gameId/401893378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893386@sports-teams-calendar
+DTSTART:20270224T010000Z
+DTEND:20270224T034500Z
+SUMMARY:Islanders @ Blackhawks (MSGSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBlackhawks broadcas
+ t: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401893386
+URL:https://www.espn.com/nhl/game/_/gameId/401893386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893403@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T024500Z
+SUMMARY:Islanders vs Flyers (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nFlyers broadcast: N
+ BC Sports Philadelphia\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893403
+URL:https://www.espn.com/nhl/game/_/gameId/401893403
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893416@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T024500Z
+SUMMARY:Islanders @ Blue Jackets (MSGSN)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBlue Jackets broadc
+ ast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893416
+URL:https://www.espn.com/nhl/game/_/gameId/401893416
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893428@sports-teams-calendar
+DTSTART:20270302T000000Z
+DTEND:20270302T024500Z
+SUMMARY:Islanders vs Capitals (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nCapitals broadcast:
+  Monumental Sports Network\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893428
+URL:https://www.espn.com/nhl/game/_/gameId/401893428
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893452@sports-teams-calendar
+DTSTART:20270305T000000Z
+DTEND:20270305T024500Z
+SUMMARY:Islanders vs Golden Knights (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nGolden Knights broa
+ dcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893452
+URL:https://www.espn.com/nhl/game/_/gameId/401893452
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893471@sports-teams-calendar
+DTSTART:20270307T180000Z
+DTEND:20270307T204500Z
+SUMMARY:Islanders vs Penguins (TNT / HBO Max)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893471
+URL:https://www.espn.com/nhl/game/_/gameId/401893471
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893485@sports-teams-calendar
+DTSTART:20270310T000000Z
+DTEND:20270310T024500Z
+SUMMARY:Islanders vs Canadiens (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nCanadiens broadcast
+ : usually TSN2\, RDS (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893485
+URL:https://www.espn.com/nhl/game/_/gameId/401893485
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893509@sports-teams-calendar
+DTSTART:20270313T000000Z
+DTEND:20270313T024500Z
+SUMMARY:Islanders @ Panthers (MSGSN)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nPanthers broadcast:
+  Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://ww
+ w.espn.com/nhl/game/_/gameId/401893509
+URL:https://www.espn.com/nhl/game/_/gameId/401893509
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893519@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T024500Z
+SUMMARY:Islanders @ Lightning (MSGSN)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nLightning broadcast
+ : The Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893519
+URL:https://www.espn.com/nhl/game/_/gameId/401893519
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893530@sports-teams-calendar
+DTSTART:20270315T230000Z
+DTEND:20270316T014500Z
+SUMMARY:Islanders @ Bruins (ESPN / ESPN app)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893530
+URL:https://www.espn.com/nhl/game/_/gameId/401893530
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893545@sports-teams-calendar
+DTSTART:20270317T230000Z
+DTEND:20270318T014500Z
+SUMMARY:Islanders @ Capitals (MSGSN)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nOutside both teams'
+  local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018935
+ 45
+URL:https://www.espn.com/nhl/game/_/gameId/401893545
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893567@sports-teams-calendar
+DTSTART:20270320T190000Z
+DTEND:20270320T214500Z
+SUMMARY:Islanders vs Flyers (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nFlyers broadcast: N
+ BC Sports Philadelphia\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893567
+URL:https://www.espn.com/nhl/game/_/gameId/401893567
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893578@sports-teams-calendar
+DTSTART:20270321T190000Z
+DTEND:20270321T214500Z
+SUMMARY:Islanders vs Sabres (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nSabres broadcast: M
+ SGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893578
+URL:https://www.espn.com/nhl/game/_/gameId/401893578
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893609@sports-teams-calendar
+DTSTART:20270326T000000Z
+DTEND:20270326T024500Z
+SUMMARY:Islanders @ Blues (MSG2)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nBlues broadcast: Blu
+ es App\, BN+\, ABC32\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893609
+URL:https://www.espn.com/nhl/game/_/gameId/401893609
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893628@sports-teams-calendar
+DTSTART:20270327T233000Z
+DTEND:20270328T021500Z
+SUMMARY:Islanders vs Red Wings (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nRed Wings broadcast
+ : DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com
+ /nhl/game/_/gameId/401893628
+URL:https://www.espn.com/nhl/game/_/gameId/401893628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893643@sports-teams-calendar
+DTSTART:20270330T233000Z
+DTEND:20270331T021500Z
+SUMMARY:Islanders vs Hurricanes (Disney+ / ESPN+)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893643
+URL:https://www.espn.com/nhl/game/_/gameId/401893643
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893658@sports-teams-calendar
+DTSTART:20270401T230000Z
+DTEND:20270402T014500Z
+SUMMARY:Islanders @ Penguins (MSGSN)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nPenguins broadcast:
+  usually SportsNet Pittsburgh (not confirmed for this game)\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893658
+URL:https://www.espn.com/nhl/game/_/gameId/401893658
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893664@sports-teams-calendar
+DTSTART:20270402T230000Z
+DTEND:20270403T014500Z
+SUMMARY:Islanders vs Senators (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nSenators broadcast:
+  usually TSN5\, RDS (not confirmed for this game)\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893664
+URL:https://www.espn.com/nhl/game/_/gameId/401893664
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893685@sports-teams-calendar
+DTSTART:20270404T233000Z
+DTEND:20270405T021500Z
+SUMMARY:Islanders vs Canadiens (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nCanadiens broadcast
+ : usually TSN2\, RDS (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893685
+URL:https://www.espn.com/nhl/game/_/gameId/401893685
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893696@sports-teams-calendar
+DTSTART:20270406T233000Z
+DTEND:20270407T021500Z
+SUMMARY:Islanders vs Red Wings (MSG2)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nRed Wings broadcast:
+  DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/
+ nhl/game/_/gameId/401893696
+URL:https://www.espn.com/nhl/game/_/gameId/401893696
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893709@sports-teams-calendar
+DTSTART:20270408T230000Z
+DTEND:20270409T014500Z
+SUMMARY:Islanders @ Devils (MSG2)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSG2\nDevils broadcast: MS
+ GSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893709
+URL:https://www.espn.com/nhl/game/_/gameId/401893709
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893723@sports-teams-calendar
+DTSTART:20270410T210000Z
+DTEND:20270410T234500Z
+SUMMARY:Islanders vs Blue Jackets (MSGSN)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nIslanders broadcast: MSGSN\nBlue Jackets broadc
+ ast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893723
+URL:https://www.espn.com/nhl/game/_/gameId/401893723
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

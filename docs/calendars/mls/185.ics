@@ -1,0 +1,277 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Dallas
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761943@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:Dallas vs Colorado (Apple TV)
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761943
+URL:https://www.espn.com/soccer/match/_/gameId/761943
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933732@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261121T230000Z
+SUMMARY:Dallas vs Portland (Apple TV)
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · DAL le
+ ads series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933732
+URL:https://www.espn.com/soccer/match/_/gameId/401933732
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933721@sports-teams-calendar
+DTSTART:20261129T040000Z
+DTEND:20261129T060000Z
+SUMMARY:Dallas @ Portland (FS1 / Fox One)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · DAL win series 2-0\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401933721
+URL:https://www.espn.com/soccer/match/_/gameId/401933721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401937600@sports-teams-calendar
+DTSTART:20261206T203000Z
+DTEND:20261206T223000Z
+SUMMARY:Dallas vs St. Louis (FS1 / Fox One)
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401937600
+URL:https://www.espn.com/soccer/match/_/gameId/401937600
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950293@sports-teams-calendar
+DTSTART:20270218T010000Z
+DTEND:20270218T030000Z
+SUMMARY:Dallas @ Marathón
+LOCATION:Estadio Francisco Morazán\, San Pedro Sula
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/401950
+ 293
+URL:https://www.espn.com/soccer/match/_/gameId/401950293
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932548@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:Dallas @ Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932548
+URL:https://www.espn.com/soccer/match/_/gameId/401932548
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950309@sports-teams-calendar
+DTSTART:20270226T010000Z
+DTEND:20270226T030000Z
+SUMMARY:Dallas vs Marathón
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/m
+ atch/_/gameId/401950309
+URL:https://www.espn.com/soccer/match/_/gameId/401950309
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932531@sports-teams-calendar
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+SUMMARY:Dallas vs Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932531
+URL:https://www.espn.com/soccer/match/_/gameId/401932531
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932522@sports-teams-calendar
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:Dallas vs LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932522
+URL:https://www.espn.com/soccer/match/_/gameId/401932522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932334@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T050000Z
+SUMMARY:Dallas @ San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932334
+URL:https://www.espn.com/soccer/match/_/gameId/401932334
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932494@sports-teams-calendar
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+SUMMARY:Dallas vs Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932494
+URL:https://www.espn.com/soccer/match/_/gameId/401932494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932476@sports-teams-calendar
+DTSTART:20270321T010000Z
+DTEND:20270321T030000Z
+SUMMARY:Dallas @ Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932476
+URL:https://www.espn.com/soccer/match/_/gameId/401932476
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932461@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Dallas vs Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932461
+URL:https://www.espn.com/soccer/match/_/gameId/401932461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932442@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T040000Z
+SUMMARY:Dallas @ LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932442
+URL:https://www.espn.com/soccer/match/_/gameId/401932442
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932421@sports-teams-calendar
+DTSTART:20270411T000000Z
+DTEND:20270411T020000Z
+SUMMARY:Dallas vs San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932421
+URL:https://www.espn.com/soccer/match/_/gameId/401932421
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932407@sports-teams-calendar
+DTSTART:20270418T000000Z
+DTEND:20270418T020000Z
+SUMMARY:Dallas @ Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932407
+URL:https://www.espn.com/soccer/match/_/gameId/401932407
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932394@sports-teams-calendar
+DTSTART:20270422T000000Z
+DTEND:20270422T020000Z
+SUMMARY:Dallas @ Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932394
+URL:https://www.espn.com/soccer/match/_/gameId/401932394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932382@sports-teams-calendar
+DTSTART:20270425T000000Z
+DTEND:20270425T020000Z
+SUMMARY:Dallas vs Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932382
+URL:https://www.espn.com/soccer/match/_/gameId/401932382
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932365@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:Dallas vs St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932365
+URL:https://www.espn.com/soccer/match/_/gameId/401932365
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932351@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:Dallas @ Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932351
+URL:https://www.espn.com/soccer/match/_/gameId/401932351
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941609@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Dallas @ Cruz Azul
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941609
+URL:https://www.espn.com/soccer/match/_/gameId/401941609
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941648@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Dallas vs Monterrey
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941648
+URL:https://www.espn.com/soccer/match/_/gameId/401941648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941633@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Dallas vs Santos
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941633
+URL:https://www.espn.com/soccer/match/_/gameId/401941633
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

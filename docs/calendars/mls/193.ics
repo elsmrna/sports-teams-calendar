@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:D.C. United
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761936@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:D.C. United vs NYCFC (Apple TV)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761936
+URL:https://www.espn.com/soccer/match/_/gameId/761936
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932545@sports-teams-calendar
+DTSTART:20270221T180000Z
+DTEND:20270221T200000Z
+SUMMARY:D.C. United vs Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932545
+URL:https://www.espn.com/soccer/match/_/gameId/401932545
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932540@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T210000Z
+SUMMARY:D.C. United @ New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932540
+URL:https://www.espn.com/soccer/match/_/gameId/401932540
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932526@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T020000Z
+SUMMARY:D.C. United vs Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932526
+URL:https://www.espn.com/soccer/match/_/gameId/401932526
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932509@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:D.C. United @ CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nStart time not set yet\n\
+ nMLS\nhttps://www.espn.com/soccer/match/_/gameId/401932509
+URL:https://www.espn.com/soccer/match/_/gameId/401932509
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932497@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:D.C. United vs Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932497
+URL:https://www.espn.com/soccer/match/_/gameId/401932497
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932480@sports-teams-calendar
+DTSTART:20270320T230000Z
+DTEND:20270321T010000Z
+SUMMARY:D.C. United @ Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932480
+URL:https://www.espn.com/soccer/match/_/gameId/401932480
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932467@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+SUMMARY:D.C. United @ NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932467
+URL:https://www.espn.com/soccer/match/_/gameId/401932467
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932456@sports-teams-calendar
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:D.C. United @ Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932456
+URL:https://www.espn.com/soccer/match/_/gameId/401932456
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932450@sports-teams-calendar
+DTSTART:20270403T230000Z
+DTEND:20270404T010000Z
+SUMMARY:D.C. United vs Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932450
+URL:https://www.espn.com/soccer/match/_/gameId/401932450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932424@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:D.C. United vs Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932424
+URL:https://www.espn.com/soccer/match/_/gameId/401932424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932411@sports-teams-calendar
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+SUMMARY:D.C. United vs Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932411
+URL:https://www.espn.com/soccer/match/_/gameId/401932411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932400@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:D.C. United @ Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932400
+URL:https://www.espn.com/soccer/match/_/gameId/401932400
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932380@sports-teams-calendar
+DTSTART:20270425T000000Z
+DTEND:20270425T020000Z
+SUMMARY:D.C. United @ Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932380
+URL:https://www.espn.com/soccer/match/_/gameId/401932380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932374@sports-teams-calendar
+DTSTART:20270501T190000Z
+DTEND:20270501T210000Z
+SUMMARY:D.C. United vs Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932374
+URL:https://www.espn.com/soccer/match/_/gameId/401932374
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

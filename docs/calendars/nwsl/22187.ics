@@ -1,0 +1,381 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bay FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854033@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Bay vs San Diego (ESPN+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854033
+URL:https://www.espn.com/soccer/match/_/gameId/401854033
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943838@sports-teams-calendar
+DTSTART:20270214T020000Z
+DTEND:20270214T040000Z
+SUMMARY:Bay vs Chicago (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943838
+URL:https://www.espn.com/soccer/match/_/gameId/401943838
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943834@sports-teams-calendar
+DTSTART:20270221T020000Z
+DTEND:20270221T040000Z
+SUMMARY:Bay vs Denver (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943834
+URL:https://www.espn.com/soccer/match/_/gameId/401943834
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943794@sports-teams-calendar
+DTSTART:20270313T030000Z
+DTEND:20270313T050000Z
+SUMMARY:Bay vs Portland (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943794
+URL:https://www.espn.com/soccer/match/_/gameId/401943794
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943824@sports-teams-calendar
+DTSTART:20270321T004500Z
+DTEND:20270321T024500Z
+SUMMARY:Bay @ Angel City (ION)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943824
+URL:https://www.espn.com/soccer/match/_/gameId/401943824
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943819@sports-teams-calendar
+DTSTART:20270327T160000Z
+DTEND:20270327T180000Z
+SUMMARY:Bay @ Washington (ESPN2 / ESPN app)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943819
+URL:https://www.espn.com/soccer/match/_/gameId/401943819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943815@sports-teams-calendar
+DTSTART:20270403T020000Z
+DTEND:20270403T040000Z
+SUMMARY:Bay vs San Diego (CBS Sports Network)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943815
+URL:https://www.espn.com/soccer/match/_/gameId/401943815
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943808@sports-teams-calendar
+DTSTART:20270407T020000Z
+DTEND:20270407T040000Z
+SUMMARY:Bay vs Kansas City (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943808
+URL:https://www.espn.com/soccer/match/_/gameId/401943808
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943805@sports-teams-calendar
+DTSTART:20270411T010000Z
+DTEND:20270411T030000Z
+SUMMARY:Bay vs Orlando (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943805
+URL:https://www.espn.com/soccer/match/_/gameId/401943805
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943802@sports-teams-calendar
+DTSTART:20270501T003000Z
+DTEND:20270501T023000Z
+SUMMARY:Bay @ Houston (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943802
+URL:https://www.espn.com/soccer/match/_/gameId/401943802
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943747@sports-teams-calendar
+DTSTART:20270506T020000Z
+DTEND:20270506T040000Z
+SUMMARY:Bay @ San Diego (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943747
+URL:https://www.espn.com/soccer/match/_/gameId/401943747
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943765@sports-teams-calendar
+DTSTART:20270510T010000Z
+DTEND:20270510T030000Z
+SUMMARY:Bay vs Utah (Roku)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943765
+URL:https://www.espn.com/soccer/match/_/gameId/401943765
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943743@sports-teams-calendar
+DTSTART:20270516T004500Z
+DTEND:20270516T024500Z
+SUMMARY:Bay @ Portland (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943743
+URL:https://www.espn.com/soccer/match/_/gameId/401943743
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943740@sports-teams-calendar
+DTSTART:20270520T020000Z
+DTEND:20270520T040000Z
+SUMMARY:Bay vs Angel City (CBS Sports Network)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943740
+URL:https://www.espn.com/soccer/match/_/gameId/401943740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943755@sports-teams-calendar
+DTSTART:20270523T230000Z
+DTEND:20270524T010000Z
+SUMMARY:Bay @ Seattle (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943755
+URL:https://www.espn.com/soccer/match/_/gameId/401943755
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943734@sports-teams-calendar
+DTSTART:20270529T223000Z
+DTEND:20270530T003000Z
+SUMMARY:Bay @ Chicago (ION)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943734
+URL:https://www.espn.com/soccer/match/_/gameId/401943734
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943704@sports-teams-calendar
+DTSTART:20270605T200000Z
+DTEND:20270605T220000Z
+SUMMARY:Bay @ Kansas City (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943704
+URL:https://www.espn.com/soccer/match/_/gameId/401943704
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943699@sports-teams-calendar
+DTSTART:20270731T020000Z
+DTEND:20270731T040000Z
+SUMMARY:Bay vs Gotham (CBS Sports Network)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943699
+URL:https://www.espn.com/soccer/match/_/gameId/401943699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943715@sports-teams-calendar
+DTSTART:20270807T203000Z
+DTEND:20270807T223000Z
+SUMMARY:Bay @ Louisville (ION)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943715
+URL:https://www.espn.com/soccer/match/_/gameId/401943715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943712@sports-teams-calendar
+DTSTART:20270814T020000Z
+DTEND:20270814T040000Z
+SUMMARY:Bay vs Boston (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943712
+URL:https://www.espn.com/soccer/match/_/gameId/401943712
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943686@sports-teams-calendar
+DTSTART:20270819T013000Z
+DTEND:20270819T033000Z
+SUMMARY:Bay @ Denver (CBS Sports Network)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943686
+URL:https://www.espn.com/soccer/match/_/gameId/401943686
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943678@sports-teams-calendar
+DTSTART:20270822T190000Z
+DTEND:20270822T210000Z
+SUMMARY:Bay @ North Carolina (ESPN2 / ESPN app)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943678
+URL:https://www.espn.com/soccer/match/_/gameId/401943678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943675@sports-teams-calendar
+DTSTART:20270828T020000Z
+DTEND:20270828T040000Z
+SUMMARY:Bay vs Seattle (Prime Video)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943675
+URL:https://www.espn.com/soccer/match/_/gameId/401943675
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943651@sports-teams-calendar
+DTSTART:20270905T220000Z
+DTEND:20270906T000000Z
+SUMMARY:Bay @ Orlando (Roku)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943651
+URL:https://www.espn.com/soccer/match/_/gameId/401943651
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943645@sports-teams-calendar
+DTSTART:20270912T170000Z
+DTEND:20270912T190000Z
+SUMMARY:Bay @ Boston (ESPN / ESPN app)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943645
+URL:https://www.espn.com/soccer/match/_/gameId/401943645
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943661@sports-teams-calendar
+DTSTART:20270918T020000Z
+DTEND:20270918T040000Z
+SUMMARY:Bay vs Louisville (Prime Video)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943661
+URL:https://www.espn.com/soccer/match/_/gameId/401943661
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943638@sports-teams-calendar
+DTSTART:20270925T020000Z
+DTEND:20270925T040000Z
+SUMMARY:Bay vs Houston (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943638
+URL:https://www.espn.com/soccer/match/_/gameId/401943638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943630@sports-teams-calendar
+DTSTART:20271003T004500Z
+DTEND:20271003T024500Z
+SUMMARY:Bay vs Washington (ION)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943630
+URL:https://www.espn.com/soccer/match/_/gameId/401943630
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943591@sports-teams-calendar
+DTSTART:20271017T004500Z
+DTEND:20271017T024500Z
+SUMMARY:Bay @ Utah (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943591
+URL:https://www.espn.com/soccer/match/_/gameId/401943591
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943621@sports-teams-calendar
+DTSTART:20271023T020000Z
+DTEND:20271023T040000Z
+SUMMARY:Bay vs North Carolina (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943621
+URL:https://www.espn.com/soccer/match/_/gameId/401943621
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943617@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Bay @ Gotham
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943617
+URL:https://www.espn.com/soccer/match/_/gameId/401943617
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

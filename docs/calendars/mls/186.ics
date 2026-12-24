@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting Kansas City
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761947@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:Kansas City @ San Diego (Apple TV)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761947
+URL:https://www.espn.com/soccer/match/_/gameId/761947
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932547@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:Kansas City @ Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932547
+URL:https://www.espn.com/soccer/match/_/gameId/401932547
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932535@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:Kansas City vs Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932535
+URL:https://www.espn.com/soccer/match/_/gameId/401932535
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932511@sports-teams-calendar
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Kansas City vs Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932511
+URL:https://www.espn.com/soccer/match/_/gameId/401932511
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932495@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Kansas City @ Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932495
+URL:https://www.espn.com/soccer/match/_/gameId/401932495
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932487@sports-teams-calendar
+DTSTART:20270318T020000Z
+DTEND:20270318T040000Z
+SUMMARY:Kansas City @ LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932487
+URL:https://www.espn.com/soccer/match/_/gameId/401932487
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932478@sports-teams-calendar
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+SUMMARY:Kansas City vs San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932478
+URL:https://www.espn.com/soccer/match/_/gameId/401932478
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932471@sports-teams-calendar
+DTSTART:20270327T190000Z
+DTEND:20270327T210000Z
+SUMMARY:Kansas City vs LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932471
+URL:https://www.espn.com/soccer/match/_/gameId/401932471
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932445@sports-teams-calendar
+DTSTART:20270404T000000Z
+DTEND:20270404T020000Z
+SUMMARY:Kansas City vs St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932445
+URL:https://www.espn.com/soccer/match/_/gameId/401932445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932433@sports-teams-calendar
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+SUMMARY:Kansas City @ San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932433
+URL:https://www.espn.com/soccer/match/_/gameId/401932433
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932419@sports-teams-calendar
+DTSTART:20270411T010000Z
+DTEND:20270411T030000Z
+SUMMARY:Kansas City @ Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932419
+URL:https://www.espn.com/soccer/match/_/gameId/401932419
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932409@sports-teams-calendar
+DTSTART:20270418T000000Z
+DTEND:20270418T020000Z
+SUMMARY:Kansas City @ Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932409
+URL:https://www.espn.com/soccer/match/_/gameId/401932409
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932394@sports-teams-calendar
+DTSTART:20270422T000000Z
+DTEND:20270422T020000Z
+SUMMARY:Kansas City vs Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932394
+URL:https://www.espn.com/soccer/match/_/gameId/401932394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932379@sports-teams-calendar
+DTSTART:20270425T010000Z
+DTEND:20270425T030000Z
+SUMMARY:Kansas City @ Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932379
+URL:https://www.espn.com/soccer/match/_/gameId/401932379
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932363@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:Kansas City vs Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932363
+URL:https://www.espn.com/soccer/match/_/gameId/401932363
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Angeles Chargers
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873032@sports-teams-calendar
+DTSTART:20261101T210500Z
+DTEND:20261102T002000Z
+SUMMARY:Chargers @ Rams (Fox / Fox One)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73032
+URL:https://www.espn.com/nfl/game/_/gameId/401873032
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873046@sports-teams-calendar
+DTSTART:20261108T210500Z
+DTEND:20261109T002000Z
+SUMMARY:Chargers vs Texans (CBS / Paramount+)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873046
+URL:https://www.espn.com/nfl/game/_/gameId/401873046
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873065@sports-teams-calendar
+DTSTART:20261117T011500Z
+DTEND:20261117T043000Z
+SUMMARY:Chargers @ Ravens (ESPN / ESPN app)
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
+ nhttps://www.espn.com/nfl/game/_/gameId/401873065
+URL:https://www.espn.com/nfl/game/_/gameId/401873065
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873074@sports-teams-calendar
+DTSTART:20261122T210500Z
+DTEND:20261123T002000Z
+SUMMARY:Chargers vs Jets (Fox / Fox One)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73074
+URL:https://www.espn.com/nfl/game/_/gameId/401873074
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873093@sports-teams-calendar
+DTSTART:20261129T210500Z
+DTEND:20261130T002000Z
+SUMMARY:Chargers vs Patriots (CBS / Paramount+)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873093
+URL:https://www.espn.com/nfl/game/_/gameId/401873093
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873101@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T211500Z
+SUMMARY:Chargers @ Buccaneers (CBS / Paramount+)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873101
+URL:https://www.espn.com/nfl/game/_/gameId/401873101
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873118@sports-teams-calendar
+DTSTART:20261213T210500Z
+DTEND:20261214T002000Z
+SUMMARY:Chargers @ Raiders (CBS / Paramount+)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873118
+URL:https://www.espn.com/nfl/game/_/gameId/401873118
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873124@sports-teams-calendar
+DTSTART:20261218T011500Z
+DTEND:20261218T043000Z
+SUMMARY:Chargers vs 49ers (Prime Video)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873124
+URL:https://www.espn.com/nfl/game/_/gameId/401873124
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873150@sports-teams-calendar
+DTSTART:20261227T180000Z
+DTEND:20261227T211500Z
+SUMMARY:Chargers @ Dolphins (Fox / Fox One)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73150
+URL:https://www.espn.com/nfl/game/_/gameId/401873150
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873158@sports-teams-calendar
+DTSTART:20270103T010000Z
+DTEND:20270103T041500Z
+SUMMARY:Chargers vs Chiefs (Peacock)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873158
+URL:https://www.espn.com/nfl/game/_/gameId/401873158
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873179@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Chargers @ Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873179
+URL:https://www.espn.com/nfl/game/_/gameId/401873179
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

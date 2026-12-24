@@ -1,0 +1,239 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle Sounders FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761927@sports-teams-calendar
+DTSTART:20261101T203000Z
+DTEND:20261101T223000Z
+SUMMARY:Seattle @ Vancouver (Apple TV)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761927
+URL:https://www.espn.com/soccer/match/_/gameId/761927
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761948@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:Seattle vs LAFC (Apple TV)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761948
+URL:https://www.espn.com/soccer/match/_/gameId/761948
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933555@sports-teams-calendar
+DTSTART:20261120T030000Z
+DTEND:20261120T050000Z
+SUMMARY:Seattle vs Salt Lake (Apple TV)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Real S
+ alt Lake win 4-2 on penalties\nhttps://www.espn.com/soccer/match/_/gameId/
+ 401933555
+URL:https://www.espn.com/soccer/match/_/gameId/401933555
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932543@sports-teams-calendar
+DTSTART:20270221T220000Z
+DTEND:20270222T000000Z
+SUMMARY:Seattle vs Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932543
+URL:https://www.espn.com/soccer/match/_/gameId/401932543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932528@sports-teams-calendar
+DTSTART:20270228T200000Z
+DTEND:20270228T220000Z
+SUMMARY:Seattle @ Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932528
+URL:https://www.espn.com/soccer/match/_/gameId/401932528
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932512@sports-teams-calendar
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Seattle @ Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932512
+URL:https://www.espn.com/soccer/match/_/gameId/401932512
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932504@sports-teams-calendar
+DTSTART:20270311T030000Z
+DTEND:20270311T050000Z
+SUMMARY:Seattle vs San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932504
+URL:https://www.espn.com/soccer/match/_/gameId/401932504
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932495@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Seattle vs Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932495
+URL:https://www.espn.com/soccer/match/_/gameId/401932495
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932473@sports-teams-calendar
+DTSTART:20270321T020000Z
+DTEND:20270321T040000Z
+SUMMARY:Seattle @ Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932473
+URL:https://www.espn.com/soccer/match/_/gameId/401932473
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932460@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Seattle @ Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932460
+URL:https://www.espn.com/soccer/match/_/gameId/401932460
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932443@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T040000Z
+SUMMARY:Seattle vs Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932443
+URL:https://www.espn.com/soccer/match/_/gameId/401932443
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932430@sports-teams-calendar
+DTSTART:20270408T020000Z
+DTEND:20270408T040000Z
+SUMMARY:Seattle vs LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932430
+URL:https://www.espn.com/soccer/match/_/gameId/401932430
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932420@sports-teams-calendar
+DTSTART:20270411T000000Z
+DTEND:20270411T020000Z
+SUMMARY:Seattle @ Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932420
+URL:https://www.espn.com/soccer/match/_/gameId/401932420
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932407@sports-teams-calendar
+DTSTART:20270418T000000Z
+DTEND:20270418T020000Z
+SUMMARY:Seattle vs Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932407
+URL:https://www.espn.com/soccer/match/_/gameId/401932407
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932391@sports-teams-calendar
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:Seattle @ LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932391
+URL:https://www.espn.com/soccer/match/_/gameId/401932391
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932372@sports-teams-calendar
+DTSTART:20270501T210000Z
+DTEND:20270501T230000Z
+SUMMARY:Seattle vs San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932372
+URL:https://www.espn.com/soccer/match/_/gameId/401932372
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932347@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:Seattle @ St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932347
+URL:https://www.espn.com/soccer/match/_/gameId/401932347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941606@sports-teams-calendar
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Seattle @ Atlas
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941606
+URL:https://www.espn.com/soccer/match/_/gameId/401941606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941644@sports-teams-calendar
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Seattle vs Puebla
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941644
+URL:https://www.espn.com/soccer/match/_/gameId/401941644
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941630@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Seattle @ América
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941630
+URL:https://www.espn.com/soccer/match/_/gameId/401941630
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

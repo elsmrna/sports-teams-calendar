@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Angeles Rams
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873032@sports-teams-calendar
+DTSTART:20261101T210500Z
+DTEND:20261102T002000Z
+SUMMARY:Rams vs Chargers (Fox / Fox One)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73032
+URL:https://www.espn.com/nfl/game/_/gameId/401873032
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873043@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T211500Z
+SUMMARY:Rams @ Commanders (Fox / Fox One)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73043
+URL:https://www.espn.com/nfl/game/_/gameId/401873043
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873061@sports-teams-calendar
+DTSTART:20261115T210500Z
+DTEND:20261116T002000Z
+SUMMARY:Rams @ Cardinals (CBS / Paramount+)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873061
+URL:https://www.espn.com/nfl/game/_/gameId/401873061
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873079@sports-teams-calendar
+DTSTART:20261126T010000Z
+DTEND:20261126T041500Z
+SUMMARY:Rams vs Packers (Netflix)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Netflix\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873079
+URL:https://www.espn.com/nfl/game/_/gameId/401873079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873096@sports-teams-calendar
+DTSTART:20261204T011500Z
+DTEND:20261204T043000Z
+SUMMARY:Rams vs Chiefs (Prime Video)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873096
+URL:https://www.espn.com/nfl/game/_/gameId/401873096
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873120@sports-teams-calendar
+DTSTART:20261213T212500Z
+DTEND:20261214T004000Z
+SUMMARY:Rams @ 49ers (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73120
+URL:https://www.espn.com/nfl/game/_/gameId/401873120
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873136@sports-teams-calendar
+DTSTART:20261220T212500Z
+DTEND:20261221T004000Z
+SUMMARY:Rams vs Cowboys (CBS / Paramount+)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873136
+URL:https://www.espn.com/nfl/game/_/gameId/401873136
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873143@sports-teams-calendar
+DTSTART:20261226T011500Z
+DTEND:20261226T043000Z
+SUMMARY:Rams @ Seahawks (Fox / Fox One)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73143
+URL:https://www.espn.com/nfl/game/_/gameId/401873143
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873159@sports-teams-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T211500Z
+SUMMARY:Rams @ Buccaneers (Fox / Fox One)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73159
+URL:https://www.espn.com/nfl/game/_/gameId/401873159
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873185@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Rams vs Seahawks
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873185
+URL:https://www.espn.com/nfl/game/_/gameId/401873185
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

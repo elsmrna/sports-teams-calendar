@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Francisco 49ers
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873047@sports-teams-calendar
+DTSTART:20261108T212500Z
+DTEND:20261109T004000Z
+SUMMARY:49ers vs Raiders (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73047
+URL:https://www.espn.com/nfl/game/_/gameId/401873047
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873063@sports-teams-calendar
+DTSTART:20261115T212500Z
+DTEND:20261116T004000Z
+SUMMARY:49ers @ Cowboys (Fox / Fox One)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73063
+URL:https://www.espn.com/nfl/game/_/gameId/401873063
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873077@sports-teams-calendar
+DTSTART:20261123T012000Z
+DTEND:20261123T043500Z
+SUMMARY:49ers vs Vikings (NBC / Peacock)
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL ·
+  NFL Mexico City Game\nhttps://www.espn.com/nfl/game/_/gameId/401873077
+URL:https://www.espn.com/nfl/game/_/gameId/401873077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873091@sports-teams-calendar
+DTSTART:20261129T212500Z
+DTEND:20261130T004000Z
+SUMMARY:49ers vs Seahawks (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73091
+URL:https://www.espn.com/nfl/game/_/gameId/401873091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873095@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T211500Z
+SUMMARY:49ers @ Giants (Fox / Fox One)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73095
+URL:https://www.espn.com/nfl/game/_/gameId/401873095
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873120@sports-teams-calendar
+DTSTART:20261213T212500Z
+DTEND:20261214T004000Z
+SUMMARY:49ers vs Rams (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73120
+URL:https://www.espn.com/nfl/game/_/gameId/401873120
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873124@sports-teams-calendar
+DTSTART:20261218T011500Z
+DTEND:20261218T043000Z
+SUMMARY:49ers @ Chargers (Prime Video)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873124
+URL:https://www.espn.com/nfl/game/_/gameId/401873124
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873153@sports-teams-calendar
+DTSTART:20261227T212500Z
+DTEND:20261228T004000Z
+SUMMARY:49ers @ Chiefs (CBS / Paramount+)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873153
+URL:https://www.espn.com/nfl/game/_/gameId/401873153
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873170@sports-teams-calendar
+DTSTART:20270103T212500Z
+DTEND:20270104T004000Z
+SUMMARY:49ers vs Eagles (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73170
+URL:https://www.espn.com/nfl/game/_/gameId/401873170
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873184@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:49ers @ Cardinals
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873184
+URL:https://www.espn.com/nfl/game/_/gameId/401873184
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

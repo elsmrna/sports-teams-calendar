@@ -1,0 +1,927 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Angeles Kings
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892646@sports-teams-calendar
+DTSTART:20261105T030000Z
+DTEND:20261105T054500Z
+SUMMARY:Kings vs Sharks (TNT / HBO Max)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892646
+URL:https://www.espn.com/nhl/game/_/gameId/401892646
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892672@sports-teams-calendar
+DTSTART:20261108T020000Z
+DTEND:20261108T044500Z
+SUMMARY:Kings vs Penguins (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nPenguins broadcast: usua
+ lly SportsNet Pittsburgh (not confirmed for this game)\nOutside both teams
+ ' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892
+ 672
+URL:https://www.espn.com/nhl/game/_/gameId/401892672
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892689@sports-teams-calendar
+DTSTART:20261111T030000Z
+DTEND:20261111T054500Z
+SUMMARY:Kings vs Predators (Disney+ / ESPN+)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892689
+URL:https://www.espn.com/nhl/game/_/gameId/401892689
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892705@sports-teams-calendar
+DTSTART:20261113T030000Z
+DTEND:20261113T054500Z
+SUMMARY:Kings vs Islanders (Disney+ / ESPN+)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892705
+URL:https://www.espn.com/nhl/game/_/gameId/401892705
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892720@sports-teams-calendar
+DTSTART:20261115T030000Z
+DTEND:20261115T054500Z
+SUMMARY:Kings vs Flames (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nFlames broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892720
+URL:https://www.espn.com/nhl/game/_/gameId/401892720
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892728@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T024500Z
+SUMMARY:Kings @ Bruins (ABTV)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBruins broadcast: NESN\n
+ Outside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/ga
+ me/_/gameId/401892728
+URL:https://www.espn.com/nhl/game/_/gameId/401892728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892742@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T024500Z
+SUMMARY:Kings @ Maple Leafs (ABTV)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nMaple Leafs broadcast: u
+ sually TSN4\, Sportsnet Ontario (not confirmed for this game)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892742
+URL:https://www.espn.com/nhl/game/_/gameId/401892742
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892761@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T024500Z
+SUMMARY:Kings @ Senators (ABTV)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nSenators broadcast: usua
+ lly TSN5\, RDS (not confirmed for this game)\nOutside both teams' local ar
+ eas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892761
+URL:https://www.espn.com/nhl/game/_/gameId/401892761
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892774@sports-teams-calendar
+DTSTART:20261124T003000Z
+DTEND:20261124T031500Z
+SUMMARY:Kings @ Canadiens (ABTV)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nCanadiens broadcast: usu
+ ally TSN2\, RDS (not confirmed for this game)\nOutside both teams' local a
+ reas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892774
+URL:https://www.espn.com/nhl/game/_/gameId/401892774
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892804@sports-teams-calendar
+DTSTART:20261127T210000Z
+DTEND:20261127T234500Z
+SUMMARY:Kings @ Ducks (ABTV)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nDucks broadcast: KCOP\, 
+ Prime Video (Local)\, Fox 11 Plus\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892804
+URL:https://www.espn.com/nhl/game/_/gameId/401892804
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892821@sports-teams-calendar
+DTSTART:20261129T020000Z
+DTEND:20261129T044500Z
+SUMMARY:Kings vs Ducks (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nDucks broadcast: KCOP\, 
+ Prime Video (Local)\, Fox 11 Plus\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892821
+URL:https://www.espn.com/nhl/game/_/gameId/401892821
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892839@sports-teams-calendar
+DTSTART:20261202T030000Z
+DTEND:20261202T054500Z
+SUMMARY:Kings vs Golden Knights (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nGolden Knights broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401892839
+URL:https://www.espn.com/nhl/game/_/gameId/401892839
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892854@sports-teams-calendar
+DTSTART:20261204T030000Z
+DTEND:20261204T054500Z
+SUMMARY:Kings vs Wild (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nWild broadcast: MINNHL\n
+ Outside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/ga
+ me/_/gameId/401892854
+URL:https://www.espn.com/nhl/game/_/gameId/401892854
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892869@sports-teams-calendar
+DTSTART:20261206T030000Z
+DTEND:20261206T054500Z
+SUMMARY:Kings vs Mammoth (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nMammoth broadcast: Utah 
+ 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892869
+URL:https://www.espn.com/nhl/game/_/gameId/401892869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892893@sports-teams-calendar
+DTSTART:20261210T023000Z
+DTEND:20261210T051500Z
+SUMMARY:Kings vs Sharks (TNT / HBO Max)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892893
+URL:https://www.espn.com/nhl/game/_/gameId/401892893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892908@sports-teams-calendar
+DTSTART:20261212T030000Z
+DTEND:20261212T054500Z
+SUMMARY:Kings @ Sharks (ABTV)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nSharks broadcast: NBC Sp
+ orts Bay Area\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892908
+URL:https://www.espn.com/nhl/game/_/gameId/401892908
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892920@sports-teams-calendar
+DTSTART:20261213T030000Z
+DTEND:20261213T054500Z
+SUMMARY:Kings vs Canucks (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nCanucks broadcast: usual
+ ly Sportsnet Pacific (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892920
+URL:https://www.espn.com/nhl/game/_/gameId/401892920
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892933@sports-teams-calendar
+DTSTART:20261216T003000Z
+DTEND:20261216T031500Z
+SUMMARY:Kings @ Red Wings (Disney+ / ESPN+)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892933
+URL:https://www.espn.com/nhl/game/_/gameId/401892933
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892949@sports-teams-calendar
+DTSTART:20261218T000000Z
+DTEND:20261218T024500Z
+SUMMARY:Kings @ Penguins (ABTV)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nPenguins broadcast: usua
+ lly SportsNet Pittsburgh (not confirmed for this game)\nOutside both teams
+ ' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892
+ 949
+URL:https://www.espn.com/nhl/game/_/gameId/401892949
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892966@sports-teams-calendar
+DTSTART:20261220T000000Z
+DTEND:20261220T024500Z
+SUMMARY:Kings @ Blue Jackets (ABTV)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBlue Jackets broadcast: 
+ CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.co
+ m/nhl/game/_/gameId/401892966
+URL:https://www.espn.com/nhl/game/_/gameId/401892966
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892972@sports-teams-calendar
+DTSTART:20261220T230000Z
+DTEND:20261221T014500Z
+SUMMARY:Kings @ Sabres (ABTV / NHL Network)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nKings broadcast: ABTV\nS
+ abres broadcast: MSGB\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 2972
+URL:https://www.espn.com/nhl/game/_/gameId/401892972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892991@sports-teams-calendar
+DTSTART:20261223T010000Z
+DTEND:20261223T034500Z
+SUMMARY:Kings @ Wild (Disney+ / ESPN+)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892991
+URL:https://www.espn.com/nhl/game/_/gameId/401892991
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893003@sports-teams-calendar
+DTSTART:20261227T030000Z
+DTEND:20261227T054500Z
+SUMMARY:Kings vs Mammoth (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nMammoth broadcast: Utah 
+ 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893003
+URL:https://www.espn.com/nhl/game/_/gameId/401893003
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893018@sports-teams-calendar
+DTSTART:20261229T023000Z
+DTEND:20261229T051500Z
+SUMMARY:Kings @ Canucks (ABTV)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nCanucks broadcast: usual
+ ly Sportsnet Pacific (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893018
+URL:https://www.espn.com/nhl/game/_/gameId/401893018
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893034@sports-teams-calendar
+DTSTART:20261231T030000Z
+DTEND:20261231T054500Z
+SUMMARY:Kings vs Maple Leafs (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nMaple Leafs broadcast: u
+ sually TSN4\, Sportsnet Ontario (not confirmed for this game)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401893034
+URL:https://www.espn.com/nhl/game/_/gameId/401893034
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893057@sports-teams-calendar
+DTSTART:20270103T020000Z
+DTEND:20270103T044500Z
+SUMMARY:Kings vs Devils (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nDevils broadcast: MSG\nO
+ utside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/gam
+ e/_/gameId/401893057
+URL:https://www.espn.com/nhl/game/_/gameId/401893057
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893071@sports-teams-calendar
+DTSTART:20270105T030000Z
+DTEND:20270105T054500Z
+SUMMARY:Kings vs Flyers (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nFlyers broadcast: NBC Sp
+ orts Philadelphia+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893071
+URL:https://www.espn.com/nhl/game/_/gameId/401893071
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893084@sports-teams-calendar
+DTSTART:20270107T030000Z
+DTEND:20270107T054500Z
+SUMMARY:Kings vs Capitals (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nCapitals broadcast: Monu
+ mental Sports Network\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893084
+URL:https://www.espn.com/nhl/game/_/gameId/401893084
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893110@sports-teams-calendar
+DTSTART:20270110T020000Z
+DTEND:20270110T044500Z
+SUMMARY:Kings vs Stars (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nStars broadcast: Prime V
+ ideo (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.e
+ spn.com/nhl/game/_/gameId/401893110
+URL:https://www.espn.com/nhl/game/_/gameId/401893110
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893119@sports-teams-calendar
+DTSTART:20270112T030000Z
+DTEND:20270112T054500Z
+SUMMARY:Kings vs Rangers (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nRangers broadcast: MSG\n
+ Outside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/ga
+ me/_/gameId/401893119
+URL:https://www.espn.com/nhl/game/_/gameId/401893119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893134@sports-teams-calendar
+DTSTART:20270114T030000Z
+DTEND:20270114T054500Z
+SUMMARY:Kings vs Blues (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBlues broadcast: Blues A
+ pp\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.
+ com/nhl/game/_/gameId/401893134
+URL:https://www.espn.com/nhl/game/_/gameId/401893134
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893149@sports-teams-calendar
+DTSTART:20270116T020000Z
+DTEND:20270116T044500Z
+SUMMARY:Kings @ Mammoth (ABTV)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nMammoth broadcast: Utah 
+ 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893149
+URL:https://www.espn.com/nhl/game/_/gameId/401893149
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893161@sports-teams-calendar
+DTSTART:20270117T030000Z
+DTEND:20270117T054500Z
+SUMMARY:Kings @ Flames (ABTV)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nFlames broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893161
+URL:https://www.espn.com/nhl/game/_/gameId/401893161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893183@sports-teams-calendar
+DTSTART:20270120T030000Z
+DTEND:20270120T054500Z
+SUMMARY:Kings vs Kraken (Disney+ / ESPN+)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893183
+URL:https://www.espn.com/nhl/game/_/gameId/401893183
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893199@sports-teams-calendar
+DTSTART:20270122T030000Z
+DTEND:20270122T054500Z
+SUMMARY:Kings vs Oilers (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nOilers broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893199
+URL:https://www.espn.com/nhl/game/_/gameId/401893199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893206@sports-teams-calendar
+DTSTART:20270123T220000Z
+DTEND:20270124T004500Z
+SUMMARY:Kings @ Predators (ABTV)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nPredators broadcast: Scr
+ ipps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893206
+URL:https://www.espn.com/nhl/game/_/gameId/401893206
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893219@sports-teams-calendar
+DTSTART:20270124T230000Z
+DTEND:20270125T014500Z
+SUMMARY:Kings @ Panthers (ABTV)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nPanthers broadcast: Scri
+ pps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.esp
+ n.com/nhl/game/_/gameId/401893219
+URL:https://www.espn.com/nhl/game/_/gameId/401893219
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893229@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T024500Z
+SUMMARY:Kings @ Lightning (ABTV)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nLightning broadcast: The
+  Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893229
+URL:https://www.espn.com/nhl/game/_/gameId/401893229
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893242@sports-teams-calendar
+DTSTART:20270129T003000Z
+DTEND:20270129T031500Z
+SUMMARY:Kings @ Flyers (Disney+ / ESPN+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893242
+URL:https://www.espn.com/nhl/game/_/gameId/401893242
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893264@sports-teams-calendar
+DTSTART:20270131T000000Z
+DTEND:20270131T024500Z
+SUMMARY:Kings @ Hurricanes (ABTV)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nHurricanes broadcast: CA
+ RNHL\, WRAL-TV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893264
+URL:https://www.espn.com/nhl/game/_/gameId/401893264
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893288@sports-teams-calendar
+DTSTART:20270209T010000Z
+DTEND:20270209T034500Z
+SUMMARY:Kings @ Stars (ABTV)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nStars broadcast: KDFI\, 
+ Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893288
+URL:https://www.espn.com/nhl/game/_/gameId/401893288
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893291@sports-teams-calendar
+DTSTART:20270210T010000Z
+DTEND:20270210T034500Z
+SUMMARY:Kings @ Blues (ABTV)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBlues broadcast: Blues A
+ pp\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.
+ com/nhl/game/_/gameId/401893291
+URL:https://www.espn.com/nhl/game/_/gameId/401893291
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893298@sports-teams-calendar
+DTSTART:20270212T030000Z
+DTEND:20270212T054500Z
+SUMMARY:Kings vs Red Wings (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nRed Wings broadcast: DSN
+ \nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/
+ game/_/gameId/401893298
+URL:https://www.espn.com/nhl/game/_/gameId/401893298
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893308@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T014500Z
+SUMMARY:Kings vs Blackhawks (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBlackhawks broadcast: CH
+ SN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401893308
+URL:https://www.espn.com/nhl/game/_/gameId/401893308
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893330@sports-teams-calendar
+DTSTART:20270216T030000Z
+DTEND:20270216T054500Z
+SUMMARY:Kings vs Flames (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nFlames broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893330
+URL:https://www.espn.com/nhl/game/_/gameId/401893330
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893338@sports-teams-calendar
+DTSTART:20270218T003000Z
+DTEND:20270218T031500Z
+SUMMARY:Kings @ Jets (ABTV)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nJets broadcast: usually 
+ TSN3 (not confirmed for this game)\nOutside both teams' local areas: ESPN+
+ \n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893338
+URL:https://www.espn.com/nhl/game/_/gameId/401893338
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893350@sports-teams-calendar
+DTSTART:20270219T010000Z
+DTEND:20270219T034500Z
+SUMMARY:Kings @ Wild (ABTV)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nWild broadcast: MINNHL\n
+ Outside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/ga
+ me/_/gameId/401893350
+URL:https://www.espn.com/nhl/game/_/gameId/401893350
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893367@sports-teams-calendar
+DTSTART:20270221T033000Z
+DTEND:20270221T061500Z
+SUMMARY:Kings vs Kraken (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nKraken broadcast: KONG\,
+  Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893367
+URL:https://www.espn.com/nhl/game/_/gameId/401893367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893394@sports-teams-calendar
+DTSTART:20270225T030000Z
+DTEND:20270225T054500Z
+SUMMARY:Kings vs Canadiens (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nCanadiens broadcast: usu
+ ally TSN2\, RDS (not confirmed for this game)\nOutside both teams' local a
+ reas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893394
+URL:https://www.espn.com/nhl/game/_/gameId/401893394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893407@sports-teams-calendar
+DTSTART:20270227T010000Z
+DTEND:20270227T034500Z
+SUMMARY:Kings @ Blackhawks (ABTV)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBlackhawks broadcast: CH
+ SN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401893407
+URL:https://www.espn.com/nhl/game/_/gameId/401893407
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893420@sports-teams-calendar
+DTSTART:20270228T010000Z
+DTEND:20270228T034500Z
+SUMMARY:Kings @ Predators (ABTV)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nPredators broadcast: Scr
+ ipps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893420
+URL:https://www.espn.com/nhl/game/_/gameId/401893420
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893432@sports-teams-calendar
+DTSTART:20270302T030000Z
+DTEND:20270302T054500Z
+SUMMARY:Kings vs Ducks (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nDucks broadcast: KCOP\, 
+ Prime Video (Local)\, Fox 11 Plus\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893432
+URL:https://www.espn.com/nhl/game/_/gameId/401893432
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893445@sports-teams-calendar
+DTSTART:20270304T030000Z
+DTEND:20270304T054500Z
+SUMMARY:Kings vs Lightning (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nLightning broadcast: The
+  Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893445
+URL:https://www.espn.com/nhl/game/_/gameId/401893445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893460@sports-teams-calendar
+DTSTART:20270306T030000Z
+DTEND:20270306T054500Z
+SUMMARY:Kings vs Blue Jackets (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBlue Jackets broadcast: 
+ CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.co
+ m/nhl/game/_/gameId/401893460
+URL:https://www.espn.com/nhl/game/_/gameId/401893460
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893475@sports-teams-calendar
+DTSTART:20270307T210000Z
+DTEND:20270307T234500Z
+SUMMARY:Kings vs Avalanche (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nAvalanche broadcast: Alt
+ itude Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.e
+ spn.com/nhl/game/_/gameId/401893475
+URL:https://www.espn.com/nhl/game/_/gameId/401893475
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893491@sports-teams-calendar
+DTSTART:20270310T010000Z
+DTEND:20270310T034500Z
+SUMMARY:Kings @ Oilers (ABTV)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nOilers broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893491
+URL:https://www.espn.com/nhl/game/_/gameId/401893491
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893506@sports-teams-calendar
+DTSTART:20270312T023000Z
+DTEND:20270312T051500Z
+SUMMARY:Kings @ Kraken (Disney+ / ESPN+)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893506
+URL:https://www.espn.com/nhl/game/_/gameId/401893506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893522@sports-teams-calendar
+DTSTART:20270314T020000Z
+DTEND:20270314T044500Z
+SUMMARY:Kings vs Stars (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nStars broadcast: Prime V
+ ideo (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.e
+ spn.com/nhl/game/_/gameId/401893522
+URL:https://www.espn.com/nhl/game/_/gameId/401893522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893544@sports-teams-calendar
+DTSTART:20270317T020000Z
+DTEND:20270317T044500Z
+SUMMARY:Kings vs Jets (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nJets broadcast: usually 
+ TSN3 (not confirmed for this game)\nOutside both teams' local areas: ESPN+
+ \n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893544
+URL:https://www.espn.com/nhl/game/_/gameId/401893544
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893561@sports-teams-calendar
+DTSTART:20270319T020000Z
+DTEND:20270319T044500Z
+SUMMARY:Kings vs Hurricanes (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nHurricanes broadcast: CA
+ RNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/
+ nhl/game/_/gameId/401893561
+URL:https://www.espn.com/nhl/game/_/gameId/401893561
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893582@sports-teams-calendar
+DTSTART:20270322T000000Z
+DTEND:20270322T024500Z
+SUMMARY:Kings @ Kraken (ABTV)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nKraken broadcast: KONG\,
+  Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893582
+URL:https://www.espn.com/nhl/game/_/gameId/401893582
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893598@sports-teams-calendar
+DTSTART:20270324T020000Z
+DTEND:20270324T044500Z
+SUMMARY:Kings @ Canucks (ABTV)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nCanucks broadcast: usual
+ ly Sportsnet Pacific (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893598
+URL:https://www.espn.com/nhl/game/_/gameId/401893598
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893612@sports-teams-calendar
+DTSTART:20270326T010000Z
+DTEND:20270326T034500Z
+SUMMARY:Kings @ Flames (ABTV)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nFlames broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893612
+URL:https://www.espn.com/nhl/game/_/gameId/401893612
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893618@sports-teams-calendar
+DTSTART:20270327T193000Z
+DTEND:20270327T221500Z
+SUMMARY:Kings @ Oilers (ABTV)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nOilers broadcast: usuall
+ y Sportsnet West (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893618
+URL:https://www.espn.com/nhl/game/_/gameId/401893618
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893637@sports-teams-calendar
+DTSTART:20270330T013000Z
+DTEND:20270330T041500Z
+SUMMARY:Kings vs Canucks (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nCanucks broadcast: usual
+ ly Sportsnet Pacific (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893637
+URL:https://www.espn.com/nhl/game/_/gameId/401893637
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893652@sports-teams-calendar
+DTSTART:20270401T020000Z
+DTEND:20270401T044500Z
+SUMMARY:Kings vs Jets (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nJets broadcast: usually 
+ TSN3 (not confirmed for this game)\nOutside both teams' local areas: ESPN+
+ \n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893652
+URL:https://www.espn.com/nhl/game/_/gameId/401893652
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893666@sports-teams-calendar
+DTSTART:20270403T010000Z
+DTEND:20270403T034500Z
+SUMMARY:Kings @ Avalanche (ABTV)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nAvalanche broadcast: Alt
+ itude Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.e
+ spn.com/nhl/game/_/gameId/401893666
+URL:https://www.espn.com/nhl/game/_/gameId/401893666
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893680@sports-teams-calendar
+DTSTART:20270404T023000Z
+DTEND:20270404T051500Z
+SUMMARY:Kings vs Blues (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nBlues broadcast: Blues A
+ pp\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.
+ com/nhl/game/_/gameId/401893680
+URL:https://www.espn.com/nhl/game/_/gameId/401893680
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893702@sports-teams-calendar
+DTSTART:20270407T021500Z
+DTEND:20270407T050000Z
+SUMMARY:Kings @ Ducks (ABTV)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nDucks broadcast: KCOP\, 
+ Prime Video (Local)\, Fox 11 Plus\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893702
+URL:https://www.espn.com/nhl/game/_/gameId/401893702
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893715@sports-teams-calendar
+DTSTART:20270409T020000Z
+DTEND:20270409T044500Z
+SUMMARY:Kings vs Golden Knights (ABTV)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nGolden Knights broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893715
+URL:https://www.espn.com/nhl/game/_/gameId/401893715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893735@sports-teams-calendar
+DTSTART:20270411T023000Z
+DTEND:20270411T051500Z
+SUMMARY:Kings @ Golden Knights (ABTV)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nKings broadcast: ABTV\nGolden Knights broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893735
+URL:https://www.espn.com/nhl/game/_/gameId/401893735
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

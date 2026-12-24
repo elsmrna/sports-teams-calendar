@@ -1,0 +1,393 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Diego Wave FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854033@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:San Diego @ Bay (ESPN+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854033
+URL:https://www.espn.com/soccer/match/_/gameId/401854033
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932959@sports-teams-calendar
+DTSTART:20261107T030000Z
+DTEND:20261107T050000Z
+SUMMARY:San Diego vs Utah (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL · Playoffs\nhttp
+ s://www.espn.com/soccer/match/_/gameId/401932959
+URL:https://www.espn.com/soccer/match/_/gameId/401932959
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943799@sports-teams-calendar
+DTSTART:20270213T030000Z
+DTEND:20270213T050000Z
+SUMMARY:San Diego vs Gotham (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943799
+URL:https://www.espn.com/soccer/match/_/gameId/401943799
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943795@sports-teams-calendar
+DTSTART:20270220T030000Z
+DTEND:20270220T050000Z
+SUMMARY:San Diego vs Kansas City (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943795
+URL:https://www.espn.com/soccer/match/_/gameId/401943795
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943827@sports-teams-calendar
+DTSTART:20270314T014500Z
+DTEND:20270314T034500Z
+SUMMARY:San Diego vs Louisville (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943827
+URL:https://www.espn.com/soccer/match/_/gameId/401943827
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943823@sports-teams-calendar
+DTSTART:20270321T163000Z
+DTEND:20270321T183000Z
+SUMMARY:San Diego @ Gotham (ESPN2 / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943823
+URL:https://www.espn.com/soccer/match/_/gameId/401943823
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943784@sports-teams-calendar
+DTSTART:20270328T004500Z
+DTEND:20270328T024500Z
+SUMMARY:San Diego vs Chicago (ION)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943784
+URL:https://www.espn.com/soccer/match/_/gameId/401943784
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943815@sports-teams-calendar
+DTSTART:20270403T020000Z
+DTEND:20270403T040000Z
+SUMMARY:San Diego @ Bay (CBS Sports Network)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943815
+URL:https://www.espn.com/soccer/match/_/gameId/401943815
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943806@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:San Diego @ North Carolina (NWSL+)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943806
+URL:https://www.espn.com/soccer/match/_/gameId/401943806
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943752@sports-teams-calendar
+DTSTART:20270501T020000Z
+DTEND:20270501T040000Z
+SUMMARY:San Diego vs Denver (CBS Sports Network)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943752
+URL:https://www.espn.com/soccer/match/_/gameId/401943752
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943747@sports-teams-calendar
+DTSTART:20270506T020000Z
+DTEND:20270506T040000Z
+SUMMARY:San Diego vs Bay (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943747
+URL:https://www.espn.com/soccer/match/_/gameId/401943747
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943767@sports-teams-calendar
+DTSTART:20270509T163000Z
+DTEND:20270509T183000Z
+SUMMARY:San Diego @ Kansas City (ESPN / ESPN app)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943767
+URL:https://www.espn.com/soccer/match/_/gameId/401943767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943761@sports-teams-calendar
+DTSTART:20270516T190000Z
+DTEND:20270516T210000Z
+SUMMARY:San Diego @ Boston (ESPN / ESPN app)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943761
+URL:https://www.espn.com/soccer/match/_/gameId/401943761
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943758@sports-teams-calendar
+DTSTART:20270522T003000Z
+DTEND:20270522T023000Z
+SUMMARY:San Diego @ Houston (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943758
+URL:https://www.espn.com/soccer/match/_/gameId/401943758
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943754@sports-teams-calendar
+DTSTART:20270527T020000Z
+DTEND:20270527T040000Z
+SUMMARY:San Diego vs Seattle (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943754
+URL:https://www.espn.com/soccer/match/_/gameId/401943754
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943728@sports-teams-calendar
+DTSTART:20270530T004500Z
+DTEND:20270530T024500Z
+SUMMARY:San Diego @ Denver (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943728
+URL:https://www.espn.com/soccer/match/_/gameId/401943728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943701@sports-teams-calendar
+DTSTART:20270606T230000Z
+DTEND:20270607T010000Z
+SUMMARY:San Diego vs Utah (Roku)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943701
+URL:https://www.espn.com/soccer/match/_/gameId/401943701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943718@sports-teams-calendar
+DTSTART:20270801T004500Z
+DTEND:20270801T024500Z
+SUMMARY:San Diego @ Utah (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943718
+URL:https://www.espn.com/soccer/match/_/gameId/401943718
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943716@sports-teams-calendar
+DTSTART:20270807T023000Z
+DTEND:20270807T043000Z
+SUMMARY:San Diego vs Orlando (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943716
+URL:https://www.espn.com/soccer/match/_/gameId/401943716
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943691@sports-teams-calendar
+DTSTART:20270812T020000Z
+DTEND:20270812T040000Z
+SUMMARY:San Diego @ Portland (CBS Sports Network)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943691
+URL:https://www.espn.com/soccer/match/_/gameId/401943691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943688@sports-teams-calendar
+DTSTART:20270814T223000Z
+DTEND:20270815T003000Z
+SUMMARY:San Diego @ Chicago (ION)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943688
+URL:https://www.espn.com/soccer/match/_/gameId/401943688
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943707@sports-teams-calendar
+DTSTART:20270821T023000Z
+DTEND:20270821T043000Z
+SUMMARY:San Diego vs Houston (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943707
+URL:https://www.espn.com/soccer/match/_/gameId/401943707
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943677@sports-teams-calendar
+DTSTART:20270825T020000Z
+DTEND:20270825T040000Z
+SUMMARY:San Diego @ Seattle (CBS Sports Network)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943677
+URL:https://www.espn.com/soccer/match/_/gameId/401943677
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943655@sports-teams-calendar
+DTSTART:20270830T010000Z
+DTEND:20270830T030000Z
+SUMMARY:San Diego @ Angel City (ESPN2 / ESPN app)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943655
+URL:https://www.espn.com/soccer/match/_/gameId/401943655
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943669@sports-teams-calendar
+DTSTART:20270904T020000Z
+DTEND:20270904T040000Z
+SUMMARY:San Diego vs North Carolina (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943669
+URL:https://www.espn.com/soccer/match/_/gameId/401943669
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943644@sports-teams-calendar
+DTSTART:20270913T010000Z
+DTEND:20270913T030000Z
+SUMMARY:San Diego vs Washington (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943644
+URL:https://www.espn.com/soccer/match/_/gameId/401943644
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943658@sports-teams-calendar
+DTSTART:20270920T010000Z
+DTEND:20270920T030000Z
+SUMMARY:San Diego vs Portland (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943658
+URL:https://www.espn.com/soccer/match/_/gameId/401943658
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943635@sports-teams-calendar
+DTSTART:20270925T223000Z
+DTEND:20270926T003000Z
+SUMMARY:San Diego @ Louisville (ION)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943635
+URL:https://www.espn.com/soccer/match/_/gameId/401943635
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943631@sports-teams-calendar
+DTSTART:20271002T020000Z
+DTEND:20271002T040000Z
+SUMMARY:San Diego vs Boston (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943631
+URL:https://www.espn.com/soccer/match/_/gameId/401943631
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943625@sports-teams-calendar
+DTSTART:20271016T163000Z
+DTEND:20271016T183000Z
+SUMMARY:San Diego @ Washington (ION)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943625
+URL:https://www.espn.com/soccer/match/_/gameId/401943625
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943589@sports-teams-calendar
+DTSTART:20271023T020000Z
+DTEND:20271023T040000Z
+SUMMARY:San Diego vs Angel City (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943589
+URL:https://www.espn.com/soccer/match/_/gameId/401943589
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943581@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:San Diego @ Orlando
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943581
+URL:https://www.espn.com/soccer/match/_/gameId/401943581
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New England Patriots
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873034@sports-teams-calendar
+DTSTART:20261101T212500Z
+DTEND:20261102T004000Z
+SUMMARY:Patriots @ Dolphins (CBS / Paramount+)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873034
+URL:https://www.espn.com/nfl/game/_/gameId/401873034
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873049@sports-teams-calendar
+DTSTART:20261108T212500Z
+DTEND:20261109T004000Z
+SUMMARY:Patriots vs Packers (Fox / Fox One)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73049
+URL:https://www.espn.com/nfl/game/_/gameId/401873049
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873053@sports-teams-calendar
+DTSTART:20261115T143000Z
+DTEND:20261115T174500Z
+SUMMARY:Patriots vs Lions (Fox / Fox One)
+LOCATION:FC Bayern Munich Stadium\, Munich
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL · NFL Munich Game\nhttps://www.espn.com/nfl
+ /game/_/gameId/401873053
+URL:https://www.espn.com/nfl/game/_/gameId/401873053
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873093@sports-teams-calendar
+DTSTART:20261129T210500Z
+DTEND:20261130T002000Z
+SUMMARY:Patriots @ Chargers (CBS / Paramount+)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873093
+URL:https://www.espn.com/nfl/game/_/gameId/401873093
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873105@sports-teams-calendar
+DTSTART:20261206T212500Z
+DTEND:20261207T004000Z
+SUMMARY:Patriots vs Bills (CBS / Paramount+)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873105
+URL:https://www.espn.com/nfl/game/_/gameId/401873105
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873109@sports-teams-calendar
+DTSTART:20261211T011500Z
+DTEND:20261211T043000Z
+SUMMARY:Patriots vs Vikings (Prime Video)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873109
+URL:https://www.espn.com/nfl/game/_/gameId/401873109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873139@sports-teams-calendar
+DTSTART:20261222T011500Z
+DTEND:20261222T043000Z
+SUMMARY:Patriots @ Chiefs (ESPN / ESPN app)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ABC\nStreaming app: ESPN app\n
+ \nNFL\nhttps://www.espn.com/nfl/game/_/gameId/401873139
+URL:https://www.espn.com/nfl/game/_/gameId/401873139
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873151@sports-teams-calendar
+DTSTART:20261227T180000Z
+DTEND:20261227T211500Z
+SUMMARY:Patriots @ Jets (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873151
+URL:https://www.espn.com/nfl/game/_/gameId/401873151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873157@sports-teams-calendar
+DTSTART:20270104T012000Z
+DTEND:20270104T043500Z
+SUMMARY:Patriots vs Broncos (NBC / Peacock)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873157
+URL:https://www.espn.com/nfl/game/_/gameId/401873157
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873180@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Patriots vs Dolphins
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873180
+URL:https://www.espn.com/nfl/game/_/gameId/401873180
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlanta United FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761931@sports-teams-calendar
+DTSTART:20261101T213000Z
+DTEND:20261101T233000Z
+SUMMARY:Atlanta vs Toronto (Apple TV)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761931
+URL:https://www.espn.com/soccer/match/_/gameId/761931
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761939@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:Atlanta @ Red Bull NY (Apple TV)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761939
+URL:https://www.espn.com/soccer/match/_/gameId/761939
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932551@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:Atlanta vs Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932551
+URL:https://www.espn.com/soccer/match/_/gameId/401932551
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932532@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T010000Z
+SUMMARY:Atlanta vs Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932532
+URL:https://www.espn.com/soccer/match/_/gameId/401932532
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932505@sports-teams-calendar
+DTSTART:20270307T190000Z
+DTEND:20270307T210000Z
+SUMMARY:Atlanta @ Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932505
+URL:https://www.espn.com/soccer/match/_/gameId/401932505
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932493@sports-teams-calendar
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+SUMMARY:Atlanta @ Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932493
+URL:https://www.espn.com/soccer/match/_/gameId/401932493
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932489@sports-teams-calendar
+DTSTART:20270317T230000Z
+DTEND:20270318T010000Z
+SUMMARY:Atlanta @ Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932489
+URL:https://www.espn.com/soccer/match/_/gameId/401932489
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932482@sports-teams-calendar
+DTSTART:20270320T230000Z
+DTEND:20270321T010000Z
+SUMMARY:Atlanta vs Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932482
+URL:https://www.espn.com/soccer/match/_/gameId/401932482
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932462@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Atlanta @ Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932462
+URL:https://www.espn.com/soccer/match/_/gameId/401932462
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932457@sports-teams-calendar
+DTSTART:20270331T230000Z
+DTEND:20270401T010000Z
+SUMMARY:Atlanta vs NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932457
+URL:https://www.espn.com/soccer/match/_/gameId/401932457
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932453@sports-teams-calendar
+DTSTART:20270403T190000Z
+DTEND:20270403T210000Z
+SUMMARY:Atlanta @ CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932453
+URL:https://www.espn.com/soccer/match/_/gameId/401932453
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932426@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:Atlanta vs Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932426
+URL:https://www.espn.com/soccer/match/_/gameId/401932426
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932416@sports-teams-calendar
+DTSTART:20270417T190000Z
+DTEND:20270417T210000Z
+SUMMARY:Atlanta vs Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932416
+URL:https://www.espn.com/soccer/match/_/gameId/401932416
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932398@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:Atlanta @ New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932398
+URL:https://www.espn.com/soccer/match/_/gameId/401932398
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932374@sports-teams-calendar
+DTSTART:20270501T190000Z
+DTEND:20270501T210000Z
+SUMMARY:Atlanta @ D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932374
+URL:https://www.espn.com/soccer/match/_/gameId/401932374
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932360@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:Atlanta vs Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932360
+URL:https://www.espn.com/soccer/match/_/gameId/401932360
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

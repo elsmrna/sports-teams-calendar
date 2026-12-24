@@ -1,0 +1,381 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Houston Dash
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854038@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Houston vs Portland (ESPN+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854038
+URL:https://www.espn.com/soccer/match/_/gameId/401854038
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943798@sports-teams-calendar
+DTSTART:20270213T200000Z
+DTEND:20270213T220000Z
+SUMMARY:Houston vs Boston (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943798
+URL:https://www.espn.com/soccer/match/_/gameId/401943798
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943832@sports-teams-calendar
+DTSTART:20270222T000000Z
+DTEND:20270222T020000Z
+SUMMARY:Houston vs Louisville (Roku)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943832
+URL:https://www.espn.com/soccer/match/_/gameId/401943832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943792@sports-teams-calendar
+DTSTART:20270313T233000Z
+DTEND:20270314T013000Z
+SUMMARY:Houston vs North Carolina (ION)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943792
+URL:https://www.espn.com/soccer/match/_/gameId/401943792
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943790@sports-teams-calendar
+DTSTART:20270319T230000Z
+DTEND:20270320T010000Z
+SUMMARY:Houston @ Orlando (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943790
+URL:https://www.espn.com/soccer/match/_/gameId/401943790
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943821@sports-teams-calendar
+DTSTART:20270327T003000Z
+DTEND:20270327T023000Z
+SUMMARY:Houston vs Gotham (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943821
+URL:https://www.espn.com/soccer/match/_/gameId/401943821
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943816@sports-teams-calendar
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:Houston vs Seattle (CBS Sports Network)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943816
+URL:https://www.espn.com/soccer/match/_/gameId/401943816
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943813@sports-teams-calendar
+DTSTART:20270404T004500Z
+DTEND:20270404T024500Z
+SUMMARY:Houston @ Utah (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943813
+URL:https://www.espn.com/soccer/match/_/gameId/401943813
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943807@sports-teams-calendar
+DTSTART:20270410T000000Z
+DTEND:20270410T020000Z
+SUMMARY:Houston vs Kansas City (Prime Video)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943807
+URL:https://www.espn.com/soccer/match/_/gameId/401943807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943802@sports-teams-calendar
+DTSTART:20270501T003000Z
+DTEND:20270501T023000Z
+SUMMARY:Houston vs Bay (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943802
+URL:https://www.espn.com/soccer/match/_/gameId/401943802
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943748@sports-teams-calendar
+DTSTART:20270505T230000Z
+DTEND:20270506T010000Z
+SUMMARY:Houston @ Gotham (NWSL+)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943748
+URL:https://www.espn.com/soccer/match/_/gameId/401943748
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943769@sports-teams-calendar
+DTSTART:20270508T230000Z
+DTEND:20270509T010000Z
+SUMMARY:Houston @ Chicago (NWSL+)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943769
+URL:https://www.espn.com/soccer/match/_/gameId/401943769
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943744@sports-teams-calendar
+DTSTART:20270515T223000Z
+DTEND:20270516T003000Z
+SUMMARY:Houston @ North Carolina (ION)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943744
+URL:https://www.espn.com/soccer/match/_/gameId/401943744
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943758@sports-teams-calendar
+DTSTART:20270522T003000Z
+DTEND:20270522T023000Z
+SUMMARY:Houston vs San Diego (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943758
+URL:https://www.espn.com/soccer/match/_/gameId/401943758
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943753@sports-teams-calendar
+DTSTART:20270529T000000Z
+DTEND:20270529T020000Z
+SUMMARY:Houston @ Kansas City (Prime Video)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943753
+URL:https://www.espn.com/soccer/match/_/gameId/401943753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943722@sports-teams-calendar
+DTSTART:20270606T200000Z
+DTEND:20270606T220000Z
+SUMMARY:Houston @ Washington (NWSL+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943722
+URL:https://www.espn.com/soccer/match/_/gameId/401943722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943700@sports-teams-calendar
+DTSTART:20270731T000000Z
+DTEND:20270731T020000Z
+SUMMARY:Houston vs Angel City (Prime Video)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943700
+URL:https://www.espn.com/soccer/match/_/gameId/401943700
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943696@sports-teams-calendar
+DTSTART:20270807T003000Z
+DTEND:20270807T023000Z
+SUMMARY:Houston vs Chicago (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943696
+URL:https://www.espn.com/soccer/match/_/gameId/401943696
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943687@sports-teams-calendar
+DTSTART:20270816T010000Z
+DTEND:20270816T030000Z
+SUMMARY:Houston @ Seattle (ESPN / ESPN app)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943687
+URL:https://www.espn.com/soccer/match/_/gameId/401943687
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943707@sports-teams-calendar
+DTSTART:20270821T023000Z
+DTEND:20270821T043000Z
+SUMMARY:Houston @ San Diego (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943707
+URL:https://www.espn.com/soccer/match/_/gameId/401943707
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943676@sports-teams-calendar
+DTSTART:20270826T010000Z
+DTEND:20270826T030000Z
+SUMMARY:Houston vs Portland (CBS Sports Network)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943676
+URL:https://www.espn.com/soccer/match/_/gameId/401943676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943680@sports-teams-calendar
+DTSTART:20270829T200000Z
+DTEND:20270829T220000Z
+SUMMARY:Houston @ Boston (NWSL+)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943680
+URL:https://www.espn.com/soccer/match/_/gameId/401943680
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943654@sports-teams-calendar
+DTSTART:20270905T004500Z
+DTEND:20270905T024500Z
+SUMMARY:Houston @ Denver (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943654
+URL:https://www.espn.com/soccer/match/_/gameId/401943654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943649@sports-teams-calendar
+DTSTART:20270911T000000Z
+DTEND:20270911T020000Z
+SUMMARY:Houston vs Orlando (Prime Video)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943649
+URL:https://www.espn.com/soccer/match/_/gameId/401943649
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943643@sports-teams-calendar
+DTSTART:20270915T020000Z
+DTEND:20270915T040000Z
+SUMMARY:Houston @ Portland (NWSL+)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943643
+URL:https://www.espn.com/soccer/match/_/gameId/401943643
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943662@sports-teams-calendar
+DTSTART:20270918T003000Z
+DTEND:20270918T023000Z
+SUMMARY:Houston vs Utah (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943662
+URL:https://www.espn.com/soccer/match/_/gameId/401943662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943638@sports-teams-calendar
+DTSTART:20270925T020000Z
+DTEND:20270925T040000Z
+SUMMARY:Houston @ Bay (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943638
+URL:https://www.espn.com/soccer/match/_/gameId/401943638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943629@sports-teams-calendar
+DTSTART:20271003T210000Z
+DTEND:20271003T230000Z
+SUMMARY:Houston @ Angel City (ESPN / ESPN app)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943629
+URL:https://www.espn.com/soccer/match/_/gameId/401943629
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943592@sports-teams-calendar
+DTSTART:20271016T003000Z
+DTEND:20271016T023000Z
+SUMMARY:Houston vs Denver (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943592
+URL:https://www.espn.com/soccer/match/_/gameId/401943592
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943590@sports-teams-calendar
+DTSTART:20271022T230000Z
+DTEND:20271023T010000Z
+SUMMARY:Houston @ Louisville (NWSL+)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943590
+URL:https://www.espn.com/soccer/match/_/gameId/401943590
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943616@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Houston vs Washington
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943616
+URL:https://www.espn.com/soccer/match/_/gameId/401943616
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

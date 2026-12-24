@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CF Montréal
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761934@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:CF Montréal vs Vancouver (Apple TV)
+LOCATION:Stade Saputo\, Montreal
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761934
+URL:https://www.espn.com/soccer/match/_/gameId/761934
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932544@sports-teams-calendar
+DTSTART:20270221T200000Z
+DTEND:20270221T220000Z
+SUMMARY:CF Montréal @ Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932544
+URL:https://www.espn.com/soccer/match/_/gameId/401932544
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932537@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T220000Z
+SUMMARY:CF Montréal @ Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932537
+URL:https://www.espn.com/soccer/match/_/gameId/401932537
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932509@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:CF Montréal vs D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nStart time not set yet\n\
+ nMLS\nhttps://www.espn.com/soccer/match/_/gameId/401932509
+URL:https://www.espn.com/soccer/match/_/gameId/401932509
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932488@sports-teams-calendar
+DTSTART:20270317T230000Z
+DTEND:20270318T010000Z
+SUMMARY:CF Montréal @ Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932488
+URL:https://www.espn.com/soccer/match/_/gameId/401932488
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932472@sports-teams-calendar
+DTSTART:20270321T200000Z
+DTEND:20270321T220000Z
+SUMMARY:CF Montréal @ New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932472
+URL:https://www.espn.com/soccer/match/_/gameId/401932472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932468@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+SUMMARY:CF Montréal @ Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932468
+URL:https://www.espn.com/soccer/match/_/gameId/401932468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932453@sports-teams-calendar
+DTSTART:20270403T190000Z
+DTEND:20270403T210000Z
+SUMMARY:CF Montréal vs Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932453
+URL:https://www.espn.com/soccer/match/_/gameId/401932453
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932438@sports-teams-calendar
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+SUMMARY:CF Montréal @ Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932438
+URL:https://www.espn.com/soccer/match/_/gameId/401932438
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932429@sports-teams-calendar
+DTSTART:20270410T190000Z
+DTEND:20270410T210000Z
+SUMMARY:CF Montréal vs NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932429
+URL:https://www.espn.com/soccer/match/_/gameId/401932429
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932415@sports-teams-calendar
+DTSTART:20270417T190000Z
+DTEND:20270417T210000Z
+SUMMARY:CF Montréal vs Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932415
+URL:https://www.espn.com/soccer/match/_/gameId/401932415
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932399@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:CF Montréal vs Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932399
+URL:https://www.espn.com/soccer/match/_/gameId/401932399
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932388@sports-teams-calendar
+DTSTART:20270424T190000Z
+DTEND:20270424T210000Z
+SUMMARY:CF Montréal vs Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932388
+URL:https://www.espn.com/soccer/match/_/gameId/401932388
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932368@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:CF Montréal @ Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932368
+URL:https://www.espn.com/soccer/match/_/gameId/401932368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932358@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:CF Montréal vs Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932358
+URL:https://www.espn.com/soccer/match/_/gameId/401932358
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

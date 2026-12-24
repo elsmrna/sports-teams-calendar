@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Buffalo Bills
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873026@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Bills vs Ravens (CBS / Paramount+)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873026
+URL:https://www.espn.com/nfl/game/_/gameId/401873026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873051@sports-teams-calendar
+DTSTART:20261110T011500Z
+DTEND:20261110T043000Z
+SUMMARY:Bills @ Vikings (ESPN / ESPN app)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ABC\nStreaming app: ESPN app\n
+ \nNFL\nhttps://www.espn.com/nfl/game/_/gameId/401873051
+URL:https://www.espn.com/nfl/game/_/gameId/401873051
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873054@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T211500Z
+SUMMARY:Bills @ Jets (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873054
+URL:https://www.espn.com/nfl/game/_/gameId/401873054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873070@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T211500Z
+SUMMARY:Bills vs Dolphins (CBS / Paramount+)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873070
+URL:https://www.espn.com/nfl/game/_/gameId/401873070
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873082@sports-teams-calendar
+DTSTART:20261127T012000Z
+DTEND:20261127T043500Z
+SUMMARY:Bills vs Chiefs (NBC / Peacock)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873082
+URL:https://www.espn.com/nfl/game/_/gameId/401873082
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873105@sports-teams-calendar
+DTSTART:20261206T212500Z
+DTEND:20261207T004000Z
+SUMMARY:Bills @ Patriots (CBS / Paramount+)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873105
+URL:https://www.espn.com/nfl/game/_/gameId/401873105
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873122@sports-teams-calendar
+DTSTART:20261214T012000Z
+DTEND:20261214T043500Z
+SUMMARY:Bills @ Packers (NBC / Peacock)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873122
+URL:https://www.espn.com/nfl/game/_/gameId/401873122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873126@sports-teams-calendar
+DTSTART:20261220T012000Z
+DTEND:20261220T043500Z
+SUMMARY:Bills vs Bears (CBS / Paramount+)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873126
+URL:https://www.espn.com/nfl/game/_/gameId/401873126
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873142@sports-teams-calendar
+DTSTART:20261225T213000Z
+DTEND:20261226T004500Z
+SUMMARY:Bills @ Broncos (Netflix)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: Netflix\n\nNFL\nhttps://www.espn.com/
+ nfl/game/_/gameId/401873142
+URL:https://www.espn.com/nfl/game/_/gameId/401873142
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873161@sports-teams-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T211500Z
+SUMMARY:Bills @ Dolphins (CBS / Paramount+)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873161
+URL:https://www.espn.com/nfl/game/_/gameId/401873161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873181@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Bills vs Jets
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873181
+URL:https://www.espn.com/nfl/game/_/gameId/401873181
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

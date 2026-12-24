@@ -1,0 +1,925 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colorado Avalanche
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892631@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T034500Z
+SUMMARY:Avalanche @ Blackhawks (Altitude Sports)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nBlackhawk
+ s broadcast: CHSN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892631
+URL:https://www.espn.com/nhl/game/_/gameId/401892631
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892641@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T024500Z
+SUMMARY:Avalanche @ Blue Jackets (Altitude Sports)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nBlue Jack
+ ets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401892641
+URL:https://www.espn.com/nhl/game/_/gameId/401892641
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892658@sports-teams-calendar
+DTSTART:20261106T023000Z
+DTEND:20261106T051500Z
+SUMMARY:Avalanche vs Predators (Disney+ / ESPN+)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892658
+URL:https://www.espn.com/nhl/game/_/gameId/401892658
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892671@sports-teams-calendar
+DTSTART:20261108T020000Z
+DTEND:20261108T044500Z
+SUMMARY:Avalanche vs Red Wings (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nRed Wings
+  broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://ww
+ w.espn.com/nhl/game/_/gameId/401892671
+URL:https://www.espn.com/nhl/game/_/gameId/401892671
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892683@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T024500Z
+SUMMARY:Avalanche @ Maple Leafs (Altitude Sports)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nMaple Lea
+ fs broadcast: usually TSN4\, Sportsnet Ontario (not confirmed for this gam
+ e)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401892683
+URL:https://www.espn.com/nhl/game/_/gameId/401892683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892698@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T024500Z
+SUMMARY:Avalanche @ Senators (Altitude Sports)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nSenators 
+ broadcast: usually TSN5\, RDS (not confirmed for this game)\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01892698
+URL:https://www.espn.com/nhl/game/_/gameId/401892698
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892711@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T024500Z
+SUMMARY:Avalanche @ Canadiens (Altitude 2 Sports / KTVD-TV (My20))
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\, KTVD-T
+ V (My20)\nCanadiens broadcast: usually TSN2\, RDS (not confirmed for this 
+ game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com
+ /nhl/game/_/gameId/401892711
+URL:https://www.espn.com/nhl/game/_/gameId/401892711
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892741@sports-teams-calendar
+DTSTART:20261119T030000Z
+DTEND:20261119T054500Z
+SUMMARY:Avalanche @ Mammoth (TNT / HBO Max)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\nMammoth 
+ broadcast: Utah 16\, Mammoth+\, Altitude Sports\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401892741
+URL:https://www.espn.com/nhl/game/_/gameId/401892741
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892751@sports-teams-calendar
+DTSTART:20261120T020000Z
+DTEND:20261120T044500Z
+SUMMARY:Avalanche vs Ducks (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\, KUSA-TV (9NEWS)\nDucks broadcast: KCOP\, Prime Video (Local)\, Fo
+ x 11 Plus\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401892751
+URL:https://www.espn.com/nhl/game/_/gameId/401892751
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892792@sports-teams-calendar
+DTSTART:20261126T023000Z
+DTEND:20261126T051500Z
+SUMMARY:Avalanche vs Canadiens (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nCanadiens broadcast: usually TSN2\, RDS (not confirmed for this ga
+ me)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401892792
+URL:https://www.espn.com/nhl/game/_/gameId/401892792
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892803@sports-teams-calendar
+DTSTART:20261127T210000Z
+DTEND:20261127T234500Z
+SUMMARY:Avalanche @ Wild (Altitude Sports)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nWild broa
+ dcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892803
+URL:https://www.espn.com/nhl/game/_/gameId/401892803
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892820@sports-teams-calendar
+DTSTART:20261129T020000Z
+DTEND:20261129T044500Z
+SUMMARY:Avalanche vs Sharks (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nSharks br
+ oadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401892820
+URL:https://www.espn.com/nhl/game/_/gameId/401892820
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892835@sports-teams-calendar
+DTSTART:20261202T010000Z
+DTEND:20261202T034500Z
+SUMMARY:Avalanche @ Bruins (TNT / HBO Max)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ Bruins broadcast: NESN\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018
+ 92835
+URL:https://www.espn.com/nhl/game/_/gameId/401892835
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892845@sports-teams-calendar
+DTSTART:20261204T000000Z
+DTEND:20261204T024500Z
+SUMMARY:Avalanche @ Red Wings (Altitude Sports / KTVD-TV (My20))
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nRed Wings broadcast: DSN\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892845
+URL:https://www.espn.com/nhl/game/_/gameId/401892845
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892865@sports-teams-calendar
+DTSTART:20261206T000000Z
+DTEND:20261206T024500Z
+SUMMARY:Avalanche @ Rangers (Altitude Sports)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nRangers b
+ roadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892865
+URL:https://www.espn.com/nhl/game/_/gameId/401892865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892877@sports-teams-calendar
+DTSTART:20261207T180000Z
+DTEND:20261207T204500Z
+SUMMARY:Avalanche @ Islanders (NHL Network)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nIslanders broadcast: MSG
+ SN\, Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401892877
+URL:https://www.espn.com/nhl/game/_/gameId/401892877
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892886@sports-teams-calendar
+DTSTART:20261209T010000Z
+DTEND:20261209T034500Z
+SUMMARY:Avalanche @ Blues (Disney+ / ESPN+)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892886
+URL:https://www.espn.com/nhl/game/_/gameId/401892886
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892919@sports-teams-calendar
+DTSTART:20261213T020000Z
+DTEND:20261213T044500Z
+SUMMARY:Avalanche vs Capitals (Altitude 2 Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\, KTVD-T
+ V (My20)\nCapitals broadcast: MNMT2\, Monumental Sports Network\nOutside b
+ oth teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/game
+ Id/401892919
+URL:https://www.espn.com/nhl/game/_/gameId/401892919
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892929@sports-teams-calendar
+DTSTART:20261215T020000Z
+DTEND:20261215T044500Z
+SUMMARY:Avalanche vs Mammoth (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nMammoth b
+ roadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401892929
+URL:https://www.espn.com/nhl/game/_/gameId/401892929
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892943@sports-teams-calendar
+DTSTART:20261217T020000Z
+DTEND:20261217T044500Z
+SUMMARY:Avalanche vs Islanders (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\, KUSA-TV (9NEWS)\nIslanders broadcast: MSGSN\nOutside both teams' 
+ local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189294
+ 3
+URL:https://www.espn.com/nhl/game/_/gameId/401892943
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892959@sports-teams-calendar
+DTSTART:20261219T020000Z
+DTEND:20261219T044500Z
+SUMMARY:Avalanche vs Hurricanes (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nHurricane
+ s broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892959
+URL:https://www.espn.com/nhl/game/_/gameId/401892959
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892977@sports-teams-calendar
+DTSTART:20261221T010000Z
+DTEND:20261221T034500Z
+SUMMARY:Avalanche vs Kraken (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nKraken br
+ oadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892977
+URL:https://www.espn.com/nhl/game/_/gameId/401892977
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893011@sports-teams-calendar
+DTSTART:20261228T010000Z
+DTEND:20261228T034500Z
+SUMMARY:Avalanche @ Ducks (Altitude 2 Sports)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\nDucks b
+ roadcast: KTTV\, Prime Video (Local)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893011
+URL:https://www.espn.com/nhl/game/_/gameId/401893011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893026@sports-teams-calendar
+DTSTART:20261230T020000Z
+DTEND:20261230T044500Z
+SUMMARY:Avalanche vs Blues (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nBlues broadcast: Blues App\, BN+\nOutside both teams' local areas:
+  ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893026
+URL:https://www.espn.com/nhl/game/_/gameId/401893026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401891812@sports-teams-calendar
+DTSTART:20261231T230000Z
+DTEND:20270101T014500Z
+SUMMARY:Avalanche @ Mammoth (TNT / HBO Max)
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL · NHL Winter Classic\nhttps://www.espn.com/nhl/game/_/gameId/401891
+ 812
+URL:https://www.espn.com/nhl/game/_/gameId/401891812
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893059@sports-teams-calendar
+DTSTART:20270103T030000Z
+DTEND:20270103T054500Z
+SUMMARY:Avalanche @ Golden Knights (Altitude Sports)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nGolden Kn
+ ights broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893059
+URL:https://www.espn.com/nhl/game/_/gameId/401893059
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893070@sports-teams-calendar
+DTSTART:20270105T020000Z
+DTEND:20270105T044500Z
+SUMMARY:Avalanche vs Golden Knights (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nGolden Kn
+ ights broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893070
+URL:https://www.espn.com/nhl/game/_/gameId/401893070
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893083@sports-teams-calendar
+DTSTART:20270107T023000Z
+DTEND:20270107T051500Z
+SUMMARY:Avalanche vs Senators (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nSenators 
+ broadcast: usually TSN5\, RDS (not confirmed for this game)\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893083
+URL:https://www.espn.com/nhl/game/_/gameId/401893083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893098@sports-teams-calendar
+DTSTART:20270109T020000Z
+DTEND:20270109T044500Z
+SUMMARY:Avalanche vs Kraken (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nKraken br
+ oadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893098
+URL:https://www.espn.com/nhl/game/_/gameId/401893098
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893115@sports-teams-calendar
+DTSTART:20270111T010000Z
+DTEND:20270111T034500Z
+SUMMARY:Avalanche vs Predators (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nPredators
+  broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893115
+URL:https://www.espn.com/nhl/game/_/gameId/401893115
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893122@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T024500Z
+SUMMARY:Avalanche @ Penguins (Disney+ / ESPN+)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893122
+URL:https://www.espn.com/nhl/game/_/gameId/401893122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893136@sports-teams-calendar
+DTSTART:20270115T003000Z
+DTEND:20270115T031500Z
+SUMMARY:Avalanche @ Sabres (Altitude 2 Sports)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\nSabres 
+ broadcast: MSGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://ww
+ w.espn.com/nhl/game/_/gameId/401893136
+URL:https://www.espn.com/nhl/game/_/gameId/401893136
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893157@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T024500Z
+SUMMARY:Avalanche @ Capitals (Altitude 2 Sports / KTVD-TV (My20))
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\, KTVD-T
+ V (My20)\nCapitals broadcast: Monumental Sports Network\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 3157
+URL:https://www.espn.com/nhl/game/_/gameId/401893157
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893171@sports-teams-calendar
+DTSTART:20270118T200000Z
+DTEND:20270118T224500Z
+SUMMARY:Avalanche vs Canucks (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nCanucks b
+ roadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893171
+URL:https://www.espn.com/nhl/game/_/gameId/401893171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893187@sports-teams-calendar
+DTSTART:20270121T020000Z
+DTEND:20270121T044500Z
+SUMMARY:Avalanche vs Bruins (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\, KUSA-TV (9NEWS)\nBruins broadcast: NESN\nOutside both teams' loca
+ l areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893187
+URL:https://www.espn.com/nhl/game/_/gameId/401893187
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893202@sports-teams-calendar
+DTSTART:20270123T010000Z
+DTEND:20270123T034500Z
+SUMMARY:Avalanche @ Stars (Altitude Sports)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nStars bro
+ adcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893202
+URL:https://www.espn.com/nhl/game/_/gameId/401893202
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893218@sports-teams-calendar
+DTSTART:20270124T220000Z
+DTEND:20270125T004500Z
+SUMMARY:Avalanche vs Stars (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nStars bro
+ adcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893218
+URL:https://www.espn.com/nhl/game/_/gameId/401893218
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893237@sports-teams-calendar
+DTSTART:20270127T020000Z
+DTEND:20270127T044500Z
+SUMMARY:Avalanche vs Oilers (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nOilers broadcast: usually Sportsnet West (not confirmed for this g
+ ame)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/
+ nhl/game/_/gameId/401893237
+URL:https://www.espn.com/nhl/game/_/gameId/401893237
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893245@sports-teams-calendar
+DTSTART:20270129T010000Z
+DTEND:20270129T034500Z
+SUMMARY:Avalanche @ Blues (Altitude Sports)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nBlues bro
+ adcast: Blues App\, BN+\, ABC32\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893245
+URL:https://www.espn.com/nhl/game/_/gameId/401893245
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893260@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T004500Z
+SUMMARY:Avalanche vs Sabres (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nSabres br
+ oadcast: MSGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893260
+URL:https://www.espn.com/nhl/game/_/gameId/401893260
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893290@sports-teams-calendar
+DTSTART:20270210T003000Z
+DTEND:20270210T031500Z
+SUMMARY:Avalanche @ Hurricanes (Disney+ / ESPN+)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893290
+URL:https://www.espn.com/nhl/game/_/gameId/401893290
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893300@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T024500Z
+SUMMARY:Avalanche @ Panthers (Altitude 2 Sports)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\nPanther
+ s broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893300
+URL:https://www.espn.com/nhl/game/_/gameId/401893300
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893311@sports-teams-calendar
+DTSTART:20270214T000000Z
+DTEND:20270214T024500Z
+SUMMARY:Avalanche @ Lightning (Altitude Sports / KTVD-TV (My20))
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nLightning broadcast: The Spot - MTN\nOutside both teams' local are
+ as: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893311
+URL:https://www.espn.com/nhl/game/_/gameId/401893311
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893324@sports-teams-calendar
+DTSTART:20270215T200000Z
+DTEND:20270215T224500Z
+SUMMARY:Avalanche vs Blue Jackets (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nBlue Jack
+ ets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893324
+URL:https://www.espn.com/nhl/game/_/gameId/401893324
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893341@sports-teams-calendar
+DTSTART:20270218T020000Z
+DTEND:20270218T044500Z
+SUMMARY:Avalanche @ Oilers (Altitude Sports / TNT)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\nAvalanch
+ e broadcast: Altitude Sports\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893341
+URL:https://www.espn.com/nhl/game/_/gameId/401893341
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893366@sports-teams-calendar
+DTSTART:20270221T030000Z
+DTEND:20270221T054500Z
+SUMMARY:Avalanche @ Canucks (Altitude Sports / KTVD-TV (My20))
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nCanucks broadcast: usually Sportsnet Pacific (not confirmed for th
+ is game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.
+ com/nhl/game/_/gameId/401893366
+URL:https://www.espn.com/nhl/game/_/gameId/401893366
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893380@sports-teams-calendar
+DTSTART:20270223T020000Z
+DTEND:20270223T044500Z
+SUMMARY:Avalanche vs Golden Knights (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nGolden Kn
+ ights broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893380
+URL:https://www.espn.com/nhl/game/_/gameId/401893380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893402@sports-teams-calendar
+DTSTART:20270226T020000Z
+DTEND:20270226T044500Z
+SUMMARY:Avalanche vs Jets (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nJets broa
+ dcast: usually TSN3 (not confirmed for this game)\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893402
+URL:https://www.espn.com/nhl/game/_/gameId/401893402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893417@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T024500Z
+SUMMARY:Avalanche vs Panthers (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nPanthers broadcast: Scripps Sports\nOutside both teams' local area
+ s: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893417
+URL:https://www.espn.com/nhl/game/_/gameId/401893417
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893424@sports-teams-calendar
+DTSTART:20270228T233000Z
+DTEND:20270301T021500Z
+SUMMARY:Avalanche @ Blackhawks (ESPN / ESPN app)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893424
+URL:https://www.espn.com/nhl/game/_/gameId/401893424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893438@sports-teams-calendar
+DTSTART:20270303T010000Z
+DTEND:20270303T034500Z
+SUMMARY:Avalanche @ Predators (Altitude Sports)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nPredators
+  broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893438
+URL:https://www.espn.com/nhl/game/_/gameId/401893438
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893461@sports-teams-calendar
+DTSTART:20270306T030000Z
+DTEND:20270306T054500Z
+SUMMARY:Avalanche @ Sharks (Altitude Sports)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nSharks br
+ oadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893461
+URL:https://www.espn.com/nhl/game/_/gameId/401893461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893475@sports-teams-calendar
+DTSTART:20270307T210000Z
+DTEND:20270307T234500Z
+SUMMARY:Avalanche @ Kings (Altitude Sports)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nKings bro
+ adcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.e
+ spn.com/nhl/game/_/gameId/401893475
+URL:https://www.espn.com/nhl/game/_/gameId/401893475
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893492@sports-teams-calendar
+DTSTART:20270310T020000Z
+DTEND:20270310T044500Z
+SUMMARY:Avalanche vs Flyers (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nFlyers br
+ oadcast: NBC Sports Philadelphia\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893492
+URL:https://www.espn.com/nhl/game/_/gameId/401893492
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893505@sports-teams-calendar
+DTSTART:20270312T020000Z
+DTEND:20270312T044500Z
+SUMMARY:Avalanche vs Rangers (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\, KUSA-TV (9NEWS)\nRangers broadcast: MSG2\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893505
+URL:https://www.espn.com/nhl/game/_/gameId/401893505
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893514@sports-teams-calendar
+DTSTART:20270313T230000Z
+DTEND:20270314T014500Z
+SUMMARY:Avalanche vs Blackhawks (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nBlackhawk
+ s broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893514
+URL:https://www.espn.com/nhl/game/_/gameId/401893514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893534@sports-teams-calendar
+DTSTART:20270316T013000Z
+DTEND:20270316T041500Z
+SUMMARY:Avalanche vs Oilers (ESPN / ESPN app)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893534
+URL:https://www.espn.com/nhl/game/_/gameId/401893534
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893547@sports-teams-calendar
+DTSTART:20270318T003000Z
+DTEND:20270318T031500Z
+SUMMARY:Avalanche vs Wild (Altitude Sports / TNT)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ Avalanche broadcast: Altitude Sports\n\nNHL\nhttps://www.espn.com/nhl/game
+ /_/gameId/401893547
+URL:https://www.espn.com/nhl/game/_/gameId/401893547
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893564@sports-teams-calendar
+DTSTART:20270320T020000Z
+DTEND:20270320T044500Z
+SUMMARY:Avalanche @ Kraken (Altitude Sports)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nKraken br
+ oadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893564
+URL:https://www.espn.com/nhl/game/_/gameId/401893564
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893579@sports-teams-calendar
+DTSTART:20270321T210000Z
+DTEND:20270321T234500Z
+SUMMARY:Avalanche vs Blackhawks (Altitude 2 Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\, KTVD-T
+ V (My20)\nBlackhawks broadcast: CHSN\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893579
+URL:https://www.espn.com/nhl/game/_/gameId/401893579
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893595@sports-teams-calendar
+DTSTART:20270324T013000Z
+DTEND:20270324T041500Z
+SUMMARY:Avalanche vs Mammoth (Disney+ / ESPN+)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893595
+URL:https://www.espn.com/nhl/game/_/gameId/401893595
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893610@sports-teams-calendar
+DTSTART:20270326T000000Z
+DTEND:20270326T024500Z
+SUMMARY:Avalanche @ Jets (Altitude Sports)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nJets broa
+ dcast: usually TSN3 (not confirmed for this game)\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893610
+URL:https://www.espn.com/nhl/game/_/gameId/401893610
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893627@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T014500Z
+SUMMARY:Avalanche vs Jets (Altitude Sports / KTVD-TV (My20))
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\, KTVD-TV 
+ (My20)\nJets broadcast: usually TSN3 (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401893627
+URL:https://www.espn.com/nhl/game/_/gameId/401893627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893638@sports-teams-calendar
+DTSTART:20270330T020000Z
+DTEND:20270330T044500Z
+SUMMARY:Avalanche @ Sharks (Altitude Sports)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nSharks br
+ oadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893638
+URL:https://www.espn.com/nhl/game/_/gameId/401893638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893649@sports-teams-calendar
+DTSTART:20270331T020000Z
+DTEND:20270331T044500Z
+SUMMARY:Avalanche @ Ducks (Altitude Sports)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nDucks bro
+ adcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' loca
+ l areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893649
+URL:https://www.espn.com/nhl/game/_/gameId/401893649
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893666@sports-teams-calendar
+DTSTART:20270403T010000Z
+DTEND:20270403T034500Z
+SUMMARY:Avalanche vs Kings (Altitude Sports)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nKings bro
+ adcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.e
+ spn.com/nhl/game/_/gameId/401893666
+URL:https://www.espn.com/nhl/game/_/gameId/401893666
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893681@sports-teams-calendar
+DTSTART:20270404T180000Z
+DTEND:20270404T204500Z
+SUMMARY:Avalanche @ Wild (TNT / HBO Max)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893681
+URL:https://www.espn.com/nhl/game/_/gameId/401893681
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893700@sports-teams-calendar
+DTSTART:20270407T020000Z
+DTEND:20270407T044500Z
+SUMMARY:Avalanche @ Canucks (Altitude Sports)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude Sports\nCanucks b
+ roadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893700
+URL:https://www.espn.com/nhl/game/_/gameId/401893700
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893713@sports-teams-calendar
+DTSTART:20270409T010000Z
+DTEND:20270409T034500Z
+SUMMARY:Avalanche @ Flames (Altitude 2 Sports / KTVD-TV (My20))
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nAvalanche broadcast: Altitude 2 Sports\, KTVD-T
+ V (My20)\, KUSA-TV (9NEWS)\nFlames broadcast: usually Sportsnet West (not 
+ confirmed for this game)\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893713
+URL:https://www.espn.com/nhl/game/_/gameId/401893713
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893721@sports-teams-calendar
+DTSTART:20270410T190000Z
+DTEND:20270410T214500Z
+SUMMARY:Avalanche vs Wild (ABC / ESPN app)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893721
+URL:https://www.espn.com/nhl/game/_/gameId/401893721
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

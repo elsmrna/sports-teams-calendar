@@ -1,0 +1,324 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New England Revolution
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761932@sports-teams-calendar
+DTSTART:20261102T000000Z
+DTEND:20261102T020000Z
+SUMMARY:New England vs Miami (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761932
+URL:https://www.espn.com/soccer/match/_/gameId/761932
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761940@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:New England @ Orlando (Apple TV)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761940
+URL:https://www.espn.com/soccer/match/_/gameId/761940
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933733@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T210000Z
+SUMMARY:New England vs Philadelphia (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · NE lea
+ ds series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933733
+URL:https://www.espn.com/soccer/match/_/gameId/401933733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933723@sports-teams-calendar
+DTSTART:20261128T213000Z
+DTEND:20261128T233000Z
+SUMMARY:New England @ Philadelphia (Apple TV)
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Series
+  tied 1-1\nhttps://www.espn.com/soccer/match/_/gameId/401933723
+URL:https://www.espn.com/soccer/match/_/gameId/401933723
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933719@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T020000Z
+SUMMARY:New England vs Philadelphia (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · NE win
+  series 2-1\nhttps://www.espn.com/soccer/match/_/gameId/401933719
+URL:https://www.espn.com/soccer/match/_/gameId/401933719
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401937601@sports-teams-calendar
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:New England vs Columbus (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401937601
+URL:https://www.espn.com/soccer/match/_/gameId/401937601
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401938766@sports-teams-calendar
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:New England vs Charlotte (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401938766
+URL:https://www.espn.com/soccer/match/_/gameId/401938766
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401938809@sports-teams-calendar
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:New England @ Vancouver (Fox / Fox One)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS\nhttps://www.espn.com/soccer/match/_/gameId/401938809
+URL:https://www.espn.com/soccer/match/_/gameId/401938809
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950262@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T020000Z
+SUMMARY:New England vs Nashville
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/401950
+ 262
+URL:https://www.espn.com/soccer/match/_/gameId/401950262
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932550@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:New England @ Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932550
+URL:https://www.espn.com/soccer/match/_/gameId/401932550
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950275@sports-teams-calendar
+DTSTART:20270224T020000Z
+DTEND:20270224T040000Z
+SUMMARY:New England @ Nashville
+LOCATION:GEODIS Park\, Nashville\, Tennessee
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/m
+ atch/_/gameId/401950275
+URL:https://www.espn.com/soccer/match/_/gameId/401950275
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932540@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T210000Z
+SUMMARY:New England vs D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932540
+URL:https://www.espn.com/soccer/match/_/gameId/401932540
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932520@sports-teams-calendar
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:New England @ Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932520
+URL:https://www.espn.com/soccer/match/_/gameId/401932520
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932518@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T210000Z
+SUMMARY:New England vs Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932518
+URL:https://www.espn.com/soccer/match/_/gameId/401932518
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932499@sports-teams-calendar
+DTSTART:20270313T220000Z
+DTEND:20270314T000000Z
+SUMMARY:New England @ Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932499
+URL:https://www.espn.com/soccer/match/_/gameId/401932499
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932472@sports-teams-calendar
+DTSTART:20270321T200000Z
+DTEND:20270321T220000Z
+SUMMARY:New England vs CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932472
+URL:https://www.espn.com/soccer/match/_/gameId/401932472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932469@sports-teams-calendar
+DTSTART:20270327T210000Z
+DTEND:20270327T230000Z
+SUMMARY:New England vs Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932469
+URL:https://www.espn.com/soccer/match/_/gameId/401932469
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932447@sports-teams-calendar
+DTSTART:20270404T000000Z
+DTEND:20270404T020000Z
+SUMMARY:New England @ Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932447
+URL:https://www.espn.com/soccer/match/_/gameId/401932447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932425@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:New England @ Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932425
+URL:https://www.espn.com/soccer/match/_/gameId/401932425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932410@sports-teams-calendar
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+SUMMARY:New England vs NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932410
+URL:https://www.espn.com/soccer/match/_/gameId/401932410
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932398@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:New England vs Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932398
+URL:https://www.espn.com/soccer/match/_/gameId/401932398
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932387@sports-teams-calendar
+DTSTART:20270424T190000Z
+DTEND:20270424T210000Z
+SUMMARY:New England @ Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932387
+URL:https://www.espn.com/soccer/match/_/gameId/401932387
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932371@sports-teams-calendar
+DTSTART:20270501T230000Z
+DTEND:20270502T010000Z
+SUMMARY:New England @ Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932371
+URL:https://www.espn.com/soccer/match/_/gameId/401932371
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932357@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:New England vs Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932357
+URL:https://www.espn.com/soccer/match/_/gameId/401932357
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941665@sports-teams-calendar
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:New England vs Atlante
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941665
+URL:https://www.espn.com/soccer/match/_/gameId/401941665
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941639@sports-teams-calendar
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:New England vs Queretaro
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941639
+URL:https://www.espn.com/soccer/match/_/gameId/401941639
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941628@sports-teams-calendar
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:New England @ Guadalajara
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941628
+URL:https://www.espn.com/soccer/match/_/gameId/401941628
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

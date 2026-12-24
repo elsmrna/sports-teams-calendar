@@ -1,0 +1,1068 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charlotte Hornets
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909908@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T030000Z
+SUMMARY:Hornets vs Pistons (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nPistons broadcast: usually TV 20 Detroit
+ \, DAZN (not confirmed for this game)\nOutside both teams' local areas: NB
+ A League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909908
+URL:https://www.espn.com/nba/game/_/gameId/401909908
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909925@sports-teams-calendar
+DTSTART:20261105T003000Z
+DTEND:20261105T030000Z
+SUMMARY:Hornets @ Nets (usually TV 64 Charlotte)
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nNets broadcast: DAZN (YES)\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401909925
+URL:https://www.espn.com/nba/game/_/gameId/401909925
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909288@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T023000Z
+SUMMARY:Hornets vs Celtics (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nCeltics broadcast: usually NBC Sports Bo
+ ston\, Peacock add-on (not confirmed for this game)\nOutside both teams' l
+ ocal areas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhttps://www.es
+ pn.com/nba/game/_/gameId/401909288
+URL:https://www.espn.com/nba/game/_/gameId/401909288
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909953@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T023000Z
+SUMMARY:Hornets vs Cavaliers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nCavaliers broadcast: DAZN CLE\nOutside b
+ oth teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401909953
+URL:https://www.espn.com/nba/game/_/gameId/401909953
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909979@sports-teams-calendar
+DTSTART:20261113T020000Z
+DTEND:20261113T043000Z
+SUMMARY:Hornets @ Suns (usually TV 64 Charlotte)
+LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nSuns broadcast: Suns Live\, Arizona's Fa
+ mily 3TV\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps:/
+ /www.espn.com/nba/game/_/gameId/401909979
+URL:https://www.espn.com/nba/game/_/gameId/401909979
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909987@sports-teams-calendar
+DTSTART:20261115T213000Z
+DTEND:20261116T000000Z
+SUMMARY:Hornets @ Clippers (usually TV 64 Charlotte)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nClippers broadcast: ClipperVision\nOutsi
+ de both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/n
+ ba/game/_/gameId/401909987
+URL:https://www.espn.com/nba/game/_/gameId/401909987
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910005@sports-teams-calendar
+DTSTART:20261118T040000Z
+DTEND:20261118T063000Z
+SUMMARY:Hornets @ Lakers (NBC / Peacock)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\nLakers b
+ roadcast: Spectrum SportsNet\, Spectrum SportsNet+\n\nNBA\nhttps://www.esp
+ n.com/nba/game/_/gameId/401910005
+URL:https://www.espn.com/nba/game/_/gameId/401910005
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909305@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T023000Z
+SUMMARY:Hornets @ Hawks (usually TV 64 Charlotte)
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nHawks broadcast: usually Atlanta News Fi
+ rst\, Peachtree TV\, Prime Video (not confirmed for this game)\nOutside bo
+ th teams' local areas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401909305
+URL:https://www.espn.com/nba/game/_/gameId/401909305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910036@sports-teams-calendar
+DTSTART:20261124T000000Z
+DTEND:20261124T023000Z
+SUMMARY:Hornets vs Grizzlies (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nGrizzlies broadcast: DAZN MEM\nOutside b
+ oth teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401910036
+URL:https://www.espn.com/nba/game/_/gameId/401910036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909318@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T023000Z
+SUMMARY:Hornets vs Bulls (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nBulls broadcast: usually Chicago Sports 
+ Network (not confirmed for this game)\nOutside both teams' local areas: NB
+ A League Pass\n\nNBA · NBA Cup - Group Play\nhttps://www.espn.com/nba/gam
+ e/_/gameId/401909318
+URL:https://www.espn.com/nba/game/_/gameId/401909318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910047@sports-teams-calendar
+DTSTART:20261128T230000Z
+DTEND:20261129T013000Z
+SUMMARY:Hornets vs Nets (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nNets broadcast: DAZN (YES)\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401910047
+URL:https://www.espn.com/nba/game/_/gameId/401910047
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910061@sports-teams-calendar
+DTSTART:20261201T000000Z
+DTEND:20261201T023000Z
+SUMMARY:Hornets vs Wizards (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nWizards broadcast: Monumental Sports Net
+ work\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www
+ .espn.com/nba/game/_/gameId/401910061
+URL:https://www.espn.com/nba/game/_/gameId/401910061
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910078@sports-teams-calendar
+DTSTART:20261203T003000Z
+DTEND:20261203T030000Z
+SUMMARY:Hornets @ Celtics (usually TV 64 Charlotte)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nCeltics broadcast: usually NBC Sports Bo
+ ston\, Peacock add-on (not confirmed for this game)\nOutside both teams' l
+ ocal areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId
+ /401910078
+URL:https://www.espn.com/nba/game/_/gameId/401910078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401937104@sports-teams-calendar
+DTSTART:20261208T003000Z
+DTEND:20261208T030000Z
+SUMMARY:Hornets @ Raptors (usually TV 64 Charlotte)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nRaptors broadcast: usually Sportsnet\, T
+ SN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401937104
+URL:https://www.espn.com/nba/game/_/gameId/401937104
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401937107@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T023000Z
+SUMMARY:Hornets vs Knicks (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nKnicks broadcast: usually MSG Network\, 
+ DAZN (not confirmed for this game)\nOutside both teams' local areas: NBA L
+ eague Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401937107
+URL:https://www.espn.com/nba/game/_/gameId/401937107
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910091@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T023000Z
+SUMMARY:Hornets @ Wizards (usually TV 64 Charlotte)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nWizards broadcast: Monumental Sports Net
+ work\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www
+ .espn.com/nba/game/_/gameId/401910091
+URL:https://www.espn.com/nba/game/_/gameId/401910091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910104@sports-teams-calendar
+DTSTART:20261215T000000Z
+DTEND:20261215T023000Z
+SUMMARY:Hornets vs Raptors (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nRaptors broadcast: usually Sportsnet\, T
+ SN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910104
+URL:https://www.espn.com/nba/game/_/gameId/401910104
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910118@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T023000Z
+SUMMARY:Hornets vs Clippers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nClippers broadcast: ClipperVision\nOutsi
+ de both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/n
+ ba/game/_/gameId/401910118
+URL:https://www.espn.com/nba/game/_/gameId/401910118
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910133@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T023000Z
+SUMMARY:Hornets vs Thunder (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nThunder broadcast: KSBI\, Thunder App\nO
+ utside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.c
+ om/nba/game/_/gameId/401910133
+URL:https://www.espn.com/nba/game/_/gameId/401910133
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910145@sports-teams-calendar
+DTSTART:20261219T230000Z
+DTEND:20261220T013000Z
+SUMMARY:Hornets vs Trail Blazers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nTrail Blazers broadcast: KUNP 16\, Blaze
+ rVision\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://
+ www.espn.com/nba/game/_/gameId/401910145
+URL:https://www.espn.com/nba/game/_/gameId/401910145
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910159@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T023000Z
+SUMMARY:Hornets vs 76ers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\n76ers broadcast: usually NBC Sports Phil
+ adelphia\, Peacock add-on (not confirmed for this game)\nOutside both team
+ s' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/ga
+ meId/401910159
+URL:https://www.espn.com/nba/game/_/gameId/401910159
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910173@sports-teams-calendar
+DTSTART:20261224T000000Z
+DTEND:20261224T023000Z
+SUMMARY:Hornets @ Magic (usually TV 64 Charlotte)
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nMagic broadcast: usually MagicTV 27\, DA
+ ZN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910173
+URL:https://www.espn.com/nba/game/_/gameId/401910173
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910188@sports-teams-calendar
+DTSTART:20261226T203000Z
+DTEND:20261226T230000Z
+SUMMARY:Hornets @ Hawks (usually TV 64 Charlotte)
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nHawks broadcast: usually Atlanta News Fi
+ rst\, Peachtree TV\, Prime Video (not confirmed for this game)\nOutside bo
+ th teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910188
+URL:https://www.espn.com/nba/game/_/gameId/401910188
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910197@sports-teams-calendar
+DTSTART:20261227T230000Z
+DTEND:20261228T013000Z
+SUMMARY:Hornets @ Heat (usually TV 64 Charlotte)
+LOCATION:Kaseya Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nHeat broadcast: usually Local 10 Miami\,
+  Local10+ Platinum (not confirmed for this game)\nOutside both teams' loca
+ l areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40
+ 1910197
+URL:https://www.espn.com/nba/game/_/gameId/401910197
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910212@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T023000Z
+SUMMARY:Hornets vs Magic (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nMagic broadcast: usually MagicTV 27\, DA
+ ZN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910212
+URL:https://www.espn.com/nba/game/_/gameId/401910212
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910226@sports-teams-calendar
+DTSTART:20261231T180000Z
+DTEND:20261231T203000Z
+SUMMARY:Hornets vs Spurs (NBA TV)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nHornets broadcast: usually TV
+  64 Charlotte\, DAZN (not confirmed for this game)\nSpurs broadcast: DAZN 
+ SAS\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910226
+URL:https://www.espn.com/nba/game/_/gameId/401910226
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910241@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T203000Z
+SUMMARY:Hornets vs Cavaliers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nCavaliers broadcast: usually DAZN (not c
+ onfirmed for this game)\nOutside both teams' local areas: NBA League Pass\
+ n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910241
+URL:https://www.espn.com/nba/game/_/gameId/401910241
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910252@sports-teams-calendar
+DTSTART:20270103T223000Z
+DTEND:20270104T010000Z
+SUMMARY:Hornets @ Bucks (usually TV 64 Charlotte)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nBucks broadcast: MyMi\, Bucks App\nOutsi
+ de both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/n
+ ba/game/_/gameId/401910252
+URL:https://www.espn.com/nba/game/_/gameId/401910252
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910265@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T023000Z
+SUMMARY:Hornets vs Hawks (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nHawks broadcast: usually Atlanta News Fi
+ rst\, Peachtree TV\, Prime Video (not confirmed for this game)\nOutside bo
+ th teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910265
+URL:https://www.espn.com/nba/game/_/gameId/401910265
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910280@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+SUMMARY:Hornets vs Nuggets (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nNuggets broadcast: usually Altitude Spor
+ ts\, Altitude+\, KTVD 20 (not confirmed for this game)\nOutside both teams
+ ' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910280
+URL:https://www.espn.com/nba/game/_/gameId/401910280
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910303@sports-teams-calendar
+DTSTART:20270110T030000Z
+DTEND:20270110T053000Z
+SUMMARY:Hornets @ Trail Blazers (usually TV 64 Charlotte)
+LOCATION:Moda Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nTrail Blazers broadcast: KUNP 16\, Blaze
+ rVision\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://
+ www.espn.com/nba/game/_/gameId/401910303
+URL:https://www.espn.com/nba/game/_/gameId/401910303
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910312@sports-teams-calendar
+DTSTART:20270111T020000Z
+DTEND:20270111T043000Z
+SUMMARY:Hornets @ Kings (usually TV 64 Charlotte)
+LOCATION:Golden 1 Center\, Sacramento\, CA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nKings broadcast: usually NBC Sports Cali
+ fornia\, Kings+\, Peacock add-on (not confirmed for this game)\nOutside bo
+ th teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910312
+URL:https://www.espn.com/nba/game/_/gameId/401910312
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910332@sports-teams-calendar
+DTSTART:20270114T030000Z
+DTEND:20270114T053000Z
+SUMMARY:Hornets @ Warriors (usually TV 64 Charlotte)
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nWarriors broadcast: usually NBC Sports B
+ ay Area\, Peacock add-on (not confirmed for this game)\nOutside both teams
+ ' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910332
+URL:https://www.espn.com/nba/game/_/gameId/401910332
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910340@sports-teams-calendar
+DTSTART:20270115T020000Z
+DTEND:20270115T043000Z
+SUMMARY:Hornets @ Jazz (usually TV 64 Charlotte)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nJazz broadcast: KJZZ-TV\, Jazz+\nOutside
+  both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba
+ /game/_/gameId/401910340
+URL:https://www.espn.com/nba/game/_/gameId/401910340
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910356@sports-teams-calendar
+DTSTART:20270117T020000Z
+DTEND:20270117T043000Z
+SUMMARY:Hornets @ Nuggets (usually TV 64 Charlotte)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nNuggets broadcast: usually Altitude Spor
+ ts\, Altitude+\, KTVD 20 (not confirmed for this game)\nOutside both teams
+ ' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910356
+URL:https://www.espn.com/nba/game/_/gameId/401910356
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910372@sports-teams-calendar
+DTSTART:20270120T010000Z
+DTEND:20270120T033000Z
+SUMMARY:Hornets @ Mavericks (NBC / Peacock)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\nMaverick
+ s broadcast: KFAA-TV\, MavsTV\n\nNBA\nhttps://www.espn.com/nba/game/_/game
+ Id/401910372
+URL:https://www.espn.com/nba/game/_/gameId/401910372
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910390@sports-teams-calendar
+DTSTART:20270123T000000Z
+DTEND:20270123T023000Z
+SUMMARY:Hornets vs Rockets (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nRockets broadcast: usually Space City Ho
+ me Network\, SCHN+ (not confirmed for this game)\nOutside both teams' loca
+ l areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40
+ 1910390
+URL:https://www.espn.com/nba/game/_/gameId/401910390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910402@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T023000Z
+SUMMARY:Hornets @ Celtics (usually TV 64 Charlotte)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nCeltics broadcast: usually NBC Sports Bo
+ ston\, Peacock add-on (not confirmed for this game)\nOutside both teams' l
+ ocal areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId
+ /401910402
+URL:https://www.espn.com/nba/game/_/gameId/401910402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910414@sports-teams-calendar
+DTSTART:20270126T000000Z
+DTEND:20270126T023000Z
+SUMMARY:Hornets vs Magic (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nMagic broadcast: usually MagicTV 27\, DA
+ ZN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910414
+URL:https://www.espn.com/nba/game/_/gameId/401910414
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910433@sports-teams-calendar
+DTSTART:20270128T010000Z
+DTEND:20270128T033000Z
+SUMMARY:Hornets @ Spurs (usually TV 64 Charlotte)
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nSpurs broadcast: DAZN SAS\nOutside both 
+ teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/
+ _/gameId/401910433
+URL:https://www.espn.com/nba/game/_/gameId/401910433
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910450@sports-teams-calendar
+DTSTART:20270130T023000Z
+DTEND:20270130T050000Z
+SUMMARY:Hornets @ Timberwolves (ESPN / ESPN app)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910450
+URL:https://www.espn.com/nba/game/_/gameId/401910450
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910464@sports-teams-calendar
+DTSTART:20270201T000000Z
+DTEND:20270201T023000Z
+SUMMARY:Hornets vs Lakers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nLakers broadcast: Spectrum SportsNet\, S
+ pectrum SportsNet+\nOutside both teams' local areas: NBA League Pass\n\nNB
+ A\nhttps://www.espn.com/nba/game/_/gameId/401910464
+URL:https://www.espn.com/nba/game/_/gameId/401910464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910476@sports-teams-calendar
+DTSTART:20270203T003000Z
+DTEND:20270203T030000Z
+SUMMARY:Hornets @ Heat (usually TV 64 Charlotte)
+LOCATION:Kaseya Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nHeat broadcast: usually Local 10 Miami\,
+  Local10+ Platinum (not confirmed for this game)\nOutside both teams' loca
+ l areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40
+ 1910476
+URL:https://www.espn.com/nba/game/_/gameId/401910476
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910490@sports-teams-calendar
+DTSTART:20270205T003000Z
+DTEND:20270205T030000Z
+SUMMARY:Hornets vs Celtics (Prime Video)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910490
+URL:https://www.espn.com/nba/game/_/gameId/401910490
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910499@sports-teams-calendar
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:Hornets vs Warriors (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nWarriors broadcast: usually NBC Sports B
+ ay Area\, Peacock add-on (not confirmed for this game)\nOutside both teams
+ ' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910499
+URL:https://www.espn.com/nba/game/_/gameId/401910499
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910517@sports-teams-calendar
+DTSTART:20270207T230000Z
+DTEND:20270208T013000Z
+SUMMARY:Hornets @ Raptors (usually TV 64 Charlotte)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nRaptors broadcast: usually Sportsnet\, T
+ SN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910517
+URL:https://www.espn.com/nba/game/_/gameId/401910517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910531@sports-teams-calendar
+DTSTART:20270210T003000Z
+DTEND:20270210T030000Z
+SUMMARY:Hornets @ Knicks (usually TV 64 Charlotte)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nKnicks broadcast: usually MSG Network\, 
+ DAZN (not confirmed for this game)\nOutside both teams' local areas: NBA L
+ eague Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910531
+URL:https://www.espn.com/nba/game/_/gameId/401910531
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910545@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T023000Z
+SUMMARY:Hornets vs Bucks (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nBucks broadcast: MyMi\, Bucks App\nOutsi
+ de both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/n
+ ba/game/_/gameId/401910545
+URL:https://www.espn.com/nba/game/_/gameId/401910545
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910561@sports-teams-calendar
+DTSTART:20270213T200000Z
+DTEND:20270213T223000Z
+SUMMARY:Hornets vs Mavericks (Prime Video)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\nMavericks broadcast: KFA
+ A-TV\, MavsTV\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910561
+URL:https://www.espn.com/nba/game/_/gameId/401910561
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909477@sports-teams-calendar
+DTSTART:20270215T170000Z
+DTEND:20270215T193000Z
+SUMMARY:Hornets vs Timberwolves (NBC / Peacock)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\nTimberwo
+ lves broadcast: DAZN MIN\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40
+ 1909477
+URL:https://www.espn.com/nba/game/_/gameId/401909477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910583@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T023000Z
+SUMMARY:Hornets vs Raptors (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nRaptors broadcast: usually Sportsnet\, T
+ SN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910583
+URL:https://www.espn.com/nba/game/_/gameId/401910583
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910602@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T023000Z
+SUMMARY:Hornets @ Magic (usually TV 64 Charlotte)
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nMagic broadcast: usually MagicTV 27\, DA
+ ZN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910602
+URL:https://www.espn.com/nba/game/_/gameId/401910602
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910614@sports-teams-calendar
+DTSTART:20270227T013000Z
+DTEND:20270227T040000Z
+SUMMARY:Hornets @ Rockets (usually TV 64 Charlotte)
+LOCATION:Toyota Center (Houston)\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nRockets broadcast: usually Space City Ho
+ me Network\, SCHN+ (not confirmed for this game)\nOutside both teams' loca
+ l areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40
+ 1910614
+URL:https://www.espn.com/nba/game/_/gameId/401910614
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910627@sports-teams-calendar
+DTSTART:20270301T000000Z
+DTEND:20270301T023000Z
+SUMMARY:Hornets vs Kings (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nKings broadcast: usually NBC Sports Cali
+ fornia\, Kings+\, Peacock add-on (not confirmed for this game)\nOutside bo
+ th teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910627
+URL:https://www.espn.com/nba/game/_/gameId/401910627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910648@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T023000Z
+SUMMARY:Hornets @ 76ers (usually TV 64 Charlotte)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\n76ers broadcast: usually NBC Sports Phil
+ adelphia\, Peacock add-on (not confirmed for this game)\nOutside both team
+ s' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/ga
+ meId/401910648
+URL:https://www.espn.com/nba/game/_/gameId/401910648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910669@sports-teams-calendar
+DTSTART:20270306T220000Z
+DTEND:20270307T003000Z
+SUMMARY:Hornets @ Bulls (usually TV 64 Charlotte)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nBulls broadcast: usually Chicago Sports 
+ Network (not confirmed for this game)\nOutside both teams' local areas: NB
+ A League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910669
+URL:https://www.espn.com/nba/game/_/gameId/401910669
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910681@sports-teams-calendar
+DTSTART:20270309T000000Z
+DTEND:20270309T023000Z
+SUMMARY:Hornets @ Pacers (NBCSN / Peacock)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910681
+URL:https://www.espn.com/nba/game/_/gameId/401910681
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910696@sports-teams-calendar
+DTSTART:20270311T000000Z
+DTEND:20270311T023000Z
+SUMMARY:Hornets vs Pelicans (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nPelicans broadcast: GCSEN\, Pelicans.com
+ \nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.esp
+ n.com/nba/game/_/gameId/401910696
+URL:https://www.espn.com/nba/game/_/gameId/401910696
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910704@sports-teams-calendar
+DTSTART:20270312T000000Z
+DTEND:20270312T023000Z
+SUMMARY:Hornets vs Pacers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nPacers broadcast: DAZN IND\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401910704
+URL:https://www.espn.com/nba/game/_/gameId/401910704
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910722@sports-teams-calendar
+DTSTART:20270313T230000Z
+DTEND:20270314T013000Z
+SUMMARY:Hornets vs Suns (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nSuns broadcast: Arizona's Family 3TV\, S
+ uns Live\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps:/
+ /www.espn.com/nba/game/_/gameId/401910722
+URL:https://www.espn.com/nba/game/_/gameId/401910722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910744@sports-teams-calendar
+DTSTART:20270317T000000Z
+DTEND:20270317T023000Z
+SUMMARY:Hornets @ Thunder (usually TV 64 Charlotte)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nThunder broadcast: KSBI\, Thunder App\nO
+ utside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.c
+ om/nba/game/_/gameId/401910744
+URL:https://www.espn.com/nba/game/_/gameId/401910744
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910761@sports-teams-calendar
+DTSTART:20270319T000000Z
+DTEND:20270319T023000Z
+SUMMARY:Hornets @ Pelicans (usually TV 64 Charlotte)
+LOCATION:Smoothie King Center\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nPelicans broadcast: GCSEN\, Pelicans.com
+ \nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.esp
+ n.com/nba/game/_/gameId/401910761
+URL:https://www.espn.com/nba/game/_/gameId/401910761
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910775@sports-teams-calendar
+DTSTART:20270321T000000Z
+DTEND:20270321T023000Z
+SUMMARY:Hornets @ Pistons (usually TV 64 Charlotte)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nPistons broadcast: usually TV 20 Detroit
+ \, DAZN (not confirmed for this game)\nOutside both teams' local areas: NB
+ A League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910775
+URL:https://www.espn.com/nba/game/_/gameId/401910775
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910789@sports-teams-calendar
+DTSTART:20270323T000000Z
+DTEND:20270323T023000Z
+SUMMARY:Hornets @ Grizzlies (usually TV 64 Charlotte)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nGrizzlies broadcast: DAZN MEM\nOutside b
+ oth teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401910789
+URL:https://www.espn.com/nba/game/_/gameId/401910789
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910800@sports-teams-calendar
+DTSTART:20270324T230000Z
+DTEND:20270325T013000Z
+SUMMARY:Hornets vs Pistons (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nPistons broadcast: usually TV 20 Detroit
+ \, DAZN (not confirmed for this game)\nOutside both teams' local areas: NB
+ A League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910800
+URL:https://www.espn.com/nba/game/_/gameId/401910800
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910818@sports-teams-calendar
+DTSTART:20270326T230000Z
+DTEND:20270327T013000Z
+SUMMARY:Hornets vs Knicks (NBA TV)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nHornets broadcast: usually TV
+  64 Charlotte\, DAZN (not confirmed for this game)\nKnicks broadcast: usua
+ lly MSG Network\, DAZN (not confirmed for this game)\n\nNBA\nhttps://www.e
+ spn.com/nba/game/_/gameId/401910818
+URL:https://www.espn.com/nba/game/_/gameId/401910818
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910834@sports-teams-calendar
+DTSTART:20270328T220000Z
+DTEND:20270329T003000Z
+SUMMARY:Hornets vs Jazz (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nJazz broadcast: KJZZ-TV\, Jazz+\nOutside
+  both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba
+ /game/_/gameId/401910834
+URL:https://www.espn.com/nba/game/_/gameId/401910834
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910848@sports-teams-calendar
+DTSTART:20270330T230000Z
+DTEND:20270331T013000Z
+SUMMARY:Hornets vs Heat (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nHeat broadcast: usually Local 10 Miami\,
+  Local10+ Platinum (not confirmed for this game)\nOutside both teams' loca
+ l areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40
+ 1910848
+URL:https://www.espn.com/nba/game/_/gameId/401910848
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910866@sports-teams-calendar
+DTSTART:20270401T233000Z
+DTEND:20270402T020000Z
+SUMMARY:Hornets @ Knicks (usually TV 64 Charlotte)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nKnicks broadcast: usually MSG Network\, 
+ DAZN (not confirmed for this game)\nOutside both teams' local areas: NBA L
+ eague Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910866
+URL:https://www.espn.com/nba/game/_/gameId/401910866
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910874@sports-teams-calendar
+DTSTART:20270403T000000Z
+DTEND:20270403T023000Z
+SUMMARY:Hornets @ Bucks (usually TV 64 Charlotte)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nBucks broadcast: MyMi\, Bucks App\nOutsi
+ de both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/n
+ ba/game/_/gameId/401910874
+URL:https://www.espn.com/nba/game/_/gameId/401910874
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910884@sports-teams-calendar
+DTSTART:20270404T190000Z
+DTEND:20270404T213000Z
+SUMMARY:Hornets @ Cavaliers (usually TV 64 Charlotte)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nCavaliers broadcast: DAZN CLE\nOutside b
+ oth teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401910884
+URL:https://www.espn.com/nba/game/_/gameId/401910884
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910898@sports-teams-calendar
+DTSTART:20270406T230000Z
+DTEND:20270407T013000Z
+SUMMARY:Hornets vs Pacers (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nPacers broadcast: DAZN IND\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401910898
+URL:https://www.espn.com/nba/game/_/gameId/401910898
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910913@sports-teams-calendar
+DTSTART:20270408T000000Z
+DTEND:20270408T023000Z
+SUMMARY:Hornets @ Bulls (usually TV 64 Charlotte)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nBulls broadcast: usually Chicago Sports 
+ Network (not confirmed for this game)\nOutside both teams' local areas: NB
+ A League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910913
+URL:https://www.espn.com/nba/game/_/gameId/401910913
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910924@sports-teams-calendar
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+SUMMARY:Hornets vs Nets (usually TV 64 Charlotte)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\nNets broadcast: DAZN (YES)\nOutside both
+  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
+ /_/gameId/401910924
+URL:https://www.espn.com/nba/game/_/gameId/401910924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910942@sports-teams-calendar
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:Hornets @ 76ers (usually TV 64 Charlotte)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nHornets broadcast: usually TV 64 Charlotte\, DA
+ ZN (not confirmed for this game)\n76ers broadcast: usually NBC Sports Phil
+ adelphia\, Peacock add-on (not confirmed for this game)\nOutside both team
+ s' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/ga
+ meId/401910942
+URL:https://www.espn.com/nba/game/_/gameId/401910942
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

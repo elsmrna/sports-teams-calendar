@@ -1,0 +1,381 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Orlando Pride
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854037@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Orlando @ Seattle (ESPN+)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854037
+URL:https://www.espn.com/soccer/match/_/gameId/401854037
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943839@sports-teams-calendar
+DTSTART:20270213T233000Z
+DTEND:20270214T013000Z
+SUMMARY:Orlando vs Seattle (ION)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943839
+URL:https://www.espn.com/soccer/match/_/gameId/401943839
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943837@sports-teams-calendar
+DTSTART:20270220T000000Z
+DTEND:20270220T020000Z
+SUMMARY:Orlando vs Boston (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943837
+URL:https://www.espn.com/soccer/match/_/gameId/401943837
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943829@sports-teams-calendar
+DTSTART:20270313T173000Z
+DTEND:20270313T193000Z
+SUMMARY:Orlando @ Kansas City (ABC / ESPN app)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Unlimited\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943829
+URL:https://www.espn.com/soccer/match/_/gameId/401943829
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943790@sports-teams-calendar
+DTSTART:20270319T230000Z
+DTEND:20270320T010000Z
+SUMMARY:Orlando vs Houston (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943790
+URL:https://www.espn.com/soccer/match/_/gameId/401943790
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943818@sports-teams-calendar
+DTSTART:20270329T000000Z
+DTEND:20270329T020000Z
+SUMMARY:Orlando @ Angel City (Roku)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943818
+URL:https://www.espn.com/soccer/match/_/gameId/401943818
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943781@sports-teams-calendar
+DTSTART:20270403T210000Z
+DTEND:20270403T230000Z
+SUMMARY:Orlando vs North Carolina (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943781
+URL:https://www.espn.com/soccer/match/_/gameId/401943781
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943805@sports-teams-calendar
+DTSTART:20270411T010000Z
+DTEND:20270411T030000Z
+SUMMARY:Orlando @ Bay (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943805
+URL:https://www.espn.com/soccer/match/_/gameId/401943805
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943751@sports-teams-calendar
+DTSTART:20270502T004500Z
+DTEND:20270502T024500Z
+SUMMARY:Orlando @ Utah (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943751
+URL:https://www.espn.com/soccer/match/_/gameId/401943751
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943770@sports-teams-calendar
+DTSTART:20270508T223000Z
+DTEND:20270509T003000Z
+SUMMARY:Orlando vs Washington (ION)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943770
+URL:https://www.espn.com/soccer/match/_/gameId/401943770
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943764@sports-teams-calendar
+DTSTART:20270514T230000Z
+DTEND:20270515T010000Z
+SUMMARY:Orlando vs Chicago (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943764
+URL:https://www.espn.com/soccer/match/_/gameId/401943764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943739@sports-teams-calendar
+DTSTART:20270521T230000Z
+DTEND:20270522T010000Z
+SUMMARY:Orlando vs Portland (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943739
+URL:https://www.espn.com/soccer/match/_/gameId/401943739
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943733@sports-teams-calendar
+DTSTART:20270530T210000Z
+DTEND:20270530T230000Z
+SUMMARY:Orlando @ Louisville (ESPN Deportes / ESPN+)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN Deportes\, ESPN+\n\nNWSL\nhttps:
+ //www.espn.com/soccer/match/_/gameId/401943733
+URL:https://www.espn.com/soccer/match/_/gameId/401943733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943724@sports-teams-calendar
+DTSTART:20270602T230000Z
+DTEND:20270603T010000Z
+SUMMARY:Orlando vs Gotham (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943724
+URL:https://www.espn.com/soccer/match/_/gameId/401943724
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943702@sports-teams-calendar
+DTSTART:20270606T210000Z
+DTEND:20270606T230000Z
+SUMMARY:Orlando @ Chicago (Roku)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943702
+URL:https://www.espn.com/soccer/match/_/gameId/401943702
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943721@sports-teams-calendar
+DTSTART:20270731T200000Z
+DTEND:20270731T220000Z
+SUMMARY:Orlando @ Portland (ESPN / ESPN app)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943721
+URL:https://www.espn.com/soccer/match/_/gameId/401943721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943716@sports-teams-calendar
+DTSTART:20270807T023000Z
+DTEND:20270807T043000Z
+SUMMARY:Orlando @ San Diego (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943716
+URL:https://www.espn.com/soccer/match/_/gameId/401943716
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943710@sports-teams-calendar
+DTSTART:20270815T230000Z
+DTEND:20270816T010000Z
+SUMMARY:Orlando vs Louisville (Roku)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943710
+URL:https://www.espn.com/soccer/match/_/gameId/401943710
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943709@sports-teams-calendar
+DTSTART:20270818T230000Z
+DTEND:20270819T010000Z
+SUMMARY:Orlando @ North Carolina (CBS Sports Network)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943709
+URL:https://www.espn.com/soccer/match/_/gameId/401943709
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943683@sports-teams-calendar
+DTSTART:20270822T230000Z
+DTEND:20270823T010000Z
+SUMMARY:Orlando vs Denver (Roku)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943683
+URL:https://www.espn.com/soccer/match/_/gameId/401943683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943656@sports-teams-calendar
+DTSTART:20270829T200000Z
+DTEND:20270829T220000Z
+SUMMARY:Orlando @ Washington (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943656
+URL:https://www.espn.com/soccer/match/_/gameId/401943656
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943671@sports-teams-calendar
+DTSTART:20270901T230000Z
+DTEND:20270902T010000Z
+SUMMARY:Orlando vs Utah (CBS Sports Network)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943671
+URL:https://www.espn.com/soccer/match/_/gameId/401943671
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943651@sports-teams-calendar
+DTSTART:20270905T220000Z
+DTEND:20270906T000000Z
+SUMMARY:Orlando vs Bay (Roku)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943651
+URL:https://www.espn.com/soccer/match/_/gameId/401943651
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943649@sports-teams-calendar
+DTSTART:20270911T000000Z
+DTEND:20270911T020000Z
+SUMMARY:Orlando @ Houston (Prime Video)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943649
+URL:https://www.espn.com/soccer/match/_/gameId/401943649
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943663@sports-teams-calendar
+DTSTART:20270915T230000Z
+DTEND:20270916T010000Z
+SUMMARY:Orlando @ Boston (CBS Sports Network)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943663
+URL:https://www.espn.com/soccer/match/_/gameId/401943663
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943659@sports-teams-calendar
+DTSTART:20270919T220000Z
+DTEND:20270920T000000Z
+SUMMARY:Orlando vs Angel City (Roku)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943659
+URL:https://www.espn.com/soccer/match/_/gameId/401943659
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943657@sports-teams-calendar
+DTSTART:20270924T230000Z
+DTEND:20270925T010000Z
+SUMMARY:Orlando vs Kansas City (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943657
+URL:https://www.espn.com/soccer/match/_/gameId/401943657
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943594@sports-teams-calendar
+DTSTART:20271002T223000Z
+DTEND:20271003T003000Z
+SUMMARY:Orlando @ Denver (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943594
+URL:https://www.espn.com/soccer/match/_/gameId/401943594
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943623@sports-teams-calendar
+DTSTART:20271017T210000Z
+DTEND:20271017T230000Z
+SUMMARY:Orlando @ Gotham (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943623
+URL:https://www.espn.com/soccer/match/_/gameId/401943623
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943587@sports-teams-calendar
+DTSTART:20271024T004500Z
+DTEND:20271024T024500Z
+SUMMARY:Orlando @ Seattle (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943587
+URL:https://www.espn.com/soccer/match/_/gameId/401943587
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943581@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Orlando vs San Diego
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943581
+URL:https://www.espn.com/soccer/match/_/gameId/401943581
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

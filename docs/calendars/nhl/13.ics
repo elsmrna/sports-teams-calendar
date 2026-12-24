@@ -1,0 +1,906 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New York Rangers
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892627@sports-teams-calendar
+DTSTART:20261101T230000Z
+DTEND:20261102T014500Z
+SUMMARY:Rangers vs Oilers (MSG / NHL Network)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nRangers broadcast: MSG\n
+ Oilers broadcast: usually Sportsnet West (not confirmed for this game)\n\n
+ NHL\nhttps://www.espn.com/nhl/game/_/gameId/401892627
+URL:https://www.espn.com/nhl/game/_/gameId/401892627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892637@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T024500Z
+SUMMARY:Rangers vs Blues (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nBlues broadcast: Blues 
+ App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401892637
+URL:https://www.espn.com/nhl/game/_/gameId/401892637
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892653@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T024500Z
+SUMMARY:Rangers vs Flyers (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nFlyers broadcast: NBC S
+ ports Philadelphia\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892653
+URL:https://www.espn.com/nhl/game/_/gameId/401892653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892664@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T004500Z
+SUMMARY:Rangers @ Kraken (MSG / MSG2)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\, MSG2\nKraken broadcast
+ : KONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401892664
+URL:https://www.espn.com/nhl/game/_/gameId/401892664
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892680@sports-teams-calendar
+DTSTART:20261110T010000Z
+DTEND:20261110T034500Z
+SUMMARY:Rangers @ Oilers (MSG)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nOilers broadcast: usual
+ ly Sportsnet West (not confirmed for this game)\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892680
+URL:https://www.espn.com/nhl/game/_/gameId/401892680
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892691@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T031500Z
+SUMMARY:Rangers @ Flames (MSGSN)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSGSN\nFlames broadcast: usu
+ ally Sportsnet West (not confirmed for this game)\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892691
+URL:https://www.espn.com/nhl/game/_/gameId/401892691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892706@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T044500Z
+SUMMARY:Rangers @ Canucks (MSGSN)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSGSN\nCanucks broadcast: us
+ ually Sportsnet Pacific (not confirmed for this game)\nOutside both teams'
+  local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018927
+ 06
+URL:https://www.espn.com/nhl/game/_/gameId/401892706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892726@sports-teams-calendar
+DTSTART:20261117T003000Z
+DTEND:20261117T031500Z
+SUMMARY:Rangers vs Canadiens (TNT / HBO Max)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892726
+URL:https://www.espn.com/nhl/game/_/gameId/401892726
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892768@sports-teams-calendar
+DTSTART:20261122T173000Z
+DTEND:20261122T201500Z
+SUMMARY:Rangers vs Hurricanes (MSG / NHL Network)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nRangers broadcast: MSG\,
+  CARNHL\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892768
+URL:https://www.espn.com/nhl/game/_/gameId/401892768
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892782@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T024500Z
+SUMMARY:Rangers @ Sabres (MSG2)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG2\nSabres broadcast: MSGB
+ \nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/
+ game/_/gameId/401892782
+URL:https://www.espn.com/nhl/game/_/gameId/401892782
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892806@sports-teams-calendar
+DTSTART:20261127T223000Z
+DTEND:20261128T011500Z
+SUMMARY:Rangers @ Blackhawks (TNT / HBO Max)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892806
+URL:https://www.espn.com/nhl/game/_/gameId/401892806
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892814@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T024500Z
+SUMMARY:Rangers vs Flames (MSG / NHL Network)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nRangers broadcast: MSG\n
+ Flames broadcast: usually Sportsnet West (not confirmed for this game)\n\n
+ NHL\nhttps://www.espn.com/nhl/game/_/gameId/401892814
+URL:https://www.espn.com/nhl/game/_/gameId/401892814
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892826@sports-teams-calendar
+DTSTART:20261201T000000Z
+DTEND:20261201T024500Z
+SUMMARY:Rangers vs Hurricanes (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nHurricanes broadcast: C
+ ARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com
+ /nhl/game/_/gameId/401892826
+URL:https://www.espn.com/nhl/game/_/gameId/401892826
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892846@sports-teams-calendar
+DTSTART:20261204T000000Z
+DTEND:20261204T024500Z
+SUMMARY:Rangers vs Sharks (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nSharks broadcast: NBC S
+ ports Bay Area\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401892846
+URL:https://www.espn.com/nhl/game/_/gameId/401892846
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892865@sports-teams-calendar
+DTSTART:20261206T000000Z
+DTEND:20261206T024500Z
+SUMMARY:Rangers vs Avalanche (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nAvalanche broadcast: Al
+ titude Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892865
+URL:https://www.espn.com/nhl/game/_/gameId/401892865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892879@sports-teams-calendar
+DTSTART:20261208T000000Z
+DTEND:20261208T024500Z
+SUMMARY:Rangers vs Devils (MSG / NHL Network)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nRangers broadcast: MSG\n
+ Devils broadcast: MSGSN\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401
+ 892879
+URL:https://www.espn.com/nhl/game/_/gameId/401892879
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892885@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T024500Z
+SUMMARY:Rangers @ Hurricanes (MSG)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nHurricanes broadcast: C
+ ARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com
+ /nhl/game/_/gameId/401892885
+URL:https://www.espn.com/nhl/game/_/gameId/401892885
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892905@sports-teams-calendar
+DTSTART:20261212T000000Z
+DTEND:20261212T024500Z
+SUMMARY:Rangers @ Red Wings (MSG / NHL Network)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nRangers broadcast: MSG\n
+ Red Wings broadcast: DSN\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40
+ 1892905
+URL:https://www.espn.com/nhl/game/_/gameId/401892905
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892923@sports-teams-calendar
+DTSTART:20261213T230000Z
+DTEND:20261214T014500Z
+SUMMARY:Rangers vs Blue Jackets (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nBlue Jackets broadcast:
+  CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401892923
+URL:https://www.espn.com/nhl/game/_/gameId/401892923
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892934@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T024500Z
+SUMMARY:Rangers @ Devils (MSG)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nDevils broadcast: MSG2\
+ nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/g
+ ame/_/gameId/401892934
+URL:https://www.espn.com/nhl/game/_/gameId/401892934
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892942@sports-teams-calendar
+DTSTART:20261217T003000Z
+DTEND:20261217T031500Z
+SUMMARY:Rangers @ Flyers (TNT / HBO Max)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892942
+URL:https://www.espn.com/nhl/game/_/gameId/401892942
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892955@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T024500Z
+SUMMARY:Rangers vs Predators (MSG2 / MSGSN)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG2\, MSGSN\nPredators broa
+ dcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401892955
+URL:https://www.espn.com/nhl/game/_/gameId/401892955
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892975@sports-teams-calendar
+DTSTART:20261221T000000Z
+DTEND:20261221T024500Z
+SUMMARY:Rangers @ Islanders (MSG)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nIslanders broadcast: MS
+ G2\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401892975
+URL:https://www.espn.com/nhl/game/_/gameId/401892975
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892985@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T024500Z
+SUMMARY:Rangers vs Devils (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nDevils broadcast: MSG2\
+ nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/g
+ ame/_/gameId/401892985
+URL:https://www.espn.com/nhl/game/_/gameId/401892985
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893007@sports-teams-calendar
+DTSTART:20261227T220000Z
+DTEND:20261228T004500Z
+SUMMARY:Rangers @ Blues (MSG2)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG2\nBlues broadcast: Blues
+  App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.esp
+ n.com/nhl/game/_/gameId/401893007
+URL:https://www.espn.com/nhl/game/_/gameId/401893007
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893022@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T024500Z
+SUMMARY:Rangers vs Red Wings (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nRed Wings broadcast: DS
+ N\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl
+ /game/_/gameId/401893022
+URL:https://www.espn.com/nhl/game/_/gameId/401893022
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893041@sports-teams-calendar
+DTSTART:20270101T020000Z
+DTEND:20270101T044500Z
+SUMMARY:Rangers @ Stars (MSGSN)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSGSN\nStars broadcast: KDFI
+ \, Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893041
+URL:https://www.espn.com/nhl/game/_/gameId/401893041
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893062@sports-teams-calendar
+DTSTART:20270103T230000Z
+DTEND:20270104T014500Z
+SUMMARY:Rangers vs Blue Jackets (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nBlue Jackets broadcast:
+  CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401893062
+URL:https://www.espn.com/nhl/game/_/gameId/401893062
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893074@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T024500Z
+SUMMARY:Rangers @ Blue Jackets (MSG)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nBlue Jackets broadcast:
+  CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401893074
+URL:https://www.espn.com/nhl/game/_/gameId/401893074
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893088@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T024500Z
+SUMMARY:Rangers vs Blackhawks (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893088
+URL:https://www.espn.com/nhl/game/_/gameId/401893088
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893113@sports-teams-calendar
+DTSTART:20270110T030000Z
+DTEND:20270110T054500Z
+SUMMARY:Rangers @ Sharks (MSG)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nSharks broadcast: NBC S
+ ports Bay Area\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893113
+URL:https://www.espn.com/nhl/game/_/gameId/401893113
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893119@sports-teams-calendar
+DTSTART:20270112T030000Z
+DTEND:20270112T054500Z
+SUMMARY:Rangers @ Kings (MSG)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nKings broadcast: ABTV\n
+ Outside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/ga
+ me/_/gameId/401893119
+URL:https://www.espn.com/nhl/game/_/gameId/401893119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893129@sports-teams-calendar
+DTSTART:20270113T030000Z
+DTEND:20270113T054500Z
+SUMMARY:Rangers @ Ducks (MSG)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nDucks broadcast: KCOP\,
+  Prime Video (Local)\, Fox 11 Plus\nOutside both teams' local areas: ESPN+
+ \n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893129
+URL:https://www.espn.com/nhl/game/_/gameId/401893129
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893150@sports-teams-calendar
+DTSTART:20270116T170000Z
+DTEND:20270116T194500Z
+SUMMARY:Rangers vs Bruins (ABC / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893150
+URL:https://www.espn.com/nhl/game/_/gameId/401893150
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893165@sports-teams-calendar
+DTSTART:20270117T230000Z
+DTEND:20270118T014500Z
+SUMMARY:Rangers vs Stars (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nStars broadcast: Prime 
+ Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893165
+URL:https://www.espn.com/nhl/game/_/gameId/401893165
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893180@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T024500Z
+SUMMARY:Rangers vs Flyers (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nFlyers broadcast: NBC S
+ ports Philadelphia\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893180
+URL:https://www.espn.com/nhl/game/_/gameId/401893180
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893197@sports-teams-calendar
+DTSTART:20270122T000000Z
+DTEND:20270122T024500Z
+SUMMARY:Rangers @ Jets (MSG)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nJets broadcast: usually
+  TSN3 (not confirmed for this game)\nOutside both teams' local areas: ESPN
+ +\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893197
+URL:https://www.espn.com/nhl/game/_/gameId/401893197
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893213@sports-teams-calendar
+DTSTART:20270124T010000Z
+DTEND:20270124T034500Z
+SUMMARY:Rangers @ Wild (MSG)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nWild broadcast: MINNHL\
+ nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/g
+ ame/_/gameId/401893213
+URL:https://www.espn.com/nhl/game/_/gameId/401893213
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893223@sports-teams-calendar
+DTSTART:20270126T000000Z
+DTEND:20270126T024500Z
+SUMMARY:Rangers vs Kraken (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nKraken broadcast: KONG\
+ , Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893223
+URL:https://www.espn.com/nhl/game/_/gameId/401893223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893239@sports-teams-calendar
+DTSTART:20270128T003000Z
+DTEND:20270128T031500Z
+SUMMARY:Rangers vs Panthers (MSG / TNT)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\nRangers 
+ broadcast: MSG\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893239
+URL:https://www.espn.com/nhl/game/_/gameId/401893239
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893254@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T024500Z
+SUMMARY:Rangers @ Penguins (MSG)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nPenguins broadcast: usu
+ ally SportsNet Pittsburgh (not confirmed for this game)\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 3254
+URL:https://www.espn.com/nhl/game/_/gameId/401893254
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893262@sports-teams-calendar
+DTSTART:20270131T000000Z
+DTEND:20270131T024500Z
+SUMMARY:Rangers @ Senators (MSG / NHL Network)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nRangers broadcast: MSG\n
+ Senators broadcast: usually TSN5\, RDS (not confirmed for this game)\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893262
+URL:https://www.espn.com/nhl/game/_/gameId/401893262
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893281@sports-teams-calendar
+DTSTART:20270204T003000Z
+DTEND:20270204T031500Z
+SUMMARY:Rangers vs Jets (MSG2)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG2\nJets broadcast: usuall
+ y TSN3 (not confirmed for this game)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893281
+URL:https://www.espn.com/nhl/game/_/gameId/401893281
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893301@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T024500Z
+SUMMARY:Rangers vs Islanders (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nIslanders broadcast: MS
+ GSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893301
+URL:https://www.espn.com/nhl/game/_/gameId/401893301
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893319@sports-teams-calendar
+DTSTART:20270214T180000Z
+DTEND:20270214T204500Z
+SUMMARY:Rangers @ Canadiens (MSG)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nCanadiens broadcast: us
+ ually TSN2\, RDS (not confirmed for this game)\nOutside both teams' local 
+ areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893319
+URL:https://www.espn.com/nhl/game/_/gameId/401893319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893323@sports-teams-calendar
+DTSTART:20270215T230000Z
+DTEND:20270216T014500Z
+SUMMARY:Rangers vs Sabres (MSGSN)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSGSN\nSabres broadcast: MSG
+ B\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl
+ /game/_/gameId/401893323
+URL:https://www.espn.com/nhl/game/_/gameId/401893323
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893347@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T024500Z
+SUMMARY:Rangers @ Islanders (MSG)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nIslanders broadcast: MS
+ G2\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401893347
+URL:https://www.espn.com/nhl/game/_/gameId/401893347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893359@sports-teams-calendar
+DTSTART:20270220T173000Z
+DTEND:20270220T201500Z
+SUMMARY:Rangers @ Flyers (ABC / ESPN app)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893359
+URL:https://www.espn.com/nhl/game/_/gameId/401893359
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893368@sports-teams-calendar
+DTSTART:20270221T180000Z
+DTEND:20270221T204500Z
+SUMMARY:Rangers @ Hurricanes (TNT / HBO Max)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893368
+URL:https://www.espn.com/nhl/game/_/gameId/401893368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893385@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T024500Z
+SUMMARY:Rangers @ Capitals (MSG)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nCapitals broadcast: Mon
+ umental Sports Network\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893385
+URL:https://www.espn.com/nhl/game/_/gameId/401893385
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893404@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T024500Z
+SUMMARY:Rangers vs Capitals (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nCapitals broadcast: Mon
+ umental Sports Network\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893404
+URL:https://www.espn.com/nhl/game/_/gameId/401893404
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893422@sports-teams-calendar
+DTSTART:20270228T180000Z
+DTEND:20270228T204500Z
+SUMMARY:Rangers @ Penguins (TNT / HBO Max)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893422
+URL:https://www.espn.com/nhl/game/_/gameId/401893422
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893440@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T024500Z
+SUMMARY:Rangers vs Bruins (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893440
+URL:https://www.espn.com/nhl/game/_/gameId/401893440
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893463@sports-teams-calendar
+DTSTART:20270306T200000Z
+DTEND:20270306T224500Z
+SUMMARY:Rangers @ Sabres (ABC / ESPN app)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893463
+URL:https://www.espn.com/nhl/game/_/gameId/401893463
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893477@sports-teams-calendar
+DTSTART:20270308T000000Z
+DTEND:20270308T024500Z
+SUMMARY:Rangers vs Golden Knights (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893477
+URL:https://www.espn.com/nhl/game/_/gameId/401893477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893493@sports-teams-calendar
+DTSTART:20270310T020000Z
+DTEND:20270310T044500Z
+SUMMARY:Rangers @ Mammoth (MSG)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nMammoth broadcast: Utah
+  16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893493
+URL:https://www.espn.com/nhl/game/_/gameId/401893493
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893505@sports-teams-calendar
+DTSTART:20270312T020000Z
+DTEND:20270312T044500Z
+SUMMARY:Rangers @ Avalanche (MSG2)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG2\nAvalanche broadcast: A
+ ltitude Sports\, KTVD-TV (My20)\, KUSA-TV (9NEWS)\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893505
+URL:https://www.espn.com/nhl/game/_/gameId/401893505
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893523@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T054500Z
+SUMMARY:Rangers @ Golden Knights (MSG)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nGolden Knights broadcas
+ t: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893523
+URL:https://www.espn.com/nhl/game/_/gameId/401893523
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893539@sports-teams-calendar
+DTSTART:20270316T230000Z
+DTEND:20270317T014500Z
+SUMMARY:Rangers vs Senators (MSGSN)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSGSN\nSenators broadcast: u
+ sually TSN5\, RDS (not confirmed for this game)\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893539
+URL:https://www.espn.com/nhl/game/_/gameId/401893539
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893556@sports-teams-calendar
+DTSTART:20270318T230000Z
+DTEND:20270319T014500Z
+SUMMARY:Rangers vs Maple Leafs (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nMaple Leafs broadcast: 
+ usually TSN4\, Sportsnet Ontario (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893556
+URL:https://www.espn.com/nhl/game/_/gameId/401893556
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893573@sports-teams-calendar
+DTSTART:20270321T000000Z
+DTEND:20270321T024500Z
+SUMMARY:Rangers vs Penguins (ABC / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893573
+URL:https://www.espn.com/nhl/game/_/gameId/401893573
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893580@sports-teams-calendar
+DTSTART:20270322T000000Z
+DTEND:20270322T024500Z
+SUMMARY:Rangers vs Capitals (TNT / HBO Max)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893580
+URL:https://www.espn.com/nhl/game/_/gameId/401893580
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893591@sports-teams-calendar
+DTSTART:20270324T000000Z
+DTEND:20270324T024500Z
+SUMMARY:Rangers @ Predators (MSG2)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG2\nPredators broadcast: S
+ cripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893591
+URL:https://www.espn.com/nhl/game/_/gameId/401893591
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893605@sports-teams-calendar
+DTSTART:20270325T230000Z
+DTEND:20270326T014500Z
+SUMMARY:Rangers @ Panthers (MSG)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nPanthers broadcast: Scr
+ ipps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893605
+URL:https://www.espn.com/nhl/game/_/gameId/401893605
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893624@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T014500Z
+SUMMARY:Rangers @ Lightning (MSG)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nLightning broadcast: Th
+ e Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.e
+ spn.com/nhl/game/_/gameId/401893624
+URL:https://www.espn.com/nhl/game/_/gameId/401893624
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893636@sports-teams-calendar
+DTSTART:20270329T230000Z
+DTEND:20270330T014500Z
+SUMMARY:Rangers vs Wild (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nWild broadcast: MINNHL\
+ nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/g
+ ame/_/gameId/401893636
+URL:https://www.espn.com/nhl/game/_/gameId/401893636
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893654@sports-teams-calendar
+DTSTART:20270401T230000Z
+DTEND:20270402T014500Z
+SUMMARY:Rangers @ Canadiens (MSG2)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG2\nCanadiens broadcast: u
+ sually TSN2\, RDS (not confirmed for this game)\nOutside both teams' local
+  areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893654
+URL:https://www.espn.com/nhl/game/_/gameId/401893654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893668@sports-teams-calendar
+DTSTART:20270403T163000Z
+DTEND:20270403T191500Z
+SUMMARY:Rangers vs Panthers (ABC / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893668
+URL:https://www.espn.com/nhl/game/_/gameId/401893668
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893697@sports-teams-calendar
+DTSTART:20270406T230000Z
+DTEND:20270407T014500Z
+SUMMARY:Rangers vs Penguins (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893697
+URL:https://www.espn.com/nhl/game/_/gameId/401893697
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893730@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T014500Z
+SUMMARY:Rangers vs Maple Leafs (MSG)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nRangers broadcast: MSG\nMaple Leafs broadcast: 
+ usually TSN4\, Sportsnet Ontario (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893730
+URL:https://www.espn.com/nhl/game/_/gameId/401893730
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,152 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minnesota Vikings
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873030@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Vikings @ Lions (Fox / Fox One)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73030
+URL:https://www.espn.com/nfl/game/_/gameId/401873030
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873051@sports-teams-calendar
+DTSTART:20261110T011500Z
+DTEND:20261110T043000Z
+SUMMARY:Vikings vs Bills (ESPN / ESPN app)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ABC\nStreaming app: ESPN app\n
+ \nNFL\nhttps://www.espn.com/nfl/game/_/gameId/401873051
+URL:https://www.espn.com/nfl/game/_/gameId/401873051
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873060@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T211500Z
+SUMMARY:Vikings @ Packers (Fox / Fox One)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73060
+URL:https://www.espn.com/nfl/game/_/gameId/401873060
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873077@sports-teams-calendar
+DTSTART:20261123T012000Z
+DTEND:20261123T043500Z
+SUMMARY:Vikings vs 49ers (NBC / Peacock)
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL ·
+  NFL Mexico City Game\nhttps://www.espn.com/nfl/game/_/gameId/401873077
+URL:https://www.espn.com/nfl/game/_/gameId/401873077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873084@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T211500Z
+SUMMARY:Vikings vs Falcons (Fox / Fox One)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73084
+URL:https://www.espn.com/nfl/game/_/gameId/401873084
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873106@sports-teams-calendar
+DTSTART:20261206T212500Z
+DTEND:20261207T004000Z
+SUMMARY:Vikings vs Panthers (CBS / Paramount+)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873106
+URL:https://www.espn.com/nfl/game/_/gameId/401873106
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873109@sports-teams-calendar
+DTSTART:20261211T011500Z
+DTEND:20261211T043000Z
+SUMMARY:Vikings @ Patriots (Prime Video)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873109
+URL:https://www.espn.com/nfl/game/_/gameId/401873109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873138@sports-teams-calendar
+DTSTART:20261221T012000Z
+DTEND:20261221T043500Z
+SUMMARY:Vikings vs Lions (NBC / Peacock)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873138
+URL:https://www.espn.com/nfl/game/_/gameId/401873138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873147@sports-teams-calendar
+DTSTART:20261227T010000Z
+DTEND:20261227T041500Z
+SUMMARY:Vikings vs Commanders (NFL Network)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: NFL Network\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873147
+URL:https://www.espn.com/nfl/game/_/gameId/401873147
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873163@sports-teams-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T211500Z
+SUMMARY:Vikings @ Jets (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873163
+URL:https://www.espn.com/nfl/game/_/gameId/401873163
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873173@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Vikings vs Bears
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873173
+URL:https://www.espn.com/nfl/game/_/gameId/401873173
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

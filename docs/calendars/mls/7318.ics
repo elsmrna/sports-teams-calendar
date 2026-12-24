@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toronto FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761931@sports-teams-calendar
+DTSTART:20261101T213000Z
+DTEND:20261101T233000Z
+SUMMARY:Toronto @ Atlanta (Apple TV)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761931
+URL:https://www.espn.com/soccer/match/_/gameId/761931
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761941@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:Toronto @ Philadelphia (Apple TV)
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761941
+URL:https://www.espn.com/soccer/match/_/gameId/761941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932551@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:Toronto @ Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932551
+URL:https://www.espn.com/soccer/match/_/gameId/401932551
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932537@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T220000Z
+SUMMARY:Toronto vs CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932537
+URL:https://www.espn.com/soccer/match/_/gameId/401932537
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932524@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T020000Z
+SUMMARY:Toronto @ Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932524
+URL:https://www.espn.com/soccer/match/_/gameId/401932524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932516@sports-teams-calendar
+DTSTART:20270306T200000Z
+DTEND:20270306T220000Z
+SUMMARY:Toronto vs Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932516
+URL:https://www.espn.com/soccer/match/_/gameId/401932516
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932496@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Toronto @ NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932496
+URL:https://www.espn.com/soccer/match/_/gameId/401932496
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932485@sports-teams-calendar
+DTSTART:20270320T170000Z
+DTEND:20270320T190000Z
+SUMMARY:Toronto vs Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932485
+URL:https://www.espn.com/soccer/match/_/gameId/401932485
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932444@sports-teams-calendar
+DTSTART:20270404T000000Z
+DTEND:20270404T020000Z
+SUMMARY:Toronto @ Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932444
+URL:https://www.espn.com/soccer/match/_/gameId/401932444
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932436@sports-teams-calendar
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+SUMMARY:Toronto vs Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932436
+URL:https://www.espn.com/soccer/match/_/gameId/401932436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932428@sports-teams-calendar
+DTSTART:20270410T190000Z
+DTEND:20270410T210000Z
+SUMMARY:Toronto vs Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932428
+URL:https://www.espn.com/soccer/match/_/gameId/401932428
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932411@sports-teams-calendar
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+SUMMARY:Toronto @ D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932411
+URL:https://www.espn.com/soccer/match/_/gameId/401932411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932402@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:Toronto @ Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932402
+URL:https://www.espn.com/soccer/match/_/gameId/401932402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932387@sports-teams-calendar
+DTSTART:20270424T190000Z
+DTEND:20270424T210000Z
+SUMMARY:Toronto vs New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932387
+URL:https://www.espn.com/soccer/match/_/gameId/401932387
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932366@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:Toronto @ Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932366
+URL:https://www.espn.com/soccer/match/_/gameId/401932366
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932354@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:Toronto vs Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932354
+URL:https://www.espn.com/soccer/match/_/gameId/401932354
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

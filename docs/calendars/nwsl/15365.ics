@@ -1,0 +1,417 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Washington Spirit
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854035@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Washington vs Chicago (ESPN+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854035
+URL:https://www.espn.com/soccer/match/_/gameId/401854035
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932957@sports-teams-calendar
+DTSTART:20261108T200000Z
+DTEND:20261108T220000Z
+SUMMARY:Washington vs Portland (ABC / ESPN app)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Unlimited\nStreaming app: 
+ ESPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/4
+ 01932957
+URL:https://www.espn.com/soccer/match/_/gameId/401932957
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401933734@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T190000Z
+SUMMARY:Washington vs Utah (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL · Playoffs\
+ nhttps://www.espn.com/soccer/match/_/gameId/401933734
+URL:https://www.espn.com/soccer/match/_/gameId/401933734
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401934232@sports-teams-calendar
+DTSTART:20261122T010000Z
+DTEND:20261122T030000Z
+SUMMARY:Washington vs Kansas City (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL · Playoffs\
+ nhttps://www.espn.com/soccer/match/_/gameId/401934232
+URL:https://www.espn.com/soccer/match/_/gameId/401934232
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943800@sports-teams-calendar
+DTSTART:20270212T030000Z
+DTEND:20270212T050000Z
+SUMMARY:Washington @ Angel City (ESPN2 / ESPN app)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943800
+URL:https://www.espn.com/soccer/match/_/gameId/401943800
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943835@sports-teams-calendar
+DTSTART:20270221T014500Z
+DTEND:20270221T034500Z
+SUMMARY:Washington @ Seattle (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943835
+URL:https://www.espn.com/soccer/match/_/gameId/401943835
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943830@sports-teams-calendar
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+SUMMARY:Washington vs Gotham (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943830
+URL:https://www.espn.com/soccer/match/_/gameId/401943830
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943788@sports-teams-calendar
+DTSTART:20270320T223000Z
+DTEND:20270321T003000Z
+SUMMARY:Washington @ Louisville (ION)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943788
+URL:https://www.espn.com/soccer/match/_/gameId/401943788
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943819@sports-teams-calendar
+DTSTART:20270327T160000Z
+DTEND:20270327T180000Z
+SUMMARY:Washington vs Bay (ESPN2 / ESPN app)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943819
+URL:https://www.espn.com/soccer/match/_/gameId/401943819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943817@sports-teams-calendar
+DTSTART:20270331T220000Z
+DTEND:20270401T000000Z
+SUMMARY:Washington vs Utah (CBS Sports Network)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943817
+URL:https://www.espn.com/soccer/match/_/gameId/401943817
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943812@sports-teams-calendar
+DTSTART:20270404T200000Z
+DTEND:20270404T220000Z
+SUMMARY:Washington @ Portland (CBS / Paramount+)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943812
+URL:https://www.espn.com/soccer/match/_/gameId/401943812
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943778@sports-teams-calendar
+DTSTART:20270411T004500Z
+DTEND:20270411T024500Z
+SUMMARY:Washington @ Denver (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943778
+URL:https://www.espn.com/soccer/match/_/gameId/401943778
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943803@sports-teams-calendar
+DTSTART:20270501T000000Z
+DTEND:20270501T020000Z
+SUMMARY:Washington vs Chicago (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943803
+URL:https://www.espn.com/soccer/match/_/gameId/401943803
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943749@sports-teams-calendar
+DTSTART:20270505T010000Z
+DTEND:20270505T030000Z
+SUMMARY:Washington @ Utah (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943749
+URL:https://www.espn.com/soccer/match/_/gameId/401943749
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943770@sports-teams-calendar
+DTSTART:20270508T223000Z
+DTEND:20270509T003000Z
+SUMMARY:Washington @ Orlando (ION)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943770
+URL:https://www.espn.com/soccer/match/_/gameId/401943770
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943762@sports-teams-calendar
+DTSTART:20270515T000000Z
+DTEND:20270515T020000Z
+SUMMARY:Washington vs Kansas City (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943762
+URL:https://www.espn.com/soccer/match/_/gameId/401943762
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943741@sports-teams-calendar
+DTSTART:20270520T000000Z
+DTEND:20270520T020000Z
+SUMMARY:Washington vs Louisville (CBS Sports Network)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943741
+URL:https://www.espn.com/soccer/match/_/gameId/401943741
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943756@sports-teams-calendar
+DTSTART:20270523T190000Z
+DTEND:20270523T210000Z
+SUMMARY:Washington @ Boston (CBS Sports Network)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943756
+URL:https://www.espn.com/soccer/match/_/gameId/401943756
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943729@sports-teams-calendar
+DTSTART:20270529T170000Z
+DTEND:20270529T190000Z
+SUMMARY:Washington vs Angel City (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943729
+URL:https://www.espn.com/soccer/match/_/gameId/401943729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943732@sports-teams-calendar
+DTSTART:20270603T000000Z
+DTEND:20270603T020000Z
+SUMMARY:Washington @ Chicago (CBS Sports Network)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943732
+URL:https://www.espn.com/soccer/match/_/gameId/401943732
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943722@sports-teams-calendar
+DTSTART:20270606T200000Z
+DTEND:20270606T220000Z
+SUMMARY:Washington vs Houston (NWSL+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943722
+URL:https://www.espn.com/soccer/match/_/gameId/401943722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943698@sports-teams-calendar
+DTSTART:20270731T170000Z
+DTEND:20270731T190000Z
+SUMMARY:Washington vs Denver (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943698
+URL:https://www.espn.com/soccer/match/_/gameId/401943698
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943697@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Washington @ Kansas City (CBS Sports Network)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nStart time not 
+ set yet\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943697
+URL:https://www.espn.com/soccer/match/_/gameId/401943697
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943713@sports-teams-calendar
+DTSTART:20270814T000000Z
+DTEND:20270814T020000Z
+SUMMARY:Washington vs North Carolina (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943713
+URL:https://www.espn.com/soccer/match/_/gameId/401943713
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943685@sports-teams-calendar
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Washington @ Gotham (CBS Sports Network)
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nStart time not 
+ set yet\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943685
+URL:https://www.espn.com/soccer/match/_/gameId/401943685
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943656@sports-teams-calendar
+DTSTART:20270829T200000Z
+DTEND:20270829T220000Z
+SUMMARY:Washington vs Orlando (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943656
+URL:https://www.espn.com/soccer/match/_/gameId/401943656
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943652@sports-teams-calendar
+DTSTART:20270905T200000Z
+DTEND:20270905T220000Z
+SUMMARY:Washington vs Portland (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943652
+URL:https://www.espn.com/soccer/match/_/gameId/401943652
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943644@sports-teams-calendar
+DTSTART:20270913T010000Z
+DTEND:20270913T030000Z
+SUMMARY:Washington @ San Diego (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943644
+URL:https://www.espn.com/soccer/match/_/gameId/401943644
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943660@sports-teams-calendar
+DTSTART:20270919T193000Z
+DTEND:20270919T213000Z
+SUMMARY:Washington @ North Carolina (ESPN / ESPN app)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943660
+URL:https://www.espn.com/soccer/match/_/gameId/401943660
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943636@sports-teams-calendar
+DTSTART:20270925T000000Z
+DTEND:20270925T020000Z
+SUMMARY:Washington vs Seattle (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943636
+URL:https://www.espn.com/soccer/match/_/gameId/401943636
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943630@sports-teams-calendar
+DTSTART:20271003T004500Z
+DTEND:20271003T024500Z
+SUMMARY:Washington @ Bay (ION)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943630
+URL:https://www.espn.com/soccer/match/_/gameId/401943630
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943625@sports-teams-calendar
+DTSTART:20271016T163000Z
+DTEND:20271016T183000Z
+SUMMARY:Washington vs San Diego (ION)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943625
+URL:https://www.espn.com/soccer/match/_/gameId/401943625
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943620@sports-teams-calendar
+DTSTART:20271023T200000Z
+DTEND:20271023T220000Z
+SUMMARY:Washington vs Boston (NWSL+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943620
+URL:https://www.espn.com/soccer/match/_/gameId/401943620
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943616@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Washington @ Houston
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943616
+URL:https://www.espn.com/soccer/match/_/gameId/401943616
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

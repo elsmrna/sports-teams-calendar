@@ -1,0 +1,287 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vancouver Whitecaps
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761927@sports-teams-calendar
+DTSTART:20261101T203000Z
+DTEND:20261101T223000Z
+SUMMARY:Vancouver vs Seattle (Apple TV)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761927
+URL:https://www.espn.com/soccer/match/_/gameId/761927
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761934@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:Vancouver @ CF Montréal (Apple TV)
+LOCATION:Stade Saputo\, Montreal
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761934
+URL:https://www.espn.com/soccer/match/_/gameId/761934
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933729@sports-teams-calendar
+DTSTART:20261123T013000Z
+DTEND:20261123T033000Z
+SUMMARY:Vancouver vs Salt Lake (Apple TV)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · VAN le
+ ads series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933729
+URL:https://www.espn.com/soccer/match/_/gameId/401933729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933725@sports-teams-calendar
+DTSTART:20261128T030000Z
+DTEND:20261128T050000Z
+SUMMARY:Vancouver @ Salt Lake (FS1 / Fox One)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · VAN win series 2-0\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401933725
+URL:https://www.espn.com/soccer/match/_/gameId/401933725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401937447@sports-teams-calendar
+DTSTART:20261206T233000Z
+DTEND:20261207T013000Z
+SUMMARY:Vancouver vs San Jose (Apple TV)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401937447
+URL:https://www.espn.com/soccer/match/_/gameId/401937447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401938810@sports-teams-calendar
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Vancouver vs St. Louis (Apple TV)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401938810
+URL:https://www.espn.com/soccer/match/_/gameId/401938810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401938809@sports-teams-calendar
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:Vancouver vs New England (Fox / Fox One)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS\nhttps://www.espn.com/soccer/match/_/gameId/401938809
+URL:https://www.espn.com/soccer/match/_/gameId/401938809
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932549@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:Vancouver vs Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932549
+URL:https://www.espn.com/soccer/match/_/gameId/401932549
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932535@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:Vancouver @ Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932535
+URL:https://www.espn.com/soccer/match/_/gameId/401932535
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932521@sports-teams-calendar
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:Vancouver @ Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932521
+URL:https://www.espn.com/soccer/match/_/gameId/401932521
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932508@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T050000Z
+SUMMARY:Vancouver @ LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932508
+URL:https://www.espn.com/soccer/match/_/gameId/401932508
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932492@sports-teams-calendar
+DTSTART:20270314T020000Z
+DTEND:20270314T040000Z
+SUMMARY:Vancouver vs San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932492
+URL:https://www.espn.com/soccer/match/_/gameId/401932492
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932473@sports-teams-calendar
+DTSTART:20270321T020000Z
+DTEND:20270321T040000Z
+SUMMARY:Vancouver vs Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932473
+URL:https://www.espn.com/soccer/match/_/gameId/401932473
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932461@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Vancouver @ Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932461
+URL:https://www.espn.com/soccer/match/_/gameId/401932461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932454@sports-teams-calendar
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:Vancouver @ St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932454
+URL:https://www.espn.com/soccer/match/_/gameId/401932454
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932448@sports-teams-calendar
+DTSTART:20270403T230000Z
+DTEND:20270404T010000Z
+SUMMARY:Vancouver vs Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932448
+URL:https://www.espn.com/soccer/match/_/gameId/401932448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932417@sports-teams-calendar
+DTSTART:20270411T020000Z
+DTEND:20270411T040000Z
+SUMMARY:Vancouver vs Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932417
+URL:https://www.espn.com/soccer/match/_/gameId/401932417
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932405@sports-teams-calendar
+DTSTART:20270418T020000Z
+DTEND:20270418T040000Z
+SUMMARY:Vancouver @ Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932405
+URL:https://www.espn.com/soccer/match/_/gameId/401932405
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932389@sports-teams-calendar
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:Vancouver vs Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932389
+URL:https://www.espn.com/soccer/match/_/gameId/401932389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932375@sports-teams-calendar
+DTSTART:20270425T020000Z
+DTEND:20270425T040000Z
+SUMMARY:Vancouver vs LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932375
+URL:https://www.espn.com/soccer/match/_/gameId/401932375
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932348@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:Vancouver @ San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932348
+URL:https://www.espn.com/soccer/match/_/gameId/401932348
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941605@sports-teams-calendar
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Vancouver vs América
+LOCATION:Dignity Health Sports Park\, Carson\, California
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941605
+URL:https://www.espn.com/soccer/match/_/gameId/401941605
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941641@sports-teams-calendar
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Vancouver vs Atlas
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941641
+URL:https://www.espn.com/soccer/match/_/gameId/401941641
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941631@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Vancouver vs Puebla
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941631
+URL:https://www.espn.com/soccer/match/_/gameId/401941631
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

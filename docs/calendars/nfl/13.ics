@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Las Vegas Raiders
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873029@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Raiders @ Jets (Fox / Fox One)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73029
+URL:https://www.espn.com/nfl/game/_/gameId/401873029
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873047@sports-teams-calendar
+DTSTART:20261108T212500Z
+DTEND:20261109T004000Z
+SUMMARY:Raiders @ 49ers (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73047
+URL:https://www.espn.com/nfl/game/_/gameId/401873047
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873062@sports-teams-calendar
+DTSTART:20261115T210500Z
+DTEND:20261116T002000Z
+SUMMARY:Raiders vs Seahawks (CBS / Paramount+)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873062
+URL:https://www.espn.com/nfl/game/_/gameId/401873062
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873075@sports-teams-calendar
+DTSTART:20261122T212500Z
+DTEND:20261123T004000Z
+SUMMARY:Raiders @ Broncos (CBS / Paramount+)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873075
+URL:https://www.espn.com/nfl/game/_/gameId/401873075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873086@sports-teams-calendar
+DTSTART:20261130T012000Z
+DTEND:20261130T043500Z
+SUMMARY:Raiders @ Browns (NBC / Peacock)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873086
+URL:https://www.espn.com/nfl/game/_/gameId/401873086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873118@sports-teams-calendar
+DTSTART:20261213T210500Z
+DTEND:20261214T002000Z
+SUMMARY:Raiders vs Chargers (CBS / Paramount+)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873118
+URL:https://www.espn.com/nfl/game/_/gameId/401873118
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873137@sports-teams-calendar
+DTSTART:20261220T212500Z
+DTEND:20261221T004000Z
+SUMMARY:Raiders vs Broncos (CBS / Paramount+)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873137
+URL:https://www.espn.com/nfl/game/_/gameId/401873137
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873152@sports-teams-calendar
+DTSTART:20261227T210500Z
+DTEND:20261228T002000Z
+SUMMARY:Raiders vs Titans (Fox / Fox One)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73152
+URL:https://www.espn.com/nfl/game/_/gameId/401873152
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873168@sports-teams-calendar
+DTSTART:20270103T210500Z
+DTEND:20270104T002000Z
+SUMMARY:Raiders @ Cardinals (CBS / Paramount+)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873168
+URL:https://www.espn.com/nfl/game/_/gameId/401873168
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873178@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Raiders @ Chiefs
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873178
+URL:https://www.espn.com/nfl/game/_/gameId/401873178
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

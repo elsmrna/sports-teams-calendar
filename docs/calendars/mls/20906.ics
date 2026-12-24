@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austin FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761942@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:Austin vs Portland (Apple TV)
+LOCATION:Q2 Stadium\, Austin\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761942
+URL:https://www.espn.com/soccer/match/_/gameId/761942
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932548@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:Austin vs Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932548
+URL:https://www.espn.com/soccer/match/_/gameId/401932548
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932534@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:Austin @ St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932534
+URL:https://www.espn.com/soccer/match/_/gameId/401932534
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932523@sports-teams-calendar
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:Austin vs Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932523
+URL:https://www.espn.com/soccer/match/_/gameId/401932523
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932512@sports-teams-calendar
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Austin vs Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932512
+URL:https://www.espn.com/soccer/match/_/gameId/401932512
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932491@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T050000Z
+SUMMARY:Austin @ Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932491
+URL:https://www.espn.com/soccer/match/_/gameId/401932491
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932474@sports-teams-calendar
+DTSTART:20270321T020000Z
+DTEND:20270321T040000Z
+SUMMARY:Austin @ San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932474
+URL:https://www.espn.com/soccer/match/_/gameId/401932474
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932463@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Austin vs LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932463
+URL:https://www.espn.com/soccer/match/_/gameId/401932463
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932446@sports-teams-calendar
+DTSTART:20270404T000000Z
+DTEND:20270404T020000Z
+SUMMARY:Austin @ Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932446
+URL:https://www.espn.com/soccer/match/_/gameId/401932446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932435@sports-teams-calendar
+DTSTART:20270408T000000Z
+DTEND:20270408T020000Z
+SUMMARY:Austin vs San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932435
+URL:https://www.espn.com/soccer/match/_/gameId/401932435
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932417@sports-teams-calendar
+DTSTART:20270411T020000Z
+DTEND:20270411T040000Z
+SUMMARY:Austin @ Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932417
+URL:https://www.espn.com/soccer/match/_/gameId/401932417
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932409@sports-teams-calendar
+DTSTART:20270418T000000Z
+DTEND:20270418T020000Z
+SUMMARY:Austin vs Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932409
+URL:https://www.espn.com/soccer/match/_/gameId/401932409
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932381@sports-teams-calendar
+DTSTART:20270425T000000Z
+DTEND:20270425T020000Z
+SUMMARY:Austin @ Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932381
+URL:https://www.espn.com/soccer/match/_/gameId/401932381
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932367@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:Austin vs Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932367
+URL:https://www.espn.com/soccer/match/_/gameId/401932367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932352@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:Austin @ LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932352
+URL:https://www.espn.com/soccer/match/_/gameId/401932352
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

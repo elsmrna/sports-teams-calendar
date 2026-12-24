@@ -1,0 +1,912 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Jose Sharks
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892632@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T044500Z
+SUMMARY:Sharks vs Flames (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nFlames b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401892632
+URL:https://www.espn.com/nhl/game/_/gameId/401892632
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892646@sports-teams-calendar
+DTSTART:20261105T030000Z
+DTEND:20261105T054500Z
+SUMMARY:Sharks @ Kings (TNT / HBO Max)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892646
+URL:https://www.espn.com/nhl/game/_/gameId/401892646
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892660@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T034500Z
+SUMMARY:Sharks @ Wild (NHL Network)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nWild broadcast: NBC Spor
+ ts Bay Area\, MINNHL\, KSTP\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401892660
+URL:https://www.espn.com/nhl/game/_/gameId/401892660
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892669@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T034500Z
+SUMMARY:Sharks @ Stars (NBC Sports Bay Area)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nStars br
+ oadcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401892669
+URL:https://www.espn.com/nhl/game/_/gameId/401892669
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892682@sports-teams-calendar
+DTSTART:20261110T030000Z
+DTEND:20261110T054500Z
+SUMMARY:Sharks vs Islanders (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nIslander
+ s broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892682
+URL:https://www.espn.com/nhl/game/_/gameId/401892682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892695@sports-teams-calendar
+DTSTART:20261112T030000Z
+DTEND:20261112T054500Z
+SUMMARY:Sharks vs Penguins (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nPenguins
+  broadcast: usually SportsNet Pittsburgh (not confirmed for this game)\nOu
+ tside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game
+ /_/gameId/401892695
+URL:https://www.espn.com/nhl/game/_/gameId/401892695
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892718@sports-teams-calendar
+DTSTART:20261115T020000Z
+DTEND:20261115T044500Z
+SUMMARY:Sharks @ Mammoth (NBC Sports Bay Area)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nMammoth 
+ broadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401892718
+URL:https://www.espn.com/nhl/game/_/gameId/401892718
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892725@sports-teams-calendar
+DTSTART:20261116T020000Z
+DTEND:20261116T044500Z
+SUMMARY:Sharks vs Predators (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nPredator
+ s broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401892725
+URL:https://www.espn.com/nhl/game/_/gameId/401892725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892738@sports-teams-calendar
+DTSTART:20261118T030000Z
+DTEND:20261118T054500Z
+SUMMARY:Sharks vs Flames (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nFlames b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401892738
+URL:https://www.espn.com/nhl/game/_/gameId/401892738
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892767@sports-teams-calendar
+DTSTART:20261122T030000Z
+DTEND:20261122T054500Z
+SUMMARY:Sharks vs Kraken (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nKraken b
+ roadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892767
+URL:https://www.espn.com/nhl/game/_/gameId/401892767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892779@sports-teams-calendar
+DTSTART:20261124T030000Z
+DTEND:20261124T054500Z
+SUMMARY:Sharks vs Wild (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nWild bro
+ adcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401892779
+URL:https://www.espn.com/nhl/game/_/gameId/401892779
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892793@sports-teams-calendar
+DTSTART:20261126T030000Z
+DTEND:20261126T054500Z
+SUMMARY:Sharks @ Ducks (NBC Sports Bay Area)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nDucks br
+ oadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892793
+URL:https://www.espn.com/nhl/game/_/gameId/401892793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892805@sports-teams-calendar
+DTSTART:20261127T210000Z
+DTEND:20261127T234500Z
+SUMMARY:Sharks vs Golden Knights (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nGolden K
+ nights broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892805
+URL:https://www.espn.com/nhl/game/_/gameId/401892805
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892820@sports-teams-calendar
+DTSTART:20261129T020000Z
+DTEND:20261129T044500Z
+SUMMARY:Sharks @ Avalanche (NBC Sports Bay Area)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nAvalanch
+ e broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401892820
+URL:https://www.espn.com/nhl/game/_/gameId/401892820
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892832@sports-teams-calendar
+DTSTART:20261202T003000Z
+DTEND:20261202T031500Z
+SUMMARY:Sharks @ Devils (Disney+ / ESPN+)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892832
+URL:https://www.espn.com/nhl/game/_/gameId/401892832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892846@sports-teams-calendar
+DTSTART:20261204T000000Z
+DTEND:20261204T024500Z
+SUMMARY:Sharks @ Rangers (NBC Sports Bay Area)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nRangers 
+ broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401892846
+URL:https://www.espn.com/nhl/game/_/gameId/401892846
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892855@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T024500Z
+SUMMARY:Sharks @ Islanders (NBC Sports Bay Area)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nIslander
+ s broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892855
+URL:https://www.espn.com/nhl/game/_/gameId/401892855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892871@sports-teams-calendar
+DTSTART:20261206T200000Z
+DTEND:20261206T224500Z
+SUMMARY:Sharks @ Penguins (NBC Sports Bay Area / NHL Network)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nSharks broadcast: NBC Sp
+ orts Bay Area\nPenguins broadcast: usually SportsNet Pittsburgh (not confi
+ rmed for this game)\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018928
+ 71
+URL:https://www.espn.com/nhl/game/_/gameId/401892871
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892890@sports-teams-calendar
+DTSTART:20261209T030000Z
+DTEND:20261209T054500Z
+SUMMARY:Sharks vs Kraken (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nKraken b
+ roadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892890
+URL:https://www.espn.com/nhl/game/_/gameId/401892890
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892893@sports-teams-calendar
+DTSTART:20261210T023000Z
+DTEND:20261210T051500Z
+SUMMARY:Sharks @ Kings (TNT / HBO Max)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892893
+URL:https://www.espn.com/nhl/game/_/gameId/401892893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892908@sports-teams-calendar
+DTSTART:20261212T030000Z
+DTEND:20261212T054500Z
+SUMMARY:Sharks vs Kings (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nKings br
+ oadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401892908
+URL:https://www.espn.com/nhl/game/_/gameId/401892908
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892930@sports-teams-calendar
+DTSTART:20261215T030000Z
+DTEND:20261215T054500Z
+SUMMARY:Sharks vs Canucks (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nCanucks 
+ broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892930
+URL:https://www.espn.com/nhl/game/_/gameId/401892930
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892945@sports-teams-calendar
+DTSTART:20261217T030000Z
+DTEND:20261217T054500Z
+SUMMARY:Sharks @ Golden Knights (TNT / HBO Max)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892945
+URL:https://www.espn.com/nhl/game/_/gameId/401892945
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892969@sports-teams-calendar
+DTSTART:20261220T030000Z
+DTEND:20261220T054500Z
+SUMMARY:Sharks @ Canucks (NBC Sports Bay Area)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nCanucks 
+ broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892969
+URL:https://www.espn.com/nhl/game/_/gameId/401892969
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892992@sports-teams-calendar
+DTSTART:20261223T024000Z
+DTEND:20261223T052500Z
+SUMMARY:Sharks @ Kraken (NBC Sports Bay Area)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nKraken b
+ roadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892992
+URL:https://www.espn.com/nhl/game/_/gameId/401892992
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893004@sports-teams-calendar
+DTSTART:20261227T030000Z
+DTEND:20261227T054500Z
+SUMMARY:Sharks vs Golden Knights (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nGolden K
+ nights broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893004
+URL:https://www.espn.com/nhl/game/_/gameId/401893004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893017@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T034500Z
+SUMMARY:Sharks @ Jets (NBC Sports Bay Area)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nJets bro
+ adcast: usually TSN3 (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893017
+URL:https://www.espn.com/nhl/game/_/gameId/401893017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893025@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T034500Z
+SUMMARY:Sharks @ Flames (NBC Sports Bay Area)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nFlames b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893025
+URL:https://www.espn.com/nhl/game/_/gameId/401893025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893045@sports-teams-calendar
+DTSTART:20270101T210000Z
+DTEND:20270101T234500Z
+SUMMARY:Sharks vs Flyers (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nFlyers b
+ roadcast: NBC Sports Philadelphia\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893045
+URL:https://www.espn.com/nhl/game/_/gameId/401893045
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893055@sports-teams-calendar
+DTSTART:20270103T000000Z
+DTEND:20270103T024500Z
+SUMMARY:Sharks vs Maple Leafs (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nMaple Le
+ afs broadcast: usually TSN4\, Sportsnet Ontario (not confirmed for this ga
+ me)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893055
+URL:https://www.espn.com/nhl/game/_/gameId/401893055
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893072@sports-teams-calendar
+DTSTART:20270105T030000Z
+DTEND:20270105T054500Z
+SUMMARY:Sharks vs Devils (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nDevils b
+ roadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://ww
+ w.espn.com/nhl/game/_/gameId/401893072
+URL:https://www.espn.com/nhl/game/_/gameId/401893072
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893085@sports-teams-calendar
+DTSTART:20270107T030000Z
+DTEND:20270107T054500Z
+SUMMARY:Sharks vs Stars (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nStars br
+ oadcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893085
+URL:https://www.espn.com/nhl/game/_/gameId/401893085
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893100@sports-teams-calendar
+DTSTART:20270109T030000Z
+DTEND:20270109T054500Z
+SUMMARY:Sharks vs Capitals (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nCapitals
+  broadcast: MNMT2\, Monumental Sports Network\nOutside both teams' local a
+ reas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893100
+URL:https://www.espn.com/nhl/game/_/gameId/401893100
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893113@sports-teams-calendar
+DTSTART:20270110T030000Z
+DTEND:20270110T054500Z
+SUMMARY:Sharks vs Rangers (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nRangers 
+ broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893113
+URL:https://www.espn.com/nhl/game/_/gameId/401893113
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893133@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T044500Z
+SUMMARY:Sharks @ Oilers (NBC Sports Bay Area)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nOilers b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893133
+URL:https://www.espn.com/nhl/game/_/gameId/401893133
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893142@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T034500Z
+SUMMARY:Sharks @ Flames (NBC Sports Bay Area)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nFlames b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893142
+URL:https://www.espn.com/nhl/game/_/gameId/401893142
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893163@sports-teams-calendar
+DTSTART:20270117T030000Z
+DTEND:20270117T054500Z
+SUMMARY:Sharks @ Kraken (NBC Sports Bay Area)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nKraken b
+ roadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893163
+URL:https://www.espn.com/nhl/game/_/gameId/401893163
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893173@sports-teams-calendar
+DTSTART:20270118T210000Z
+DTEND:20270118T234500Z
+SUMMARY:Sharks vs Mammoth (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nMammoth 
+ broadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401893173
+URL:https://www.espn.com/nhl/game/_/gameId/401893173
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893215@sports-teams-calendar
+DTSTART:20270124T030000Z
+DTEND:20270124T054500Z
+SUMMARY:Sharks vs Oilers (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nOilers b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893215
+URL:https://www.espn.com/nhl/game/_/gameId/401893215
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893252@sports-teams-calendar
+DTSTART:20270129T030000Z
+DTEND:20270129T054500Z
+SUMMARY:Sharks vs Predators (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nPredator
+ s broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893252
+URL:https://www.espn.com/nhl/game/_/gameId/401893252
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893259@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T234500Z
+SUMMARY:Sharks vs Blackhawks (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nBlackhaw
+ ks broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893259
+URL:https://www.espn.com/nhl/game/_/gameId/401893259
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893294@sports-teams-calendar
+DTSTART:20270211T030000Z
+DTEND:20270211T054500Z
+SUMMARY:Sharks vs Blackhawks (TNT / HBO Max)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893294
+URL:https://www.espn.com/nhl/game/_/gameId/401893294
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893306@sports-teams-calendar
+DTSTART:20270213T210000Z
+DTEND:20270213T234500Z
+SUMMARY:Sharks vs Red Wings (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nRed Wing
+ s broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893306
+URL:https://www.espn.com/nhl/game/_/gameId/401893306
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893327@sports-teams-calendar
+DTSTART:20270216T003000Z
+DTEND:20270216T031500Z
+SUMMARY:Sharks vs Jets (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nJets bro
+ adcast: usually TSN3 (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893327
+URL:https://www.espn.com/nhl/game/_/gameId/401893327
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893353@sports-teams-calendar
+DTSTART:20270220T000000Z
+DTEND:20270220T024500Z
+SUMMARY:Sharks @ Capitals (NBC Sports Bay Area)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nCapitals
+  broadcast: Monumental Sports Network\nOutside both teams' local areas: ES
+ PN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893353
+URL:https://www.espn.com/nhl/game/_/gameId/401893353
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893371@sports-teams-calendar
+DTSTART:20270221T230000Z
+DTEND:20270222T014500Z
+SUMMARY:Sharks @ Panthers (NBC Sports Bay Area)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nPanthers
+  broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893371
+URL:https://www.espn.com/nhl/game/_/gameId/401893371
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893383@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T024500Z
+SUMMARY:Sharks @ Lightning (NBC Sports Bay Area)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nLightnin
+ g broadcast: The Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893383
+URL:https://www.espn.com/nhl/game/_/gameId/401893383
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893397@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T024500Z
+SUMMARY:Sharks @ Hurricanes (NBC Sports Bay Area)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nHurrican
+ es broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893397
+URL:https://www.espn.com/nhl/game/_/gameId/401893397
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893414@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T024500Z
+SUMMARY:Sharks @ Flyers (NBC Sports Bay Area)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nFlyers b
+ roadcast: NBC Sports Philadelphia\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893414
+URL:https://www.espn.com/nhl/game/_/gameId/401893414
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893433@sports-teams-calendar
+DTSTART:20270302T030000Z
+DTEND:20270302T054500Z
+SUMMARY:Sharks vs Canadiens (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nCanadien
+ s broadcast: usually TSN2\, RDS (not confirmed for this game)\nOutside bot
+ h teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId
+ /401893433
+URL:https://www.espn.com/nhl/game/_/gameId/401893433
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893446@sports-teams-calendar
+DTSTART:20270304T030000Z
+DTEND:20270304T054500Z
+SUMMARY:Sharks vs Blue Jackets (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nBlue Jac
+ kets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893446
+URL:https://www.espn.com/nhl/game/_/gameId/401893446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893461@sports-teams-calendar
+DTSTART:20270306T030000Z
+DTEND:20270306T054500Z
+SUMMARY:Sharks vs Avalanche (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nAvalanch
+ e broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893461
+URL:https://www.espn.com/nhl/game/_/gameId/401893461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893470@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T054500Z
+SUMMARY:Sharks vs Lightning (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nLightnin
+ g broadcast: The Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL
+ \nhttps://www.espn.com/nhl/game/_/gameId/401893470
+URL:https://www.espn.com/nhl/game/_/gameId/401893470
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893494@sports-teams-calendar
+DTSTART:20270310T033000Z
+DTEND:20270310T061500Z
+SUMMARY:Sharks @ Golden Knights (Disney+ / ESPN+)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893494
+URL:https://www.espn.com/nhl/game/_/gameId/401893494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893502@sports-teams-calendar
+DTSTART:20270312T010000Z
+DTEND:20270312T034500Z
+SUMMARY:Sharks @ Blues (NBC Sports Bay Area)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nBlues br
+ oadcast: Blues App\, BN+\, ABC32\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893502
+URL:https://www.espn.com/nhl/game/_/gameId/401893502
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893521@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T024500Z
+SUMMARY:Sharks @ Blue Jackets (NBC Sports Bay Area)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nBlue Jac
+ kets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893521
+URL:https://www.espn.com/nhl/game/_/gameId/401893521
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893531@sports-teams-calendar
+DTSTART:20270315T230000Z
+DTEND:20270316T014500Z
+SUMMARY:Sharks @ Sabres (NBC Sports Bay Area)
+LOCATION:KeyBank Center\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nSabres b
+ roadcast: MSGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893531
+URL:https://www.espn.com/nhl/game/_/gameId/401893531
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893542@sports-teams-calendar
+DTSTART:20270317T000000Z
+DTEND:20270317T024500Z
+SUMMARY:Sharks @ Blackhawks (Disney+ / ESPN+)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893542
+URL:https://www.espn.com/nhl/game/_/gameId/401893542
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893558@sports-teams-calendar
+DTSTART:20270319T000000Z
+DTEND:20270319T024500Z
+SUMMARY:Sharks @ Jets (NBC Sports Bay Area)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nJets bro
+ adcast: usually TSN3 (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893558
+URL:https://www.espn.com/nhl/game/_/gameId/401893558
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893576@sports-teams-calendar
+DTSTART:20270321T023000Z
+DTEND:20270321T051500Z
+SUMMARY:Sharks vs Hurricanes (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nHurrican
+ es broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893576
+URL:https://www.espn.com/nhl/game/_/gameId/401893576
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893586@sports-teams-calendar
+DTSTART:20270323T020000Z
+DTEND:20270323T044500Z
+SUMMARY:Sharks @ Ducks (NBC Sports Bay Area)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nDucks br
+ oadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893586
+URL:https://www.espn.com/nhl/game/_/gameId/401893586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893601@sports-teams-calendar
+DTSTART:20270325T020000Z
+DTEND:20270325T044500Z
+SUMMARY:Sharks vs Ducks (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nDucks br
+ oadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893601
+URL:https://www.espn.com/nhl/game/_/gameId/401893601
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893617@sports-teams-calendar
+DTSTART:20270327T010000Z
+DTEND:20270327T034500Z
+SUMMARY:Sharks @ Mammoth (NBC Sports Bay Area)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nMammoth 
+ broadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nN
+ HL\nhttps://www.espn.com/nhl/game/_/gameId/401893617
+URL:https://www.espn.com/nhl/game/_/gameId/401893617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893638@sports-teams-calendar
+DTSTART:20270330T020000Z
+DTEND:20270330T044500Z
+SUMMARY:Sharks vs Avalanche (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nAvalanch
+ e broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893638
+URL:https://www.espn.com/nhl/game/_/gameId/401893638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893651@sports-teams-calendar
+DTSTART:20270401T003000Z
+DTEND:20270401T031500Z
+SUMMARY:Sharks @ Oilers (NBC Sports Bay Area)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nOilers b
+ roadcast: usually Sportsnet West (not confirmed for this game)\nOutside bo
+ th teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameI
+ d/401893651
+URL:https://www.espn.com/nhl/game/_/gameId/401893651
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893678@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T044500Z
+SUMMARY:Sharks @ Canucks (NBC Sports Bay Area)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nCanucks 
+ broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401893678
+URL:https://www.espn.com/nhl/game/_/gameId/401893678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893686@sports-teams-calendar
+DTSTART:20270405T013000Z
+DTEND:20270405T041500Z
+SUMMARY:Sharks vs Blues (ESPN / ESPN app)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893686
+URL:https://www.espn.com/nhl/game/_/gameId/401893686
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893714@sports-teams-calendar
+DTSTART:20270409T020000Z
+DTEND:20270409T044500Z
+SUMMARY:Sharks vs Wild (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nWild bro
+ adcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www
+ .espn.com/nhl/game/_/gameId/401893714
+URL:https://www.espn.com/nhl/game/_/gameId/401893714
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893722@sports-teams-calendar
+DTSTART:20270410T200000Z
+DTEND:20270410T224500Z
+SUMMARY:Sharks vs Ducks (NBC Sports Bay Area)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nSharks broadcast: NBC Sports Bay Area\nDucks br
+ oadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' loc
+ al areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893722
+URL:https://www.espn.com/nhl/game/_/gameId/401893722
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

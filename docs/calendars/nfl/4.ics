@@ -1,0 +1,152 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cincinnati Bengals
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873031@sports-teams-calendar
+DTSTART:20261101T180000Z
+DTEND:20261101T211500Z
+SUMMARY:Bengals vs Titans (CBS / Paramount+)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873031
+URL:https://www.espn.com/nfl/game/_/gameId/401873031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873038@sports-teams-calendar
+DTSTART:20261108T143000Z
+DTEND:20261108T174500Z
+SUMMARY:Bengals vs Falcons (NFL Network)
+LOCATION:Santiago Bernabéu\, Madrid
+DESCRIPTION:WHERE TO WATCH\nNational: NFL Network\n\nNFL · NFL Madrid Game
+ \nhttps://www.espn.com/nfl/game/_/gameId/401873038
+URL:https://www.espn.com/nfl/game/_/gameId/401873038
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873064@sports-teams-calendar
+DTSTART:20261116T012000Z
+DTEND:20261116T043500Z
+SUMMARY:Bengals vs Steelers (NBC / Peacock)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873064
+URL:https://www.espn.com/nfl/game/_/gameId/401873064
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873078@sports-teams-calendar
+DTSTART:20261124T011500Z
+DTEND:20261124T043000Z
+SUMMARY:Bengals @ Commanders (ESPN / ESPN app)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
+ nhttps://www.espn.com/nfl/game/_/gameId/401873078
+URL:https://www.espn.com/nfl/game/_/gameId/401873078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873087@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T211500Z
+SUMMARY:Bengals vs Saints (CBS / Paramount+)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873087
+URL:https://www.espn.com/nfl/game/_/gameId/401873087
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873097@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T211500Z
+SUMMARY:Bengals @ Browns (CBS / Paramount+)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873097
+URL:https://www.espn.com/nfl/game/_/gameId/401873097
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873119@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T211500Z
+SUMMARY:Bengals vs Chiefs (Fox / Fox One)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73119
+URL:https://www.espn.com/nfl/game/_/gameId/401873119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873129@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T211500Z
+SUMMARY:Bengals @ Panthers (Fox / Fox One)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73129
+URL:https://www.espn.com/nfl/game/_/gameId/401873129
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873145@sports-teams-calendar
+DTSTART:20261226T213000Z
+DTEND:20261227T004500Z
+SUMMARY:Bengals @ Colts (NFL Network)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NFL Network\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873145
+URL:https://www.espn.com/nfl/game/_/gameId/401873145
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873156@sports-teams-calendar
+DTSTART:20270101T011500Z
+DTEND:20270101T043000Z
+SUMMARY:Bengals vs Ravens (Prime Video)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873156
+URL:https://www.espn.com/nfl/game/_/gameId/401873156
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873174@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Bengals vs Browns
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873174
+URL:https://www.espn.com/nfl/game/_/gameId/401873174
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

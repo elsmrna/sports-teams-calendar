@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colorado Rapids
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761943@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:Colorado @ Dallas (Apple TV)
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761943
+URL:https://www.espn.com/soccer/match/_/gameId/761943
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932549@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:Colorado @ Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932549
+URL:https://www.espn.com/soccer/match/_/gameId/401932549
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932533@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:Colorado vs LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932533
+URL:https://www.espn.com/soccer/match/_/gameId/401932533
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932523@sports-teams-calendar
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:Colorado @ Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932523
+URL:https://www.espn.com/soccer/match/_/gameId/401932523
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932514@sports-teams-calendar
+DTSTART:20270306T210000Z
+DTEND:20270306T230000Z
+SUMMARY:Colorado vs Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932514
+URL:https://www.espn.com/soccer/match/_/gameId/401932514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932494@sports-teams-calendar
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+SUMMARY:Colorado @ Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932494
+URL:https://www.espn.com/soccer/match/_/gameId/401932494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932477@sports-teams-calendar
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+SUMMARY:Colorado vs Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932477
+URL:https://www.espn.com/soccer/match/_/gameId/401932477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932460@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Colorado vs Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932460
+URL:https://www.espn.com/soccer/match/_/gameId/401932460
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932440@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T040000Z
+SUMMARY:Colorado @ San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932440
+URL:https://www.espn.com/soccer/match/_/gameId/401932440
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932432@sports-teams-calendar
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+SUMMARY:Colorado vs Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932432
+URL:https://www.espn.com/soccer/match/_/gameId/401932432
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932408@sports-teams-calendar
+DTSTART:20270418T000000Z
+DTEND:20270418T020000Z
+SUMMARY:Colorado @ St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932408
+URL:https://www.espn.com/soccer/match/_/gameId/401932408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932390@sports-teams-calendar
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:Colorado @ Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932390
+URL:https://www.espn.com/soccer/match/_/gameId/401932390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932379@sports-teams-calendar
+DTSTART:20270425T010000Z
+DTEND:20270425T030000Z
+SUMMARY:Colorado vs Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932379
+URL:https://www.espn.com/soccer/match/_/gameId/401932379
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932362@sports-teams-calendar
+DTSTART:20270502T020000Z
+DTEND:20270502T040000Z
+SUMMARY:Colorado @ LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932362
+URL:https://www.espn.com/soccer/match/_/gameId/401932362
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932353@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:Colorado vs San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932353
+URL:https://www.espn.com/soccer/match/_/gameId/401932353
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

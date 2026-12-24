@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LA Galaxy
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761946@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:LA Galaxy @ Salt Lake (Apple TV)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761946
+URL:https://www.espn.com/soccer/match/_/gameId/761946
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932546@sports-teams-calendar
+DTSTART:20270221T030000Z
+DTEND:20270221T050000Z
+SUMMARY:LA Galaxy vs St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932546
+URL:https://www.espn.com/soccer/match/_/gameId/401932546
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932533@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:LA Galaxy @ Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932533
+URL:https://www.espn.com/soccer/match/_/gameId/401932533
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932522@sports-teams-calendar
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:LA Galaxy @ Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932522
+URL:https://www.espn.com/soccer/match/_/gameId/401932522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932507@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T050000Z
+SUMMARY:LA Galaxy vs San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932507
+URL:https://www.espn.com/soccer/match/_/gameId/401932507
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932500@sports-teams-calendar
+DTSTART:20270313T200000Z
+DTEND:20270313T220000Z
+SUMMARY:LA Galaxy @ Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932500
+URL:https://www.espn.com/soccer/match/_/gameId/401932500
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932475@sports-teams-calendar
+DTSTART:20270321T020000Z
+DTEND:20270321T040000Z
+SUMMARY:LA Galaxy vs Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932475
+URL:https://www.espn.com/soccer/match/_/gameId/401932475
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932471@sports-teams-calendar
+DTSTART:20270327T190000Z
+DTEND:20270327T210000Z
+SUMMARY:LA Galaxy @ Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932471
+URL:https://www.espn.com/soccer/match/_/gameId/401932471
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932441@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T040000Z
+SUMMARY:LA Galaxy vs Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932441
+URL:https://www.espn.com/soccer/match/_/gameId/401932441
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932431@sports-teams-calendar
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+SUMMARY:LA Galaxy @ Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932431
+URL:https://www.espn.com/soccer/match/_/gameId/401932431
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932418@sports-teams-calendar
+DTSTART:20270411T020000Z
+DTEND:20270411T040000Z
+SUMMARY:LA Galaxy vs LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932418
+URL:https://www.espn.com/soccer/match/_/gameId/401932418
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932391@sports-teams-calendar
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:LA Galaxy vs Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932391
+URL:https://www.espn.com/soccer/match/_/gameId/401932391
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932375@sports-teams-calendar
+DTSTART:20270425T020000Z
+DTEND:20270425T040000Z
+SUMMARY:LA Galaxy @ Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932375
+URL:https://www.espn.com/soccer/match/_/gameId/401932375
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932361@sports-teams-calendar
+DTSTART:20270502T020000Z
+DTEND:20270502T040000Z
+SUMMARY:LA Galaxy @ San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932361
+URL:https://www.espn.com/soccer/match/_/gameId/401932361
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932352@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:LA Galaxy vs Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932352
+URL:https://www.espn.com/soccer/match/_/gameId/401932352
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

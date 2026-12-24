@@ -1,0 +1,907 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Philadelphia Flyers
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892626@sports-teams-calendar
+DTSTART:20261101T210000Z
+DTEND:20261101T234500Z
+SUMMARY:Flyers vs Mammoth (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nMamm
+ oth broadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892626
+URL:https://www.espn.com/nhl/game/_/gameId/401892626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892638@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T024500Z
+SUMMARY:Flyers vs Wild (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nWild
+  broadcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892638
+URL:https://www.espn.com/nhl/game/_/gameId/401892638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892653@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T024500Z
+SUMMARY:Flyers @ Rangers (NBC Sports Philadelphia)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nRang
+ ers broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892653
+URL:https://www.espn.com/nhl/game/_/gameId/401892653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892678@sports-teams-calendar
+DTSTART:20261109T000000Z
+DTEND:20261109T024500Z
+SUMMARY:Flyers @ Flames (NBC Sports Philadelphia)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nFlam
+ es broadcast: usually Sportsnet West (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892678
+URL:https://www.espn.com/nhl/game/_/gameId/401892678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892681@sports-teams-calendar
+DTSTART:20261110T023000Z
+DTEND:20261110T051500Z
+SUMMARY:Flyers @ Canucks (NBC Sports Philadelphia)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nCanu
+ cks broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOu
+ tside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game
+ /_/gameId/401892681
+URL:https://www.espn.com/nhl/game/_/gameId/401892681
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892692@sports-teams-calendar
+DTSTART:20261112T020000Z
+DTEND:20261112T044500Z
+SUMMARY:Flyers @ Oilers (NBC Sports Philadelphia)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nOile
+ rs broadcast: usually Sportsnet West (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892692
+URL:https://www.espn.com/nhl/game/_/gameId/401892692
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892715@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T024500Z
+SUMMARY:Flyers @ Blue Jackets (NBC Sports Philadelphia)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nBlue
+  Jackets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401892715
+URL:https://www.espn.com/nhl/game/_/gameId/401892715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892721@sports-teams-calendar
+DTSTART:20261116T003000Z
+DTEND:20261116T031500Z
+SUMMARY:Flyers vs Oilers (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nOile
+ rs broadcast: usually Sportsnet West (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892721
+URL:https://www.espn.com/nhl/game/_/gameId/401892721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892732@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T024500Z
+SUMMARY:Flyers vs Sabres (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nSabr
+ es broadcast: MSGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892732
+URL:https://www.espn.com/nhl/game/_/gameId/401892732
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892743@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T024500Z
+SUMMARY:Flyers @ Senators (NBC Sports Philadelphia)
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nSena
+ tors broadcast: usually TSN5\, RDS (not confirmed for this game)\nOutside 
+ both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gam
+ eId/401892743
+URL:https://www.espn.com/nhl/game/_/gameId/401892743
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892760@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T024500Z
+SUMMARY:Flyers @ Canadiens (NHL Network)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nCanadiens broadcast: NBC
+  Sports Philadelphia\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892
+ 760
+URL:https://www.espn.com/nhl/game/_/gameId/401892760
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892787@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T024500Z
+SUMMARY:Flyers @ Capitals (NBC Sports Philadelphia+)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia+\nCap
+ itals broadcast: Monumental Sports Network\nOutside both teams' local area
+ s: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892787
+URL:https://www.espn.com/nhl/game/_/gameId/401892787
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892800@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T224500Z
+SUMMARY:Flyers vs Canucks (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nCanu
+ cks broadcast: usually Sportsnet Pacific (not confirmed for this game)\nOu
+ tside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game
+ /_/gameId/401892800
+URL:https://www.espn.com/nhl/game/_/gameId/401892800
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892818@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T031500Z
+SUMMARY:Flyers vs Islanders (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nIsla
+ nders broadcast: MSG2\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401892818
+URL:https://www.espn.com/nhl/game/_/gameId/401892818
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892828@sports-teams-calendar
+DTSTART:20261201T003000Z
+DTEND:20261201T031500Z
+SUMMARY:Flyers @ Maple Leafs (NBC Sports Philadelphia)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nMapl
+ e Leafs broadcast: usually TSN4\, Sportsnet Ontario (not confirmed for thi
+ s game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401892828
+URL:https://www.espn.com/nhl/game/_/gameId/401892828
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892847@sports-teams-calendar
+DTSTART:20261204T003000Z
+DTEND:20261204T031500Z
+SUMMARY:Flyers vs Islanders (Disney+ / ESPN+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401892847
+URL:https://www.espn.com/nhl/game/_/gameId/401892847
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892868@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T034500Z
+SUMMARY:Flyers @ Wild (NBC Sports Philadelphia)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nWild
+  broadcast: MINNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892868
+URL:https://www.espn.com/nhl/game/_/gameId/401892868
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892887@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T024500Z
+SUMMARY:Flyers @ Jets (NBC Sports Philadelphia)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nJets
+  broadcast: usually TSN3 (not confirmed for this game)\nOutside both teams
+ ' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892
+ 887
+URL:https://www.espn.com/nhl/game/_/gameId/401892887
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892906@sports-teams-calendar
+DTSTART:20261212T000000Z
+DTEND:20261212T024500Z
+SUMMARY:Flyers vs Flames (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nFlam
+ es broadcast: usually Sportsnet West (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401892906
+URL:https://www.espn.com/nhl/game/_/gameId/401892906
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892927@sports-teams-calendar
+DTSTART:20261215T000000Z
+DTEND:20261215T024500Z
+SUMMARY:Flyers vs Panthers (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nPant
+ hers broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\n
+ NHL\nhttps://www.espn.com/nhl/game/_/gameId/401892927
+URL:https://www.espn.com/nhl/game/_/gameId/401892927
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892942@sports-teams-calendar
+DTSTART:20261217T003000Z
+DTEND:20261217T031500Z
+SUMMARY:Flyers vs Rangers (TNT / HBO Max)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892942
+URL:https://www.espn.com/nhl/game/_/gameId/401892942
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892956@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T024500Z
+SUMMARY:Flyers vs Red Wings (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nRed 
+ Wings broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401892956
+URL:https://www.espn.com/nhl/game/_/gameId/401892956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892970@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T204500Z
+SUMMARY:Flyers @ Bruins (NBC Sports Philadelphia)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nBrui
+ ns broadcast: NESN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892970
+URL:https://www.espn.com/nhl/game/_/gameId/401892970
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892980@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T024500Z
+SUMMARY:Flyers vs Blue Jackets (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nBlue
+  Jackets broadcast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401892980
+URL:https://www.espn.com/nhl/game/_/gameId/401892980
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893005@sports-teams-calendar
+DTSTART:20261227T200000Z
+DTEND:20261227T224500Z
+SUMMARY:Flyers @ Blackhawks (NBC Sports Philadelphia)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nBlac
+ khawks broadcast: CHSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893005
+URL:https://www.espn.com/nhl/game/_/gameId/401893005
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893028@sports-teams-calendar
+DTSTART:20261230T024000Z
+DTEND:20261230T052500Z
+SUMMARY:Flyers @ Kraken (NBC Sports Philadelphia)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nKrak
+ en broadcast: KONG\, Prime Video (Local)\nOutside both teams' local areas:
+  ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893028
+URL:https://www.espn.com/nhl/game/_/gameId/401893028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893045@sports-teams-calendar
+DTSTART:20270101T210000Z
+DTEND:20270101T234500Z
+SUMMARY:Flyers @ Sharks (NBC Sports Philadelphia)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nShar
+ ks broadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893045
+URL:https://www.espn.com/nhl/game/_/gameId/401893045
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893064@sports-teams-calendar
+DTSTART:20270104T010000Z
+DTEND:20270104T034500Z
+SUMMARY:Flyers @ Ducks (NBC Sports Philadelphia)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nDuck
+ s broadcast: KCOP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams'
+  local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018930
+ 64
+URL:https://www.espn.com/nhl/game/_/gameId/401893064
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893071@sports-teams-calendar
+DTSTART:20270105T030000Z
+DTEND:20270105T054500Z
+SUMMARY:Flyers @ Kings (NBC Sports Philadelphia+)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia+\nKin
+ gs broadcast: ABTV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893071
+URL:https://www.espn.com/nhl/game/_/gameId/401893071
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893089@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T024500Z
+SUMMARY:Flyers vs Maple Leafs (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nMapl
+ e Leafs broadcast: usually TSN4\, Sportsnet Ontario (not confirmed for thi
+ s game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401893089
+URL:https://www.espn.com/nhl/game/_/gameId/401893089
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893105@sports-teams-calendar
+DTSTART:20270110T000000Z
+DTEND:20270110T024500Z
+SUMMARY:Flyers @ Maple Leafs (NBC Sports Philadelphia)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nMapl
+ e Leafs broadcast: usually TSN4\, Sportsnet Ontario (not confirmed for thi
+ s game)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401893105
+URL:https://www.espn.com/nhl/game/_/gameId/401893105
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893114@sports-teams-calendar
+DTSTART:20270111T003000Z
+DTEND:20270111T031500Z
+SUMMARY:Flyers vs Blackhawks (NBC Sports Philadelphia+ / NHL Network)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nFlyers broadcast: NBC Sp
+ orts Philadelphia+\nBlackhawks broadcast: CHSN\n\nNHL\nhttps://www.espn.co
+ m/nhl/game/_/gameId/401893114
+URL:https://www.espn.com/nhl/game/_/gameId/401893114
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893125@sports-teams-calendar
+DTSTART:20270113T010000Z
+DTEND:20270113T034500Z
+SUMMARY:Flyers @ Predators (NBC Sports Philadelphia)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nPred
+ ators broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893125
+URL:https://www.espn.com/nhl/game/_/gameId/401893125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893147@sports-teams-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T024500Z
+SUMMARY:Flyers @ Hurricanes (NBC Sports Philadelphia)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nHurr
+ icanes broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893147
+URL:https://www.espn.com/nhl/game/_/gameId/401893147
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893156@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T024500Z
+SUMMARY:Flyers vs Canadiens (NBC Sports Philadelphia / NHL Network)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nFlyers broadcast: NBC Sp
+ orts Philadelphia\nCanadiens broadcast: usually TSN2\, RDS (not confirmed 
+ for this game)\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893156
+URL:https://www.espn.com/nhl/game/_/gameId/401893156
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893180@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T024500Z
+SUMMARY:Flyers @ Rangers (NBC Sports Philadelphia)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nRang
+ ers broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893180
+URL:https://www.espn.com/nhl/game/_/gameId/401893180
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893194@sports-teams-calendar
+DTSTART:20270122T000000Z
+DTEND:20270122T024500Z
+SUMMARY:Flyers vs Predators (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nPred
+ ators broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\
+ nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893194
+URL:https://www.espn.com/nhl/game/_/gameId/401893194
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893212@sports-teams-calendar
+DTSTART:20270124T003000Z
+DTEND:20270124T031500Z
+SUMMARY:Flyers vs Devils (NBC Sports Philadelphia+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia+\nDev
+ ils broadcast: MSG2\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893212
+URL:https://www.espn.com/nhl/game/_/gameId/401893212
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893231@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T024500Z
+SUMMARY:Flyers vs Panthers (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nPant
+ hers broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\n
+ NHL\nhttps://www.espn.com/nhl/game/_/gameId/401893231
+URL:https://www.espn.com/nhl/game/_/gameId/401893231
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893242@sports-teams-calendar
+DTSTART:20270129T003000Z
+DTEND:20270129T031500Z
+SUMMARY:Flyers vs Kings (Disney+ / ESPN+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893242
+URL:https://www.espn.com/nhl/game/_/gameId/401893242
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893256@sports-teams-calendar
+DTSTART:20270130T180000Z
+DTEND:20270130T204500Z
+SUMMARY:Flyers vs Jets (NBC Sports Philadelphia / NHL Network)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nFlyers broadcast: NBC Sp
+ orts Philadelphia\nJets broadcast: usually TSN3 (not confirmed for this ga
+ me)\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893256
+URL:https://www.espn.com/nhl/game/_/gameId/401893256
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893270@sports-teams-calendar
+DTSTART:20270131T170000Z
+DTEND:20270131T194500Z
+SUMMARY:Flyers @ Penguins (ABC / ESPN app)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893270
+URL:https://www.espn.com/nhl/game/_/gameId/401893270
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893282@sports-teams-calendar
+DTSTART:20270204T003000Z
+DTEND:20270204T031500Z
+SUMMARY:Flyers vs Lightning (TNT / HBO Max)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893282
+URL:https://www.espn.com/nhl/game/_/gameId/401893282
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893315@sports-teams-calendar
+DTSTART:20270214T003000Z
+DTEND:20270214T031500Z
+SUMMARY:Flyers vs Devils (NBC Sports Philadelphia+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia+\nDev
+ ils broadcast: MSG\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893315
+URL:https://www.espn.com/nhl/game/_/gameId/401893315
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893328@sports-teams-calendar
+DTSTART:20270216T010000Z
+DTEND:20270216T034500Z
+SUMMARY:Flyers @ Blues (NBC Sports Philadelphia)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nBlue
+ s broadcast: Blues App\, BN+\nOutside both teams' local areas: ESPN+\n\nNH
+ L\nhttps://www.espn.com/nhl/game/_/gameId/401893328
+URL:https://www.espn.com/nhl/game/_/gameId/401893328
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893349@sports-teams-calendar
+DTSTART:20270219T020000Z
+DTEND:20270219T044500Z
+SUMMARY:Flyers @ Stars (ESPN / ESPN app)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893349
+URL:https://www.espn.com/nhl/game/_/gameId/401893349
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893359@sports-teams-calendar
+DTSTART:20270220T173000Z
+DTEND:20270220T201500Z
+SUMMARY:Flyers vs Rangers (ABC / ESPN app)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893359
+URL:https://www.espn.com/nhl/game/_/gameId/401893359
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893377@sports-teams-calendar
+DTSTART:20270222T190000Z
+DTEND:20270222T214500Z
+SUMMARY:Flyers vs Canadiens (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nCana
+ diens broadcast: usually TSN2\, RDS (not confirmed for this game)\nOutside
+  both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/ga
+ meId/401893377
+URL:https://www.espn.com/nhl/game/_/gameId/401893377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893390@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T024500Z
+SUMMARY:Flyers vs Sabres (TNT / HBO Max)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893390
+URL:https://www.espn.com/nhl/game/_/gameId/401893390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893403@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T024500Z
+SUMMARY:Flyers @ Islanders (NBC Sports Philadelphia)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nIsla
+ nders broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893403
+URL:https://www.espn.com/nhl/game/_/gameId/401893403
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893414@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T024500Z
+SUMMARY:Flyers vs Sharks (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nShar
+ ks broadcast: NBC Sports Bay Area\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893414
+URL:https://www.espn.com/nhl/game/_/gameId/401893414
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893437@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T024500Z
+SUMMARY:Flyers vs Golden Knights (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nGold
+ en Knights broadcast: Scripps Sports\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893437
+URL:https://www.espn.com/nhl/game/_/gameId/401893437
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893455@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T024500Z
+SUMMARY:Flyers vs Stars (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nStar
+ s broadcast: Prime Video (Local)\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893455
+URL:https://www.espn.com/nhl/game/_/gameId/401893455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893472@sports-teams-calendar
+DTSTART:20270307T203000Z
+DTEND:20270307T231500Z
+SUMMARY:Flyers vs Blues (TNT / HBO Max)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893472
+URL:https://www.espn.com/nhl/game/_/gameId/401893472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893492@sports-teams-calendar
+DTSTART:20270310T020000Z
+DTEND:20270310T044500Z
+SUMMARY:Flyers @ Avalanche (NBC Sports Philadelphia)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nAval
+ anche broadcast: Altitude Sports\nOutside both teams' local areas: ESPN+\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893492
+URL:https://www.espn.com/nhl/game/_/gameId/401893492
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893507@sports-teams-calendar
+DTSTART:20270312T030000Z
+DTEND:20270312T054500Z
+SUMMARY:Flyers @ Golden Knights (NBC Sports Philadelphia+)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia+\nGol
+ den Knights broadcast: Scripps Sports\nOutside both teams' local areas: ES
+ PN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893507
+URL:https://www.espn.com/nhl/game/_/gameId/401893507
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893513@sports-teams-calendar
+DTSTART:20270313T220000Z
+DTEND:20270314T004500Z
+SUMMARY:Flyers @ Mammoth (NBC Sports Philadelphia)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nMamm
+ oth broadcast: Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\
+ n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893513
+URL:https://www.espn.com/nhl/game/_/gameId/401893513
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893540@sports-teams-calendar
+DTSTART:20270316T230000Z
+DTEND:20270317T014500Z
+SUMMARY:Flyers vs Red Wings (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nRed 
+ Wings broadcast: DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps
+ ://www.espn.com/nhl/game/_/gameId/401893540
+URL:https://www.espn.com/nhl/game/_/gameId/401893540
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893557@sports-teams-calendar
+DTSTART:20270318T230000Z
+DTEND:20270319T014500Z
+SUMMARY:Flyers vs Bruins (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nOuts
+ ide both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_
+ /gameId/401893557
+URL:https://www.espn.com/nhl/game/_/gameId/401893557
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893567@sports-teams-calendar
+DTSTART:20270320T190000Z
+DTEND:20270320T214500Z
+SUMMARY:Flyers @ Islanders (NBC Sports Philadelphia)
+LOCATION:UBS Arena\, Elmont\, NY
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nIsla
+ nders broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893567
+URL:https://www.espn.com/nhl/game/_/gameId/401893567
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893589@sports-teams-calendar
+DTSTART:20270323T230000Z
+DTEND:20270324T014500Z
+SUMMARY:Flyers @ Devils (NBC Sports Philadelphia)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nDevi
+ ls broadcast: MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893589
+URL:https://www.espn.com/nhl/game/_/gameId/401893589
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893604@sports-teams-calendar
+DTSTART:20270325T223000Z
+DTEND:20270326T011500Z
+SUMMARY:Flyers @ Lightning (ESPN / ESPN app)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893604
+URL:https://www.espn.com/nhl/game/_/gameId/401893604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893621@sports-teams-calendar
+DTSTART:20270327T220000Z
+DTEND:20270328T004500Z
+SUMMARY:Flyers @ Panthers (NBC Sports Philadelphia)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nPant
+ hers broadcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\n
+ NHL\nhttps://www.espn.com/nhl/game/_/gameId/401893621
+URL:https://www.espn.com/nhl/game/_/gameId/401893621
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893644@sports-teams-calendar
+DTSTART:20270330T230000Z
+DTEND:20270331T014500Z
+SUMMARY:Flyers vs Penguins (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nPeng
+ uins broadcast: usually SportsNet Pittsburgh (not confirmed for this game)
+ \nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/
+ game/_/gameId/401893644
+URL:https://www.espn.com/nhl/game/_/gameId/401893644
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893657@sports-teams-calendar
+DTSTART:20270401T233000Z
+DTEND:20270402T021500Z
+SUMMARY:Flyers vs Capitals (TNT / HBO Max)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893657
+URL:https://www.espn.com/nhl/game/_/gameId/401893657
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893676@sports-teams-calendar
+DTSTART:20270404T000000Z
+DTEND:20270404T024500Z
+SUMMARY:Flyers @ Penguins (ABC / ESPN app)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893676
+URL:https://www.espn.com/nhl/game/_/gameId/401893676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893687@sports-teams-calendar
+DTSTART:20270405T180000Z
+DTEND:20270405T204500Z
+SUMMARY:Flyers @ Hurricanes (NBC Sports Philadelphia)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nFlyers broadcast: NBC Sports Philadelphia\nHurr
+ icanes broadcast: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893687
+URL:https://www.espn.com/nhl/game/_/gameId/401893687
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893710@sports-teams-calendar
+DTSTART:20270408T233000Z
+DTEND:20270409T021500Z
+SUMMARY:Flyers @ Blue Jackets (NBC Sports Philadelphia+ / TNT)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ Flyers broadcast: NBC Sports Philadelphia+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401893710
+URL:https://www.espn.com/nhl/game/_/gameId/401893710
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893720@sports-teams-calendar
+DTSTART:20270410T163000Z
+DTEND:20270410T191500Z
+SUMMARY:Flyers vs Capitals (ABC / ESPN app)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893720
+URL:https://www.espn.com/nhl/game/_/gameId/401893720
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

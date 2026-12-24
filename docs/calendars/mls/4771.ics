@@ -1,0 +1,252 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Salt Lake
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761946@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:Salt Lake vs LA Galaxy (Apple TV)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761946
+URL:https://www.espn.com/soccer/match/_/gameId/761946
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933555@sports-teams-calendar
+DTSTART:20261120T030000Z
+DTEND:20261120T050000Z
+SUMMARY:Salt Lake @ Seattle (Apple TV)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Real S
+ alt Lake win 4-2 on penalties\nhttps://www.espn.com/soccer/match/_/gameId/
+ 401933555
+URL:https://www.espn.com/soccer/match/_/gameId/401933555
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933729@sports-teams-calendar
+DTSTART:20261123T013000Z
+DTEND:20261123T033000Z
+SUMMARY:Salt Lake @ Vancouver (Apple TV)
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · VAN le
+ ads series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933729
+URL:https://www.espn.com/soccer/match/_/gameId/401933729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933725@sports-teams-calendar
+DTSTART:20261128T030000Z
+DTEND:20261128T050000Z
+SUMMARY:Salt Lake vs Vancouver (FS1 / Fox One)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · VAN win series 2-0\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401933725
+URL:https://www.espn.com/soccer/match/_/gameId/401933725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932543@sports-teams-calendar
+DTSTART:20270221T220000Z
+DTEND:20270222T000000Z
+SUMMARY:Salt Lake @ Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932543
+URL:https://www.espn.com/soccer/match/_/gameId/401932543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932529@sports-teams-calendar
+DTSTART:20270228T030000Z
+DTEND:20270228T050000Z
+SUMMARY:Salt Lake @ San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932529
+URL:https://www.espn.com/soccer/match/_/gameId/401932529
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932514@sports-teams-calendar
+DTSTART:20270306T210000Z
+DTEND:20270306T230000Z
+SUMMARY:Salt Lake @ Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932514
+URL:https://www.espn.com/soccer/match/_/gameId/401932514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932490@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T050000Z
+SUMMARY:Salt Lake @ San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932490
+URL:https://www.espn.com/soccer/match/_/gameId/401932490
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932476@sports-teams-calendar
+DTSTART:20270321T010000Z
+DTEND:20270321T030000Z
+SUMMARY:Salt Lake vs Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932476
+URL:https://www.espn.com/soccer/match/_/gameId/401932476
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932459@sports-teams-calendar
+DTSTART:20270328T010000Z
+DTEND:20270328T030000Z
+SUMMARY:Salt Lake vs St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932459
+URL:https://www.espn.com/soccer/match/_/gameId/401932459
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932448@sports-teams-calendar
+DTSTART:20270403T230000Z
+DTEND:20270404T010000Z
+SUMMARY:Salt Lake @ Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932448
+URL:https://www.espn.com/soccer/match/_/gameId/401932448
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932431@sports-teams-calendar
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+SUMMARY:Salt Lake vs LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932431
+URL:https://www.espn.com/soccer/match/_/gameId/401932431
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932419@sports-teams-calendar
+DTSTART:20270411T010000Z
+DTEND:20270411T030000Z
+SUMMARY:Salt Lake vs Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932419
+URL:https://www.espn.com/soccer/match/_/gameId/401932419
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932406@sports-teams-calendar
+DTSTART:20270418T010000Z
+DTEND:20270418T030000Z
+SUMMARY:Salt Lake vs Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932406
+URL:https://www.espn.com/soccer/match/_/gameId/401932406
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932392@sports-teams-calendar
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:Salt Lake @ LAFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932392
+URL:https://www.espn.com/soccer/match/_/gameId/401932392
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932378@sports-teams-calendar
+DTSTART:20270425T010000Z
+DTEND:20270425T030000Z
+SUMMARY:Salt Lake vs Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932378
+URL:https://www.espn.com/soccer/match/_/gameId/401932378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932367@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:Salt Lake @ Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932367
+URL:https://www.espn.com/soccer/match/_/gameId/401932367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932349@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:Salt Lake vs Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932349
+URL:https://www.espn.com/soccer/match/_/gameId/401932349
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941660@sports-teams-calendar
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Salt Lake vs Atl. San Luis
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941660
+URL:https://www.espn.com/soccer/match/_/gameId/401941660
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941652@sports-teams-calendar
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Salt Lake @ León
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941652
+URL:https://www.espn.com/soccer/match/_/gameId/401941652
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941638@sports-teams-calendar
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Salt Lake @ UNAM
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941638
+URL:https://www.espn.com/soccer/match/_/gameId/401941638
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

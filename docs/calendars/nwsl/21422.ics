@@ -1,0 +1,393 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Angel City FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854095@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Angel City vs Boston (ESPN+)
+LOCATION:Dignity Health Sports Park\, Carson\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854095
+URL:https://www.espn.com/soccer/match/_/gameId/401854095
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932976@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T190000Z
+SUMMARY:Angel City @ Kansas City (CBS / Paramount+)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nNWS
+ L · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401932976
+URL:https://www.espn.com/soccer/match/_/gameId/401932976
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943800@sports-teams-calendar
+DTSTART:20270212T030000Z
+DTEND:20270212T050000Z
+SUMMARY:Angel City vs Washington (ESPN2 / ESPN app)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943800
+URL:https://www.espn.com/soccer/match/_/gameId/401943800
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943833@sports-teams-calendar
+DTSTART:20270221T040000Z
+DTEND:20270221T060000Z
+SUMMARY:Angel City vs Utah (NWSL+)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943833
+URL:https://www.espn.com/soccer/match/_/gameId/401943833
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943791@sports-teams-calendar
+DTSTART:20270315T000000Z
+DTEND:20270315T020000Z
+SUMMARY:Angel City @ Seattle (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943791
+URL:https://www.espn.com/soccer/match/_/gameId/401943791
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943824@sports-teams-calendar
+DTSTART:20270321T004500Z
+DTEND:20270321T024500Z
+SUMMARY:Angel City vs Bay (ION)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943824
+URL:https://www.espn.com/soccer/match/_/gameId/401943824
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943818@sports-teams-calendar
+DTSTART:20270329T000000Z
+DTEND:20270329T020000Z
+SUMMARY:Angel City vs Orlando (Roku)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943818
+URL:https://www.espn.com/soccer/match/_/gameId/401943818
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943811@sports-teams-calendar
+DTSTART:20270404T220000Z
+DTEND:20270405T000000Z
+SUMMARY:Angel City vs Chicago (ESPN2 / ESPN app)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943811
+URL:https://www.espn.com/soccer/match/_/gameId/401943811
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943780@sports-teams-calendar
+DTSTART:20270410T183000Z
+DTEND:20270410T203000Z
+SUMMARY:Angel City @ Louisville (NWSL+)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943780
+URL:https://www.espn.com/soccer/match/_/gameId/401943780
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943776@sports-teams-calendar
+DTSTART:20270501T023000Z
+DTEND:20270501T043000Z
+SUMMARY:Angel City vs Boston (NWSL+)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943776
+URL:https://www.espn.com/soccer/match/_/gameId/401943776
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943772@sports-teams-calendar
+DTSTART:20270506T020000Z
+DTEND:20270506T040000Z
+SUMMARY:Angel City vs Denver (NWSL+)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943772
+URL:https://www.espn.com/soccer/match/_/gameId/401943772
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943766@sports-teams-calendar
+DTSTART:20270509T230000Z
+DTEND:20270510T010000Z
+SUMMARY:Angel City @ Portland (Roku)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943766
+URL:https://www.espn.com/soccer/match/_/gameId/401943766
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943745@sports-teams-calendar
+DTSTART:20270515T020000Z
+DTEND:20270515T040000Z
+SUMMARY:Angel City @ Utah (CBS Sports Network)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943745
+URL:https://www.espn.com/soccer/match/_/gameId/401943745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943740@sports-teams-calendar
+DTSTART:20270520T020000Z
+DTEND:20270520T040000Z
+SUMMARY:Angel City @ Bay (CBS Sports Network)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943740
+URL:https://www.espn.com/soccer/match/_/gameId/401943740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943736@sports-teams-calendar
+DTSTART:20270523T004500Z
+DTEND:20270523T024500Z
+SUMMARY:Angel City vs Kansas City (ION)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943736
+URL:https://www.espn.com/soccer/match/_/gameId/401943736
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943729@sports-teams-calendar
+DTSTART:20270529T170000Z
+DTEND:20270529T190000Z
+SUMMARY:Angel City @ Washington (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943729
+URL:https://www.espn.com/soccer/match/_/gameId/401943729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943703@sports-teams-calendar
+DTSTART:20270606T004500Z
+DTEND:20270606T024500Z
+SUMMARY:Angel City vs Seattle (ION)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943703
+URL:https://www.espn.com/soccer/match/_/gameId/401943703
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943700@sports-teams-calendar
+DTSTART:20270731T000000Z
+DTEND:20270731T020000Z
+SUMMARY:Angel City @ Houston (Prime Video)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943700
+URL:https://www.espn.com/soccer/match/_/gameId/401943700
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943695@sports-teams-calendar
+DTSTART:20270807T020000Z
+DTEND:20270807T040000Z
+SUMMARY:Angel City vs Portland (Prime Video)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943695
+URL:https://www.espn.com/soccer/match/_/gameId/401943695
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943692@sports-teams-calendar
+DTSTART:20270811T000000Z
+DTEND:20270811T020000Z
+SUMMARY:Angel City @ Chicago (NWSL+)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943692
+URL:https://www.espn.com/soccer/match/_/gameId/401943692
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943689@sports-teams-calendar
+DTSTART:20270814T200000Z
+DTEND:20270814T220000Z
+SUMMARY:Angel City vs Gotham (CBS / Paramount+)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943689
+URL:https://www.espn.com/soccer/match/_/gameId/401943689
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943708@sports-teams-calendar
+DTSTART:20270820T230000Z
+DTEND:20270821T010000Z
+SUMMARY:Angel City @ Boston (CBS Sports Network)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943708
+URL:https://www.espn.com/soccer/match/_/gameId/401943708
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943655@sports-teams-calendar
+DTSTART:20270830T010000Z
+DTEND:20270830T030000Z
+SUMMARY:Angel City vs San Diego (ESPN2 / ESPN app)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943655
+URL:https://www.espn.com/soccer/match/_/gameId/401943655
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943668@sports-teams-calendar
+DTSTART:20270904T223000Z
+DTEND:20270905T003000Z
+SUMMARY:Angel City @ Kansas City (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943668
+URL:https://www.espn.com/soccer/match/_/gameId/401943668
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943667@sports-teams-calendar
+DTSTART:20270908T020000Z
+DTEND:20270908T040000Z
+SUMMARY:Angel City vs North Carolina (CBS Sports Network)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943667
+URL:https://www.espn.com/soccer/match/_/gameId/401943667
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943664@sports-teams-calendar
+DTSTART:20270912T230000Z
+DTEND:20270913T010000Z
+SUMMARY:Angel City @ Denver (Roku)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943664
+URL:https://www.espn.com/soccer/match/_/gameId/401943664
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943659@sports-teams-calendar
+DTSTART:20270919T220000Z
+DTEND:20270920T000000Z
+SUMMARY:Angel City @ Orlando (Roku)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943659
+URL:https://www.espn.com/soccer/match/_/gameId/401943659
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943633@sports-teams-calendar
+DTSTART:20270926T210000Z
+DTEND:20270926T230000Z
+SUMMARY:Angel City @ Gotham (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943633
+URL:https://www.espn.com/soccer/match/_/gameId/401943633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943629@sports-teams-calendar
+DTSTART:20271003T210000Z
+DTEND:20271003T230000Z
+SUMMARY:Angel City vs Houston (ESPN / ESPN app)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943629
+URL:https://www.espn.com/soccer/match/_/gameId/401943629
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943624@sports-teams-calendar
+DTSTART:20271016T223000Z
+DTEND:20271017T003000Z
+SUMMARY:Angel City @ North Carolina (CBS / Paramount+)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943624
+URL:https://www.espn.com/soccer/match/_/gameId/401943624
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943589@sports-teams-calendar
+DTSTART:20271023T020000Z
+DTEND:20271023T040000Z
+SUMMARY:Angel City @ San Diego (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943589
+URL:https://www.espn.com/soccer/match/_/gameId/401943589
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943619@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Angel City vs Louisville
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943619
+URL:https://www.espn.com/soccer/match/_/gameId/401943619
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

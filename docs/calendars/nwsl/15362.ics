@@ -1,0 +1,394 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Portland Thorns FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854038@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Portland @ Houston (ESPN+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854038
+URL:https://www.espn.com/soccer/match/_/gameId/401854038
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932957@sports-teams-calendar
+DTSTART:20261108T200000Z
+DTEND:20261108T220000Z
+SUMMARY:Portland @ Washington (ABC / ESPN app)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Unlimited\nStreaming app: 
+ ESPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/4
+ 01932957
+URL:https://www.espn.com/soccer/match/_/gameId/401932957
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943796@sports-teams-calendar
+DTSTART:20270214T014500Z
+DTEND:20270214T034500Z
+SUMMARY:Portland vs Kansas City (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943796
+URL:https://www.espn.com/soccer/match/_/gameId/401943796
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943831@sports-teams-calendar
+DTSTART:20270222T020000Z
+DTEND:20270222T040000Z
+SUMMARY:Portland vs Chicago (ESPN2 / ESPN app)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943831
+URL:https://www.espn.com/soccer/match/_/gameId/401943831
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943794@sports-teams-calendar
+DTSTART:20270313T030000Z
+DTEND:20270313T050000Z
+SUMMARY:Portland @ Bay (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943794
+URL:https://www.espn.com/soccer/match/_/gameId/401943794
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943789@sports-teams-calendar
+DTSTART:20270320T010000Z
+DTEND:20270320T030000Z
+SUMMARY:Portland @ Utah (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943789
+URL:https://www.espn.com/soccer/match/_/gameId/401943789
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943820@sports-teams-calendar
+DTSTART:20270327T020000Z
+DTEND:20270327T040000Z
+SUMMARY:Portland vs Louisville (NWSL+)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943820
+URL:https://www.espn.com/soccer/match/_/gameId/401943820
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943812@sports-teams-calendar
+DTSTART:20270404T200000Z
+DTEND:20270404T220000Z
+SUMMARY:Portland vs Washington (CBS / Paramount+)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943812
+URL:https://www.espn.com/soccer/match/_/gameId/401943812
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943804@sports-teams-calendar
+DTSTART:20270411T200000Z
+DTEND:20270411T220000Z
+SUMMARY:Portland @ Chicago (Roku)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943804
+URL:https://www.espn.com/soccer/match/_/gameId/401943804
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943775@sports-teams-calendar
+DTSTART:20270501T170000Z
+DTEND:20270501T190000Z
+SUMMARY:Portland @ Kansas City (CBS / Paramount+)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943775
+URL:https://www.espn.com/soccer/match/_/gameId/401943775
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943766@sports-teams-calendar
+DTSTART:20270509T230000Z
+DTEND:20270510T010000Z
+SUMMARY:Portland vs Angel City (Roku)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943766
+URL:https://www.espn.com/soccer/match/_/gameId/401943766
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943743@sports-teams-calendar
+DTSTART:20270516T004500Z
+DTEND:20270516T024500Z
+SUMMARY:Portland vs Bay (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943743
+URL:https://www.espn.com/soccer/match/_/gameId/401943743
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943739@sports-teams-calendar
+DTSTART:20270521T230000Z
+DTEND:20270522T010000Z
+SUMMARY:Portland @ Orlando (NWSL+)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943739
+URL:https://www.espn.com/soccer/match/_/gameId/401943739
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943735@sports-teams-calendar
+DTSTART:20270529T020000Z
+DTEND:20270529T040000Z
+SUMMARY:Portland vs North Carolina (NWSL+)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943735
+URL:https://www.espn.com/soccer/match/_/gameId/401943735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943725@sports-teams-calendar
+DTSTART:20270602T013000Z
+DTEND:20270602T033000Z
+SUMMARY:Portland @ Denver (CBS Sports Network)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943725
+URL:https://www.espn.com/soccer/match/_/gameId/401943725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943705@sports-teams-calendar
+DTSTART:20270605T160000Z
+DTEND:20270605T180000Z
+SUMMARY:Portland @ Gotham (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943705
+URL:https://www.espn.com/soccer/match/_/gameId/401943705
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943721@sports-teams-calendar
+DTSTART:20270731T200000Z
+DTEND:20270731T220000Z
+SUMMARY:Portland vs Orlando (ESPN / ESPN app)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943721
+URL:https://www.espn.com/soccer/match/_/gameId/401943721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943695@sports-teams-calendar
+DTSTART:20270807T020000Z
+DTEND:20270807T040000Z
+SUMMARY:Portland @ Angel City (Prime Video)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943695
+URL:https://www.espn.com/soccer/match/_/gameId/401943695
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943691@sports-teams-calendar
+DTSTART:20270812T020000Z
+DTEND:20270812T040000Z
+SUMMARY:Portland vs San Diego (CBS Sports Network)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943691
+URL:https://www.espn.com/soccer/match/_/gameId/401943691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943711@sports-teams-calendar
+DTSTART:20270815T004500Z
+DTEND:20270815T024500Z
+SUMMARY:Portland vs Utah (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943711
+URL:https://www.espn.com/soccer/match/_/gameId/401943711
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943684@sports-teams-calendar
+DTSTART:20270821T020000Z
+DTEND:20270821T040000Z
+SUMMARY:Portland vs Seattle (Prime Video)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943684
+URL:https://www.espn.com/soccer/match/_/gameId/401943684
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943676@sports-teams-calendar
+DTSTART:20270826T010000Z
+DTEND:20270826T030000Z
+SUMMARY:Portland @ Houston (CBS Sports Network)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943676
+URL:https://www.espn.com/soccer/match/_/gameId/401943676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943681@sports-teams-calendar
+DTSTART:20270828T230000Z
+DTEND:20270829T010000Z
+SUMMARY:Portland @ North Carolina (NWSL+)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943681
+URL:https://www.espn.com/soccer/match/_/gameId/401943681
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943652@sports-teams-calendar
+DTSTART:20270905T200000Z
+DTEND:20270905T220000Z
+SUMMARY:Portland @ Washington (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943652
+URL:https://www.espn.com/soccer/match/_/gameId/401943652
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943646@sports-teams-calendar
+DTSTART:20270912T004500Z
+DTEND:20270912T024500Z
+SUMMARY:Portland vs Gotham (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943646
+URL:https://www.espn.com/soccer/match/_/gameId/401943646
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943643@sports-teams-calendar
+DTSTART:20270915T020000Z
+DTEND:20270915T040000Z
+SUMMARY:Portland vs Houston (NWSL+)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943643
+URL:https://www.espn.com/soccer/match/_/gameId/401943643
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943658@sports-teams-calendar
+DTSTART:20270920T010000Z
+DTEND:20270920T030000Z
+SUMMARY:Portland @ San Diego (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943658
+URL:https://www.espn.com/soccer/match/_/gameId/401943658
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943637@sports-teams-calendar
+DTSTART:20270925T020000Z
+DTEND:20270925T040000Z
+SUMMARY:Portland vs Boston (NWSL+)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943637
+URL:https://www.espn.com/soccer/match/_/gameId/401943637
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943595@sports-teams-calendar
+DTSTART:20271002T200000Z
+DTEND:20271002T220000Z
+SUMMARY:Portland @ Seattle (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943595
+URL:https://www.espn.com/soccer/match/_/gameId/401943595
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943627@sports-teams-calendar
+DTSTART:20271015T230000Z
+DTEND:20271016T010000Z
+SUMMARY:Portland @ Louisville (NWSL+)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943627
+URL:https://www.espn.com/soccer/match/_/gameId/401943627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943586@sports-teams-calendar
+DTSTART:20271024T210000Z
+DTEND:20271024T230000Z
+SUMMARY:Portland vs Denver (ESPN / ESPN app)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943586
+URL:https://www.espn.com/soccer/match/_/gameId/401943586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943584@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Portland @ Boston
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943584
+URL:https://www.espn.com/soccer/match/_/gameId/401943584
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

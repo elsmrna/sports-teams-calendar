@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle Seahawks
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873036@sports-teams-calendar
+DTSTART:20261103T011500Z
+DTEND:20261103T043000Z
+SUMMARY:Seahawks vs Bears (ESPN / ESPN app)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
+ nhttps://www.espn.com/nfl/game/_/gameId/401873036
+URL:https://www.espn.com/nfl/game/_/gameId/401873036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873048@sports-teams-calendar
+DTSTART:20261108T212500Z
+DTEND:20261109T004000Z
+SUMMARY:Seahawks vs Cardinals (Fox / Fox One)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73048
+URL:https://www.espn.com/nfl/game/_/gameId/401873048
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873062@sports-teams-calendar
+DTSTART:20261115T210500Z
+DTEND:20261116T002000Z
+SUMMARY:Seahawks @ Raiders (CBS / Paramount+)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873062
+URL:https://www.espn.com/nfl/game/_/gameId/401873062
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873091@sports-teams-calendar
+DTSTART:20261129T212500Z
+DTEND:20261130T004000Z
+SUMMARY:Seahawks @ 49ers (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73091
+URL:https://www.espn.com/nfl/game/_/gameId/401873091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873108@sports-teams-calendar
+DTSTART:20261208T011500Z
+DTEND:20261208T043000Z
+SUMMARY:Seahawks vs Cowboys (ESPN / ESPN app)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ABC\nStreaming app: ESPN app\n
+ \nNFL\nhttps://www.espn.com/nfl/game/_/gameId/401873108
+URL:https://www.espn.com/nfl/game/_/gameId/401873108
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873121@sports-teams-calendar
+DTSTART:20261213T212500Z
+DTEND:20261214T004000Z
+SUMMARY:Seahawks vs Giants (Fox / Fox One)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73121
+URL:https://www.espn.com/nfl/game/_/gameId/401873121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873125@sports-teams-calendar
+DTSTART:20261219T220000Z
+DTEND:20261220T011500Z
+SUMMARY:Seahawks @ Eagles (Fox / Fox One)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73125
+URL:https://www.espn.com/nfl/game/_/gameId/401873125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873143@sports-teams-calendar
+DTSTART:20261226T011500Z
+DTEND:20261226T043000Z
+SUMMARY:Seahawks vs Rams (Fox / Fox One)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73143
+URL:https://www.espn.com/nfl/game/_/gameId/401873143
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873167@sports-teams-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T211500Z
+SUMMARY:Seahawks @ Panthers (CBS / Paramount+)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873167
+URL:https://www.espn.com/nfl/game/_/gameId/401873167
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873185@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Seahawks @ Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873185
+URL:https://www.espn.com/nfl/game/_/gameId/401873185
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

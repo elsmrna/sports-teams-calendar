@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inter Miami CF
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761932@sports-teams-calendar
+DTSTART:20261102T000000Z
+DTEND:20261102T020000Z
+SUMMARY:Miami @ New England (Apple TV)
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761932
+URL:https://www.espn.com/soccer/match/_/gameId/761932
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761938@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:Miami vs Charlotte (Apple TV)
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761938
+URL:https://www.espn.com/soccer/match/_/gameId/761938
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933739@sports-teams-calendar
+DTSTART:20261121T230000Z
+DTEND:20261122T010000Z
+SUMMARY:Miami vs Columbus (Apple TV)
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · CLB le
+ ads series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933739
+URL:https://www.espn.com/soccer/match/_/gameId/401933739
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933727@sports-teams-calendar
+DTSTART:20261128T010000Z
+DTEND:20261128T030000Z
+SUMMARY:Miami @ Columbus (FS1 / Fox One)
+LOCATION:ScottsMiracle-Gro Field\, Columbus\, Ohio
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · CLB win series 2-0\nhttps://www.espn.com/soccer/ma
+ tch/_/gameId/401933727
+URL:https://www.espn.com/soccer/match/_/gameId/401933727
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950270@sports-teams-calendar
+DTSTART:20270217T020000Z
+DTEND:20270217T040000Z
+SUMMARY:Miami @ Cartaginés
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/401950
+ 270
+URL:https://www.espn.com/soccer/match/_/gameId/401950270
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932555@sports-teams-calendar
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+SUMMARY:Miami vs Cincinnati (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932555
+URL:https://www.espn.com/soccer/match/_/gameId/401932555
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401950288@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T020000Z
+SUMMARY:Miami vs Cartaginés
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLS · Concacaf C
+ hampions Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/soccer/m
+ atch/_/gameId/401950288
+URL:https://www.espn.com/soccer/match/_/gameId/401950288
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932532@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T010000Z
+SUMMARY:Miami @ Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932532
+URL:https://www.espn.com/soccer/match/_/gameId/401932532
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932525@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T020000Z
+SUMMARY:Miami @ NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932525
+URL:https://www.espn.com/soccer/match/_/gameId/401932525
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932513@sports-teams-calendar
+DTSTART:20270306T230000Z
+DTEND:20270307T010000Z
+SUMMARY:Miami vs Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932513
+URL:https://www.espn.com/soccer/match/_/gameId/401932513
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932498@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Miami vs Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932498
+URL:https://www.espn.com/soccer/match/_/gameId/401932498
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932484@sports-teams-calendar
+DTSTART:20270320T190000Z
+DTEND:20270320T210000Z
+SUMMARY:Miami @ Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932484
+URL:https://www.espn.com/soccer/match/_/gameId/401932484
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932469@sports-teams-calendar
+DTSTART:20270327T210000Z
+DTEND:20270327T230000Z
+SUMMARY:Miami @ New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932469
+URL:https://www.espn.com/soccer/match/_/gameId/401932469
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932456@sports-teams-calendar
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:Miami vs D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932456
+URL:https://www.espn.com/soccer/match/_/gameId/401932456
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932423@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:Miami vs Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932423
+URL:https://www.espn.com/soccer/match/_/gameId/401932423
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932414@sports-teams-calendar
+DTSTART:20270417T210000Z
+DTEND:20270417T230000Z
+SUMMARY:Miami @ Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932414
+URL:https://www.espn.com/soccer/match/_/gameId/401932414
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932401@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:Miami @ Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932401
+URL:https://www.espn.com/soccer/match/_/gameId/401932401
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932385@sports-teams-calendar
+DTSTART:20270424T230000Z
+DTEND:20270425T010000Z
+SUMMARY:Miami vs Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932385
+URL:https://www.espn.com/soccer/match/_/gameId/401932385
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932368@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T020000Z
+SUMMARY:Miami vs CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932368
+URL:https://www.espn.com/soccer/match/_/gameId/401932368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932354@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:Miami @ Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932354
+URL:https://www.espn.com/soccer/match/_/gameId/401932354
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941611@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Miami vs Tijuana
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941611
+URL:https://www.espn.com/soccer/match/_/gameId/401941611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941649@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Miami vs Toluca
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941649
+URL:https://www.espn.com/soccer/match/_/gameId/401941649
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941635@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Miami vs Juárez
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941635
+URL:https://www.espn.com/soccer/match/_/gameId/401941635
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

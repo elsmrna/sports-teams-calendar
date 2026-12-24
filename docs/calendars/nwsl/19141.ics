@@ -1,0 +1,404 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Utah Royals
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854034@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Utah @ Gotham (ESPN / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNWSL
+ \nhttps://www.espn.com/soccer/match/_/gameId/401854034
+URL:https://www.espn.com/soccer/match/_/gameId/401854034
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932959@sports-teams-calendar
+DTSTART:20261107T030000Z
+DTEND:20261107T050000Z
+SUMMARY:Utah @ San Diego (Prime Video)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL · Playoffs\nhttp
+ s://www.espn.com/soccer/match/_/gameId/401932959
+URL:https://www.espn.com/soccer/match/_/gameId/401932959
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401933734@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T190000Z
+SUMMARY:Utah @ Washington (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL · Playoffs\
+ nhttps://www.espn.com/soccer/match/_/gameId/401933734
+URL:https://www.espn.com/soccer/match/_/gameId/401933734
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943840@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T210000Z
+SUMMARY:Utah @ Louisville (NWSL+)
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943840
+URL:https://www.espn.com/soccer/match/_/gameId/401943840
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943833@sports-teams-calendar
+DTSTART:20270221T040000Z
+DTEND:20270221T060000Z
+SUMMARY:Utah @ Angel City (NWSL+)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943833
+URL:https://www.espn.com/soccer/match/_/gameId/401943833
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943793@sports-teams-calendar
+DTSTART:20270313T200000Z
+DTEND:20270313T220000Z
+SUMMARY:Utah @ Boston (NWSL+)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943793
+URL:https://www.espn.com/soccer/match/_/gameId/401943793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943789@sports-teams-calendar
+DTSTART:20270320T010000Z
+DTEND:20270320T030000Z
+SUMMARY:Utah vs Portland (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943789
+URL:https://www.espn.com/soccer/match/_/gameId/401943789
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943787@sports-teams-calendar
+DTSTART:20270327T010000Z
+DTEND:20270327T030000Z
+SUMMARY:Utah vs Seattle (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943787
+URL:https://www.espn.com/soccer/match/_/gameId/401943787
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943817@sports-teams-calendar
+DTSTART:20270331T220000Z
+DTEND:20270401T000000Z
+SUMMARY:Utah @ Washington (CBS Sports Network)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943817
+URL:https://www.espn.com/soccer/match/_/gameId/401943817
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943813@sports-teams-calendar
+DTSTART:20270404T004500Z
+DTEND:20270404T024500Z
+SUMMARY:Utah vs Houston (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943813
+URL:https://www.espn.com/soccer/match/_/gameId/401943813
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943779@sports-teams-calendar
+DTSTART:20270410T223000Z
+DTEND:20270411T003000Z
+SUMMARY:Utah @ Gotham (ION)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943779
+URL:https://www.espn.com/soccer/match/_/gameId/401943779
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943751@sports-teams-calendar
+DTSTART:20270502T004500Z
+DTEND:20270502T024500Z
+SUMMARY:Utah vs Orlando (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943751
+URL:https://www.espn.com/soccer/match/_/gameId/401943751
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943749@sports-teams-calendar
+DTSTART:20270505T010000Z
+DTEND:20270505T030000Z
+SUMMARY:Utah vs Washington (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943749
+URL:https://www.espn.com/soccer/match/_/gameId/401943749
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943765@sports-teams-calendar
+DTSTART:20270510T010000Z
+DTEND:20270510T030000Z
+SUMMARY:Utah @ Bay (Roku)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943765
+URL:https://www.espn.com/soccer/match/_/gameId/401943765
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943745@sports-teams-calendar
+DTSTART:20270515T020000Z
+DTEND:20270515T040000Z
+SUMMARY:Utah vs Angel City (CBS Sports Network)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943745
+URL:https://www.espn.com/soccer/match/_/gameId/401943745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943759@sports-teams-calendar
+DTSTART:20270519T010000Z
+DTEND:20270519T030000Z
+SUMMARY:Utah vs Kansas City (CBS Sports Network)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943759
+URL:https://www.espn.com/soccer/match/_/gameId/401943759
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943757@sports-teams-calendar
+DTSTART:20270522T170000Z
+DTEND:20270522T190000Z
+SUMMARY:Utah @ North Carolina (ESPN2 / ESPN app)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943757
+URL:https://www.espn.com/soccer/match/_/gameId/401943757
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943730@sports-teams-calendar
+DTSTART:20270529T010000Z
+DTEND:20270529T030000Z
+SUMMARY:Utah vs Gotham (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943730
+URL:https://www.espn.com/soccer/match/_/gameId/401943730
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943701@sports-teams-calendar
+DTSTART:20270606T230000Z
+DTEND:20270607T010000Z
+SUMMARY:Utah @ San Diego (Roku)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943701
+URL:https://www.espn.com/soccer/match/_/gameId/401943701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943718@sports-teams-calendar
+DTSTART:20270801T004500Z
+DTEND:20270801T024500Z
+SUMMARY:Utah vs San Diego (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943718
+URL:https://www.espn.com/soccer/match/_/gameId/401943718
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943694@sports-teams-calendar
+DTSTART:20270807T020000Z
+DTEND:20270807T040000Z
+SUMMARY:Utah @ Seattle (NWSL+)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943694
+URL:https://www.espn.com/soccer/match/_/gameId/401943694
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943711@sports-teams-calendar
+DTSTART:20270815T004500Z
+DTEND:20270815T024500Z
+SUMMARY:Utah @ Portland (ION)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943711
+URL:https://www.espn.com/soccer/match/_/gameId/401943711
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943679@sports-teams-calendar
+DTSTART:20270822T004500Z
+DTEND:20270822T024500Z
+SUMMARY:Utah vs Chicago (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943679
+URL:https://www.espn.com/soccer/match/_/gameId/401943679
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943674@sports-teams-calendar
+DTSTART:20270829T010000Z
+DTEND:20270829T030000Z
+SUMMARY:Utah vs Denver (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943674
+URL:https://www.espn.com/soccer/match/_/gameId/401943674
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943671@sports-teams-calendar
+DTSTART:20270901T230000Z
+DTEND:20270902T010000Z
+SUMMARY:Utah @ Orlando (CBS Sports Network)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943671
+URL:https://www.espn.com/soccer/match/_/gameId/401943671
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943650@sports-teams-calendar
+DTSTART:20270906T010000Z
+DTEND:20270906T030000Z
+SUMMARY:Utah vs Boston (ESPN2 / ESPN app)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943650
+URL:https://www.espn.com/soccer/match/_/gameId/401943650
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943665@sports-teams-calendar
+DTSTART:20270912T010000Z
+DTEND:20270912T030000Z
+SUMMARY:Utah vs Louisville (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943665
+URL:https://www.espn.com/soccer/match/_/gameId/401943665
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943662@sports-teams-calendar
+DTSTART:20270918T003000Z
+DTEND:20270918T023000Z
+SUMMARY:Utah @ Houston (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943662
+URL:https://www.espn.com/soccer/match/_/gameId/401943662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943634@sports-teams-calendar
+DTSTART:20270926T004500Z
+DTEND:20270926T024500Z
+SUMMARY:Utah vs North Carolina (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943634
+URL:https://www.espn.com/soccer/match/_/gameId/401943634
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943596@sports-teams-calendar
+DTSTART:20271002T000000Z
+DTEND:20271002T020000Z
+SUMMARY:Utah @ Kansas City (Prime Video)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943596
+URL:https://www.espn.com/soccer/match/_/gameId/401943596
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943591@sports-teams-calendar
+DTSTART:20271017T004500Z
+DTEND:20271017T024500Z
+SUMMARY:Utah vs Bay (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943591
+URL:https://www.espn.com/soccer/match/_/gameId/401943591
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943585@sports-teams-calendar
+DTSTART:20271024T230000Z
+DTEND:20271025T010000Z
+SUMMARY:Utah @ Chicago (Roku)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943585
+URL:https://www.espn.com/soccer/match/_/gameId/401943585
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943583@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Utah @ Denver
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943583
+URL:https://www.espn.com/soccer/match/_/gameId/401943583
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

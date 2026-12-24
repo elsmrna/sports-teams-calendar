@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Cincinnati
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761937@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T230000Z
+SUMMARY:Cincinnati vs Nashville (Apple TV)
+LOCATION:TQL Stadium\, Cincinnati\, Ohio
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761937
+URL:https://www.espn.com/soccer/match/_/gameId/761937
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933535@sports-teams-calendar
+DTSTART:20261120T003000Z
+DTEND:20261120T023000Z
+SUMMARY:Cincinnati @ Orlando (Apple TV)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401933535
+URL:https://www.espn.com/soccer/match/_/gameId/401933535
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933731@sports-teams-calendar
+DTSTART:20261122T210000Z
+DTEND:20261122T230000Z
+SUMMARY:Cincinnati @ Nashville (FS1 / Fox One)
+LOCATION:GEODIS Park\, Nashville\, Tennessee
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · CIN leads series 1-0\nhttps://www.espn.com/soccer/
+ match/_/gameId/401933731
+URL:https://www.espn.com/soccer/match/_/gameId/401933731
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933722@sports-teams-calendar
+DTSTART:20261128T233000Z
+DTEND:20261129T013000Z
+SUMMARY:Cincinnati vs Nashville (Apple TV)
+LOCATION:TQL Stadium\, Cincinnati\, Ohio
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · CIN wi
+ n series 2-0\nhttps://www.espn.com/soccer/match/_/gameId/401933722
+URL:https://www.espn.com/soccer/match/_/gameId/401933722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401937455@sports-teams-calendar
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Cincinnati @ Charlotte (Apple TV)
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs\nhttps://
+ www.espn.com/soccer/match/_/gameId/401937455
+URL:https://www.espn.com/soccer/match/_/gameId/401937455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932555@sports-teams-calendar
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+SUMMARY:Cincinnati @ Miami (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932555
+URL:https://www.espn.com/soccer/match/_/gameId/401932555
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932538@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T220000Z
+SUMMARY:Cincinnati vs NYCFC (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932538
+URL:https://www.espn.com/soccer/match/_/gameId/401932538
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932527@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T020000Z
+SUMMARY:Cincinnati @ Charlotte (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932527
+URL:https://www.espn.com/soccer/match/_/gameId/401932527
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932515@sports-teams-calendar
+DTSTART:20270306T210000Z
+DTEND:20270306T230000Z
+SUMMARY:Cincinnati vs Orlando (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932515
+URL:https://www.espn.com/soccer/match/_/gameId/401932515
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932497@sports-teams-calendar
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Cincinnati @ D.C. United (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932497
+URL:https://www.espn.com/soccer/match/_/gameId/401932497
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932481@sports-teams-calendar
+DTSTART:20270320T230000Z
+DTEND:20270321T010000Z
+SUMMARY:Cincinnati vs Nashville (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932481
+URL:https://www.espn.com/soccer/match/_/gameId/401932481
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932466@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+SUMMARY:Cincinnati @ Red Bull NY (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932466
+URL:https://www.espn.com/soccer/match/_/gameId/401932466
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932452@sports-teams-calendar
+DTSTART:20270403T210000Z
+DTEND:20270403T230000Z
+SUMMARY:Cincinnati @ Philadelphia (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932452
+URL:https://www.espn.com/soccer/match/_/gameId/401932452
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932439@sports-teams-calendar
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+SUMMARY:Cincinnati vs Chicago (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932439
+URL:https://www.espn.com/soccer/match/_/gameId/401932439
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932425@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:Cincinnati vs New England (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932425
+URL:https://www.espn.com/soccer/match/_/gameId/401932425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932416@sports-teams-calendar
+DTSTART:20270417T190000Z
+DTEND:20270417T210000Z
+SUMMARY:Cincinnati @ Atlanta (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932416
+URL:https://www.espn.com/soccer/match/_/gameId/401932416
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932402@sports-teams-calendar
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:Cincinnati vs Toronto (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932402
+URL:https://www.espn.com/soccer/match/_/gameId/401932402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932386@sports-teams-calendar
+DTSTART:20270424T210000Z
+DTEND:20270424T230000Z
+SUMMARY:Cincinnati vs Columbus (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932386
+URL:https://www.espn.com/soccer/match/_/gameId/401932386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932358@sports-teams-calendar
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+SUMMARY:Cincinnati @ CF Montréal (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932358
+URL:https://www.espn.com/soccer/match/_/gameId/401932358
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941657@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Cincinnati @ Toluca
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941657
+URL:https://www.espn.com/soccer/match/_/gameId/401941657
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941651@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Cincinnati vs Juárez
+LOCATION:TQL Stadium\, Cincinnati\, Ohio
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941651
+URL:https://www.espn.com/soccer/match/_/gameId/401941651
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941636@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Cincinnati @ Tijuana
+LOCATION:TQL Stadium\, Cincinnati\, Ohio
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941636
+URL:https://www.espn.com/soccer/match/_/gameId/401941636
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

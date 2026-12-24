@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LAFC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761921@sports-teams-calendar
+DTSTART:20261102T013000Z
+DTEND:20261102T033000Z
+SUMMARY:LAFC vs Minnesota (Apple TV)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761921
+URL:https://www.espn.com/soccer/match/_/gameId/761921
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-761948@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T020000Z
+SUMMARY:LAFC @ Seattle (Apple TV)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/761948
+URL:https://www.espn.com/soccer/match/_/gameId/761948
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933728@sports-teams-calendar
+DTSTART:20261124T011500Z
+DTEND:20261124T031500Z
+SUMMARY:LAFC @ St. Louis (FS1 / Fox One)
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
+ e\n\nMLS · Playoffs · STL leads series 1-0\nhttps://www.espn.com/soccer/
+ match/_/gameId/401933728
+URL:https://www.espn.com/soccer/match/_/gameId/401933728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933726@sports-teams-calendar
+DTSTART:20261129T013000Z
+DTEND:20261129T033000Z
+SUMMARY:LAFC vs St. Louis (Apple TV)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Series
+  tied 1-1\nhttps://www.espn.com/soccer/match/_/gameId/401933726
+URL:https://www.espn.com/soccer/match/_/gameId/401933726
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401933735@sports-teams-calendar
+DTSTART:20261203T013000Z
+DTEND:20261203T033000Z
+SUMMARY:LAFC @ St. Louis (Apple TV)
+LOCATION:Energizer Park\, St. Louis\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · STL wi
+ n series 2-1\nhttps://www.espn.com/soccer/match/_/gameId/401933735
+URL:https://www.espn.com/soccer/match/_/gameId/401933735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932542@sports-teams-calendar
+DTSTART:20270222T000000Z
+DTEND:20270222T020000Z
+SUMMARY:LAFC vs San Diego (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932542
+URL:https://www.espn.com/soccer/match/_/gameId/401932542
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932508@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T050000Z
+SUMMARY:LAFC vs Vancouver (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932508
+URL:https://www.espn.com/soccer/match/_/gameId/401932508
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932503@sports-teams-calendar
+DTSTART:20270313T180000Z
+DTEND:20270313T200000Z
+SUMMARY:LAFC @ Minnesota (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932503
+URL:https://www.espn.com/soccer/match/_/gameId/401932503
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932487@sports-teams-calendar
+DTSTART:20270318T020000Z
+DTEND:20270318T040000Z
+SUMMARY:LAFC vs Kansas City (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932487
+URL:https://www.espn.com/soccer/match/_/gameId/401932487
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932483@sports-teams-calendar
+DTSTART:20270320T210000Z
+DTEND:20270320T230000Z
+SUMMARY:LAFC @ St. Louis (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932483
+URL:https://www.espn.com/soccer/match/_/gameId/401932483
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932463@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:LAFC @ Austin (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932463
+URL:https://www.espn.com/soccer/match/_/gameId/401932463
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932442@sports-teams-calendar
+DTSTART:20270404T020000Z
+DTEND:20270404T040000Z
+SUMMARY:LAFC vs Dallas (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932442
+URL:https://www.espn.com/soccer/match/_/gameId/401932442
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932430@sports-teams-calendar
+DTSTART:20270408T020000Z
+DTEND:20270408T040000Z
+SUMMARY:LAFC @ Seattle (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932430
+URL:https://www.espn.com/soccer/match/_/gameId/401932430
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932418@sports-teams-calendar
+DTSTART:20270411T020000Z
+DTEND:20270411T040000Z
+SUMMARY:LAFC @ LA Galaxy (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932418
+URL:https://www.espn.com/soccer/match/_/gameId/401932418
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932403@sports-teams-calendar
+DTSTART:20270419T010000Z
+DTEND:20270419T030000Z
+SUMMARY:LAFC vs Houston (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932403
+URL:https://www.espn.com/soccer/match/_/gameId/401932403
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932392@sports-teams-calendar
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:LAFC vs Salt Lake (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932392
+URL:https://www.espn.com/soccer/match/_/gameId/401932392
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932376@sports-teams-calendar
+DTSTART:20270425T020000Z
+DTEND:20270425T040000Z
+SUMMARY:LAFC @ San Jose (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932376
+URL:https://www.espn.com/soccer/match/_/gameId/401932376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932362@sports-teams-calendar
+DTSTART:20270502T020000Z
+DTEND:20270502T040000Z
+SUMMARY:LAFC vs Colorado (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932362
+URL:https://www.espn.com/soccer/match/_/gameId/401932362
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401932350@sports-teams-calendar
+DTSTART:20270509T000000Z
+DTEND:20270509T020000Z
+SUMMARY:LAFC @ Portland (Apple TV)
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
+ /soccer/match/_/gameId/401932350
+URL:https://www.espn.com/soccer/match/_/gameId/401932350
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941662@sports-teams-calendar
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:LAFC @ UNAM
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941662
+URL:https://www.espn.com/soccer/match/_/gameId/401941662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941645@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:LAFC vs Atl. San Luis
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941645
+URL:https://www.espn.com/soccer/match/_/gameId/401941645
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-mls-401941637@sports-teams-calendar
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:LAFC @ León
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMLS · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1941637
+URL:https://www.espn.com/soccer/match/_/gameId/401941637
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

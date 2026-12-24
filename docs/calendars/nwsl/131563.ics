@@ -1,0 +1,380 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Denver Summit FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854096@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Denver @ North Carolina (ESPN+)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854096
+URL:https://www.espn.com/soccer/match/_/gameId/401854096
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943797@sports-teams-calendar
+DTSTART:20270213T200000Z
+DTEND:20270213T220000Z
+SUMMARY:Denver @ North Carolina (NWSL+)
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943797
+URL:https://www.espn.com/soccer/match/_/gameId/401943797
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943834@sports-teams-calendar
+DTSTART:20270221T020000Z
+DTEND:20270221T040000Z
+SUMMARY:Denver @ Bay (NWSL+)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943834
+URL:https://www.espn.com/soccer/match/_/gameId/401943834
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943828@sports-teams-calendar
+DTSTART:20270314T014500Z
+DTEND:20270314T034500Z
+SUMMARY:Denver vs Chicago (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943828
+URL:https://www.espn.com/soccer/match/_/gameId/401943828
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943826@sports-teams-calendar
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Denver @ Kansas City (Prime Video)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943826
+URL:https://www.espn.com/soccer/match/_/gameId/401943826
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943786@sports-teams-calendar
+DTSTART:20270327T020000Z
+DTEND:20270327T040000Z
+SUMMARY:Denver vs North Carolina (Prime Video)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943786
+URL:https://www.espn.com/soccer/match/_/gameId/401943786
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943810@sports-teams-calendar
+DTSTART:20270405T000000Z
+DTEND:20270405T020000Z
+SUMMARY:Denver @ Seattle (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943810
+URL:https://www.espn.com/soccer/match/_/gameId/401943810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943778@sports-teams-calendar
+DTSTART:20270411T004500Z
+DTEND:20270411T024500Z
+SUMMARY:Denver vs Washington (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943778
+URL:https://www.espn.com/soccer/match/_/gameId/401943778
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943752@sports-teams-calendar
+DTSTART:20270501T020000Z
+DTEND:20270501T040000Z
+SUMMARY:Denver @ San Diego (CBS Sports Network)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943752
+URL:https://www.espn.com/soccer/match/_/gameId/401943752
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943772@sports-teams-calendar
+DTSTART:20270506T020000Z
+DTEND:20270506T040000Z
+SUMMARY:Denver @ Angel City (NWSL+)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943772
+URL:https://www.espn.com/soccer/match/_/gameId/401943772
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943768@sports-teams-calendar
+DTSTART:20270509T004500Z
+DTEND:20270509T024500Z
+SUMMARY:Denver vs Louisville (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943768
+URL:https://www.espn.com/soccer/match/_/gameId/401943768
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943760@sports-teams-calendar
+DTSTART:20270516T230000Z
+DTEND:20270517T010000Z
+SUMMARY:Denver vs Seattle (Roku)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943760
+URL:https://www.espn.com/soccer/match/_/gameId/401943760
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943738@sports-teams-calendar
+DTSTART:20270522T000000Z
+DTEND:20270522T020000Z
+SUMMARY:Denver @ Gotham (Prime Video)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943738
+URL:https://www.espn.com/soccer/match/_/gameId/401943738
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943728@sports-teams-calendar
+DTSTART:20270530T004500Z
+DTEND:20270530T024500Z
+SUMMARY:Denver vs San Diego (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943728
+URL:https://www.espn.com/soccer/match/_/gameId/401943728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943725@sports-teams-calendar
+DTSTART:20270602T013000Z
+DTEND:20270602T033000Z
+SUMMARY:Denver vs Portland (CBS Sports Network)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943725
+URL:https://www.espn.com/soccer/match/_/gameId/401943725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943731@sports-teams-calendar
+DTSTART:20270605T020000Z
+DTEND:20270605T040000Z
+SUMMARY:Denver vs Boston (Prime Video)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943731
+URL:https://www.espn.com/soccer/match/_/gameId/401943731
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943698@sports-teams-calendar
+DTSTART:20270731T170000Z
+DTEND:20270731T190000Z
+SUMMARY:Denver @ Washington (CBS / Paramount+)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943698
+URL:https://www.espn.com/soccer/match/_/gameId/401943698
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943693@sports-teams-calendar
+DTSTART:20270807T180000Z
+DTEND:20270807T200000Z
+SUMMARY:Denver vs Gotham (ABC / ESPN app)
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Unlimited\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943693
+URL:https://www.espn.com/soccer/match/_/gameId/401943693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943690@sports-teams-calendar
+DTSTART:20270814T180000Z
+DTEND:20270814T200000Z
+SUMMARY:Denver vs Kansas City (CBS / Paramount+)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943690
+URL:https://www.espn.com/soccer/match/_/gameId/401943690
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943686@sports-teams-calendar
+DTSTART:20270819T013000Z
+DTEND:20270819T033000Z
+SUMMARY:Denver vs Bay (CBS Sports Network)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943686
+URL:https://www.espn.com/soccer/match/_/gameId/401943686
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943683@sports-teams-calendar
+DTSTART:20270822T230000Z
+DTEND:20270823T010000Z
+SUMMARY:Denver @ Orlando (Roku)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943683
+URL:https://www.espn.com/soccer/match/_/gameId/401943683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943674@sports-teams-calendar
+DTSTART:20270829T010000Z
+DTEND:20270829T030000Z
+SUMMARY:Denver @ Utah (ION)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943674
+URL:https://www.espn.com/soccer/match/_/gameId/401943674
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943654@sports-teams-calendar
+DTSTART:20270905T004500Z
+DTEND:20270905T024500Z
+SUMMARY:Denver vs Houston (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943654
+URL:https://www.espn.com/soccer/match/_/gameId/401943654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943666@sports-teams-calendar
+DTSTART:20270908T230000Z
+DTEND:20270909T010000Z
+SUMMARY:Denver @ Louisville (CBS Sports Network)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943666
+URL:https://www.espn.com/soccer/match/_/gameId/401943666
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943664@sports-teams-calendar
+DTSTART:20270912T230000Z
+DTEND:20270913T010000Z
+SUMMARY:Denver vs Angel City (Roku)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943664
+URL:https://www.espn.com/soccer/match/_/gameId/401943664
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943639@sports-teams-calendar
+DTSTART:20270919T173000Z
+DTEND:20270919T193000Z
+SUMMARY:Denver @ Boston (NWSL+)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943639
+URL:https://www.espn.com/soccer/match/_/gameId/401943639
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943632@sports-teams-calendar
+DTSTART:20270926T230000Z
+DTEND:20270927T010000Z
+SUMMARY:Denver @ Chicago (Roku)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943632
+URL:https://www.espn.com/soccer/match/_/gameId/401943632
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943594@sports-teams-calendar
+DTSTART:20271002T223000Z
+DTEND:20271003T003000Z
+SUMMARY:Denver vs Orlando (ION)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943594
+URL:https://www.espn.com/soccer/match/_/gameId/401943594
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943592@sports-teams-calendar
+DTSTART:20271016T003000Z
+DTEND:20271016T023000Z
+SUMMARY:Denver @ Houston (NWSL+)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943592
+URL:https://www.espn.com/soccer/match/_/gameId/401943592
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943586@sports-teams-calendar
+DTSTART:20271024T210000Z
+DTEND:20271024T230000Z
+SUMMARY:Denver @ Portland (ESPN / ESPN app)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943586
+URL:https://www.espn.com/soccer/match/_/gameId/401943586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943583@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Denver vs Utah
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943583
+URL:https://www.espn.com/soccer/match/_/gameId/401943583
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Philadelphia Eagles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873035@sports-teams-calendar
+DTSTART:20261102T012000Z
+DTEND:20261102T043500Z
+SUMMARY:Eagles @ Commanders (NBC / Peacock)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
+ ttps://www.espn.com/nfl/game/_/gameId/401873035
+URL:https://www.espn.com/nfl/game/_/gameId/401873035
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873044@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T211500Z
+SUMMARY:Eagles vs Giants (Fox / Fox One)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73044
+URL:https://www.espn.com/nfl/game/_/gameId/401873044
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873076@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T211500Z
+SUMMARY:Eagles vs Steelers (CBS / Paramount+)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
+ nd Fox afternoon games are often regional. If yours is not on locally\, it
+  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
+ 01873076
+URL:https://www.espn.com/nfl/game/_/gameId/401873076
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873080@sports-teams-calendar
+DTSTART:20261126T213000Z
+DTEND:20261127T004500Z
+SUMMARY:Eagles @ Cowboys (Fox / Fox One)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73080
+URL:https://www.espn.com/nfl/game/_/gameId/401873080
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873104@sports-teams-calendar
+DTSTART:20261206T210500Z
+DTEND:20261207T002000Z
+SUMMARY:Eagles @ Cardinals (Fox / Fox One)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73104
+URL:https://www.espn.com/nfl/game/_/gameId/401873104
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873114@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T211500Z
+SUMMARY:Eagles vs Colts (Fox / Fox One)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73114
+URL:https://www.espn.com/nfl/game/_/gameId/401873114
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873125@sports-teams-calendar
+DTSTART:20261219T220000Z
+DTEND:20261220T011500Z
+SUMMARY:Eagles vs Seahawks (Fox / Fox One)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73125
+URL:https://www.espn.com/nfl/game/_/gameId/401873125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873140@sports-teams-calendar
+DTSTART:20261225T011500Z
+DTEND:20261225T043000Z
+SUMMARY:Eagles vs Texans (Prime Video)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNFL\nhttps://www.espn.
+ com/nfl/game/_/gameId/401873140
+URL:https://www.espn.com/nfl/game/_/gameId/401873140
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873170@sports-teams-calendar
+DTSTART:20270103T212500Z
+DTEND:20270104T004000Z
+SUMMARY:Eagles @ 49ers (Fox / Fox One)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
+ Fox afternoon games are often regional. If yours is not on locally\, it is
+  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
+ 73170
+URL:https://www.espn.com/nfl/game/_/gameId/401873170
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nfl-401873182@sports-teams-calendar
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Eagles @ Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nNFL · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/ga
+ meId/401873182
+URL:https://www.espn.com/nfl/game/_/gameId/401873182
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

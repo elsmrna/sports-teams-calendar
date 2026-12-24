@@ -1,0 +1,911 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Blackhawks
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892631@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T034500Z
+SUMMARY:Blackhawks vs Avalanche (CHSN+)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN+\nAvalanche broadcas
+ t: Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892631
+URL:https://www.espn.com/nhl/game/_/gameId/401892631
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892645@sports-teams-calendar
+DTSTART:20261105T003000Z
+DTEND:20261105T031500Z
+SUMMARY:Blackhawks @ Panthers (TNT / HBO Max)
+LOCATION:Amerant Bank Arena\, Sunrise\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892645
+URL:https://www.espn.com/nhl/game/_/gameId/401892645
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892650@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T024500Z
+SUMMARY:Blackhawks @ Lightning (CHSN)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nLightning broadcast
+ : The Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401892650
+URL:https://www.espn.com/nhl/game/_/gameId/401892650
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892668@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T034500Z
+SUMMARY:Blackhawks @ Hurricanes (CHSN)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nHurricanes broadcas
+ t: CARNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn
+ .com/nhl/game/_/gameId/401892668
+URL:https://www.espn.com/nhl/game/_/gameId/401892668
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892702@sports-teams-calendar
+DTSTART:20261113T010000Z
+DTEND:20261113T034500Z
+SUMMARY:Blackhawks vs Sabres (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nSabres broadcast: M
+ SGB\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401892702
+URL:https://www.espn.com/nhl/game/_/gameId/401892702
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892708@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261114T231500Z
+SUMMARY:Blackhawks vs Jets (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nJets broadcast: usu
+ ally TSN3 (not confirmed for this game)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892708
+URL:https://www.espn.com/nhl/game/_/gameId/401892708
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892733@sports-teams-calendar
+DTSTART:20261118T003000Z
+DTEND:20261118T031500Z
+SUMMARY:Blackhawks vs Maple Leafs (TNT / HBO Max)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401892733
+URL:https://www.espn.com/nhl/game/_/gameId/401892733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892748@sports-teams-calendar
+DTSTART:20261120T010000Z
+DTEND:20261120T034500Z
+SUMMARY:Blackhawks vs Blue Jackets (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nBlue Jackets broadc
+ ast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401892748
+URL:https://www.espn.com/nhl/game/_/gameId/401892748
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892755@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261121T231500Z
+SUMMARY:Blackhawks @ Flames (CHSN)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nFlames broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892755
+URL:https://www.espn.com/nhl/game/_/gameId/401892755
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892772@sports-teams-calendar
+DTSTART:20261123T010000Z
+DTEND:20261123T034500Z
+SUMMARY:Blackhawks @ Canucks (CHSN)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nCanucks broadcast: 
+ usually Sportsnet Pacific (not confirmed for this game)\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 2772
+URL:https://www.espn.com/nhl/game/_/gameId/401892772
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892794@sports-teams-calendar
+DTSTART:20261126T024000Z
+DTEND:20261126T052500Z
+SUMMARY:Blackhawks @ Kraken (CHSN)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nKraken broadcast: K
+ ONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401892794
+URL:https://www.espn.com/nhl/game/_/gameId/401892794
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892806@sports-teams-calendar
+DTSTART:20261127T223000Z
+DTEND:20261128T011500Z
+SUMMARY:Blackhawks vs Rangers (TNT / HBO Max)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892806
+URL:https://www.espn.com/nhl/game/_/gameId/401892806
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892823@sports-teams-calendar
+DTSTART:20261129T190000Z
+DTEND:20261129T214500Z
+SUMMARY:Blackhawks vs Wild (CHSN / NHL Network)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nBlackhawks broadcast: CH
+ SN\, MINNHL\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892823
+URL:https://www.espn.com/nhl/game/_/gameId/401892823
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892829@sports-teams-calendar
+DTSTART:20261201T003000Z
+DTEND:20261201T031500Z
+SUMMARY:Blackhawks @ Jets (CHSN)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nJets broadcast: usu
+ ally TSN3 (not confirmed for this game)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892829
+URL:https://www.espn.com/nhl/game/_/gameId/401892829
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892849@sports-teams-calendar
+DTSTART:20261204T010000Z
+DTEND:20261204T034500Z
+SUMMARY:Blackhawks @ Predators (CHSN)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nPredators broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401892849
+URL:https://www.espn.com/nhl/game/_/gameId/401892849
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892856@sports-teams-calendar
+DTSTART:20261205T010000Z
+DTEND:20261205T034500Z
+SUMMARY:Blackhawks @ Blues (CHSN / NHL Network)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nBlackhawks broadcast: CH
+ SN\nBlues broadcast: Blues App\, BN+\n\nNHL\nhttps://www.espn.com/nhl/game
+ /_/gameId/401892856
+URL:https://www.espn.com/nhl/game/_/gameId/401892856
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892874@sports-teams-calendar
+DTSTART:20261207T000000Z
+DTEND:20261207T024500Z
+SUMMARY:Blackhawks vs Oilers (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nOilers broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892874
+URL:https://www.espn.com/nhl/game/_/gameId/401892874
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892884@sports-teams-calendar
+DTSTART:20261209T003000Z
+DTEND:20261209T031500Z
+SUMMARY:Blackhawks @ Penguins (CHSN)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nPenguins broadcast:
+  usually SportsNet Pittsburgh (not confirmed for this game)\nOutside both 
+ teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01892884
+URL:https://www.espn.com/nhl/game/_/gameId/401892884
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892901@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T024500Z
+SUMMARY:Blackhawks @ Jets (CHSN)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nJets broadcast: usu
+ ally TSN3 (not confirmed for this game)\nOutside both teams' local areas: 
+ ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401892901
+URL:https://www.espn.com/nhl/game/_/gameId/401892901
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401892917@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T024500Z
+SUMMARY:Blackhawks vs Mammoth (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nMammoth broadcast: 
+ Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401892917
+URL:https://www.espn.com/nhl/game/_/gameId/401892917
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401891810@sports-teams-calendar
+DTSTART:20261218T180000Z
+DTEND:20261218T204500Z
+SUMMARY:Blackhawks vs Senators (NHL Network)
+LOCATION:PSD Bank Dome\, Düsseldorf
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nSenators broadcast: CHSN
+ \nOutside both teams' local areas: ESPN+\n\nNHL · NHL Global Series\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401891810
+URL:https://www.espn.com/nhl/game/_/gameId/401891810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401891811@sports-teams-calendar
+DTSTART:20261220T130000Z
+DTEND:20261220T154500Z
+SUMMARY:Blackhawks vs Senators (CHSN / NHL Network)
+LOCATION:PSD Bank Dome\, Düsseldorf
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nBlackhawks broadcast: CH
+ SN\nSenators broadcast: usually TSN5\, RDS (not confirmed for this game)\n
+ Outside both teams' local areas: ESPN+\n\nNHL · NHL Global Series\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401891811
+URL:https://www.espn.com/nhl/game/_/gameId/401891811
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893005@sports-teams-calendar
+DTSTART:20261227T200000Z
+DTEND:20261227T224500Z
+SUMMARY:Blackhawks vs Flyers (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nFlyers broadcast: N
+ BC Sports Philadelphia\nOutside both teams' local areas: ESPN+\n\nNHL\nhtt
+ ps://www.espn.com/nhl/game/_/gameId/401893005
+URL:https://www.espn.com/nhl/game/_/gameId/401893005
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893024@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T034500Z
+SUMMARY:Blackhawks vs Golden Knights (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nGolden Knights broa
+ dcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893024
+URL:https://www.espn.com/nhl/game/_/gameId/401893024
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893043@sports-teams-calendar
+DTSTART:20270101T200000Z
+DTEND:20270101T224500Z
+SUMMARY:Blackhawks vs Bruins (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nBruins broadcast: N
+ ESN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893043
+URL:https://www.espn.com/nhl/game/_/gameId/401893043
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893056@sports-teams-calendar
+DTSTART:20270103T010000Z
+DTEND:20270103T034500Z
+SUMMARY:Blackhawks @ Stars (CHSN)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nStars broadcast: Pr
+ ime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893056
+URL:https://www.espn.com/nhl/game/_/gameId/401893056
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893067@sports-teams-calendar
+DTSTART:20270105T003000Z
+DTEND:20270105T031500Z
+SUMMARY:Blackhawks @ Canadiens (CHSN)
+LOCATION:Bell Centre\, Montreal\, QC
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nCanadiens broadcast
+ : usually TSN2\, RDS (not confirmed for this game)\nOutside both teams' lo
+ cal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893067
+URL:https://www.espn.com/nhl/game/_/gameId/401893067
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893088@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T024500Z
+SUMMARY:Blackhawks @ Rangers (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893088
+URL:https://www.espn.com/nhl/game/_/gameId/401893088
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893101@sports-teams-calendar
+DTSTART:20270109T170000Z
+DTEND:20270109T194500Z
+SUMMARY:Blackhawks @ Devils (CHSN / NHL Network)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nBlackhawks broadcast: CH
+ SN\nDevils broadcast: MSG\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4
+ 01893101
+URL:https://www.espn.com/nhl/game/_/gameId/401893101
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893114@sports-teams-calendar
+DTSTART:20270111T003000Z
+DTEND:20270111T031500Z
+SUMMARY:Blackhawks @ Flyers (CHSN / NHL Network)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: NHL Network\nBlackhawks broadcast: CH
+ SN\nFlyers broadcast: NBC Sports Philadelphia+\n\nNHL\nhttps://www.espn.co
+ m/nhl/game/_/gameId/401893114
+URL:https://www.espn.com/nhl/game/_/gameId/401893114
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893124@sports-teams-calendar
+DTSTART:20270113T010000Z
+DTEND:20270113T034500Z
+SUMMARY:Blackhawks vs Mammoth (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nMammoth broadcast: 
+ Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893124
+URL:https://www.espn.com/nhl/game/_/gameId/401893124
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893137@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T024500Z
+SUMMARY:Blackhawks @ Maple Leafs (CHSN)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nMaple Leafs broadca
+ st: usually TSN4\, Sportsnet Ontario (not confirmed for this game)\nOutsid
+ e both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/g
+ ameId/401893137
+URL:https://www.espn.com/nhl/game/_/gameId/401893137
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893158@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T024500Z
+SUMMARY:Blackhawks vs Red Wings (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nRed Wings broadcast
+ : DSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com
+ /nhl/game/_/gameId/401893158
+URL:https://www.espn.com/nhl/game/_/gameId/401893158
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893177@sports-teams-calendar
+DTSTART:20270119T013000Z
+DTEND:20270119T041500Z
+SUMMARY:Blackhawks vs Flames (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nFlames broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893177
+URL:https://www.espn.com/nhl/game/_/gameId/401893177
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893188@sports-teams-calendar
+DTSTART:20270121T003000Z
+DTEND:20270121T031500Z
+SUMMARY:Blackhawks vs Stars (TNT / HBO Max)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\nStreaming app: HBO Max\n\nNHL\nh
+ ttps://www.espn.com/nhl/game/_/gameId/401893188
+URL:https://www.espn.com/nhl/game/_/gameId/401893188
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893201@sports-teams-calendar
+DTSTART:20270123T010000Z
+DTEND:20270123T034500Z
+SUMMARY:Blackhawks vs Canucks (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nCanucks broadcast: 
+ usually Sportsnet Pacific (not confirmed for this game)\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 3201
+URL:https://www.espn.com/nhl/game/_/gameId/401893201
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893221@sports-teams-calendar
+DTSTART:20270125T000000Z
+DTEND:20270125T024500Z
+SUMMARY:Blackhawks vs Golden Knights (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nGolden Knights broa
+ dcast: Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttp
+ s://www.espn.com/nhl/game/_/gameId/401893221
+URL:https://www.espn.com/nhl/game/_/gameId/401893221
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893233@sports-teams-calendar
+DTSTART:20270127T010000Z
+DTEND:20270127T034500Z
+SUMMARY:Blackhawks @ Blues (Disney+ / ESPN+)
+LOCATION:Enterprise Center\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893233
+URL:https://www.espn.com/nhl/game/_/gameId/401893233
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893251@sports-teams-calendar
+DTSTART:20270129T030000Z
+DTEND:20270129T054500Z
+SUMMARY:Blackhawks @ Ducks (Disney+ / ESPN+)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893251
+URL:https://www.espn.com/nhl/game/_/gameId/401893251
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893259@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T234500Z
+SUMMARY:Blackhawks @ Sharks (CHSN)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nSharks broadcast: N
+ BC Sports Bay Area\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893259
+URL:https://www.espn.com/nhl/game/_/gameId/401893259
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893294@sports-teams-calendar
+DTSTART:20270211T030000Z
+DTEND:20270211T054500Z
+SUMMARY:Blackhawks @ Sharks (TNT / HBO Max)
+LOCATION:SAP Center at San Jose\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893294
+URL:https://www.espn.com/nhl/game/_/gameId/401893294
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893297@sports-teams-calendar
+DTSTART:20270212T030000Z
+DTEND:20270212T054500Z
+SUMMARY:Blackhawks @ Ducks (CHSN)
+LOCATION:Honda Center\, Anaheim\, CA
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nDucks broadcast: KC
+ OP\, Prime Video (Local)\, Fox 11 Plus\nOutside both teams' local areas: E
+ SPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893297
+URL:https://www.espn.com/nhl/game/_/gameId/401893297
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893308@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T014500Z
+SUMMARY:Blackhawks @ Kings (CHSN)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nKings broadcast: AB
+ TV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401893308
+URL:https://www.espn.com/nhl/game/_/gameId/401893308
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893337@sports-teams-calendar
+DTSTART:20270218T003000Z
+DTEND:20270218T031500Z
+SUMMARY:Blackhawks vs Blues (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nBlues broadcast: Bl
+ ues App\, BN+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.
+ espn.com/nhl/game/_/gameId/401893337
+URL:https://www.espn.com/nhl/game/_/gameId/401893337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893361@sports-teams-calendar
+DTSTART:20270220T200000Z
+DTEND:20270220T224500Z
+SUMMARY:Blackhawks vs Wild (ABC / ESPN app)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893361
+URL:https://www.espn.com/nhl/game/_/gameId/401893361
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893370@sports-teams-calendar
+DTSTART:20270221T230000Z
+DTEND:20270222T014500Z
+SUMMARY:Blackhawks vs Devils (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nDevils broadcast: M
+ SGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/
+ nhl/game/_/gameId/401893370
+URL:https://www.espn.com/nhl/game/_/gameId/401893370
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893386@sports-teams-calendar
+DTSTART:20270224T010000Z
+DTEND:20270224T034500Z
+SUMMARY:Blackhawks vs Islanders (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nIslanders broadcast
+ : MSGSN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.c
+ om/nhl/game/_/gameId/401893386
+URL:https://www.espn.com/nhl/game/_/gameId/401893386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893407@sports-teams-calendar
+DTSTART:20270227T010000Z
+DTEND:20270227T034500Z
+SUMMARY:Blackhawks vs Kings (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nKings broadcast: AB
+ TV\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nh
+ l/game/_/gameId/401893407
+URL:https://www.espn.com/nhl/game/_/gameId/401893407
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893424@sports-teams-calendar
+DTSTART:20270228T233000Z
+DTEND:20270301T021500Z
+SUMMARY:Blackhawks vs Avalanche (ESPN / ESPN app)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNHL\
+ nhttps://www.espn.com/nhl/game/_/gameId/401893424
+URL:https://www.espn.com/nhl/game/_/gameId/401893424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893431@sports-teams-calendar
+DTSTART:20270302T013000Z
+DTEND:20270302T041500Z
+SUMMARY:Blackhawks vs Oilers (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nOilers broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893431
+URL:https://www.espn.com/nhl/game/_/gameId/401893431
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893444@sports-teams-calendar
+DTSTART:20270304T030000Z
+DTEND:20270304T054500Z
+SUMMARY:Blackhawks @ Canucks (CHSN)
+LOCATION:Rogers Arena\, Vancouver\, BC
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nCanucks broadcast: 
+ usually Sportsnet Pacific (not confirmed for this game)\nOutside both team
+ s' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/40189
+ 3444
+URL:https://www.espn.com/nhl/game/_/gameId/401893444
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893458@sports-teams-calendar
+DTSTART:20270306T010000Z
+DTEND:20270306T034500Z
+SUMMARY:Blackhawks @ Flames (CHSN)
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nFlames broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893458
+URL:https://www.espn.com/nhl/game/_/gameId/401893458
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893469@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T054500Z
+SUMMARY:Blackhawks @ Oilers (CHSN)
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nOilers broadcast: u
+ sually Sportsnet West (not confirmed for this game)\nOutside both teams' l
+ ocal areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893469
+URL:https://www.espn.com/nhl/game/_/gameId/401893469
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893482@sports-teams-calendar
+DTSTART:20270309T010000Z
+DTEND:20270309T034500Z
+SUMMARY:Blackhawks vs Lightning (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nLightning broadcast
+ : The Spot - MTN\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893482
+URL:https://www.espn.com/nhl/game/_/gameId/401893482
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893496@sports-teams-calendar
+DTSTART:20270311T010000Z
+DTEND:20270311T034500Z
+SUMMARY:Blackhawks vs Capitals (TNT / HBO Max)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893496
+URL:https://www.espn.com/nhl/game/_/gameId/401893496
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893514@sports-teams-calendar
+DTSTART:20270313T230000Z
+DTEND:20270314T014500Z
+SUMMARY:Blackhawks @ Avalanche (CHSN)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nAvalanche broadcast
+ : Altitude Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893514
+URL:https://www.espn.com/nhl/game/_/gameId/401893514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893526@sports-teams-calendar
+DTSTART:20270314T203000Z
+DTEND:20270314T231500Z
+SUMMARY:Blackhawks vs Ducks (TNT / HBO Max)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, truTV\nStreaming app: HBO Max\n
+ \nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893526
+URL:https://www.espn.com/nhl/game/_/gameId/401893526
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893542@sports-teams-calendar
+DTSTART:20270317T000000Z
+DTEND:20270317T024500Z
+SUMMARY:Blackhawks vs Sharks (Disney+ / ESPN+)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Disney+\, ESPN+\, Hulu\n\nNHL\nhttps:
+ //www.espn.com/nhl/game/_/gameId/401893542
+URL:https://www.espn.com/nhl/game/_/gameId/401893542
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893563@sports-teams-calendar
+DTSTART:20270320T020000Z
+DTEND:20270320T044500Z
+SUMMARY:Blackhawks @ Mammoth (CHSN)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nMammoth broadcast: 
+ Utah 16\, Mammoth+\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps:/
+ /www.espn.com/nhl/game/_/gameId/401893563
+URL:https://www.espn.com/nhl/game/_/gameId/401893563
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893579@sports-teams-calendar
+DTSTART:20270321T210000Z
+DTEND:20270321T234500Z
+SUMMARY:Blackhawks @ Avalanche (CHSN)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nAvalanche broadcast
+ : Altitude 2 Sports\, KTVD-TV (My20)\nOutside both teams' local areas: ESP
+ N+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/401893579
+URL:https://www.espn.com/nhl/game/_/gameId/401893579
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893593@sports-teams-calendar
+DTSTART:20270324T000000Z
+DTEND:20270324T024500Z
+SUMMARY:Blackhawks @ Wild (CHSN)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nWild broadcast: MIN
+ NHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893593
+URL:https://www.espn.com/nhl/game/_/gameId/401893593
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893608@sports-teams-calendar
+DTSTART:20270325T230000Z
+DTEND:20270326T014500Z
+SUMMARY:Blackhawks @ Blue Jackets (CHSN)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nBlue Jackets broadc
+ ast: CBJNHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.es
+ pn.com/nhl/game/_/gameId/401893608
+URL:https://www.espn.com/nhl/game/_/gameId/401893608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893616@sports-teams-calendar
+DTSTART:20270327T000000Z
+DTEND:20270327T024500Z
+SUMMARY:Blackhawks vs Predators (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nPredators broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893616
+URL:https://www.espn.com/nhl/game/_/gameId/401893616
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893631@sports-teams-calendar
+DTSTART:20270328T180000Z
+DTEND:20270328T204500Z
+SUMMARY:Blackhawks vs Kraken (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nKraken broadcast: K
+ ONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893631
+URL:https://www.espn.com/nhl/game/_/gameId/401893631
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893645@sports-teams-calendar
+DTSTART:20270330T230000Z
+DTEND:20270331T014500Z
+SUMMARY:Blackhawks @ Capitals (CHSN)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nOutside both teams'
+  local areas: ESPN+\n\nNHL\nhttps://www.espn.com/nhl/game/_/gameId/4018936
+ 45
+URL:https://www.espn.com/nhl/game/_/gameId/401893645
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893661@sports-teams-calendar
+DTSTART:20270402T000000Z
+DTEND:20270402T024500Z
+SUMMARY:Blackhawks @ Predators (CHSN)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nPredators broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893661
+URL:https://www.espn.com/nhl/game/_/gameId/401893661
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893673@sports-teams-calendar
+DTSTART:20270403T220000Z
+DTEND:20270404T004500Z
+SUMMARY:Blackhawks @ Stars (CHSN)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nStars broadcast: Pr
+ ime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://
+ www.espn.com/nhl/game/_/gameId/401893673
+URL:https://www.espn.com/nhl/game/_/gameId/401893673
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893699@sports-teams-calendar
+DTSTART:20270407T000000Z
+DTEND:20270407T024500Z
+SUMMARY:Blackhawks @ Wild (CHSN)
+LOCATION:Grand Casino Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nWild broadcast: MIN
+ NHL\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://www.espn.com/n
+ hl/game/_/gameId/401893699
+URL:https://www.espn.com/nhl/game/_/gameId/401893699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893711@sports-teams-calendar
+DTSTART:20270409T000000Z
+DTEND:20270409T024500Z
+SUMMARY:Blackhawks vs Predators (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nPredators broadcast
+ : Scripps Sports\nOutside both teams' local areas: ESPN+\n\nNHL\nhttps://w
+ ww.espn.com/nhl/game/_/gameId/401893711
+URL:https://www.espn.com/nhl/game/_/gameId/401893711
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nhl-401893727@sports-teams-calendar
+DTSTART:20270410T220000Z
+DTEND:20270411T004500Z
+SUMMARY:Blackhawks vs Kraken (CHSN)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nBlackhawks broadcast: CHSN\nKraken broadcast: K
+ ONG\, Prime Video (Local)\nOutside both teams' local areas: ESPN+\n\nNHL\n
+ https://www.espn.com/nhl/game/_/gameId/401893727
+URL:https://www.espn.com/nhl/game/_/gameId/401893727
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

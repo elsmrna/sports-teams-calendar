@@ -1,0 +1,1022 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cleveland Cavaliers
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909907@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T023000Z
+SUMMARY:Cavaliers vs Thunder (NBCSN / Peacock)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401909907
+URL:https://www.espn.com/nba/game/_/gameId/401909907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909929@sports-teams-calendar
+DTSTART:20261105T010000Z
+DTEND:20261105T033000Z
+SUMMARY:Cavaliers @ Thunder (DAZN CLE)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nThunder broadcas
+ t: KSBI\, Thunder App\nOutside both teams' local areas: NBA League Pass\n\
+ nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909929
+URL:https://www.espn.com/nba/game/_/gameId/401909929
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909289@sports-teams-calendar
+DTSTART:20261107T003000Z
+DTEND:20261107T030000Z
+SUMMARY:Cavaliers vs 76ers (Prime Video)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA · NBA Cup - Group
+  Play\nhttps://www.espn.com/nba/game/_/gameId/401909289
+URL:https://www.espn.com/nba/game/_/gameId/401909289
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909940@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T033000Z
+SUMMARY:Cavaliers vs Knicks (DAZN CLE / NBA TV)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nCavaliers broadcast: DAZN CLE
+ \nKnicks broadcast: usually MSG Network\, DAZN (not confirmed for this gam
+ e)\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909940
+URL:https://www.espn.com/nba/game/_/gameId/401909940
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909953@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T023000Z
+SUMMARY:Cavaliers @ Hornets (DAZN CLE)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nHornets broadcas
+ t: usually TV 64 Charlotte\, DAZN (not confirmed for this game)\nOutside b
+ oth teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401909953
+URL:https://www.espn.com/nba/game/_/gameId/401909953
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909967@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T023000Z
+SUMMARY:Cavaliers @ Knicks (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401909967
+URL:https://www.espn.com/nba/game/_/gameId/401909967
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909298@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T033000Z
+SUMMARY:Cavaliers @ Heat (DAZN CLE)
+LOCATION:Kaseya Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nHeat broadcast: 
+ usually Local 10 Miami\, Local10+ Platinum (not confirmed for this game)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA · NBA Cup - Group
+  Play\nhttps://www.espn.com/nba/game/_/gameId/401909298
+URL:https://www.espn.com/nba/game/_/gameId/401909298
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909981@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T030000Z
+SUMMARY:Cavaliers vs Mavericks (usually DAZN)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nMavericks broadcast: KFAA-TV\, MavsTV\nOutside both team
+ s' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/ga
+ meId/401909981
+URL:https://www.espn.com/nba/game/_/gameId/401909981
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909995@sports-teams-calendar
+DTSTART:20261117T000000Z
+DTEND:20261117T023000Z
+SUMMARY:Cavaliers vs Bulls (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nBulls broadcast:
+  usually Chicago Sports Network (not confirmed for this game)\nOutside bot
+ h teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/gam
+ e/_/gameId/401909995
+URL:https://www.espn.com/nba/game/_/gameId/401909995
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910007@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T023000Z
+SUMMARY:Cavaliers vs Grizzlies (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nGrizzlies broadc
+ ast: DAZN MEM\nOutside both teams' local areas: NBA League Pass\n\nNBA\nht
+ tps://www.espn.com/nba/game/_/gameId/401910007
+URL:https://www.espn.com/nba/game/_/gameId/401910007
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909307@sports-teams-calendar
+DTSTART:20261121T003000Z
+DTEND:20261121T030000Z
+SUMMARY:Cavaliers vs Pacers (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nPacers broadcast
+ : usually DAZN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhttps://www.espn.com/
+ nba/game/_/gameId/401909307
+URL:https://www.espn.com/nba/game/_/gameId/401909307
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910041@sports-teams-calendar
+DTSTART:20261124T010000Z
+DTEND:20261124T033000Z
+SUMMARY:Cavaliers @ Bulls (DAZN CLE)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nBulls broadcast:
+  usually Chicago Sports Network (not confirmed for this game)\nOutside bot
+ h teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/gam
+ e/_/gameId/401910041
+URL:https://www.espn.com/nba/game/_/gameId/401910041
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909319@sports-teams-calendar
+DTSTART:20261126T003000Z
+DTEND:20261126T030000Z
+SUMMARY:Cavaliers @ Knicks (DAZN CLE)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nKnicks broadcast
+ : usually MSG Network\, DAZN (not confirmed for this game)\nOutside both t
+ eams' local areas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhttps:/
+ /www.espn.com/nba/game/_/gameId/401909319
+URL:https://www.espn.com/nba/game/_/gameId/401909319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910054@sports-teams-calendar
+DTSTART:20261129T203000Z
+DTEND:20261129T230000Z
+SUMMARY:Cavaliers vs Heat (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nHeat broadcast: 
+ usually Local 10 Miami\, Local10+ Platinum (not confirmed for this game)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910054
+URL:https://www.espn.com/nba/game/_/gameId/401910054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910068@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T023000Z
+SUMMARY:Cavaliers vs Pacers (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nPacers broadcast
+ : DAZN IND\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps
+ ://www.espn.com/nba/game/_/gameId/401910068
+URL:https://www.espn.com/nba/game/_/gameId/401910068
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910087@sports-teams-calendar
+DTSTART:20261204T010000Z
+DTEND:20261204T033000Z
+SUMMARY:Cavaliers @ Bulls (DAZN CLE / NBA TV)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nCavaliers broadcast: DAZN CLE
+ \nBulls broadcast: usually Chicago Sports Network (not confirmed for this 
+ game)\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910087
+URL:https://www.espn.com/nba/game/_/gameId/401910087
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401937098@sports-teams-calendar
+DTSTART:20261206T230000Z
+DTEND:20261207T013000Z
+SUMMARY:Cavaliers vs Magic (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nMagic broadcast:
+  usually MagicTV 27\, DAZN (not confirmed for this game)\nOutside both tea
+ ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
+ ameId/401937098
+URL:https://www.espn.com/nba/game/_/gameId/401937098
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401937111@sports-teams-calendar
+DTSTART:20261211T003000Z
+DTEND:20261211T030000Z
+SUMMARY:Cavaliers @ Heat (DAZN CLE)
+LOCATION:Kaseya Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nHeat broadcast: 
+ usually Local 10 Miami\, Local10+ Platinum (not confirmed for this game)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401937111
+URL:https://www.espn.com/nba/game/_/gameId/401937111
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910093@sports-teams-calendar
+DTSTART:20261213T010000Z
+DTEND:20261213T033000Z
+SUMMARY:Cavaliers vs Warriors (usually DAZN)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nWarriors broadcast: usually NBC Sports Bay Area\, Peacoc
+ k add-on (not confirmed for this game)\nOutside both teams' local areas: N
+ BA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910093
+URL:https://www.espn.com/nba/game/_/gameId/401910093
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910115@sports-teams-calendar
+DTSTART:20261216T010000Z
+DTEND:20261216T033000Z
+SUMMARY:Cavaliers vs Spurs (NBC / Peacock)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910115
+URL:https://www.espn.com/nba/game/_/gameId/401910115
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910121@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T023000Z
+SUMMARY:Cavaliers @ Magic (DAZN CLE)
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nMagic broadcast:
+  usually MagicTV 27\, DAZN (not confirmed for this game)\nOutside both tea
+ ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
+ ameId/401910121
+URL:https://www.espn.com/nba/game/_/gameId/401910121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910138@sports-teams-calendar
+DTSTART:20261219T003000Z
+DTEND:20261219T030000Z
+SUMMARY:Cavaliers @ Pistons (usually DAZN)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nPistons broadcast: usually TV 20 Detroit\, DAZN (not con
+ firmed for this game)\nOutside both teams' local areas: NBA League Pass\n\
+ nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910138
+URL:https://www.espn.com/nba/game/_/gameId/401910138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910152@sports-teams-calendar
+DTSTART:20261220T230000Z
+DTEND:20261221T013000Z
+SUMMARY:Cavaliers vs Jazz (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nJazz broadcast: 
+ KJZZ-TV\, Jazz+\nOutside both teams' local areas: NBA League Pass\n\nNBA\n
+ https://www.espn.com/nba/game/_/gameId/401910152
+URL:https://www.espn.com/nba/game/_/gameId/401910152
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910160@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T023000Z
+SUMMARY:Cavaliers vs Knicks (NBCSN / Peacock)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910160
+URL:https://www.espn.com/nba/game/_/gameId/401910160
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910174@sports-teams-calendar
+DTSTART:20261224T000000Z
+DTEND:20261224T023000Z
+SUMMARY:Cavaliers @ Wizards (usually DAZN)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nWizards broadcast: Monumental Sports Network\nOutside bo
+ th teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910174
+URL:https://www.espn.com/nba/game/_/gameId/401910174
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910196@sports-teams-calendar
+DTSTART:20261227T230000Z
+DTEND:20261228T013000Z
+SUMMARY:Cavaliers vs Wizards (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nWizards broadcas
+ t: Monumental Sports Network\nOutside both teams' local areas: NBA League 
+ Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910196
+URL:https://www.espn.com/nba/game/_/gameId/401910196
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910208@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T033000Z
+SUMMARY:Cavaliers @ Celtics (NBC / Peacock)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910208
+URL:https://www.espn.com/nba/game/_/gameId/401910208
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910228@sports-teams-calendar
+DTSTART:20261231T200000Z
+DTEND:20261231T223000Z
+SUMMARY:Cavaliers vs Clippers (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nClippers broadca
+ st: ClipperVision\nOutside both teams' local areas: NBA League Pass\n\nNBA
+ \nhttps://www.espn.com/nba/game/_/gameId/401910228
+URL:https://www.espn.com/nba/game/_/gameId/401910228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910241@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T203000Z
+SUMMARY:Cavaliers @ Hornets (usually DAZN)
+LOCATION:Spectrum Center\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nHornets broadcast: usually TV 64 Charlotte\, DAZN (not c
+ onfirmed for this game)\nOutside both teams' local areas: NBA League Pass\
+ n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910241
+URL:https://www.espn.com/nba/game/_/gameId/401910241
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910256@sports-teams-calendar
+DTSTART:20270104T000000Z
+DTEND:20270104T023000Z
+SUMMARY:Cavaliers @ Rockets (DAZN CLE)
+LOCATION:Toyota Center (Houston)\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nRockets broadcas
+ t: usually Space City Home Network\, SCHN+ (not confirmed for this game)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910256
+URL:https://www.espn.com/nba/game/_/gameId/401910256
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910266@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T023000Z
+SUMMARY:Cavaliers vs Raptors (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nRaptors broadcas
+ t: usually Sportsnet\, TSN (not confirmed for this game)\nOutside both tea
+ ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
+ ameId/401910266
+URL:https://www.espn.com/nba/game/_/gameId/401910266
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910281@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+SUMMARY:Cavaliers @ Magic (DAZN CLE)
+LOCATION:Kia Center\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nMagic broadcast:
+  usually MagicTV 27\, DAZN (not confirmed for this game)\nOutside both tea
+ ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
+ ameId/401910281
+URL:https://www.espn.com/nba/game/_/gameId/401910281
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910299@sports-teams-calendar
+DTSTART:20270109T220000Z
+DTEND:20270110T003000Z
+SUMMARY:Cavaliers vs Nuggets (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nNuggets broadcas
+ t: usually Altitude Sports\, Altitude+\, KTVD 20 (not confirmed for this g
+ ame)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www
+ .espn.com/nba/game/_/gameId/401910299
+URL:https://www.espn.com/nba/game/_/gameId/401910299
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910317@sports-teams-calendar
+DTSTART:20270112T023000Z
+DTEND:20270112T050000Z
+SUMMARY:Cavaliers @ Timberwolves (DAZN CLE / NBCSN)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\nCavali
+ ers broadcast: DAZN CLE\nTimberwolves broadcast: DAZN MIN\n\nNBA\nhttps://
+ www.espn.com/nba/game/_/gameId/401910317
+URL:https://www.espn.com/nba/game/_/gameId/401910317
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910327@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T023000Z
+SUMMARY:Cavaliers @ Hawks (DAZN CLE)
+LOCATION:State Farm Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nHawks broadcast:
+  usually Atlanta News First\, Peachtree TV\, Prime Video (not confirmed fo
+ r this game)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401910327
+URL:https://www.espn.com/nba/game/_/gameId/401910327
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910346@sports-teams-calendar
+DTSTART:20270116T010000Z
+DTEND:20270116T033000Z
+SUMMARY:Cavaliers @ Bucks (DAZN CLE)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nBucks broadcast:
+  MyMi\, Bucks App\nOutside both teams' local areas: NBA League Pass\n\nNBA
+ \nhttps://www.espn.com/nba/game/_/gameId/401910346
+URL:https://www.espn.com/nba/game/_/gameId/401910346
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910354@sports-teams-calendar
+DTSTART:20270117T010000Z
+DTEND:20270117T033000Z
+SUMMARY:Cavaliers @ Grizzlies (DAZN CLE)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nGrizzlies broadc
+ ast: DAZN MEM\nOutside both teams' local areas: NBA League Pass\n\nNBA\nht
+ tps://www.espn.com/nba/game/_/gameId/401910354
+URL:https://www.espn.com/nba/game/_/gameId/401910354
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401909473@sports-teams-calendar
+DTSTART:20270118T170000Z
+DTEND:20270118T193000Z
+SUMMARY:Cavaliers vs Pistons (NBC / Peacock)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNBA\nh
+ ttps://www.espn.com/nba/game/_/gameId/401909473
+URL:https://www.espn.com/nba/game/_/gameId/401909473
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910386@sports-teams-calendar
+DTSTART:20270122T003000Z
+DTEND:20270122T030000Z
+SUMMARY:Cavaliers @ Nets (DAZN CLE)
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nNets broadcast: 
+ DAZN (YES)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps
+ ://www.espn.com/nba/game/_/gameId/401910386
+URL:https://www.espn.com/nba/game/_/gameId/401910386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910404@sports-teams-calendar
+DTSTART:20270124T010000Z
+DTEND:20270124T033000Z
+SUMMARY:Cavaliers @ Mavericks (usually DAZN)
+LOCATION:American Airlines Center\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nMavericks broadcast: KFAA-TV\, MavsTV\nOutside both team
+ s' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/ga
+ meId/401910404
+URL:https://www.espn.com/nba/game/_/gameId/401910404
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910419@sports-teams-calendar
+DTSTART:20270126T010000Z
+DTEND:20270126T033000Z
+SUMMARY:Cavaliers @ Pelicans (DAZN CLE)
+LOCATION:Smoothie King Center\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nPelicans broadca
+ st: GCSEN\, Pelicans.com\nOutside both teams' local areas: NBA League Pass
+ \n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910419
+URL:https://www.espn.com/nba/game/_/gameId/401910419
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910428@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T023000Z
+SUMMARY:Cavaliers vs Pistons (DAZN CLE / ESPN)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\nCavali
+ ers broadcast: DAZN CLE\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401
+ 910428
+URL:https://www.espn.com/nba/game/_/gameId/401910428
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910445@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T023000Z
+SUMMARY:Cavaliers @ Raptors (ESPN / ESPN app)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910445
+URL:https://www.espn.com/nba/game/_/gameId/401910445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910455@sports-teams-calendar
+DTSTART:20270131T003000Z
+DTEND:20270131T030000Z
+SUMMARY:Cavaliers vs Pelicans (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nPelicans broadca
+ st: GCSEN\, Pelicans.com\nOutside both teams' local areas: NBA League Pass
+ \n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910455
+URL:https://www.espn.com/nba/game/_/gameId/401910455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910472@sports-teams-calendar
+DTSTART:20270202T020000Z
+DTEND:20270202T043000Z
+SUMMARY:Cavaliers @ Jazz (DAZN CLE)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nJazz broadcast: 
+ KJZZ-TV\, Jazz+\nOutside both teams' local areas: NBA League Pass\n\nNBA\n
+ https://www.espn.com/nba/game/_/gameId/401910472
+URL:https://www.espn.com/nba/game/_/gameId/401910472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910485@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T043000Z
+SUMMARY:Cavaliers @ Suns (DAZN CLE)
+LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nSuns broadcast: 
+ Suns Live\, Arizona's Family 3TV\nOutside both teams' local areas: NBA Lea
+ gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910485
+URL:https://www.espn.com/nba/game/_/gameId/401910485
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910496@sports-teams-calendar
+DTSTART:20270205T030000Z
+DTEND:20270205T053000Z
+SUMMARY:Cavaliers @ Trail Blazers (DAZN CLE)
+LOCATION:Moda Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nTrail Blazers br
+ oadcast: KUNP 16\, BlazerVision\nOutside both teams' local areas: NBA Leag
+ ue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910496
+URL:https://www.espn.com/nba/game/_/gameId/401910496
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910508@sports-teams-calendar
+DTSTART:20270207T003000Z
+DTEND:20270207T030000Z
+SUMMARY:Cavaliers vs Magic (usually DAZN)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nMagic broadcast: usually MagicTV 27\, DAZN (not confirme
+ d for this game)\nOutside both teams' local areas: NBA League Pass\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910508
+URL:https://www.espn.com/nba/game/_/gameId/401910508
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910528@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T023000Z
+SUMMARY:Cavaliers vs Raptors (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nRaptors broadcas
+ t: usually Sportsnet\, TSN (not confirmed for this game)\nOutside both tea
+ ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
+ ameId/401910528
+URL:https://www.espn.com/nba/game/_/gameId/401910528
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910539@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T023000Z
+SUMMARY:Cavaliers @ Pacers (DAZN CLE)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nPacers broadcast
+ : DAZN IND\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps
+ ://www.espn.com/nba/game/_/gameId/401910539
+URL:https://www.espn.com/nba/game/_/gameId/401910539
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910555@sports-teams-calendar
+DTSTART:20270213T003000Z
+DTEND:20270213T030000Z
+SUMMARY:Cavaliers @ Raptors (DAZN CLE)
+LOCATION:Scotiabank Arena\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nRaptors broadcas
+ t: usually Sportsnet\, TSN (not confirmed for this game)\nOutside both tea
+ ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
+ ameId/401910555
+URL:https://www.espn.com/nba/game/_/gameId/401910555
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910569@sports-teams-calendar
+DTSTART:20270214T180000Z
+DTEND:20270214T203000Z
+SUMMARY:Cavaliers vs Suns (usually DAZN)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: usually DAZN (not confirme
+ d for this game)\nSuns broadcast: Suns Live\, Arizona's Family 3TV\nOutsid
+ e both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nb
+ a/game/_/gameId/401910569
+URL:https://www.espn.com/nba/game/_/gameId/401910569
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910578@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T023000Z
+SUMMARY:Cavaliers vs Bucks (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nBucks broadcast:
+  MyMi\, Bucks App\nOutside both teams' local areas: NBA League Pass\n\nNBA
+ \nhttps://www.espn.com/nba/game/_/gameId/401910578
+URL:https://www.espn.com/nba/game/_/gameId/401910578
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910584@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T023000Z
+SUMMARY:Cavaliers vs Bucks (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nBucks broadcast:
+  MyMi\, Bucks App\nOutside both teams' local areas: NBA League Pass\n\nNBA
+ \nhttps://www.espn.com/nba/game/_/gameId/401910584
+URL:https://www.espn.com/nba/game/_/gameId/401910584
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910600@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T023000Z
+SUMMARY:Cavaliers vs Kings (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nKings broadcast:
+  usually NBC Sports California\, Kings+\, Peacock add-on (not confirmed fo
+ r this game)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401910600
+URL:https://www.espn.com/nba/game/_/gameId/401910600
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910610@sports-teams-calendar
+DTSTART:20270227T003000Z
+DTEND:20270227T030000Z
+SUMMARY:Cavaliers @ Celtics (DAZN CLE / ESPN)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\nCavali
+ ers broadcast: DAZN CLE\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401
+ 910610
+URL:https://www.espn.com/nba/game/_/gameId/401910610
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910632@sports-teams-calendar
+DTSTART:20270302T000000Z
+DTEND:20270302T023000Z
+SUMMARY:Cavaliers vs 76ers (NBCSN / Peacock)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nNBA\
+ nhttps://www.espn.com/nba/game/_/gameId/401910632
+URL:https://www.espn.com/nba/game/_/gameId/401910632
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910654@sports-teams-calendar
+DTSTART:20270305T000000Z
+DTEND:20270305T023000Z
+SUMMARY:Cavaliers vs Trail Blazers (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nTrail Blazers br
+ oadcast: KUNP 16\, BlazerVision\nOutside both teams' local areas: NBA Leag
+ ue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910654
+URL:https://www.espn.com/nba/game/_/gameId/401910654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910670@sports-teams-calendar
+DTSTART:20270306T223000Z
+DTEND:20270307T010000Z
+SUMMARY:Cavaliers vs Hawks (Prime Video)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910670
+URL:https://www.espn.com/nba/game/_/gameId/401910670
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910691@sports-teams-calendar
+DTSTART:20270310T010000Z
+DTEND:20270310T033000Z
+SUMMARY:Cavaliers @ Pistons (DAZN CLE / NBC)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\nCavalier
+ s broadcast: DAZN CLE\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40191
+ 0691
+URL:https://www.espn.com/nba/game/_/gameId/401910691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910712@sports-teams-calendar
+DTSTART:20270312T033000Z
+DTEND:20270312T060000Z
+SUMMARY:Cavaliers @ Clippers (DAZN CLE)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nClippers broadca
+ st: ClipperVision\nOutside both teams' local areas: NBA League Pass\n\nNBA
+ \nhttps://www.espn.com/nba/game/_/gameId/401910712
+URL:https://www.espn.com/nba/game/_/gameId/401910712
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910718@sports-teams-calendar
+DTSTART:20270313T030000Z
+DTEND:20270313T053000Z
+SUMMARY:Cavaliers @ Lakers (DAZN CLE)
+LOCATION:crypto.com Arena\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nLakers broadcast
+ : Spectrum SportsNet\, Spectrum SportsNet+\nOutside both teams' local area
+ s: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40191071
+ 8
+URL:https://www.espn.com/nba/game/_/gameId/401910718
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910730@sports-teams-calendar
+DTSTART:20270314T220000Z
+DTEND:20270315T003000Z
+SUMMARY:Cavaliers @ Kings (DAZN CLE)
+LOCATION:Golden 1 Center\, Sacramento\, CA
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nKings broadcast:
+  usually NBC Sports California\, Kings+\, Peacock add-on (not confirmed fo
+ r this game)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401910730
+URL:https://www.espn.com/nba/game/_/gameId/401910730
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910746@sports-teams-calendar
+DTSTART:20270317T020000Z
+DTEND:20270317T043000Z
+SUMMARY:Cavaliers @ Warriors (DAZN CLE)
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nWarriors broadca
+ st: usually NBC Sports Bay Area\, Peacock add-on (not confirmed for this g
+ ame)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www
+ .espn.com/nba/game/_/gameId/401910746
+URL:https://www.espn.com/nba/game/_/gameId/401910746
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910763@sports-teams-calendar
+DTSTART:20270319T010000Z
+DTEND:20270319T033000Z
+SUMMARY:Cavaliers @ Nuggets (DAZN CLE)
+LOCATION:Ball Arena\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nNuggets broadcas
+ t: usually Altitude Sports\, Altitude+\, KTVD 20 (not confirmed for this g
+ ame)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www
+ .espn.com/nba/game/_/gameId/401910763
+URL:https://www.espn.com/nba/game/_/gameId/401910763
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910774@sports-teams-calendar
+DTSTART:20270320T233000Z
+DTEND:20270321T020000Z
+SUMMARY:Cavaliers vs Bulls (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nBulls broadcast:
+  usually Chicago Sports Network (not confirmed for this game)\nOutside bot
+ h teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/gam
+ e/_/gameId/401910774
+URL:https://www.espn.com/nba/game/_/gameId/401910774
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910786@sports-teams-calendar
+DTSTART:20270322T230000Z
+DTEND:20270323T013000Z
+SUMMARY:Cavaliers vs Rockets (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nRockets broadcas
+ t: usually Space City Home Network\, SCHN+ (not confirmed for this game)\n
+ Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910786
+URL:https://www.espn.com/nba/game/_/gameId/401910786
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910811@sports-teams-calendar
+DTSTART:20270325T230000Z
+DTEND:20270326T013000Z
+SUMMARY:Cavaliers vs Lakers (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nLakers broadcast
+ : Spectrum SportsNet\, Spectrum SportsNet+\nOutside both teams' local area
+ s: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40191081
+ 1
+URL:https://www.espn.com/nba/game/_/gameId/401910811
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910841@sports-teams-calendar
+DTSTART:20270329T230000Z
+DTEND:20270330T013000Z
+SUMMARY:Cavaliers vs Heat (DAZN CLE / NBCSN)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\nCavali
+ ers broadcast: DAZN CLE\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401
+ 910841
+URL:https://www.espn.com/nba/game/_/gameId/401910841
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910858@sports-teams-calendar
+DTSTART:20270331T233000Z
+DTEND:20270401T020000Z
+SUMMARY:Cavaliers @ Nets (DAZN CLE)
+LOCATION:Barclays Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nNets broadcast: 
+ DAZN (YES)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps
+ ://www.espn.com/nba/game/_/gameId/401910858
+URL:https://www.espn.com/nba/game/_/gameId/401910858
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910864@sports-teams-calendar
+DTSTART:20270401T230000Z
+DTEND:20270402T013000Z
+SUMMARY:Cavaliers vs Celtics (Prime Video)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA\nhttps://www.espn.
+ com/nba/game/_/gameId/401910864
+URL:https://www.espn.com/nba/game/_/gameId/401910864
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910884@sports-teams-calendar
+DTSTART:20270404T190000Z
+DTEND:20270404T213000Z
+SUMMARY:Cavaliers vs Hornets (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nHornets broadcas
+ t: usually TV 64 Charlotte\, DAZN (not confirmed for this game)\nOutside b
+ oth teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/g
+ ame/_/gameId/401910884
+URL:https://www.espn.com/nba/game/_/gameId/401910884
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910895@sports-teams-calendar
+DTSTART:20270405T230000Z
+DTEND:20270406T013000Z
+SUMMARY:Cavaliers vs Nets (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nNets broadcast: 
+ DAZN (YES)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps
+ ://www.espn.com/nba/game/_/gameId/401910895
+URL:https://www.espn.com/nba/game/_/gameId/401910895
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910912@sports-teams-calendar
+DTSTART:20270407T233000Z
+DTEND:20270408T020000Z
+SUMMARY:Cavaliers @ Spurs (DAZN CLE / ESPN)
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\nCavali
+ ers broadcast: DAZN CLE\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401
+ 910912
+URL:https://www.espn.com/nba/game/_/gameId/401910912
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910925@sports-teams-calendar
+DTSTART:20270409T230000Z
+DTEND:20270410T013000Z
+SUMMARY:Cavaliers @ Pacers (DAZN CLE)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nPacers broadcast
+ : usually DAZN (not confirmed for this game)\nOutside both teams' local ar
+ eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910
+ 925
+URL:https://www.espn.com/nba/game/_/gameId/401910925
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nba-401910939@sports-teams-calendar
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:Cavaliers vs Hawks (DAZN CLE)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nCavaliers broadcast: DAZN CLE\nHawks broadcast:
+  usually Atlanta News First\, Peachtree TV\, Prime Video (not confirmed fo
+ r this game)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhtt
+ ps://www.espn.com/nba/game/_/gameId/401910939
+URL:https://www.espn.com/nba/game/_/gameId/401910939
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

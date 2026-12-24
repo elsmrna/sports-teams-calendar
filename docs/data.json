@@ -1,0 +1,6152 @@
+{
+ "updated": "2026-12-24T16:54:25.277Z",
+ "leagues": [
+  {
+   "key": "nfl",
+   "name": "NFL",
+   "updated": "2026-12-24T16:54:25.277Z",
+   "teams": [
+    {
+     "id": "22",
+     "name": "Arizona Cardinals",
+     "short": "Cardinals",
+     "abbr": "ARI",
+     "color": "a40227",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Cardinals @ Saints"
+      },
+      {
+       "start": "2027-01-03T21:05:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Cardinals vs Raiders"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Cardinals vs 49ers"
+      }
+     ]
+    },
+    {
+     "id": "1",
+     "name": "Atlanta Falcons",
+     "short": "Falcons",
+     "abbr": "ATL",
+     "color": "a71930",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Falcons vs Buccaneers"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Falcons vs Saints"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Falcons @ Panthers"
+      }
+     ]
+    },
+    {
+     "id": "33",
+     "name": "Baltimore Ravens",
+     "short": "Ravens",
+     "abbr": "BAL",
+     "color": "29126f",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Ravens vs Browns"
+      },
+      {
+       "start": "2027-01-01T01:15:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Ravens @ Bengals"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Ravens vs Steelers"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "Buffalo Bills",
+     "short": "Bills",
+     "abbr": "BUF",
+     "color": "00338d",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-25T21:30:00.000Z",
+       "allDay": null,
+       "where": "Netflix",
+       "title": "Bills @ Broncos"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Bills @ Dolphins"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Bills vs Jets"
+      }
+     ]
+    },
+    {
+     "id": "29",
+     "name": "Carolina Panthers",
+     "short": "Panthers",
+     "abbr": "CAR",
+     "color": "0085ca",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Panthers @ Steelers"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Panthers vs Seahawks"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Panthers vs Falcons"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "Chicago Bears",
+     "short": "Bears",
+     "abbr": "CHI",
+     "color": "0b1c3a",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-25T18:00:00.000Z",
+       "allDay": null,
+       "where": "Netflix",
+       "title": "Bears vs Packers"
+      },
+      {
+       "start": "2027-01-03T21:25:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Bears vs Lions"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Bears @ Vikings"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "Cincinnati Bengals",
+     "short": "Bengals",
+     "abbr": "CIN",
+     "color": "fb4f14",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-26T21:30:00.000Z",
+       "allDay": null,
+       "where": "NFL Network",
+       "title": "Bengals @ Colts"
+      },
+      {
+       "start": "2027-01-01T01:15:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Bengals vs Ravens"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Bengals vs Browns"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "Cleveland Browns",
+     "short": "Browns",
+     "abbr": "CLE",
+     "color": "472a08",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Browns @ Ravens"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Browns vs Colts"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Browns @ Bengals"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "Dallas Cowboys",
+     "short": "Cowboys",
+     "abbr": "DAL",
+     "color": "002a5c",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-28T01:20:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Cowboys vs Jaguars"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Cowboys vs Giants"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Cowboys @ Commanders"
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "Denver Broncos",
+     "short": "Broncos",
+     "abbr": "DEN",
+     "color": "0a2343",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-25T21:30:00.000Z",
+       "allDay": null,
+       "where": "Netflix",
+       "title": "Broncos vs Bills"
+      },
+      {
+       "start": "2027-01-04T01:20:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Broncos @ Patriots"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Broncos vs Chargers"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "Detroit Lions",
+     "short": "Lions",
+     "abbr": "DET",
+     "color": "0076b6",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-29T01:15:00.000Z",
+       "allDay": null,
+       "where": "ESPN / ESPN app",
+       "title": "Lions vs Giants"
+      },
+      {
+       "start": "2027-01-03T21:25:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Lions @ Bears"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Lions @ Packers"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "Green Bay Packers",
+     "short": "Packers",
+     "abbr": "GB",
+     "color": "204e32",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-25T18:00:00.000Z",
+       "allDay": null,
+       "where": "Netflix",
+       "title": "Packers @ Bears"
+      },
+      {
+       "start": "2027-01-05T01:15:00.000Z",
+       "allDay": null,
+       "where": "ESPN / ESPN app",
+       "title": "Packers vs Texans"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Packers vs Lions"
+      }
+     ]
+    },
+    {
+     "id": "34",
+     "name": "Houston Texans",
+     "short": "Texans",
+     "abbr": "HOU",
+     "color": "021018",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-25T01:15:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Texans @ Eagles"
+      },
+      {
+       "start": "2027-01-05T01:15:00.000Z",
+       "allDay": null,
+       "where": "ESPN / ESPN app",
+       "title": "Texans @ Packers"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Texans vs Titans"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "Indianapolis Colts",
+     "short": "Colts",
+     "abbr": "IND",
+     "color": "003b75",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-26T21:30:00.000Z",
+       "allDay": null,
+       "where": "NFL Network",
+       "title": "Colts vs Bengals"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Colts @ Browns"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Colts vs Jaguars"
+      }
+     ]
+    },
+    {
+     "id": "30",
+     "name": "Jacksonville Jaguars",
+     "short": "Jaguars",
+     "abbr": "JAX",
+     "color": "007487",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-28T01:20:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Jaguars @ Cowboys"
+      },
+      {
+       "start": "2027-01-02T21:30:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Jaguars vs Commanders"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Jaguars @ Colts"
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "Kansas City Chiefs",
+     "short": "Chiefs",
+     "abbr": "KC",
+     "color": "e31837",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T21:25:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Chiefs vs 49ers"
+      },
+      {
+       "start": "2027-01-03T01:00:00.000Z",
+       "allDay": null,
+       "where": "Peacock",
+       "title": "Chiefs @ Chargers"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Chiefs vs Raiders"
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "Las Vegas Raiders",
+     "short": "Raiders",
+     "abbr": "LV",
+     "color": "000000",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T21:05:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Raiders vs Titans"
+      },
+      {
+       "start": "2027-01-03T21:05:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Raiders @ Cardinals"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Raiders @ Chiefs"
+      }
+     ]
+    },
+    {
+     "id": "24",
+     "name": "Los Angeles Chargers",
+     "short": "Chargers",
+     "abbr": "LAC",
+     "color": "0080c6",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Chargers @ Dolphins"
+      },
+      {
+       "start": "2027-01-03T01:00:00.000Z",
+       "allDay": null,
+       "where": "Peacock",
+       "title": "Chargers vs Chiefs"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Chargers @ Broncos"
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "Los Angeles Rams",
+     "short": "Rams",
+     "abbr": "LAR",
+     "color": "003594",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-26T01:15:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Rams @ Seahawks"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Rams @ Buccaneers"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Rams vs Seahawks"
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "Miami Dolphins",
+     "short": "Dolphins",
+     "abbr": "MIA",
+     "color": "008e97",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Dolphins vs Chargers"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Dolphins vs Bills"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Dolphins @ Patriots"
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "Minnesota Vikings",
+     "short": "Vikings",
+     "abbr": "MIN",
+     "color": "4f2683",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "NFL Network",
+       "title": "Vikings vs Commanders"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Vikings @ Jets"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Vikings vs Bears"
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "New England Patriots",
+     "short": "Patriots",
+     "abbr": "NE",
+     "color": "002a5c",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Patriots @ Jets"
+      },
+      {
+       "start": "2027-01-04T01:20:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Patriots vs Broncos"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Patriots vs Dolphins"
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "New Orleans Saints",
+     "short": "Saints",
+     "abbr": "NO",
+     "color": "d3bc8d",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Saints vs Cardinals"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Saints @ Falcons"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Saints vs Buccaneers"
+      }
+     ]
+    },
+    {
+     "id": "19",
+     "name": "New York Giants",
+     "short": "Giants",
+     "abbr": "NYG",
+     "color": "003c7f",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-29T01:15:00.000Z",
+       "allDay": null,
+       "where": "ESPN / ESPN app",
+       "title": "Giants @ Lions"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Giants @ Cowboys"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Giants vs Eagles"
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "New York Jets",
+     "short": "Jets",
+     "abbr": "NYJ",
+     "color": "115740",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Jets vs Patriots"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Jets vs Vikings"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Jets @ Bills"
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "Philadelphia Eagles",
+     "short": "Eagles",
+     "abbr": "PHI",
+     "color": "06424d",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-25T01:15:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Eagles vs Texans"
+      },
+      {
+       "start": "2027-01-03T21:25:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Eagles @ 49ers"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Eagles @ Giants"
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "Pittsburgh Steelers",
+     "short": "Steelers",
+     "abbr": "PIT",
+     "color": "000000",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Steelers vs Panthers"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Steelers @ Titans"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Steelers @ Ravens"
+      }
+     ]
+    },
+    {
+     "id": "25",
+     "name": "San Francisco 49ers",
+     "short": "49ers",
+     "abbr": "SF",
+     "color": "aa0000",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T21:25:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "49ers @ Chiefs"
+      },
+      {
+       "start": "2027-01-03T21:25:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "49ers vs Eagles"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "49ers @ Cardinals"
+      }
+     ]
+    },
+    {
+     "id": "26",
+     "name": "Seattle Seahawks",
+     "short": "Seahawks",
+     "abbr": "SEA",
+     "color": "002a5c",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-26T01:15:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Seahawks vs Rams"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Seahawks @ Panthers"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Seahawks @ Rams"
+      }
+     ]
+    },
+    {
+     "id": "27",
+     "name": "Tampa Bay Buccaneers",
+     "short": "Buccaneers",
+     "abbr": "TB",
+     "color": "bd1c36",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Buccaneers @ Falcons"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Buccaneers vs Rams"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Buccaneers @ Saints"
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "Tennessee Titans",
+     "short": "Titans",
+     "abbr": "TEN",
+     "color": "4495d2",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T21:05:00.000Z",
+       "allDay": null,
+       "where": "Fox / Fox One",
+       "title": "Titans @ Raiders"
+      },
+      {
+       "start": "2027-01-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "CBS / Paramount+",
+       "title": "Titans vs Steelers"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Titans @ Texans"
+      }
+     ]
+    },
+    {
+     "id": "28",
+     "name": "Washington Commanders",
+     "short": "Commanders",
+     "abbr": "WSH",
+     "color": "5a1414",
+     "games": 3,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "NFL Network",
+       "title": "Commanders @ Vikings"
+      },
+      {
+       "start": "2027-01-02T21:30:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Commanders @ Jaguars"
+      },
+      {
+       "start": "2027-01-10T05:00:00.000Z",
+       "allDay": "2027-01-10",
+       "where": "",
+       "title": "Commanders vs Cowboys"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nba",
+   "name": "NBA",
+   "updated": "2026-12-24T16:54:25.277Z",
+   "teams": [
+    {
+     "id": "1",
+     "name": "Atlanta Hawks",
+     "short": "Hawks",
+     "abbr": "ATL",
+     "color": "c8102e",
+     "games": 53,
+     "next": [
+      {
+       "start": "2026-12-26T20:30:00.000Z",
+       "allDay": null,
+       "where": "usually Atlanta News First",
+       "title": "Hawks vs Hornets"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Atlanta News First",
+       "title": "Hawks @ Spurs"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Atlanta News First",
+       "title": "Hawks vs Bulls"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "usually Atlanta News First",
+       "title": "Hawks vs Bucks"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "Boston Celtics",
+     "short": "Celtics",
+     "abbr": "BOS",
+     "color": "008348",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-25T19:30:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Celtics vs Heat"
+      },
+      {
+       "start": "2026-12-29T01:00:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Celtics vs Cavaliers"
+      },
+      {
+       "start": "2026-12-31T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Boston",
+       "title": "Celtics @ Bulls"
+      },
+      {
+       "start": "2027-01-02T02:30:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Boston",
+       "title": "Celtics @ Jazz"
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "Brooklyn Nets",
+     "short": "Nets",
+     "abbr": "BKN",
+     "color": "000000",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-26T23:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN (YES)",
+       "title": "Nets vs Pelicans"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN (YES)",
+       "title": "Nets @ Knicks"
+      },
+      {
+       "start": "2026-12-30T03:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN (YES)",
+       "title": "Nets @ Trail Blazers"
+      },
+      {
+       "start": "2026-12-31T23:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN (YES)",
+       "title": "Nets @ Kings"
+      }
+     ]
+    },
+    {
+     "id": "30",
+     "name": "Charlotte Hornets",
+     "short": "Hornets",
+     "abbr": "CHA",
+     "color": "008ca8",
+     "games": 53,
+     "next": [
+      {
+       "start": "2026-12-26T20:30:00.000Z",
+       "allDay": null,
+       "where": "usually TV 64 Charlotte",
+       "title": "Hornets @ Hawks"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually TV 64 Charlotte",
+       "title": "Hornets @ Heat"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TV 64 Charlotte",
+       "title": "Hornets vs Magic"
+      },
+      {
+       "start": "2026-12-31T18:00:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Hornets vs Spurs"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "Chicago Bulls",
+     "short": "Bulls",
+     "abbr": "CHI",
+     "color": "ce1141",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually Chicago Sports Network",
+       "title": "Bulls vs Pistons"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Chicago Sports Network",
+       "title": "Bulls @ Hawks"
+      },
+      {
+       "start": "2026-12-31T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually Chicago Sports Network",
+       "title": "Bulls vs Celtics"
+      },
+      {
+       "start": "2027-01-03T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually Chicago Sports Network",
+       "title": "Bulls vs Lakers"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "Cleveland Cavaliers",
+     "short": "Cavaliers",
+     "abbr": "CLE",
+     "color": "860038",
+     "games": 51,
+     "next": [
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN CLE",
+       "title": "Cavaliers vs Wizards"
+      },
+      {
+       "start": "2026-12-29T01:00:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Cavaliers @ Celtics"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN CLE",
+       "title": "Cavaliers vs Clippers"
+      },
+      {
+       "start": "2027-01-02T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually DAZN",
+       "title": "Cavaliers @ Hornets"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "Dallas Mavericks",
+     "short": "Mavericks",
+     "abbr": "DAL",
+     "color": "0064b1",
+     "games": 53,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "KFAA-TV / NBA TV",
+       "title": "Mavericks vs Suns"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Mavericks vs Heat"
+      },
+      {
+       "start": "2027-01-02T01:30:00.000Z",
+       "allDay": null,
+       "where": "KFAA-TV / MavsTV",
+       "title": "Mavericks @ Rockets"
+      },
+      {
+       "start": "2027-01-03T00:30:00.000Z",
+       "allDay": null,
+       "where": "KFAA-TV / NBA TV",
+       "title": "Mavericks @ Hawks"
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "Denver Nuggets",
+     "short": "Nuggets",
+     "abbr": "DEN",
+     "color": "0e2240",
+     "games": 54,
+     "next": [
+      {
+       "start": "2026-12-26T03:30:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Nuggets @ Warriors"
+      },
+      {
+       "start": "2026-12-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually Altitude Sports",
+       "title": "Nuggets vs Pacers"
+      },
+      {
+       "start": "2026-12-29T03:30:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Nuggets vs Timberwolves"
+      },
+      {
+       "start": "2026-12-31T21:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Nuggets @ Timberwolves"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "Detroit Pistons",
+     "short": "Pistons",
+     "abbr": "DET",
+     "color": "1d428a",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually TV 20 Detroit",
+       "title": "Pistons @ Bulls"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TV 20 Detroit",
+       "title": "Pistons vs Trail Blazers"
+      },
+      {
+       "start": "2026-12-31T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TV 20 Detroit",
+       "title": "Pistons vs Pelicans"
+      },
+      {
+       "start": "2027-01-02T00:30:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Pistons vs Magic"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "Golden State Warriors",
+     "short": "Warriors",
+     "abbr": "GS",
+     "color": "fdb927",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-26T03:30:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Warriors vs Nuggets"
+      },
+      {
+       "start": "2026-12-28T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Bay Area",
+       "title": "Warriors vs Timberwolves"
+      },
+      {
+       "start": "2026-12-29T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Bay Area",
+       "title": "Warriors @ Suns"
+      },
+      {
+       "start": "2026-12-31T03:00:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Warriors vs Rockets"
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "Houston Rockets",
+     "short": "Rockets",
+     "abbr": "HOU",
+     "color": "ce0e2d",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-27T20:30:00.000Z",
+       "allDay": null,
+       "where": "usually Space City Home Network",
+       "title": "Rockets vs Thunder"
+      },
+      {
+       "start": "2026-12-30T03:30:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Rockets @ Lakers"
+      },
+      {
+       "start": "2026-12-31T03:00:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Rockets @ Warriors"
+      },
+      {
+       "start": "2027-01-02T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually Space City Home Network",
+       "title": "Rockets vs Mavericks"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "Indiana Pacers",
+     "short": "Pacers",
+     "abbr": "IND",
+     "color": "0c2340",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-26T22:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN IND",
+       "title": "Pacers @ Jazz"
+      },
+      {
+       "start": "2026-12-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN IND",
+       "title": "Pacers @ Nuggets"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN IND",
+       "title": "Pacers vs Clippers"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "usually DAZN",
+       "title": "Pacers vs Magic"
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "LA Clippers",
+     "short": "Clippers",
+     "abbr": "LAC",
+     "color": "12173f",
+     "games": 53,
+     "next": [
+      {
+       "start": "2026-12-27T03:30:00.000Z",
+       "allDay": null,
+       "where": "ClipperVision",
+       "title": "Clippers vs Grizzlies"
+      },
+      {
+       "start": "2026-12-28T02:00:00.000Z",
+       "allDay": null,
+       "where": "ClipperVision",
+       "title": "Clippers vs 76ers"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "ClipperVision",
+       "title": "Clippers @ Pacers"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "ClipperVision",
+       "title": "Clippers @ Cavaliers"
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "Los Angeles Lakers",
+     "short": "Lakers",
+     "abbr": "LAL",
+     "color": "552583",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-25T22:00:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Lakers vs 76ers"
+      },
+      {
+       "start": "2026-12-28T02:00:00.000Z",
+       "allDay": null,
+       "where": "Spectrum SportsNet / NBA TV",
+       "title": "Lakers vs Grizzlies"
+      },
+      {
+       "start": "2026-12-30T03:30:00.000Z",
+       "allDay": null,
+       "where": "Spectrum SportsNet / NBC",
+       "title": "Lakers vs Rockets"
+      },
+      {
+       "start": "2027-01-01T01:00:00.000Z",
+       "allDay": null,
+       "where": "Spectrum SportsNet / Spectrum SportsNet+",
+       "title": "Lakers @ Pelicans"
+      }
+     ]
+    },
+    {
+     "id": "29",
+     "name": "Memphis Grizzlies",
+     "short": "Grizzlies",
+     "abbr": "MEM",
+     "color": "5d76a9",
+     "games": 50,
+     "next": [
+      {
+       "start": "2026-12-27T03:30:00.000Z",
+       "allDay": null,
+       "where": "DAZN MEM",
+       "title": "Grizzlies @ Clippers"
+      },
+      {
+       "start": "2026-12-28T02:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN MEM / NBA TV",
+       "title": "Grizzlies @ Lakers"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN MEM",
+       "title": "Grizzlies vs Spurs"
+      },
+      {
+       "start": "2027-01-03T23:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN MEM",
+       "title": "Grizzlies @ Magic"
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "Miami Heat",
+     "short": "Heat",
+     "abbr": "MIA",
+     "color": "98002e",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-25T19:30:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Heat @ Celtics"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Local 10 Miami",
+       "title": "Heat vs Hornets"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "NBC / Peacock",
+       "title": "Heat @ Mavericks"
+      },
+      {
+       "start": "2027-01-01T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually Local 10 Miami",
+       "title": "Heat @ Thunder"
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "Milwaukee Bucks",
+     "short": "Bucks",
+     "abbr": "MIL",
+     "color": "00471b",
+     "games": 50,
+     "next": [
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "MyMi / Bucks App",
+       "title": "Bucks @ Magic"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "MyMi / Bucks App",
+       "title": "Bucks @ Thunder"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "MyMi / Bucks App",
+       "title": "Bucks @ Hawks"
+      },
+      {
+       "start": "2027-01-02T01:00:00.000Z",
+       "allDay": null,
+       "where": "MyMi / Bucks App",
+       "title": "Bucks vs 76ers"
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "Minnesota Timberwolves",
+     "short": "Timberwolves",
+     "abbr": "MIN",
+     "color": "266092",
+     "games": 51,
+     "next": [
+      {
+       "start": "2026-12-26T01:00:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Timberwolves vs Thunder"
+      },
+      {
+       "start": "2026-12-28T01:30:00.000Z",
+       "allDay": null,
+       "where": "DAZN MIN",
+       "title": "Timberwolves @ Warriors"
+      },
+      {
+       "start": "2026-12-29T03:30:00.000Z",
+       "allDay": null,
+       "where": "DAZN MIN / NBC",
+       "title": "Timberwolves @ Nuggets"
+      },
+      {
+       "start": "2026-12-31T21:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Timberwolves vs Nuggets"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "New Orleans Pelicans",
+     "short": "Pelicans",
+     "abbr": "NO",
+     "color": "0a2240",
+     "games": 50,
+     "next": [
+      {
+       "start": "2026-12-26T23:00:00.000Z",
+       "allDay": null,
+       "where": "GCSEN / Pelicans.com",
+       "title": "Pelicans @ Nets"
+      },
+      {
+       "start": "2026-12-29T00:30:00.000Z",
+       "allDay": null,
+       "where": "GCSEN / Pelicans.com",
+       "title": "Pelicans @ Raptors"
+      },
+      {
+       "start": "2026-12-31T00:00:00.000Z",
+       "allDay": null,
+       "where": "GCSEN / Pelicans.com",
+       "title": "Pelicans @ Pistons"
+      },
+      {
+       "start": "2027-01-01T01:00:00.000Z",
+       "allDay": null,
+       "where": "GCSEN / Pelicans.com",
+       "title": "Pelicans vs Lakers"
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "New York Knicks",
+     "short": "Knicks",
+     "abbr": "NY",
+     "color": "1d428a",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-25T17:00:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Knicks vs Spurs"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually MSG Network",
+       "title": "Knicks vs Nets"
+      },
+      {
+       "start": "2026-12-31T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually MSG Network",
+       "title": "Knicks @ Jazz"
+      },
+      {
+       "start": "2027-01-01T02:00:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Knicks @ Suns"
+      }
+     ]
+    },
+    {
+     "id": "25",
+     "name": "Oklahoma City Thunder",
+     "short": "Thunder",
+     "abbr": "OKC",
+     "color": "007ac1",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-26T01:00:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Thunder @ Timberwolves"
+      },
+      {
+       "start": "2026-12-27T20:30:00.000Z",
+       "allDay": null,
+       "where": "KSBI / Thunder App",
+       "title": "Thunder @ Rockets"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "KSBI / Thunder App",
+       "title": "Thunder vs Bucks"
+      },
+      {
+       "start": "2027-01-01T01:00:00.000Z",
+       "allDay": null,
+       "where": "KSBI / Thunder App",
+       "title": "Thunder vs Heat"
+      }
+     ]
+    },
+    {
+     "id": "19",
+     "name": "Orlando Magic",
+     "short": "Magic",
+     "abbr": "ORL",
+     "color": "0150b5",
+     "games": 53,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually MagicTV 27",
+       "title": "Magic vs Raptors"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually MagicTV 27",
+       "title": "Magic vs Bucks"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually MagicTV 27",
+       "title": "Magic @ Hornets"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "usually MagicTV 27",
+       "title": "Magic @ Pacers"
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "Philadelphia 76ers",
+     "short": "76ers",
+     "abbr": "PHI",
+     "color": "1d428a",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-25T22:00:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "76ers @ Lakers"
+      },
+      {
+       "start": "2026-12-28T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Philadelphia",
+       "title": "76ers @ Clippers"
+      },
+      {
+       "start": "2026-12-30T03:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Philadelphia",
+       "title": "76ers @ Kings"
+      },
+      {
+       "start": "2026-12-31T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Philadelphia",
+       "title": "76ers @ Suns"
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "Phoenix Suns",
+     "short": "Suns",
+     "abbr": "PHX",
+     "color": "29127a",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "Suns Live / NBA TV",
+       "title": "Suns @ Mavericks"
+      },
+      {
+       "start": "2026-12-29T02:00:00.000Z",
+       "allDay": null,
+       "where": "Arizona's Family CBS5 / Suns Live",
+       "title": "Suns vs Warriors"
+      },
+      {
+       "start": "2026-12-31T02:00:00.000Z",
+       "allDay": null,
+       "where": "Suns Live / Arizona's Family 3TV",
+       "title": "Suns vs 76ers"
+      },
+      {
+       "start": "2027-01-01T02:00:00.000Z",
+       "allDay": null,
+       "where": "Arizona's Family 3TV / NBA TV",
+       "title": "Suns vs Knicks"
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "Portland Trail Blazers",
+     "short": "Trail Blazers",
+     "abbr": "POR",
+     "color": "e03a3e",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-26T18:00:00.000Z",
+       "allDay": null,
+       "where": "KUNP 16 / BlazerVision",
+       "title": "Trail Blazers @ Wizards"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "BlazerVision",
+       "title": "Trail Blazers @ Pistons"
+      },
+      {
+       "start": "2026-12-30T03:00:00.000Z",
+       "allDay": null,
+       "where": "KUNP 16 / BlazerVision",
+       "title": "Trail Blazers vs Nets"
+      },
+      {
+       "start": "2027-01-03T03:00:00.000Z",
+       "allDay": null,
+       "where": "KUNP 16 / NBA TV",
+       "title": "Trail Blazers vs Celtics"
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "Sacramento Kings",
+     "short": "Kings",
+     "abbr": "SAC",
+     "color": "5a2d81",
+     "games": 53,
+     "next": [
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports California",
+       "title": "Kings vs Jazz"
+      },
+      {
+       "start": "2026-12-30T03:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports California",
+       "title": "Kings vs 76ers"
+      },
+      {
+       "start": "2026-12-31T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports California",
+       "title": "Kings vs Nets"
+      },
+      {
+       "start": "2027-01-03T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports California",
+       "title": "Kings @ Suns"
+      }
+     ]
+    },
+    {
+     "id": "24",
+     "name": "San Antonio Spurs",
+     "short": "Spurs",
+     "abbr": "SA",
+     "color": "000000",
+     "games": 50,
+     "next": [
+      {
+       "start": "2026-12-25T17:00:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Spurs @ Knicks"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN SAS",
+       "title": "Spurs vs Hawks"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN SAS",
+       "title": "Spurs @ Grizzlies"
+      },
+      {
+       "start": "2026-12-31T18:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN SAS / NBA TV",
+       "title": "Spurs @ Hornets"
+      }
+     ]
+    },
+    {
+     "id": "28",
+     "name": "Toronto Raptors",
+     "short": "Raptors",
+     "abbr": "TOR",
+     "color": "d91244",
+     "games": 52,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet",
+       "title": "Raptors @ Magic"
+      },
+      {
+       "start": "2026-12-29T00:30:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet",
+       "title": "Raptors vs Pelicans"
+      },
+      {
+       "start": "2026-12-31T00:30:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Raptors vs Wizards"
+      },
+      {
+       "start": "2027-01-02T00:30:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet",
+       "title": "Raptors vs Clippers"
+      }
+     ]
+    },
+    {
+     "id": "26",
+     "name": "Utah Jazz",
+     "short": "Jazz",
+     "abbr": "UTAH",
+     "color": "4e008e",
+     "games": 51,
+     "next": [
+      {
+       "start": "2026-12-26T22:00:00.000Z",
+       "allDay": null,
+       "where": "KJZZ-TV / Jazz+",
+       "title": "Jazz vs Pacers"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "KJZZ-TV / Jazz+",
+       "title": "Jazz @ Kings"
+      },
+      {
+       "start": "2026-12-31T02:00:00.000Z",
+       "allDay": null,
+       "where": "KJZZ-TV / Jazz+",
+       "title": "Jazz vs Knicks"
+      },
+      {
+       "start": "2027-01-02T02:30:00.000Z",
+       "allDay": null,
+       "where": "KJZZ-TV / Jazz+",
+       "title": "Jazz vs Celtics"
+      }
+     ]
+    },
+    {
+     "id": "27",
+     "name": "Washington Wizards",
+     "short": "Wizards",
+     "abbr": "WSH",
+     "color": "e31837",
+     "games": 51,
+     "next": [
+      {
+       "start": "2026-12-26T18:00:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network",
+       "title": "Wizards vs Trail Blazers"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network",
+       "title": "Wizards @ Cavaliers"
+      },
+      {
+       "start": "2026-12-31T00:30:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network / NBA TV",
+       "title": "Wizards @ Raptors"
+      },
+      {
+       "start": "2027-01-01T22:00:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network / NBA TV",
+       "title": "Wizards vs Spurs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mlb",
+   "name": "MLB",
+   "updated": "2026-12-24T16:54:25.277Z",
+   "teams": [
+    {
+     "id": "29",
+     "name": "Arizona Diamondbacks",
+     "short": "Diamondbacks",
+     "abbr": "ARI",
+     "color": "aa182c",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Diamondbacks @ Giants"
+      },
+      {
+       "start": "2027-02-19T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Diamondbacks vs Rockies"
+      },
+      {
+       "start": "2027-02-20T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Diamondbacks @ Padres"
+      },
+      {
+       "start": "2027-02-21T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Diamondbacks @ Athletics"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "Athletics",
+     "short": "Athletics",
+     "abbr": "ATH",
+     "color": "003831",
+     "games": 193,
+     "next": [
+      {
+       "start": "2027-02-19T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Athletics vs Cubs"
+      },
+      {
+       "start": "2027-02-20T19:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Athletics @ Rangers"
+      },
+      {
+       "start": "2027-02-21T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Athletics vs Diamondbacks"
+      },
+      {
+       "start": "2027-02-22T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Athletics vs Rockies"
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "Atlanta Braves",
+     "short": "Braves",
+     "abbr": "ATL",
+     "color": "0c2340",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Braves @ Orioles"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Braves @ Yankees"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Braves vs Cardinals"
+      },
+      {
+       "start": "2027-02-22T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Braves vs Rays"
+      }
+     ]
+    },
+    {
+     "id": "1",
+     "name": "Baltimore Orioles",
+     "short": "Orioles",
+     "abbr": "BAL",
+     "color": "df4601",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Orioles vs Braves"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Orioles @ Twins"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "Orioles @ Rays"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Orioles vs Pirates"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "Boston Red Sox",
+     "short": "Red Sox",
+     "abbr": "BOS",
+     "color": "0d2b56",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Red Sox @ Rays"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "Red Sox vs Twins"
+      },
+      {
+       "start": "2027-02-22T05:00:00.000Z",
+       "allDay": "2027-02-22",
+       "where": "",
+       "title": "Red Sox vs Cardinals"
+      },
+      {
+       "start": "2027-02-22T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Red Sox @ Orioles"
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "Chicago Cubs",
+     "short": "Cubs",
+     "abbr": "CHC",
+     "color": "0e3386",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Cubs @ Athletics"
+      },
+      {
+       "start": "2027-02-20T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Cubs vs Reds"
+      },
+      {
+       "start": "2027-02-21T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Cubs vs Padres"
+      },
+      {
+       "start": "2027-02-22T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Cubs @ Diamondbacks"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "Chicago White Sox",
+     "short": "White Sox",
+     "abbr": "CHW",
+     "color": "000000",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "White Sox @ Dodgers"
+      },
+      {
+       "start": "2027-02-20T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "White Sox @ Brewers"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "White Sox @ Guardians"
+      },
+      {
+       "start": "2027-02-21T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "White Sox vs Reds"
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "Cincinnati Reds",
+     "short": "Reds",
+     "abbr": "CIN",
+     "color": "c6011f",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T05:00:00.000Z",
+       "allDay": "2027-02-19",
+       "where": "",
+       "title": "Reds vs Guardians"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Reds vs Giants"
+      },
+      {
+       "start": "2027-02-20T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Reds @ Cubs"
+      },
+      {
+       "start": "2027-02-21T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Reds @ White Sox"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "Cleveland Guardians",
+     "short": "Guardians",
+     "abbr": "CLE",
+     "color": "002b5c",
+     "games": 193,
+     "next": [
+      {
+       "start": "2027-02-19T05:00:00.000Z",
+       "allDay": "2027-02-19",
+       "where": "",
+       "title": "Guardians @ Reds"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Guardians @ Angels"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "Guardians vs White Sox"
+      },
+      {
+       "start": "2027-02-22T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Guardians @ Rangers"
+      }
+     ]
+    },
+    {
+     "id": "27",
+     "name": "Colorado Rockies",
+     "short": "Rockies",
+     "abbr": "COL",
+     "color": "33006f",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rockies @ Diamondbacks"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Rockies vs Mariners"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "Rockies vs Brewers"
+      },
+      {
+       "start": "2027-02-22T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rockies @ Athletics"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "Detroit Tigers",
+     "short": "Tigers",
+     "abbr": "DET",
+     "color": "0a2240",
+     "games": 193,
+     "next": [
+      {
+       "start": "2027-02-19T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tigers vs Phillies"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tigers @ Pirates"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tigers vs Blue Jays"
+      },
+      {
+       "start": "2027-02-22T23:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tigers @ Yankees"
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "Houston Astros",
+     "short": "Astros",
+     "abbr": "HOU",
+     "color": "002d62",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T23:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Astros vs Nationals"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Astros @ Cardinals"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Astros vs Marlins"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Astros @ Nationals"
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "Kansas City Royals",
+     "short": "Royals",
+     "abbr": "KC",
+     "color": "004687",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T19:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Royals vs Rangers"
+      },
+      {
+       "start": "2027-02-20T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Royals @ Dodgers"
+      },
+      {
+       "start": "2027-02-21T19:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Royals vs Angels"
+      },
+      {
+       "start": "2027-02-22T05:00:00.000Z",
+       "allDay": "2027-02-22",
+       "where": "",
+       "title": "Royals @ Reds"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "Los Angeles Angels",
+     "short": "Angels",
+     "abbr": "LAA",
+     "color": "ba0021",
+     "games": 195,
+     "next": [
+      {
+       "start": "2027-02-19T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Angels @ Brewers"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Angels vs Guardians"
+      },
+      {
+       "start": "2027-02-21T19:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Angels @ Royals"
+      },
+      {
+       "start": "2027-02-22T05:00:00.000Z",
+       "allDay": "2027-02-22",
+       "where": "",
+       "title": "Angels vs Dodgers"
+      }
+     ]
+    },
+    {
+     "id": "19",
+     "name": "Los Angeles Dodgers",
+     "short": "Dodgers",
+     "abbr": "LAD",
+     "color": "005a9c",
+     "games": 195,
+     "next": [
+      {
+       "start": "2027-02-19T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dodgers vs White Sox"
+      },
+      {
+       "start": "2027-02-20T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dodgers vs Royals"
+      },
+      {
+       "start": "2027-02-21T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dodgers @ Mariners"
+      },
+      {
+       "start": "2027-02-22T05:00:00.000Z",
+       "allDay": "2027-02-22",
+       "where": "",
+       "title": "Dodgers @ Angels"
+      }
+     ]
+    },
+    {
+     "id": "28",
+     "name": "Miami Marlins",
+     "short": "Marlins",
+     "abbr": "MIA",
+     "color": "00a3e0",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Marlins @ Mets"
+      },
+      {
+       "start": "2027-02-19T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Marlins vs Cardinals"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Marlins @ Astros"
+      },
+      {
+       "start": "2027-02-21T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Marlins vs Mets"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "Milwaukee Brewers",
+     "short": "Brewers",
+     "abbr": "MIL",
+     "color": "13294b",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Brewers vs Angels"
+      },
+      {
+       "start": "2027-02-20T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Brewers vs White Sox"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "Brewers @ Rockies"
+      },
+      {
+       "start": "2027-02-22T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Brewers vs Rangers"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "Minnesota Twins",
+     "short": "Twins",
+     "abbr": "MIN",
+     "color": "031f40",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T23:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Twins vs Rays"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Twins vs Orioles"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "Twins @ Red Sox"
+      },
+      {
+       "start": "2027-02-22T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Twins vs Phillies"
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "New York Mets",
+     "short": "Mets",
+     "abbr": "NYM",
+     "color": "002d72",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mets vs Marlins"
+      },
+      {
+       "start": "2027-02-20T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mets vs Nationals"
+      },
+      {
+       "start": "2027-02-21T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mets @ Marlins"
+      },
+      {
+       "start": "2027-02-22T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mets @ Astros"
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "New York Yankees",
+     "short": "Yankees",
+     "abbr": "NYY",
+     "color": "132448",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T18:07:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Yankees @ Blue Jays"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Yankees vs Braves"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Yankees @ Phillies"
+      },
+      {
+       "start": "2027-02-22T23:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Yankees vs Tigers"
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "Philadelphia Phillies",
+     "short": "Phillies",
+     "abbr": "PHI",
+     "color": "e81828",
+     "games": 193,
+     "next": [
+      {
+       "start": "2027-02-19T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Phillies @ Tigers"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Phillies vs Blue Jays"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Phillies vs Yankees"
+      },
+      {
+       "start": "2027-02-22T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Phillies @ Twins"
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "Pittsburgh Pirates",
+     "short": "Pirates",
+     "abbr": "PIT",
+     "color": "000000",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Pirates vs Blue Jays"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Pirates vs Tigers"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Pirates @ Orioles"
+      },
+      {
+       "start": "2027-02-22T18:07:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Pirates @ Blue Jays"
+      }
+     ]
+    },
+    {
+     "id": "25",
+     "name": "San Diego Padres",
+     "short": "Padres",
+     "abbr": "SD",
+     "color": "2f241d",
+     "games": 193,
+     "next": [
+      {
+       "start": "2027-02-19T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Padres @ Mariners"
+      },
+      {
+       "start": "2027-02-20T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Padres vs Diamondbacks"
+      },
+      {
+       "start": "2027-02-21T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Padres @ Cubs"
+      },
+      {
+       "start": "2027-02-22T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Padres vs Giants"
+      }
+     ]
+    },
+    {
+     "id": "26",
+     "name": "San Francisco Giants",
+     "short": "Giants",
+     "abbr": "SF",
+     "color": "000000",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Giants vs Diamondbacks"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Giants @ Reds"
+      },
+      {
+       "start": "2027-02-21T19:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Giants vs Rangers"
+      },
+      {
+       "start": "2027-02-22T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Giants @ Padres"
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "Seattle Mariners",
+     "short": "Mariners",
+     "abbr": "SEA",
+     "color": "005c5c",
+     "games": 193,
+     "next": [
+      {
+       "start": "2027-02-19T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mariners vs Padres"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Mariners @ Rockies"
+      },
+      {
+       "start": "2027-02-21T20:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mariners vs Dodgers"
+      },
+      {
+       "start": "2027-02-22T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mariners @ White Sox"
+      }
+     ]
+    },
+    {
+     "id": "24",
+     "name": "St. Louis Cardinals",
+     "short": "Cardinals",
+     "abbr": "STL",
+     "color": "be0a14",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Cardinals @ Marlins"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Cardinals vs Astros"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Cardinals @ Braves"
+      },
+      {
+       "start": "2027-02-22T05:00:00.000Z",
+       "allDay": "2027-02-22",
+       "where": "",
+       "title": "Cardinals @ Red Sox"
+      }
+     ]
+    },
+    {
+     "id": "30",
+     "name": "Tampa Bay Rays",
+     "short": "Rays",
+     "abbr": "TB",
+     "color": "092c5c",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T23:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rays @ Twins"
+      },
+      {
+       "start": "2027-02-20T05:00:00.000Z",
+       "allDay": "2027-02-20",
+       "where": "",
+       "title": "Rays vs Red Sox"
+      },
+      {
+       "start": "2027-02-21T05:00:00.000Z",
+       "allDay": "2027-02-21",
+       "where": "",
+       "title": "Rays vs Orioles"
+      },
+      {
+       "start": "2027-02-22T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rays @ Braves"
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "Texas Rangers",
+     "short": "Rangers",
+     "abbr": "TEX",
+     "color": "003278",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T19:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rangers @ Royals"
+      },
+      {
+       "start": "2027-02-20T19:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rangers vs Athletics"
+      },
+      {
+       "start": "2027-02-21T19:35:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rangers @ Giants"
+      },
+      {
+       "start": "2027-02-22T20:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Rangers vs Guardians"
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "Toronto Blue Jays",
+     "short": "Blue Jays",
+     "abbr": "TOR",
+     "color": "134a8e",
+     "games": 192,
+     "next": [
+      {
+       "start": "2027-02-19T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Blue Jays @ Pirates"
+      },
+      {
+       "start": "2027-02-19T18:07:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Blue Jays vs Yankees"
+      },
+      {
+       "start": "2027-02-20T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Blue Jays @ Phillies"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Blue Jays @ Tigers"
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "Washington Nationals",
+     "short": "Nationals",
+     "abbr": "WSH",
+     "color": "ab0003",
+     "games": 194,
+     "next": [
+      {
+       "start": "2027-02-19T23:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Nationals @ Astros"
+      },
+      {
+       "start": "2027-02-20T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Nationals @ Mets"
+      },
+      {
+       "start": "2027-02-21T18:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Nationals vs Astros"
+      },
+      {
+       "start": "2027-02-22T18:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Nationals @ Marlins"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nhl",
+   "name": "NHL",
+   "updated": "2026-12-24T16:54:25.277Z",
+   "teams": [
+    {
+     "id": "25",
+     "name": "Anaheim Ducks",
+     "short": "Ducks",
+     "abbr": "ANA",
+     "color": "fc4c02",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "KTTV / Prime Video (Local)",
+       "title": "Ducks vs Avalanche"
+      },
+      {
+       "start": "2026-12-30T03:00:00.000Z",
+       "allDay": null,
+       "where": "KCOP / Prime Video (Local)",
+       "title": "Ducks vs Maple Leafs"
+      },
+      {
+       "start": "2027-01-01T21:00:00.000Z",
+       "allDay": null,
+       "where": "KCOP / Prime Video (Local)",
+       "title": "Ducks vs Devils"
+      },
+      {
+       "start": "2027-01-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "KCOP / Prime Video (Local)",
+       "title": "Ducks vs Flyers"
+      }
+     ]
+    },
+    {
+     "id": "1",
+     "name": "Boston Bruins",
+     "short": "Bruins",
+     "abbr": "BOS",
+     "color": "231f20",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "NESN",
+       "title": "Bruins vs Islanders"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "NESN",
+       "title": "Bruins @ Devils"
+      },
+      {
+       "start": "2026-12-31T00:30:00.000Z",
+       "allDay": null,
+       "where": "NESN",
+       "title": "Bruins vs Oilers"
+      },
+      {
+       "start": "2027-01-01T20:00:00.000Z",
+       "allDay": null,
+       "where": "NESN",
+       "title": "Bruins @ Blackhawks"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "name": "Buffalo Sabres",
+     "short": "Sabres",
+     "abbr": "BUF",
+     "color": "00468b",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSGB",
+       "title": "Sabres vs Devils"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSGB",
+       "title": "Sabres vs Red Wings"
+      },
+      {
+       "start": "2026-12-31T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSGB",
+       "title": "Sabres @ Panthers"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSGB",
+       "title": "Sabres @ Lightning"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "Calgary Flames",
+     "short": "Flames",
+     "abbr": "CGY",
+     "color": "dd1a32",
+     "games": 46,
+     "next": [
+      {
+       "start": "2026-12-27T03:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Flames vs Canucks"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Flames vs Sharks"
+      },
+      {
+       "start": "2027-01-01T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Flames vs Jets"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Flames @ Jets"
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "name": "Carolina Hurricanes",
+     "short": "Hurricanes",
+     "abbr": "CAR",
+     "color": "e30426",
+     "games": 48,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "CARNHL / WRAL-TV",
+       "title": "Hurricanes vs Penguins"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "CARNHL",
+       "title": "Hurricanes vs Lightning"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "CARNHL",
+       "title": "Hurricanes @ Penguins"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "CARNHL",
+       "title": "Hurricanes @ Red Wings"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "Chicago Blackhawks",
+     "short": "Blackhawks",
+     "abbr": "CHI",
+     "color": "e31937",
+     "games": 48,
+     "next": [
+      {
+       "start": "2026-12-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "CHSN",
+       "title": "Blackhawks vs Flyers"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "CHSN",
+       "title": "Blackhawks vs Golden Knights"
+      },
+      {
+       "start": "2027-01-01T20:00:00.000Z",
+       "allDay": null,
+       "where": "CHSN",
+       "title": "Blackhawks vs Bruins"
+      },
+      {
+       "start": "2027-01-03T01:00:00.000Z",
+       "allDay": null,
+       "where": "CHSN",
+       "title": "Blackhawks @ Stars"
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "Colorado Avalanche",
+     "short": "Avalanche",
+     "abbr": "COL",
+     "color": "860038",
+     "games": 48,
+     "next": [
+      {
+       "start": "2026-12-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "Altitude 2 Sports",
+       "title": "Avalanche @ Ducks"
+      },
+      {
+       "start": "2026-12-30T02:00:00.000Z",
+       "allDay": null,
+       "where": "Altitude Sports / KTVD-TV (My20)",
+       "title": "Avalanche vs Blues"
+      },
+      {
+       "start": "2026-12-31T23:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Avalanche @ Mammoth"
+      },
+      {
+       "start": "2027-01-03T03:00:00.000Z",
+       "allDay": null,
+       "where": "Altitude Sports",
+       "title": "Avalanche @ Golden Knights"
+      }
+     ]
+    },
+    {
+     "id": "29",
+     "name": "Columbus Blue Jackets",
+     "short": "Blue Jackets",
+     "abbr": "CBJ",
+     "color": "002d62",
+     "games": 48,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "CBJNHL",
+       "title": "Blue Jackets @ Capitals"
+      },
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "CBJNHL",
+       "title": "Blue Jackets vs Oilers"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "CBJNHL",
+       "title": "Blue Jackets @ Canadiens"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "CBJNHL",
+       "title": "Blue Jackets vs Capitals"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "Dallas Stars",
+     "short": "Stars",
+     "abbr": "DAL",
+     "color": "20864c",
+     "games": 48,
+     "next": [
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video (Local)",
+       "title": "Stars @ Canadiens"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video (Local)",
+       "title": "Stars @ Senators"
+      },
+      {
+       "start": "2027-01-01T02:00:00.000Z",
+       "allDay": null,
+       "where": "KDFI / Prime Video (Local)",
+       "title": "Stars vs Rangers"
+      },
+      {
+       "start": "2027-01-03T01:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video (Local)",
+       "title": "Stars vs Blackhawks"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "Detroit Red Wings",
+     "short": "Red Wings",
+     "abbr": "DET",
+     "color": "e30526",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "DSN",
+       "title": "Red Wings @ Predators"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "DSN",
+       "title": "Red Wings @ Sabres"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "DSN",
+       "title": "Red Wings @ Rangers"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "DSN",
+       "title": "Red Wings vs Hurricanes"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "Edmonton Oilers",
+     "short": "Oilers",
+     "abbr": "EDM",
+     "color": "00205b",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Oilers @ Blue Jackets"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Oilers @ Capitals"
+      },
+      {
+       "start": "2026-12-31T00:30:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Oilers @ Bruins"
+      },
+      {
+       "start": "2027-01-02T20:30:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet West",
+       "title": "Oilers @ Red Wings"
+      }
+     ]
+    },
+    {
+     "id": "26",
+     "name": "Florida Panthers",
+     "short": "Panthers",
+     "abbr": "FLA",
+     "color": "e51937",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-26T23:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Panthers vs Lightning"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Panthers vs Predators"
+      },
+      {
+       "start": "2026-12-31T00:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Panthers vs Sabres"
+      },
+      {
+       "start": "2027-01-01T19:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Panthers @ Predators"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "Los Angeles Kings",
+     "short": "Kings",
+     "abbr": "LA",
+     "color": "121212",
+     "games": 49,
+     "next": [
+      {
+       "start": "2026-12-27T03:00:00.000Z",
+       "allDay": null,
+       "where": "ABTV",
+       "title": "Kings vs Mammoth"
+      },
+      {
+       "start": "2026-12-29T02:30:00.000Z",
+       "allDay": null,
+       "where": "ABTV",
+       "title": "Kings @ Canucks"
+      },
+      {
+       "start": "2026-12-31T03:00:00.000Z",
+       "allDay": null,
+       "where": "ABTV",
+       "title": "Kings vs Maple Leafs"
+      },
+      {
+       "start": "2027-01-03T02:00:00.000Z",
+       "allDay": null,
+       "where": "ABTV",
+       "title": "Kings vs Devils"
+      }
+     ]
+    },
+    {
+     "id": "30",
+     "name": "Minnesota Wild",
+     "short": "Wild",
+     "abbr": "MIN",
+     "color": "124734",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "MINNHL",
+       "title": "Wild vs Jets"
+      },
+      {
+       "start": "2026-12-28T19:00:00.000Z",
+       "allDay": null,
+       "where": "MINNHL",
+       "title": "Wild vs Golden Knights"
+      },
+      {
+       "start": "2027-01-01T23:00:00.000Z",
+       "allDay": null,
+       "where": "MINNHL / NHL Network",
+       "title": "Wild @ Penguins"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "MINNHL",
+       "title": "Wild vs Blues"
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "name": "Montreal Canadiens",
+     "short": "Canadiens",
+     "abbr": "MTL",
+     "color": "c41230",
+     "games": 46,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN2",
+       "title": "Canadiens vs Maple Leafs"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN2",
+       "title": "Canadiens vs Stars"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN2",
+       "title": "Canadiens vs Blue Jackets"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN2",
+       "title": "Canadiens @ Lightning"
+      }
+     ]
+    },
+    {
+     "id": "27",
+     "name": "Nashville Predators",
+     "short": "Predators",
+     "abbr": "NSH",
+     "color": "fdba31",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Predators vs Red Wings"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Predators @ Panthers"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Predators @ Lightning"
+      },
+      {
+       "start": "2027-01-01T19:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Predators vs Panthers"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "New Jersey Devils",
+     "short": "Devils",
+     "abbr": "NJ",
+     "color": "e30b2b",
+     "games": 46,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSG",
+       "title": "Devils @ Sabres"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSGSN",
+       "title": "Devils vs Bruins"
+      },
+      {
+       "start": "2026-12-30T02:00:00.000Z",
+       "allDay": null,
+       "where": "MSGSN",
+       "title": "Devils @ Mammoth"
+      },
+      {
+       "start": "2027-01-01T21:00:00.000Z",
+       "allDay": null,
+       "where": "MSGSN",
+       "title": "Devils @ Ducks"
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "name": "New York Islanders",
+     "short": "Islanders",
+     "abbr": "NYI",
+     "color": "00529b",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSGSN",
+       "title": "Islanders @ Bruins"
+      },
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSG2",
+       "title": "Islanders vs Senators"
+      },
+      {
+       "start": "2026-12-30T21:00:00.000Z",
+       "allDay": null,
+       "where": "MSGSN",
+       "title": "Islanders vs Capitals"
+      },
+      {
+       "start": "2027-01-03T03:00:00.000Z",
+       "allDay": null,
+       "where": "MSGSN",
+       "title": "Islanders @ Kraken"
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "name": "New York Rangers",
+     "short": "Rangers",
+     "abbr": "NYR",
+     "color": "0056ae",
+     "games": 46,
+     "next": [
+      {
+       "start": "2026-12-27T22:00:00.000Z",
+       "allDay": null,
+       "where": "MSG2",
+       "title": "Rangers @ Blues"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "MSG",
+       "title": "Rangers vs Red Wings"
+      },
+      {
+       "start": "2027-01-01T02:00:00.000Z",
+       "allDay": null,
+       "where": "MSGSN",
+       "title": "Rangers @ Stars"
+      },
+      {
+       "start": "2027-01-03T23:00:00.000Z",
+       "allDay": null,
+       "where": "MSG",
+       "title": "Rangers vs Blue Jackets"
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "Ottawa Senators",
+     "short": "Senators",
+     "abbr": "OTT",
+     "color": "dd1a32",
+     "games": 46,
+     "next": [
+      {
+       "start": "2026-12-28T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN5",
+       "title": "Senators @ Islanders"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN5",
+       "title": "Senators vs Stars"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN5",
+       "title": "Senators vs Penguins"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN5",
+       "title": "Senators @ Capitals"
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "name": "Philadelphia Flyers",
+     "short": "Flyers",
+     "abbr": "PHI",
+     "color": "fe5823",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Philadelphia",
+       "title": "Flyers @ Blackhawks"
+      },
+      {
+       "start": "2026-12-30T02:40:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Philadelphia",
+       "title": "Flyers @ Kraken"
+      },
+      {
+       "start": "2027-01-01T21:00:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Philadelphia",
+       "title": "Flyers @ Sharks"
+      },
+      {
+       "start": "2027-01-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Philadelphia",
+       "title": "Flyers @ Ducks"
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "Pittsburgh Penguins",
+     "short": "Penguins",
+     "abbr": "PIT",
+     "color": "000000",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually SportsNet Pittsburgh",
+       "title": "Penguins @ Hurricanes"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually SportsNet Pittsburgh",
+       "title": "Penguins vs Hurricanes"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "usually SportsNet Pittsburgh",
+       "title": "Penguins @ Senators"
+      },
+      {
+       "start": "2027-01-01T23:00:00.000Z",
+       "allDay": null,
+       "where": "NHL Network",
+       "title": "Penguins vs Wild"
+      }
+     ]
+    },
+    {
+     "id": "18",
+     "name": "San Jose Sharks",
+     "short": "Sharks",
+     "abbr": "SJ",
+     "color": "00788a",
+     "games": 44,
+     "next": [
+      {
+       "start": "2026-12-27T03:00:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Bay Area",
+       "title": "Sharks vs Golden Knights"
+      },
+      {
+       "start": "2026-12-29T01:00:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Bay Area",
+       "title": "Sharks @ Jets"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Bay Area",
+       "title": "Sharks @ Flames"
+      },
+      {
+       "start": "2027-01-01T21:00:00.000Z",
+       "allDay": null,
+       "where": "NBC Sports Bay Area",
+       "title": "Sharks vs Flyers"
+      }
+     ]
+    },
+    {
+     "id": "124292",
+     "name": "Seattle Kraken",
+     "short": "Kraken",
+     "abbr": "SEA",
+     "color": "000d33",
+     "games": 48,
+     "next": [
+      {
+       "start": "2026-12-30T02:40:00.000Z",
+       "allDay": null,
+       "where": "KONG / Prime Video (Local)",
+       "title": "Kraken vs Flyers"
+      },
+      {
+       "start": "2026-12-31T02:30:00.000Z",
+       "allDay": null,
+       "where": "KONG / Prime Video (Local)",
+       "title": "Kraken @ Canucks"
+      },
+      {
+       "start": "2027-01-03T03:00:00.000Z",
+       "allDay": null,
+       "where": "KONG / Prime Video (Local)",
+       "title": "Kraken vs Islanders"
+      },
+      {
+       "start": "2027-01-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "KONG / Prime Video (Local)",
+       "title": "Kraken vs Canucks"
+      }
+     ]
+    },
+    {
+     "id": "19",
+     "name": "St. Louis Blues",
+     "short": "Blues",
+     "abbr": "STL",
+     "color": "0070b9",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T22:00:00.000Z",
+       "allDay": null,
+       "where": "Blues App / BN+",
+       "title": "Blues vs Rangers"
+      },
+      {
+       "start": "2026-12-30T02:00:00.000Z",
+       "allDay": null,
+       "where": "Blues App / BN+",
+       "title": "Blues @ Avalanche"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "Blues App / BN+",
+       "title": "Blues @ Golden Knights"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "Blues App / BN+",
+       "title": "Blues @ Wild"
+      }
+     ]
+    },
+    {
+     "id": "20",
+     "name": "Tampa Bay Lightning",
+     "short": "Lightning",
+     "abbr": "TB",
+     "color": "003e7e",
+     "games": 47,
+     "next": [
+      {
+       "start": "2026-12-26T23:00:00.000Z",
+       "allDay": null,
+       "where": "The Spot - MTN",
+       "title": "Lightning @ Panthers"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "The Spot - MTN",
+       "title": "Lightning @ Hurricanes"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": null,
+       "where": "The Spot - MTN",
+       "title": "Lightning vs Predators"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "The Spot - MTN",
+       "title": "Lightning vs Canadiens"
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "Toronto Maple Leafs",
+     "short": "Maple Leafs",
+     "abbr": "TOR",
+     "color": "003e7e",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN4",
+       "title": "Maple Leafs @ Canadiens"
+      },
+      {
+       "start": "2026-12-30T03:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN4",
+       "title": "Maple Leafs @ Ducks"
+      },
+      {
+       "start": "2026-12-31T03:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN4",
+       "title": "Maple Leafs @ Kings"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN4",
+       "title": "Maple Leafs @ Sharks"
+      }
+     ]
+    },
+    {
+     "id": "129764",
+     "name": "Utah Mammoth",
+     "short": "Mammoth",
+     "abbr": "UTAH",
+     "color": "000000",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T03:00:00.000Z",
+       "allDay": null,
+       "where": "Utah 16 / Mammoth+",
+       "title": "Mammoth @ Kings"
+      },
+      {
+       "start": "2026-12-30T02:00:00.000Z",
+       "allDay": null,
+       "where": "Utah 16 / Mammoth+",
+       "title": "Mammoth vs Devils"
+      },
+      {
+       "start": "2026-12-31T23:00:00.000Z",
+       "allDay": null,
+       "where": "TNT / HBO Max",
+       "title": "Mammoth vs Avalanche"
+      },
+      {
+       "start": "2027-01-03T03:00:00.000Z",
+       "allDay": null,
+       "where": "Utah 16 / Mammoth+",
+       "title": "Mammoth vs Canucks"
+      }
+     ]
+    },
+    {
+     "id": "22",
+     "name": "Vancouver Canucks",
+     "short": "Canucks",
+     "abbr": "VAN",
+     "color": "003e7e",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T03:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet Pacific",
+       "title": "Canucks @ Flames"
+      },
+      {
+       "start": "2026-12-29T02:30:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet Pacific",
+       "title": "Canucks vs Kings"
+      },
+      {
+       "start": "2026-12-31T02:30:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet Pacific",
+       "title": "Canucks vs Kraken"
+      },
+      {
+       "start": "2027-01-03T03:00:00.000Z",
+       "allDay": null,
+       "where": "usually Sportsnet Pacific",
+       "title": "Canucks @ Mammoth"
+      }
+     ]
+    },
+    {
+     "id": "37",
+     "name": "Vegas Golden Knights",
+     "short": "Golden Knights",
+     "abbr": "VGK",
+     "color": "344043",
+     "games": 46,
+     "next": [
+      {
+       "start": "2026-12-27T03:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Golden Knights @ Sharks"
+      },
+      {
+       "start": "2026-12-28T19:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Golden Knights @ Wild"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Golden Knights @ Blackhawks"
+      },
+      {
+       "start": "2026-12-31T20:00:00.000Z",
+       "allDay": null,
+       "where": "Scripps Sports",
+       "title": "Golden Knights vs Blues"
+      }
+     ]
+    },
+    {
+     "id": "23",
+     "name": "Washington Capitals",
+     "short": "Capitals",
+     "abbr": "WSH",
+     "color": "d71830",
+     "games": 50,
+     "next": [
+      {
+       "start": "2026-12-27T01:00:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network",
+       "title": "Capitals vs Blue Jackets"
+      },
+      {
+       "start": "2026-12-29T00:00:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network",
+       "title": "Capitals vs Oilers"
+      },
+      {
+       "start": "2026-12-30T21:00:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network",
+       "title": "Capitals @ Islanders"
+      },
+      {
+       "start": "2026-12-31T19:00:00.000Z",
+       "allDay": null,
+       "where": "Monumental Sports Network",
+       "title": "Capitals @ Blue Jackets"
+      }
+     ]
+    },
+    {
+     "id": "28",
+     "name": "Winnipeg Jets",
+     "short": "Jets",
+     "abbr": "WPG",
+     "color": "002d62",
+     "games": 45,
+     "next": [
+      {
+       "start": "2026-12-27T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN3",
+       "title": "Jets @ Wild"
+      },
+      {
+       "start": "2026-12-29T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN3",
+       "title": "Jets vs Sharks"
+      },
+      {
+       "start": "2027-01-01T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN3",
+       "title": "Jets @ Flames"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually TSN3",
+       "title": "Jets vs Flames"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wnba",
+   "name": "WNBA",
+   "updated": "2026-12-24T16:54:25.277Z",
+   "teams": [
+    {
+     "id": "20",
+     "name": "Atlanta Dream",
+     "short": "Dream",
+     "abbr": "ATL",
+     "color": "e31837",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-08T17:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dream vs Fever"
+      },
+      {
+       "start": "2027-05-11T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dream vs Comets"
+      },
+      {
+       "start": "2027-05-14T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dream vs Sparks"
+      },
+      {
+       "start": "2027-05-16T16:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dream vs Valkyries"
+      }
+     ]
+    },
+    {
+     "id": "19",
+     "name": "Chicago Sky",
+     "short": "Sky",
+     "abbr": "CHI",
+     "color": "5091cd",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-09T21:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sky @ Mercury"
+      },
+      {
+       "start": "2027-05-12T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sky @ Aces"
+      },
+      {
+       "start": "2027-05-13T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sky @ Sparks"
+      },
+      {
+       "start": "2027-05-15T17:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sky @ Lynx"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "name": "Dallas Wings",
+     "short": "Wings",
+     "abbr": "DAL",
+     "color": "002b5c",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-08T19:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Wings @ Valkyries"
+      },
+      {
+       "start": "2027-05-14T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Wings @ Mercury"
+      },
+      {
+       "start": "2027-05-16T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Wings vs Aces"
+      },
+      {
+       "start": "2027-05-18T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Wings vs Mercury"
+      }
+     ]
+    },
+    {
+     "id": "129689",
+     "name": "Golden State Valkyries",
+     "short": "Valkyries",
+     "abbr": "GS",
+     "color": "b38fcf",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-08T19:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Valkyries vs Wings"
+      },
+      {
+       "start": "2027-05-11T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Valkyries vs Lynx"
+      },
+      {
+       "start": "2027-05-12T23:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Valkyries @ Tempo"
+      },
+      {
+       "start": "2027-05-14T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Valkyries @ Mystics"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "name": "Houston Comets",
+     "short": "Comets",
+     "abbr": "HOU",
+     "color": "ce0e2d",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-07T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Comets vs Liberty"
+      },
+      {
+       "start": "2027-05-09T19:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Comets @ Mystics"
+      },
+      {
+       "start": "2027-05-11T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Comets @ Dream"
+      },
+      {
+       "start": "2027-05-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Comets vs Fire"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "name": "Indiana Fever",
+     "short": "Fever",
+     "abbr": "IND",
+     "color": "002d62",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-08T17:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fever @ Dream"
+      },
+      {
+       "start": "2027-05-15T19:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fever vs Liberty"
+      },
+      {
+       "start": "2027-05-18T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fever @ Storm"
+      },
+      {
+       "start": "2027-05-20T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fever @ Fire"
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "name": "Las Vegas Aces",
+     "short": "Aces",
+     "abbr": "LV",
+     "color": "a7a8aa",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-09T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Aces vs Lynx"
+      },
+      {
+       "start": "2027-05-12T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Aces vs Sky"
+      },
+      {
+       "start": "2027-05-16T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Aces @ Wings"
+      },
+      {
+       "start": "2027-05-18T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Aces @ Comets"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "name": "Los Angeles Sparks",
+     "short": "Sparks",
+     "abbr": "LA",
+     "color": "552583",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-09T22:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sparks vs Storm"
+      },
+      {
+       "start": "2027-05-13T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sparks vs Sky"
+      },
+      {
+       "start": "2027-05-14T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sparks @ Dream"
+      },
+      {
+       "start": "2027-05-17T23:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sparks @ Tempo"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "name": "Minnesota Lynx",
+     "short": "Lynx",
+     "abbr": "MIN",
+     "color": "266092",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-09T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Lynx @ Aces"
+      },
+      {
+       "start": "2027-05-11T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Lynx @ Valkyries"
+      },
+      {
+       "start": "2027-05-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Lynx vs Storm"
+      },
+      {
+       "start": "2027-05-15T17:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Lynx vs Sky"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "name": "New York Liberty",
+     "short": "Liberty",
+     "abbr": "NY",
+     "color": "86cebc",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-07T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Liberty @ Comets"
+      },
+      {
+       "start": "2027-05-09T17:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Liberty vs Tempo"
+      },
+      {
+       "start": "2027-05-13T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Liberty vs Mystics"
+      },
+      {
+       "start": "2027-05-15T19:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Liberty @ Fever"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "name": "Phoenix Mercury",
+     "short": "Mercury",
+     "abbr": "PHX",
+     "color": "3c286e",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-08T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mercury @ Fire"
+      },
+      {
+       "start": "2027-05-09T21:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mercury vs Sky"
+      },
+      {
+       "start": "2027-05-12T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mercury vs Storm"
+      },
+      {
+       "start": "2027-05-14T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mercury vs Wings"
+      }
+     ]
+    },
+    {
+     "id": "132052",
+     "name": "Portland Fire",
+     "short": "Fire",
+     "abbr": "POR",
+     "color": "cee5eb",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-08T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fire vs Mercury"
+      },
+      {
+       "start": "2027-05-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fire @ Comets"
+      },
+      {
+       "start": "2027-05-16T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fire @ Mercury"
+      },
+      {
+       "start": "2027-05-18T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fire vs Mystics"
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "name": "Seattle Storm",
+     "short": "Storm",
+     "abbr": "SEA",
+     "color": "2c5235",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-09T22:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Storm @ Sparks"
+      },
+      {
+       "start": "2027-05-12T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Storm @ Mercury"
+      },
+      {
+       "start": "2027-05-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Storm @ Lynx"
+      },
+      {
+       "start": "2027-05-16T22:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Storm vs Mystics"
+      }
+     ]
+    },
+    {
+     "id": "131935",
+     "name": "Toronto Tempo",
+     "short": "Tempo",
+     "abbr": "TOR",
+     "color": "33476D",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-07T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tempo vs Mystics"
+      },
+      {
+       "start": "2027-05-09T17:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tempo @ Liberty"
+      },
+      {
+       "start": "2027-05-12T23:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tempo vs Valkyries"
+      },
+      {
+       "start": "2027-05-15T01:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Tempo @ Comets"
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "name": "Washington Mystics",
+     "short": "Mystics",
+     "abbr": "WSH",
+     "color": "e03a3e",
+     "games": 50,
+     "next": [
+      {
+       "start": "2027-05-07T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mystics @ Tempo"
+      },
+      {
+       "start": "2027-05-09T19:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mystics vs Comets"
+      },
+      {
+       "start": "2027-05-13T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mystics @ Liberty"
+      },
+      {
+       "start": "2027-05-14T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Mystics vs Valkyries"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mls",
+   "name": "MLS",
+   "updated": "2026-12-24T16:54:25.277Z",
+   "teams": [
+    {
+     "id": "18418",
+     "name": "Atlanta United FC",
+     "short": "Atlanta",
+     "abbr": "ATL",
+     "color": "9d2235",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Atlanta vs Toronto"
+      },
+      {
+       "start": "2027-02-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Atlanta vs Miami"
+      },
+      {
+       "start": "2027-03-07T19:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Atlanta @ Red Bull NY"
+      },
+      {
+       "start": "2027-03-14T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Atlanta @ Nashville"
+      }
+     ]
+    },
+    {
+     "id": "20906",
+     "name": "Austin FC",
+     "short": "Austin",
+     "abbr": "ATX",
+     "color": "00b140",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Austin vs Dallas"
+      },
+      {
+       "start": "2027-02-27T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Austin @ St. Louis"
+      },
+      {
+       "start": "2027-03-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Austin vs Colorado"
+      },
+      {
+       "start": "2027-03-07T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Austin vs Seattle"
+      }
+     ]
+    },
+    {
+     "id": "9720",
+     "name": "CF Montréal",
+     "short": "CF Montréal",
+     "abbr": "MTL",
+     "color": "003da6",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "CF Montréal @ Charlotte"
+      },
+      {
+       "start": "2027-02-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "CF Montréal @ Toronto"
+      },
+      {
+       "start": "2027-03-07T20:00:00.000Z",
+       "allDay": "2027-03-07",
+       "where": "Apple TV",
+       "title": "CF Montréal vs D.C. United"
+      },
+      {
+       "start": "2027-03-17T23:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "CF Montréal @ Philadelphia"
+      }
+     ]
+    },
+    {
+     "id": "21300",
+     "name": "Charlotte FC",
+     "short": "Charlotte",
+     "abbr": "CLT",
+     "color": "0085ca",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-21T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Charlotte vs CF Montréal"
+      },
+      {
+       "start": "2027-03-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Charlotte vs Cincinnati"
+      },
+      {
+       "start": "2027-03-06T19:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Charlotte @ New England"
+      },
+      {
+       "start": "2027-03-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Charlotte vs Chicago"
+      }
+     ]
+    },
+    {
+     "id": "182",
+     "name": "Chicago Fire FC",
+     "short": "Chicago",
+     "abbr": "CHI",
+     "color": "7ccdef",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-20T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Chicago @ Philadelphia"
+      },
+      {
+       "start": "2027-02-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Chicago vs Orlando"
+      },
+      {
+       "start": "2027-03-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Chicago @ D.C. United"
+      },
+      {
+       "start": "2027-03-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Chicago @ Charlotte"
+      }
+     ]
+    },
+    {
+     "id": "184",
+     "name": "Colorado Rapids",
+     "short": "Colorado",
+     "abbr": "COL",
+     "color": "8a2432",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Colorado @ Vancouver"
+      },
+      {
+       "start": "2027-02-27T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Colorado vs LA Galaxy"
+      },
+      {
+       "start": "2027-03-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Colorado @ Austin"
+      },
+      {
+       "start": "2027-03-06T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Colorado vs Salt Lake"
+      }
+     ]
+    },
+    {
+     "id": "183",
+     "name": "Columbus Crew",
+     "short": "Columbus",
+     "abbr": "CLB",
+     "color": "000000",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Columbus vs Philadelphia"
+      },
+      {
+       "start": "2027-03-06T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Columbus @ Toronto"
+      },
+      {
+       "start": "2027-03-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Columbus @ Orlando"
+      },
+      {
+       "start": "2027-03-17T23:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Columbus vs Atlanta"
+      }
+     ]
+    },
+    {
+     "id": "193",
+     "name": "D.C. United",
+     "short": "D.C. United",
+     "abbr": "DC",
+     "color": "000000",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "D.C. United vs Red Bull NY"
+      },
+      {
+       "start": "2027-02-27T19:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "D.C. United @ New England"
+      },
+      {
+       "start": "2027-03-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "D.C. United vs Chicago"
+      },
+      {
+       "start": "2027-03-07T20:00:00.000Z",
+       "allDay": "2027-03-07",
+       "where": "Apple TV",
+       "title": "D.C. United @ CF Montréal"
+      }
+     ]
+    },
+    {
+     "id": "18267",
+     "name": "FC Cincinnati",
+     "short": "Cincinnati",
+     "abbr": "CIN",
+     "color": "003087",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-20T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Cincinnati @ Miami"
+      },
+      {
+       "start": "2027-02-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Cincinnati vs NYCFC"
+      },
+      {
+       "start": "2027-03-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Cincinnati @ Charlotte"
+      },
+      {
+       "start": "2027-03-06T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Cincinnati vs Orlando"
+      }
+     ]
+    },
+    {
+     "id": "185",
+     "name": "FC Dallas",
+     "short": "Dallas",
+     "abbr": "DAL",
+     "color": "c6093b",
+     "games": 19,
+     "next": [
+      {
+       "start": "2027-02-18T01:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dallas @ Marathón"
+      },
+      {
+       "start": "2027-02-21T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Dallas @ Austin"
+      },
+      {
+       "start": "2027-02-26T01:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Dallas vs Marathón"
+      },
+      {
+       "start": "2027-02-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Dallas vs Portland"
+      }
+     ]
+    },
+    {
+     "id": "6077",
+     "name": "Houston Dynamo FC",
+     "short": "Houston",
+     "abbr": "HOU",
+     "color": "ff6b00",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-21T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Houston vs Kansas City"
+      },
+      {
+       "start": "2027-02-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Houston @ San Jose"
+      },
+      {
+       "start": "2027-03-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Houston vs Vancouver"
+      },
+      {
+       "start": "2027-03-07T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Houston @ St. Louis"
+      }
+     ]
+    },
+    {
+     "id": "20232",
+     "name": "Inter Miami CF",
+     "short": "Miami",
+     "abbr": "MIA",
+     "color": "231f20",
+     "games": 19,
+     "next": [
+      {
+       "start": "2027-02-17T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Miami @ Cartaginés"
+      },
+      {
+       "start": "2027-02-20T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Miami vs Cincinnati"
+      },
+      {
+       "start": "2027-02-24T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Miami vs Cartaginés"
+      },
+      {
+       "start": "2027-02-27T23:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Miami @ Atlanta"
+      }
+     ]
+    },
+    {
+     "id": "187",
+     "name": "LA Galaxy",
+     "short": "LA Galaxy",
+     "abbr": "LA",
+     "color": "00235d",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LA Galaxy vs St. Louis"
+      },
+      {
+       "start": "2027-02-27T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LA Galaxy @ Colorado"
+      },
+      {
+       "start": "2027-03-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LA Galaxy @ Dallas"
+      },
+      {
+       "start": "2027-03-07T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LA Galaxy vs San Jose"
+      }
+     ]
+    },
+    {
+     "id": "18966",
+     "name": "LAFC",
+     "short": "LAFC",
+     "abbr": "LAFC",
+     "color": "000000",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-22T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LAFC vs San Diego"
+      },
+      {
+       "start": "2027-03-07T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LAFC vs Vancouver"
+      },
+      {
+       "start": "2027-03-13T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LAFC @ Minnesota"
+      },
+      {
+       "start": "2027-03-18T02:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "LAFC vs Kansas City"
+      }
+     ]
+    },
+    {
+     "id": "17362",
+     "name": "Minnesota United FC",
+     "short": "Minnesota",
+     "abbr": "MIN",
+     "color": "000000",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-28T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Minnesota vs Seattle"
+      },
+      {
+       "start": "2027-03-07T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Minnesota @ Kansas City"
+      },
+      {
+       "start": "2027-03-13T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Minnesota vs LAFC"
+      },
+      {
+       "start": "2027-03-18T02:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Minnesota @ San Jose"
+      }
+     ]
+    },
+    {
+     "id": "18986",
+     "name": "Nashville SC",
+     "short": "Nashville",
+     "abbr": "NSH",
+     "color": "ece83a",
+     "games": 19,
+     "next": [
+      {
+       "start": "2027-02-17T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Nashville @ New England"
+      },
+      {
+       "start": "2027-02-20T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Nashville vs NYCFC"
+      },
+      {
+       "start": "2027-02-24T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Nashville vs New England"
+      },
+      {
+       "start": "2027-02-27T19:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Nashville @ Red Bull NY"
+      }
+     ]
+    },
+    {
+     "id": "189",
+     "name": "New England Revolution",
+     "short": "New England",
+     "abbr": "NE",
+     "color": "022166",
+     "games": 19,
+     "next": [
+      {
+       "start": "2027-02-17T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "New England vs Nashville"
+      },
+      {
+       "start": "2027-02-21T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "New England @ Orlando"
+      },
+      {
+       "start": "2027-02-24T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "New England @ Nashville"
+      },
+      {
+       "start": "2027-02-27T19:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "New England vs D.C. United"
+      }
+     ]
+    },
+    {
+     "id": "17606",
+     "name": "New York City FC",
+     "short": "NYCFC",
+     "abbr": "NYC",
+     "color": "9fd2ff",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-20T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "NYCFC @ Nashville"
+      },
+      {
+       "start": "2027-02-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "NYCFC @ Cincinnati"
+      },
+      {
+       "start": "2027-03-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "NYCFC vs Miami"
+      },
+      {
+       "start": "2027-03-06T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "NYCFC vs Philadelphia"
+      }
+     ]
+    },
+    {
+     "id": "12011",
+     "name": "Orlando City SC",
+     "short": "Orlando",
+     "abbr": "ORL",
+     "color": "60269e",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-21T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Orlando vs New England"
+      },
+      {
+       "start": "2027-02-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Orlando @ Chicago"
+      },
+      {
+       "start": "2027-03-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Orlando vs Toronto"
+      },
+      {
+       "start": "2027-03-06T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Orlando @ Cincinnati"
+      }
+     ]
+    },
+    {
+     "id": "10739",
+     "name": "Philadelphia Union",
+     "short": "Philadelphia",
+     "abbr": "PHI",
+     "color": "051f31",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-20T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Philadelphia vs Chicago"
+      },
+      {
+       "start": "2027-02-27T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Philadelphia @ Columbus"
+      },
+      {
+       "start": "2027-03-06T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Philadelphia @ NYCFC"
+      },
+      {
+       "start": "2027-03-13T22:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Philadelphia vs New England"
+      }
+     ]
+    },
+    {
+     "id": "9723",
+     "name": "Portland Timbers",
+     "short": "Portland",
+     "abbr": "POR",
+     "color": "2c5234",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-20T22:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Portland vs San Jose"
+      },
+      {
+       "start": "2027-02-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Portland @ Dallas"
+      },
+      {
+       "start": "2027-03-04T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Portland vs St. Louis"
+      },
+      {
+       "start": "2027-03-14T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Portland vs Austin"
+      }
+     ]
+    },
+    {
+     "id": "4771",
+     "name": "Real Salt Lake",
+     "short": "Salt Lake",
+     "abbr": "RSL",
+     "color": "a32035",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-21T22:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Salt Lake @ Seattle"
+      },
+      {
+       "start": "2027-02-28T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Salt Lake @ San Diego"
+      },
+      {
+       "start": "2027-03-06T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Salt Lake @ Colorado"
+      },
+      {
+       "start": "2027-03-14T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Salt Lake @ San Jose"
+      }
+     ]
+    },
+    {
+     "id": "190",
+     "name": "Red Bull New York",
+     "short": "Red Bull NY",
+     "abbr": "RBNY",
+     "color": "ba0c2f",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T18:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Red Bull NY @ D.C. United"
+      },
+      {
+       "start": "2027-02-27T19:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Red Bull NY vs Nashville"
+      },
+      {
+       "start": "2027-03-07T19:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Red Bull NY vs Atlanta"
+      },
+      {
+       "start": "2027-03-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Red Bull NY @ Miami"
+      }
+     ]
+    },
+    {
+     "id": "22529",
+     "name": "San Diego FC",
+     "short": "San Diego",
+     "abbr": "SD",
+     "color": "697a7C",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-22T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Diego @ LAFC"
+      },
+      {
+       "start": "2027-02-28T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Diego vs Salt Lake"
+      },
+      {
+       "start": "2027-03-07T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Diego vs Dallas"
+      },
+      {
+       "start": "2027-03-11T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Diego @ Seattle"
+      }
+     ]
+    },
+    {
+     "id": "191",
+     "name": "San Jose Earthquakes",
+     "short": "San Jose",
+     "abbr": "SJ",
+     "color": "003da6",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-20T22:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Jose @ Portland"
+      },
+      {
+       "start": "2027-02-28T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Jose vs Houston"
+      },
+      {
+       "start": "2027-03-07T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Jose @ LA Galaxy"
+      },
+      {
+       "start": "2027-03-14T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "San Jose vs Salt Lake"
+      }
+     ]
+    },
+    {
+     "id": "9726",
+     "name": "Seattle Sounders FC",
+     "short": "Seattle",
+     "abbr": "SEA",
+     "color": "2dc84d",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-21T22:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Seattle vs Salt Lake"
+      },
+      {
+       "start": "2027-02-28T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Seattle @ Minnesota"
+      },
+      {
+       "start": "2027-03-07T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Seattle @ Austin"
+      },
+      {
+       "start": "2027-03-11T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Seattle vs San Diego"
+      }
+     ]
+    },
+    {
+     "id": "186",
+     "name": "Sporting Kansas City",
+     "short": "Kansas City",
+     "abbr": "SKC",
+     "color": "a7c6ed",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Kansas City @ Houston"
+      },
+      {
+       "start": "2027-02-27T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Kansas City vs Vancouver"
+      },
+      {
+       "start": "2027-03-07T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Kansas City vs Minnesota"
+      },
+      {
+       "start": "2027-03-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Kansas City @ Seattle"
+      }
+     ]
+    },
+    {
+     "id": "21812",
+     "name": "St. Louis CITY SC",
+     "short": "St. Louis",
+     "abbr": "STL",
+     "color": "ec1458",
+     "games": 19,
+     "next": [
+      {
+       "start": "2027-02-18T03:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "St. Louis @ Motagua"
+      },
+      {
+       "start": "2027-02-21T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "St. Louis @ LA Galaxy"
+      },
+      {
+       "start": "2027-02-25T01:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "St. Louis vs Motagua"
+      },
+      {
+       "start": "2027-02-27T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "St. Louis vs Austin"
+      }
+     ]
+    },
+    {
+     "id": "7318",
+     "name": "Toronto FC",
+     "short": "Toronto",
+     "abbr": "TOR",
+     "color": "aa182c",
+     "games": 14,
+     "next": [
+      {
+       "start": "2027-02-21T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Toronto @ Atlanta"
+      },
+      {
+       "start": "2027-02-27T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Toronto vs CF Montréal"
+      },
+      {
+       "start": "2027-03-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Toronto @ Orlando"
+      },
+      {
+       "start": "2027-03-06T20:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Toronto vs Columbus"
+      }
+     ]
+    },
+    {
+     "id": "9727",
+     "name": "Vancouver Whitecaps",
+     "short": "Vancouver",
+     "abbr": "VAN",
+     "color": "ffffff",
+     "games": 17,
+     "next": [
+      {
+       "start": "2027-02-21T00:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Vancouver vs Colorado"
+      },
+      {
+       "start": "2027-02-27T21:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Vancouver @ Kansas City"
+      },
+      {
+       "start": "2027-03-04T01:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Vancouver @ Houston"
+      },
+      {
+       "start": "2027-03-07T03:00:00.000Z",
+       "allDay": null,
+       "where": "Apple TV",
+       "title": "Vancouver @ LAFC"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nwsl",
+   "name": "NWSL",
+   "updated": "2026-12-24T16:54:25.277Z",
+   "teams": [
+    {
+     "id": "21422",
+     "name": "Angel City FC",
+     "short": "Angel City",
+     "abbr": "LA",
+     "color": "202121",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-12T03:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN2 / ESPN app",
+       "title": "Angel City vs Washington"
+      },
+      {
+       "start": "2027-02-21T04:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Angel City vs Utah"
+      },
+      {
+       "start": "2027-03-15T00:00:00.000Z",
+       "allDay": null,
+       "where": "Roku",
+       "title": "Angel City @ Seattle"
+      },
+      {
+       "start": "2027-03-21T00:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Angel City vs Bay"
+      }
+     ]
+    },
+    {
+     "id": "22187",
+     "name": "Bay FC",
+     "short": "Bay",
+     "abbr": "BAY",
+     "color": "ff5049",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-14T02:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Bay vs Chicago"
+      },
+      {
+       "start": "2027-02-21T02:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Bay vs Denver"
+      },
+      {
+       "start": "2027-03-13T03:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Bay vs Portland"
+      },
+      {
+       "start": "2027-03-21T00:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Bay @ Angel City"
+      }
+     ]
+    },
+    {
+     "id": "131562",
+     "name": "Boston Legacy FC",
+     "short": "Boston",
+     "abbr": "BOS",
+     "color": "00FF00",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Boston @ Houston"
+      },
+      {
+       "start": "2027-02-20T00:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Boston @ Orlando"
+      },
+      {
+       "start": "2027-03-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Boston vs Utah"
+      },
+      {
+       "start": "2027-03-20T23:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Boston @ North Carolina"
+      }
+     ]
+    },
+    {
+     "id": "15360",
+     "name": "Chicago Stars FC",
+     "short": "Chicago",
+     "abbr": "CHI",
+     "color": "c7102e",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-14T02:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Chicago @ Bay"
+      },
+      {
+       "start": "2027-02-22T02:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN2 / ESPN app",
+       "title": "Chicago @ Portland"
+      },
+      {
+       "start": "2027-03-14T01:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Chicago @ Denver"
+      },
+      {
+       "start": "2027-03-21T20:00:00.000Z",
+       "allDay": null,
+       "where": "Roku",
+       "title": "Chicago vs Seattle"
+      }
+     ]
+    },
+    {
+     "id": "131563",
+     "name": "Denver Summit FC",
+     "short": "Denver",
+     "abbr": "DEN",
+     "color": "20604E",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Denver @ North Carolina"
+      },
+      {
+       "start": "2027-02-21T02:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Denver @ Bay"
+      },
+      {
+       "start": "2027-03-14T01:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Denver vs Chicago"
+      },
+      {
+       "start": "2027-03-20T00:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Denver @ Kansas City"
+      }
+     ]
+    },
+    {
+     "id": "15364",
+     "name": "Gotham FC",
+     "short": "Gotham",
+     "abbr": "GFC",
+     "color": "a9f1fd",
+     "games": 31,
+     "next": [
+      {
+       "start": "2027-02-07T01:30:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Gotham @ Kansas City"
+      },
+      {
+       "start": "2027-02-13T03:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Gotham @ San Diego"
+      },
+      {
+       "start": "2027-02-20T23:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Gotham vs North Carolina"
+      },
+      {
+       "start": "2027-03-13T01:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Gotham @ Washington"
+      }
+     ]
+    },
+    {
+     "id": "17346",
+     "name": "Houston Dash",
+     "short": "Houston",
+     "abbr": "HOU",
+     "color": "ff6900",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Houston vs Boston"
+      },
+      {
+       "start": "2027-02-22T00:00:00.000Z",
+       "allDay": null,
+       "where": "Roku",
+       "title": "Houston vs Louisville"
+      },
+      {
+       "start": "2027-03-13T23:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Houston vs North Carolina"
+      },
+      {
+       "start": "2027-03-19T23:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Houston @ Orlando"
+      }
+     ]
+    },
+    {
+     "id": "20907",
+     "name": "Kansas City Current",
+     "short": "Kansas City",
+     "abbr": "KC",
+     "color": "cf3339",
+     "games": 31,
+     "next": [
+      {
+       "start": "2027-02-07T01:30:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Kansas City vs Gotham"
+      },
+      {
+       "start": "2027-02-14T01:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Kansas City @ Portland"
+      },
+      {
+       "start": "2027-02-20T03:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Kansas City @ San Diego"
+      },
+      {
+       "start": "2027-03-13T17:30:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Kansas City vs Orlando"
+      }
+     ]
+    },
+    {
+     "id": "15366",
+     "name": "North Carolina Courage",
+     "short": "North Carolina",
+     "abbr": "NC",
+     "color": "ab0033",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "North Carolina vs Denver"
+      },
+      {
+       "start": "2027-02-20T23:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "North Carolina @ Gotham"
+      },
+      {
+       "start": "2027-03-13T23:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "North Carolina @ Houston"
+      },
+      {
+       "start": "2027-03-20T23:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "North Carolina vs Boston"
+      }
+     ]
+    },
+    {
+     "id": "18206",
+     "name": "Orlando Pride",
+     "short": "Orlando",
+     "abbr": "ORL",
+     "color": "c5b5f2",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T23:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Orlando vs Seattle"
+      },
+      {
+       "start": "2027-02-20T00:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Orlando vs Boston"
+      },
+      {
+       "start": "2027-03-13T17:30:00.000Z",
+       "allDay": null,
+       "where": "ABC / ESPN app",
+       "title": "Orlando @ Kansas City"
+      },
+      {
+       "start": "2027-03-19T23:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Orlando vs Houston"
+      }
+     ]
+    },
+    {
+     "id": "15362",
+     "name": "Portland Thorns FC",
+     "short": "Portland",
+     "abbr": "POR",
+     "color": "000000",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-14T01:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Portland vs Kansas City"
+      },
+      {
+       "start": "2027-02-22T02:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN2 / ESPN app",
+       "title": "Portland vs Chicago"
+      },
+      {
+       "start": "2027-03-13T03:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Portland @ Bay"
+      },
+      {
+       "start": "2027-03-20T01:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Portland @ Utah"
+      }
+     ]
+    },
+    {
+     "id": "20905",
+     "name": "Racing Louisville FC",
+     "short": "Louisville",
+     "abbr": "LOU",
+     "color": "c5b5f2",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T19:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Louisville vs Utah"
+      },
+      {
+       "start": "2027-02-22T00:00:00.000Z",
+       "allDay": null,
+       "where": "Roku",
+       "title": "Louisville @ Houston"
+      },
+      {
+       "start": "2027-03-14T01:45:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Louisville @ San Diego"
+      },
+      {
+       "start": "2027-03-20T22:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Louisville vs Washington"
+      }
+     ]
+    },
+    {
+     "id": "21423",
+     "name": "San Diego Wave FC",
+     "short": "San Diego",
+     "abbr": "SD",
+     "color": "032e62",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T03:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "San Diego vs Gotham"
+      },
+      {
+       "start": "2027-02-20T03:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "San Diego vs Kansas City"
+      },
+      {
+       "start": "2027-03-14T01:45:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "San Diego vs Louisville"
+      },
+      {
+       "start": "2027-03-21T16:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN2 / ESPN app",
+       "title": "San Diego @ Gotham"
+      }
+     ]
+    },
+    {
+     "id": "15363",
+     "name": "Seattle Reign FC",
+     "short": "Seattle",
+     "abbr": "SEA",
+     "color": "292431",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T23:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Seattle @ Orlando"
+      },
+      {
+       "start": "2027-02-21T01:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Seattle vs Washington"
+      },
+      {
+       "start": "2027-03-15T00:00:00.000Z",
+       "allDay": null,
+       "where": "Roku",
+       "title": "Seattle vs Angel City"
+      },
+      {
+       "start": "2027-03-21T20:00:00.000Z",
+       "allDay": null,
+       "where": "Roku",
+       "title": "Seattle @ Chicago"
+      }
+     ]
+    },
+    {
+     "id": "19141",
+     "name": "Utah Royals",
+     "short": "Utah",
+     "abbr": "UTA",
+     "color": "ae122a",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-13T19:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Utah @ Louisville"
+      },
+      {
+       "start": "2027-02-21T04:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Utah @ Angel City"
+      },
+      {
+       "start": "2027-03-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Utah @ Boston"
+      },
+      {
+       "start": "2027-03-20T01:00:00.000Z",
+       "allDay": null,
+       "where": "NWSL+",
+       "title": "Utah vs Portland"
+      }
+     ]
+    },
+    {
+     "id": "15365",
+     "name": "Washington Spirit",
+     "short": "Washington",
+     "abbr": "WAS",
+     "color": "000000",
+     "games": 30,
+     "next": [
+      {
+       "start": "2027-02-12T03:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN2 / ESPN app",
+       "title": "Washington @ Angel City"
+      },
+      {
+       "start": "2027-02-21T01:45:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Washington @ Seattle"
+      },
+      {
+       "start": "2027-03-13T01:00:00.000Z",
+       "allDay": null,
+       "where": "Prime Video",
+       "title": "Washington vs Gotham"
+      },
+      {
+       "start": "2027-03-20T22:30:00.000Z",
+       "allDay": null,
+       "where": "ION",
+       "title": "Washington @ Louisville"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

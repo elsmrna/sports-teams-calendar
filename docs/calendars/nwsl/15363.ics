@@ -1,0 +1,394 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle Reign FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401854037@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Seattle vs Orlando (ESPN+)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401854037
+URL:https://www.espn.com/soccer/match/_/gameId/401854037
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401932958@sports-teams-calendar
+DTSTART:20261108T173000Z
+DTEND:20261108T193000Z
+SUMMARY:Seattle @ Gotham (ABC / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
+ SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1932958
+URL:https://www.espn.com/soccer/match/_/gameId/401932958
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943839@sports-teams-calendar
+DTSTART:20270213T233000Z
+DTEND:20270214T013000Z
+SUMMARY:Seattle @ Orlando (ION)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943839
+URL:https://www.espn.com/soccer/match/_/gameId/401943839
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943835@sports-teams-calendar
+DTSTART:20270221T014500Z
+DTEND:20270221T034500Z
+SUMMARY:Seattle vs Washington (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943835
+URL:https://www.espn.com/soccer/match/_/gameId/401943835
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943791@sports-teams-calendar
+DTSTART:20270315T000000Z
+DTEND:20270315T020000Z
+SUMMARY:Seattle vs Angel City (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943791
+URL:https://www.espn.com/soccer/match/_/gameId/401943791
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943822@sports-teams-calendar
+DTSTART:20270321T200000Z
+DTEND:20270321T220000Z
+SUMMARY:Seattle @ Chicago (Roku)
+LOCATION:Northwestern Medicine Field at Martin Stadium\, Evanston
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943822
+URL:https://www.espn.com/soccer/match/_/gameId/401943822
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943787@sports-teams-calendar
+DTSTART:20270327T010000Z
+DTEND:20270327T030000Z
+SUMMARY:Seattle @ Utah (NWSL+)
+LOCATION:America First Field\, Sandy\, Utah
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943787
+URL:https://www.espn.com/soccer/match/_/gameId/401943787
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943816@sports-teams-calendar
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:Seattle @ Houston (CBS Sports Network)
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943816
+URL:https://www.espn.com/soccer/match/_/gameId/401943816
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943810@sports-teams-calendar
+DTSTART:20270405T000000Z
+DTEND:20270405T020000Z
+SUMMARY:Seattle vs Denver (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943810
+URL:https://www.espn.com/soccer/match/_/gameId/401943810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943777@sports-teams-calendar
+DTSTART:20270411T160000Z
+DTEND:20270411T180000Z
+SUMMARY:Seattle @ Boston (ESPN2 / ESPN app)
+LOCATION:Centreville Bank Stadium\, Pawtucket\, Rhode Island
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943777
+URL:https://www.espn.com/soccer/match/_/gameId/401943777
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943773@sports-teams-calendar
+DTSTART:20270502T163000Z
+DTEND:20270502T183000Z
+SUMMARY:Seattle @ Gotham (ESPN2 / ESPN app)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\, ESPN Deportes\nStreaming app:
+  ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943773
+URL:https://www.espn.com/soccer/match/_/gameId/401943773
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943771@sports-teams-calendar
+DTSTART:20270508T020000Z
+DTEND:20270508T040000Z
+SUMMARY:Seattle vs North Carolina (Prime Video)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943771
+URL:https://www.espn.com/soccer/match/_/gameId/401943771
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943760@sports-teams-calendar
+DTSTART:20270516T230000Z
+DTEND:20270517T010000Z
+SUMMARY:Seattle @ Denver (Roku)
+LOCATION:Centennial Stadium\, Centennial
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943760
+URL:https://www.espn.com/soccer/match/_/gameId/401943760
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943755@sports-teams-calendar
+DTSTART:20270523T230000Z
+DTEND:20270524T010000Z
+SUMMARY:Seattle vs Bay (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943755
+URL:https://www.espn.com/soccer/match/_/gameId/401943755
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943754@sports-teams-calendar
+DTSTART:20270527T020000Z
+DTEND:20270527T040000Z
+SUMMARY:Seattle @ San Diego (NWSL+)
+LOCATION:Snapdragon Stadium\, San Diego\, California
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943754
+URL:https://www.espn.com/soccer/match/_/gameId/401943754
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943727@sports-teams-calendar
+DTSTART:20270530T230000Z
+DTEND:20270531T010000Z
+SUMMARY:Seattle vs Boston (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943727
+URL:https://www.espn.com/soccer/match/_/gameId/401943727
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943703@sports-teams-calendar
+DTSTART:20270606T004500Z
+DTEND:20270606T024500Z
+SUMMARY:Seattle @ Angel City (ION)
+LOCATION:BMO Stadium\, Los Angeles\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943703
+URL:https://www.espn.com/soccer/match/_/gameId/401943703
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943717@sports-teams-calendar
+DTSTART:20270801T230000Z
+DTEND:20270802T010000Z
+SUMMARY:Seattle vs Louisville (Roku)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Roku\n\nNWSL\nhttps://www.espn.com/so
+ ccer/match/_/gameId/401943717
+URL:https://www.espn.com/soccer/match/_/gameId/401943717
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943694@sports-teams-calendar
+DTSTART:20270807T020000Z
+DTEND:20270807T040000Z
+SUMMARY:Seattle vs Utah (NWSL+)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943694
+URL:https://www.espn.com/soccer/match/_/gameId/401943694
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943687@sports-teams-calendar
+DTSTART:20270816T010000Z
+DTEND:20270816T030000Z
+SUMMARY:Seattle vs Houston (ESPN / ESPN app)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, ESPN Deportes\nStreaming app: 
+ ESPN app\n\nNWSL\nhttps://www.espn.com/soccer/match/_/gameId/401943687
+URL:https://www.espn.com/soccer/match/_/gameId/401943687
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943684@sports-teams-calendar
+DTSTART:20270821T020000Z
+DTEND:20270821T040000Z
+SUMMARY:Seattle @ Portland (Prime Video)
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943684
+URL:https://www.espn.com/soccer/match/_/gameId/401943684
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943677@sports-teams-calendar
+DTSTART:20270825T020000Z
+DTEND:20270825T040000Z
+SUMMARY:Seattle vs San Diego (CBS Sports Network)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nNWSL\nhttps://w
+ ww.espn.com/soccer/match/_/gameId/401943677
+URL:https://www.espn.com/soccer/match/_/gameId/401943677
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943675@sports-teams-calendar
+DTSTART:20270828T020000Z
+DTEND:20270828T040000Z
+SUMMARY:Seattle @ Bay (Prime Video)
+LOCATION:PayPal Park\, San Jose\, California
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943675
+URL:https://www.espn.com/soccer/match/_/gameId/401943675
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943670@sports-teams-calendar
+DTSTART:20270903T230000Z
+DTEND:20270904T010000Z
+SUMMARY:Seattle @ Louisville (NWSL+)
+LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943670
+URL:https://www.espn.com/soccer/match/_/gameId/401943670
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943647@sports-teams-calendar
+DTSTART:20270911T223000Z
+DTEND:20270912T003000Z
+SUMMARY:Seattle @ Kansas City (ION)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943647
+URL:https://www.espn.com/soccer/match/_/gameId/401943647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943642@sports-teams-calendar
+DTSTART:20270915T020000Z
+DTEND:20270915T040000Z
+SUMMARY:Seattle vs Chicago (NWSL+)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: NWSL+\n\nNWSL\nhttps://www.espn.com/s
+ occer/match/_/gameId/401943642
+URL:https://www.espn.com/soccer/match/_/gameId/401943642
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943640@sports-teams-calendar
+DTSTART:20270919T004500Z
+DTEND:20270919T024500Z
+SUMMARY:Seattle vs Gotham (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943640
+URL:https://www.espn.com/soccer/match/_/gameId/401943640
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943636@sports-teams-calendar
+DTSTART:20270925T000000Z
+DTEND:20270925T020000Z
+SUMMARY:Seattle @ Washington (Prime Video)
+LOCATION:Audi Field\, Washington\, District of Columbia
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943636
+URL:https://www.espn.com/soccer/match/_/gameId/401943636
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943595@sports-teams-calendar
+DTSTART:20271002T200000Z
+DTEND:20271002T220000Z
+SUMMARY:Seattle vs Portland (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943595
+URL:https://www.espn.com/soccer/match/_/gameId/401943595
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943626@sports-teams-calendar
+DTSTART:20271016T020000Z
+DTEND:20271016T040000Z
+SUMMARY:Seattle vs Kansas City (Prime Video)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL\nhttps://www.espn
+ .com/soccer/match/_/gameId/401943626
+URL:https://www.espn.com/soccer/match/_/gameId/401943626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943587@sports-teams-calendar
+DTSTART:20271024T004500Z
+DTEND:20271024T024500Z
+SUMMARY:Seattle vs Orlando (ION)
+LOCATION:Lumen Field\, Seattle\, Washington
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nNWSL\nhttps://www.espn.com/soc
+ cer/match/_/gameId/401943587
+URL:https://www.espn.com/soccer/match/_/gameId/401943587
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T165425Z
+UID:espn-nwsl-401943582@sports-teams-calendar
+DTSTART:20271031T190000Z
+DTEND:20271031T210000Z
+SUMMARY:Seattle @ North Carolina
+LOCATION:WakeMed Soccer Park\, Cary\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nNWSL\nhttps://www
+ .espn.com/soccer/match/_/gameId/401943582
+URL:https://www.espn.com/soccer/match/_/gameId/401943582
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
