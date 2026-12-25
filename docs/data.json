@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T20:33:22.841Z",
+ "updated": "2026-12-25T21:59:39.838Z",
  "leagues": [
   {
    "key": "nfl",
    "name": "NFL",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "22",
@@ -152,14 +152,8 @@
      "short": "Bears",
      "abbr": "CHI",
      "color": "0b1c3a",
-     "games": 3,
+     "games": 2,
      "next": [
-      {
-       "start": "2026-12-25T18:00:00.000Z",
-       "allDay": null,
-       "where": "Netflix",
-       "title": "Bears vs Packers"
-      },
       {
        "start": "2027-01-03T21:25:00.000Z",
        "allDay": null,
@@ -320,14 +314,8 @@
      "short": "Packers",
      "abbr": "GB",
      "color": "204e32",
-     "games": 3,
+     "games": 2,
      "next": [
-      {
-       "start": "2026-12-25T18:00:00.000Z",
-       "allDay": null,
-       "where": "Netflix",
-       "title": "Packers @ Bears"
-      },
       {
        "start": "2027-01-05T01:15:00.000Z",
        "allDay": null,
@@ -895,7 +883,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "1",
@@ -1922,7 +1910,7 @@
   {
    "key": "mlb",
    "name": "MLB",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "29",
@@ -2949,7 +2937,7 @@
   {
    "key": "nhl",
    "name": "NHL",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "25",
@@ -4044,7 +4032,7 @@
   {
    "key": "ncaaf",
    "name": "College football",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "2005",
@@ -5767,7 +5755,7 @@
   {
    "key": "ncaam",
    "name": "Men’s college basketball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "2000",
@@ -7753,7 +7741,7 @@
       {
        "start": "2027-01-07T01:00:00.000Z",
        "allDay": null,
-       "where": "ESPN Unlimited",
+       "where": "The CW",
        "title": "Colorado St vs Texas St"
       },
       {
@@ -10127,7 +10115,7 @@
       {
        "start": "2027-01-03T20:00:00.000Z",
        "allDay": null,
-       "where": "ESPN+",
+       "where": "ESPNU / ESPN app",
        "title": "IU Indy vs Youngstown St"
       },
       {
@@ -13096,7 +13084,7 @@
       {
        "start": "2026-12-30T23:00:00.000Z",
        "allDay": null,
-       "where": "ESPN+",
+       "where": "ESPN2 / ESPN app",
        "title": "N Illinois @ Youngstown St"
       },
       {
@@ -15066,7 +15054,7 @@
        "title": "SIUE @ W Illinois"
       },
       {
-       "start": "2027-01-09T21:30:00.000Z",
+       "start": "2027-01-09T20:30:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "SIUE @ Tennessee St"
@@ -16017,7 +16005,7 @@
        "title": "Tennessee St vs W Illinois"
       },
       {
-       "start": "2027-01-09T21:30:00.000Z",
+       "start": "2027-01-09T20:30:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Tennessee St vs SIUE"
@@ -16246,7 +16234,7 @@
       {
        "start": "2027-01-07T01:00:00.000Z",
        "allDay": null,
-       "where": "ESPN Unlimited",
+       "where": "The CW",
        "title": "Texas St @ Colorado St"
       },
       {
@@ -18521,13 +18509,13 @@
       {
        "start": "2026-12-30T23:00:00.000Z",
        "allDay": null,
-       "where": "ESPN+",
+       "where": "ESPN2 / ESPN app",
        "title": "Youngstown St vs N Illinois"
       },
       {
        "start": "2027-01-03T20:00:00.000Z",
        "allDay": null,
-       "where": "ESPN+",
+       "where": "ESPNU / ESPN app",
        "title": "Youngstown St @ IU Indy"
       },
       {
@@ -18549,7 +18537,7 @@
   {
    "key": "ncaaw",
    "name": "Women’s college basketball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "2000",
@@ -22180,7 +22168,7 @@
       {
        "start": "2027-01-07T01:00:00.000Z",
        "allDay": null,
-       "where": "ESPN Unlimited",
+       "where": "The CW",
        "title": "Grand Canyon vs New Mexico"
       },
       {
@@ -25295,7 +25283,7 @@
       {
        "start": "2027-01-07T01:00:00.000Z",
        "allDay": null,
-       "where": "ESPN Unlimited",
+       "where": "The CW",
        "title": "New Mexico @ Grand Canyon"
       },
       {
@@ -31261,7 +31249,7 @@
   {
    "key": "wnba",
    "name": "WNBA",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "20",
@@ -31778,7 +31766,7 @@
   {
    "key": "mls",
    "name": "MLS",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "18418",
@@ -32805,7 +32793,7 @@
   {
    "key": "nwsl",
    "name": "NWSL",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "21422",
@@ -33356,7 +33344,7 @@
   {
    "key": "unrivaled",
    "name": "Unrivaled",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "breeze",
@@ -33635,7 +33623,7 @@
   {
    "key": "pwhl",
    "name": "PWHL",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "135279",
@@ -34050,7 +34038,7 @@
   {
    "key": "tgl",
    "name": "TGL",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "130349",
@@ -34284,7 +34272,7 @@
    "key": "golf",
    "name": "Golf tours",
    "noun": "tournament",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "dpworld",
@@ -34482,7 +34470,7 @@
    "key": "racing",
    "name": "Auto racing",
    "noun": "race",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "f1",
@@ -34660,7 +34648,7 @@
    "key": "tennis",
    "name": "Tennis tours",
    "noun": "tournament",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "atp",
@@ -34744,7 +34732,7 @@
    "key": "ufc",
    "name": "UFC",
    "noun": "event",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "ufc",
@@ -34785,7 +34773,7 @@
   {
    "key": "gleague",
    "name": "NBA G League",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "2",
@@ -35846,7 +35834,7 @@
   {
    "key": "aaa",
    "name": "Triple-A Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "342",
@@ -36903,7 +36891,7 @@
   {
    "key": "aa",
    "name": "Double-A Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "402",
@@ -37960,7 +37948,7 @@
   {
    "key": "higha",
    "name": "High-A Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "573",
@@ -39017,7 +39005,7 @@
   {
    "key": "a",
    "name": "Single-A Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "478",
@@ -40074,7 +40062,7 @@
   {
    "key": "rookie",
    "name": "Rookie Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "circuit": "Arizona Complex League",
@@ -40411,7 +40399,7 @@
   {
    "key": "lmb",
    "name": "Mexican League Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "circuit": "Mexican League",
@@ -40618,7 +40606,7 @@
   {
    "key": "winter",
    "name": "Winter Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "circuit": "Australian Baseball League",
@@ -41916,7 +41904,7 @@
   {
    "key": "summer",
    "name": "Summer College Baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "circuit": "MLB Draft League",
@@ -42313,7 +42301,7 @@
   {
    "key": "ncaabase",
    "name": "College baseball",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "148",
@@ -45324,7 +45312,7 @@
   {
    "key": "ncaamh",
    "name": "Men’s college hockey",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "2005",
@@ -47501,7 +47489,7 @@
   {
    "key": "ncaawh",
    "name": "Women’s college hockey",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "127962",
@@ -49083,7 +49071,7 @@
   {
    "key": "nll",
    "name": "NLL",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "125429",
@@ -49498,7 +49486,7 @@
   {
    "key": "pll",
    "name": "Premier Lacrosse League",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "122997",
@@ -49577,7 +49565,7 @@
   {
    "key": "ufl",
    "name": "UFL",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "126073",
@@ -49656,7 +49644,7 @@
   {
    "key": "uslc",
    "name": "USL Championship",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "19405",
@@ -49888,7 +49876,7 @@
   {
    "key": "usl1",
    "name": "USL League One",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "131581",
@@ -50048,7 +50036,7 @@
   {
    "key": "uslw",
    "name": "USL Super League",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "131452",
@@ -50127,7 +50115,7 @@
   {
    "key": "ligamx",
    "name": "Liga MX",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "227",
@@ -50746,7 +50734,7 @@
   {
    "key": "epl",
    "name": "Premier League",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "349",
@@ -51433,7 +51421,7 @@
   {
    "key": "championship",
    "name": "EFL Championship",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "392",
@@ -52256,7 +52244,7 @@
   {
    "key": "wsl",
    "name": "Women’s Super League",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "19973",
@@ -52739,7 +52727,7 @@
   {
    "key": "laliga",
    "name": "La Liga",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "96",
@@ -53426,7 +53414,7 @@
   {
    "key": "seriea",
    "name": "Serie A",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "103",
@@ -54113,7 +54101,7 @@
   {
    "key": "bundesliga",
    "name": "Bundesliga",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "598",
@@ -54732,7 +54720,7 @@
   {
    "key": "ligue1",
    "name": "Ligue 1",
-   "updated": "2026-12-25T20:33:22.841Z",
+   "updated": "2026-12-25T21:59:39.838Z",
    "teams": [
     {
      "id": "172",
