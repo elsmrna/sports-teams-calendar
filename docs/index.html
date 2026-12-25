@@ -35,6 +35,7 @@ h1 { font-size:clamp(2rem,5vw,3.1rem); font-stretch:75%; font-weight:800; line-h
 /* The pocket schedule: a folded card in the team's color */
 #card { grid-column:2; grid-row:1/3; position:sticky; top:2rem; background:var(--team); color:var(--on); border-radius:4px; padding:1.6rem 1.6rem 1.4rem; }
 #card h2 { font-size:2.5rem; font-stretch:62%; font-weight:800; line-height:.95; margin:0; text-wrap:balance; overflow-wrap:anywhere; }
+#card .parent { margin:.5rem 0 0; font-weight:700; }
 #card .count { margin:.5rem 0 1rem; }
 #card ol { list-style:none; margin:0 0 1.4rem; padding:0; border-bottom:1px solid; }
 #card li { display:grid; grid-template-columns:4.9rem 1fr; gap:0 .8rem; padding:.6rem 0; border-top:1px solid; line-height:1.3; }
@@ -102,7 +103,7 @@ function start() {
       b.style.setProperty('--t', textOn(team.color));
       b.setAttribute('aria-pressed', 'false');
       b.onclick = () => pick(league, team, true);
-      b.dataset.find = plain(`${team.name} ${team.abbr} ${league.name}`);
+      b.dataset.find = plain(`${team.name} ${team.abbr} ${team.parent ?? ''} ${league.name}${team.parent ? ' minor league milb' : ''}`);
       buttons.set(`${league.key}/${team.id}`, { b, league, team });
       ul.append(el('li', {}, b));
     }
@@ -159,6 +160,7 @@ function start() {
     };
     card.replaceChildren(
       el('h2', { textContent: team.name }),
+      ...(team.parent ? [el('p', { className: 'parent', textContent: `${league.name} · ${team.parent} affiliate` })] : []),
       el('p', { className: 'count', textContent: team.games ? `${team.games} upcoming ${league.noun ?? 'game'}${team.games === 1 ? '' : 's'}` : 'No games scheduled yet. Add it now and they’ll appear when the schedule comes out.' }),
       ...(team.next.length ? [games] : []),
       el('a', { className: 'act main', target: '_blank', rel: 'noopener', textContent: 'Add to Google Calendar',
@@ -173,7 +175,7 @@ function start() {
   const saved = buttons.get(store.get());
   if (saved) pick(saved.league, saved.team, false);
   $('foot').append(
-    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN and Unrivaled.` }),
+    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN, MLB and Unrivaled.` }),
     el('p', { textContent: '“Usually” means that’s the team’s regular local channel, but this game’s listing isn’t confirmed. Local blackouts can apply.' }));
 }
 </script>
