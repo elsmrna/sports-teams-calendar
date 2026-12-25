@@ -38,7 +38,7 @@ To host your own copy, push it to a public GitHub repository and set
   Channel" labels stop applying on January 1, 2028.
 - **College teams:** `lib/college.mjs` lists the schools in ESPN's top-division standings.
   For baseball that is only the bigger conferences.
-- **Not covered, because ESPN's feed has no games:** the CFL, LIV Golf, AHL and ECHL.
+- **Not covered, because ESPN's feed has no games for them:** the CFL, LIV Golf (2027) and the AHL.
 - **Adding a league:** add it to `lib/leagues.mjs`, if ESPN lists its games and channels.
 - **Streaming apps:** `lib/watch.mjs` maps channels to apps (NBC to Peacock, and so
   on). Edit it when rights move.

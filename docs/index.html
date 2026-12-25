@@ -132,7 +132,7 @@ function start() {
     let any = false;
     for (const sec of document.querySelectorAll('.league')) {
       let shown = 0;
-      for (const b of sec.querySelectorAll('button')) {
+      for (const b of sec.querySelectorAll('.teams button')) {
         const hit = words.every(w => b.dataset.find.includes(w));
         b.parentElement.hidden = !hit;
         shown += hit;
