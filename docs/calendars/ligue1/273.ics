@@ -1,0 +1,370 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lorient
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876419@sports-teams-calendar
+DTSTART:20261102T194500Z
+DTEND:20261102T214500Z
+SUMMARY:Lorient vs Brest (beIN Sports)
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876419/brest-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876419/brest-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876409@sports-teams-calendar
+DTSTART:20261108T161500Z
+DTEND:20261108T181500Z
+SUMMARY:Lorient @ Le Havre AC (beIN Sports)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876409/lorient-le-havre-ac
+URL:https://www.espn.com/soccer/match/_/gameId/401876409/lorient-le-havre-a
+ c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876401@sports-teams-calendar
+DTSTART:20261122T161500Z
+DTEND:20261122T181500Z
+SUMMARY:Lorient vs Rennes (beIN Sports)
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876401/stade-rennais-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876401/stade-rennais-lori
+ ent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876387@sports-teams-calendar
+DTSTART:20261128T194500Z
+DTEND:20261128T214500Z
+SUMMARY:Lorient @ PSG
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876387/lorient-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876387/lorient-paris-sain
+ t-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876379@sports-teams-calendar
+DTSTART:20261205T194500Z
+DTEND:20261205T214500Z
+SUMMARY:Lorient @ Strasbourg
+LOCATION:Stade de la Meinau\, Strasbourg
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876379/lorient-strasbourg
+URL:https://www.espn.com/soccer/match/_/gameId/401876379/lorient-strasbourg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876372@sports-teams-calendar
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Lorient vs Lille (beIN Sports)
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876372/lille-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876372/lille-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401937579@sports-teams-calendar
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
+SUMMARY:Lorient @ Stade Bordelais
+LOCATION:Stade Sainte-Germaine\, Le Bouscat
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1 · Coupe 
+ de France\nhttps://www.espn.com/soccer/match/_/gameId/401937579/lorient-st
+ ade-bordelais
+URL:https://www.espn.com/soccer/match/_/gameId/401937579/lorient-stade-bord
+ elais
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876364@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Lorient vs Auxerre
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876364/aj-auxerre-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876364/aj-auxerre-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401947474@sports-teams-calendar
+DTSTART:20270110T140000Z
+DTEND:20270110T160000Z
+SUMMARY:Lorient vs Les Ulis
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1 · Coupe 
+ de France\nhttps://www.espn.com/soccer/match/_/gameId/401947474/les-ulis-l
+ orient
+URL:https://www.espn.com/soccer/match/_/gameId/401947474/les-ulis-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876356@sports-teams-calendar
+DTSTART:20270117T194500Z
+DTEND:20270117T214500Z
+SUMMARY:Lorient @ Lyon
+LOCATION:Groupama Stadium\, Lyon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876356/lorient-lyon
+URL:https://www.espn.com/soccer/match/_/gameId/401876356/lorient-lyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876345@sports-teams-calendar
+DTSTART:20270124T161500Z
+DTEND:20270124T181500Z
+SUMMARY:Lorient vs Marseille
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876345/marseille-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876345/marseille-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876333@sports-teams-calendar
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Lorient @ Rennes
+LOCATION:Roazhon Park\, Rennes
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876333/lorient-stade-rennais
+URL:https://www.espn.com/soccer/match/_/gameId/401876333/lorient-stade-renn
+ ais
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876328@sports-teams-calendar
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Lorient vs Le Mans
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876328/le-
+ mans-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876328/le-mans-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876318@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Lorient vs Le Havre AC
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876318/le-
+ havre-ac-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876318/le-havre-ac-lorien
+ t
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876310@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Lorient @ Lille
+LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, Lille
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876310/lor
+ ient-lille
+URL:https://www.espn.com/soccer/match/_/gameId/401876310/lorient-lille
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876301@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Lorient vs Angers
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876301/ang
+ ers-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876301/angers-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876287@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Lorient @ Troyes
+LOCATION:Stade de l'Aube\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876287/lor
+ ient-troyes
+URL:https://www.espn.com/soccer/match/_/gameId/401876287/lorient-troyes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876279@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Lorient @ Paris FC
+LOCATION:Stade Jean Bouin\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876279/lor
+ ient-paris-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401876279/lorient-paris-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876275@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Lorient vs Nice
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876275/nic
+ e-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876275/nice-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876266@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Lorient @ Brest
+LOCATION:Stade Francis-Le Blé\, Brest
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876266/lor
+ ient-brest
+URL:https://www.espn.com/soccer/match/_/gameId/401876266/lorient-brest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876257@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Lorient vs Lens
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876257/len
+ s-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876257/lens-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876249@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Lorient @ Auxerre
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876249/lor
+ ient-aj-auxerre
+URL:https://www.espn.com/soccer/match/_/gameId/401876249/lorient-aj-auxerre
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876239@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Lorient vs PSG
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876239/par
+ is-saint-germain-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876239/paris-saint-germai
+ n-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876229@sports-teams-calendar
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Lorient @ Monaco
+LOCATION:Stade Louis II\, Monaco
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876229/lor
+ ient-as-monaco
+URL:https://www.espn.com/soccer/match/_/gameId/401876229/lorient-as-monaco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876219@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Lorient vs Strasbourg
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876219/str
+ asbourg-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876219/strasbourg-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876206@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Lorient @ Toulouse
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876206/lor
+ ient-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876206/lorient-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876201@sports-teams-calendar
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Lorient vs Lyon
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876201/lyo
+ n-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876201/lyon-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876192@sports-teams-calendar
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Lorient @ Marseille
+LOCATION:Stade Vélodrome\, Marseille
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876192/lor
+ ient-marseille
+URL:https://www.espn.com/soccer/match/_/gameId/401876192/lorient-marseille
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:West Virginia Mountaineers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856856@sports-teams-calendar
+DTSTART:20261108T023000Z
+DTEND:20261108T060000Z
+SUMMARY:West Virginia @ Texas Tech (ESPN / ESPN app)
+LOCATION:Galaxy Stadium\, Lubbock\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185685
+ 6/west-virginia-texas-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401856856/west-virg
+ inia-texas-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856861@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:West Virginia vs Kansas (ESPN2 / ESPN app)
+LOCATION:Milan Puskar Stadium\, Morgantown\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 61/kansas-west-virginia
+URL:https://www.espn.com/college-football/game/_/gameId/401856861/kansas-we
+ st-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856868@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T213000Z
+SUMMARY:West Virginia vs Houston (TNT)
+LOCATION:Milan Puskar Stadium\, Morgantown\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401856868/houston-west-virginia
+URL:https://www.espn.com/college-football/game/_/gameId/401856868/houston-w
+ est-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856880@sports-teams-calendar
+DTSTART:20261128T020000Z
+DTEND:20261128T053000Z
+SUMMARY:West Virginia @ Utah (Fox / Fox One)
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856880/
+ west-virginia-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401856880/west-virg
+ inia-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

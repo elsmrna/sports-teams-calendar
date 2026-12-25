@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCU Horned Frogs football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856855@sports-teams-calendar
+DTSTART:20261107T031500Z
+DTEND:20261107T064500Z
+SUMMARY:TCU @ Arizona (ESPN / ESPN app)
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185685
+ 5/tcu-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401856855/tcu-arizo
+ na
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856862@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T223000Z
+SUMMARY:TCU vs Kansas St (ESPNU / ESPN app)
+LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 62/kansas-st-tcu
+URL:https://www.espn.com/college-football/game/_/gameId/401856862/kansas-st
+ -tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856872@sports-teams-calendar
+DTSTART:20261122T020000Z
+DTEND:20261122T053000Z
+SUMMARY:TCU vs Utah (Fox / Fox One)
+LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856872/
+ utah-tcu
+URL:https://www.espn.com/college-football/game/_/gameId/401856872/utah-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856879@sports-teams-calendar
+DTSTART:20261127T010000Z
+DTEND:20261127T043000Z
+SUMMARY:TCU @ Texas Tech (ESPN / ESPN app)
+LOCATION:Galaxy Stadium\, Lubbock\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185687
+ 9/tcu-texas-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401856879/tcu-texas
+ -tech
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

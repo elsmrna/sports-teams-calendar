@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louisiana Ragin' Cajuns baseball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401939770@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T030000Z
+SUMMARY:Louisiana vs Kentucky
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401945622@sports-teams-calendar
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Louisiana vs Kansas St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401945623@sports-teams-calendar
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Louisiana vs Kansas St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401944422@sports-teams-calendar
+DTSTART:20270305T210000Z
+DTEND:20270306T000000Z
+SUMMARY:Louisiana vs Utah
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball 
+ · Bruce Bolt College Classic\nhttps://www.espn.com/college-baseball/score
+ board
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401939675@sports-teams-calendar
+DTSTART:20270307T010000Z
+DTEND:20270307T040000Z
+SUMMARY:Louisiana vs Texas A&M
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball 
+ · Bruce Bolt College Classic\nhttps://www.espn.com/college-baseball/score
+ board
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401942059@sports-teams-calendar
+DTSTART:20270307T190000Z
+DTEND:20270307T220000Z
+SUMMARY:Louisiana vs UConn
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball 
+ · Bruce Bolt College Classic\nhttps://www.espn.com/college-baseball/score
+ board
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401948234@sports-teams-calendar
+DTSTART:20270310T003500Z
+DTEND:20270310T033500Z
+SUMMARY:Louisiana @ Rice
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401939348@sports-teams-calendar
+DTSTART:20270420T230000Z
+DTEND:20270421T020000Z
+SUMMARY:Louisiana @ LSU
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

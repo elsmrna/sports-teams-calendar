@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Mexico Lobos football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864533@sports-teams-calendar
+DTSTART:20261107T020000Z
+DTEND:20261107T053000Z
+SUMMARY:New Mexico @ Nevada (CBS Sports Network)
+LOCATION:Mackay Stadium\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864533/new-mexic
+ o-nevada
+URL:https://www.espn.com/college-football/game/_/gameId/401864533/new-mexic
+ o-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864539@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:New Mexico vs UNLV (The CW)
+LOCATION:University Stadium (NM)\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864539/unlv-new-mexico
+URL:https://www.espn.com/college-football/game/_/gameId/401864539/unlv-new-
+ mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864542@sports-teams-calendar
+DTSTART:20261121T020000Z
+DTEND:20261121T053000Z
+SUMMARY:New Mexico @ Wyoming (FS1 / Fox One)
+LOCATION:War Memorial Stadium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864542/
+ new-mexico-wyoming
+URL:https://www.espn.com/college-football/game/_/gameId/401864542/new-mexic
+ o-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864546@sports-teams-calendar
+DTSTART:20261127T213000Z
+DTEND:20261128T010000Z
+SUMMARY:New Mexico vs Air Force (The CW)
+LOCATION:University Stadium (NM)\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864546/air-force-new-mexico
+URL:https://www.espn.com/college-football/game/_/gameId/401864546/air-force
+ -new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874049@sports-teams-calendar
+DTSTART:20261205T020000Z
+DTEND:20261205T053000Z
+SUMMARY:New Mexico vs N Dakota St (Fox / Fox One)
+LOCATION:University Stadium (NM)\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football · Mountain West Championship\nhttps://www.espn.com/college-foo
+ tball/game/_/gameId/401874049/n-dakota-st-new-mexico
+URL:https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-
+ st-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874414@sports-teams-calendar
+DTSTART:20261224T020000Z
+DTEND:20261224T053000Z
+SUMMARY:New Mexico vs Liberty (ESPN / ESPN app)
+LOCATION:Ford Center At The Star\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Frisco Bowl\nhttps://www.espn.com/college-fo
+ otball/game/_/gameId/401874414/liberty-new-mexico
+URL:https://www.espn.com/college-football/game/_/gameId/401874414/liberty-n
+ ew-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

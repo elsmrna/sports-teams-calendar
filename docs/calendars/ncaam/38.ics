@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colorado Buffaloes men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909759@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T041500Z
+SUMMARY:Colorado vs Abilene Chrstn (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909759/abile
+ ne-chrstn-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909759/ab
+ ilene-chrstn-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909760@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261107T224500Z
+SUMMARY:Colorado vs San Diego St (USA Network)
+LOCATION:Pechanga Arena\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball · Bill Walton Classic\nhttps://www.espn.com/mens-college-basketball/
+ game/_/gameId/401909760/san-diego-st-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909760/sa
+ n-diego-st-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909761@sports-teams-calendar
+DTSTART:20261111T020000Z
+DTEND:20261111T041500Z
+SUMMARY:Colorado vs San Diego (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909761/san-d
+ iego-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909761/sa
+ n-diego-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909534@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T011500Z
+SUMMARY:Colorado @ Providence (Peacock)
+LOCATION:Amica Mutual Pavilion\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401909534/col
+ orado-providence
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909534/co
+ lorado-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909762@sports-teams-calendar
+DTSTART:20261119T020000Z
+DTEND:20261119T041500Z
+SUMMARY:Colorado vs Portland (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909762/portl
+ and-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909762/po
+ rtland-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909763@sports-teams-calendar
+DTSTART:20261125T060000Z
+DTEND:20261125T081500Z
+SUMMARY:Colorado vs Stanford (CBS Sports Network)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Acrisure Series\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401909763/colorado-stanford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909763/co
+ lorado-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921671@sports-teams-calendar
+DTSTART:20261126T033000Z
+DTEND:20261126T054500Z
+SUMMARY:Colorado vs Grand Canyon (CBS Sports Network)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Acrisure Series - Championship Game\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401921671/grand-canyon-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921671/gr
+ and-canyon-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909764@sports-teams-calendar
+DTSTART:20261202T020000Z
+DTEND:20261202T041500Z
+SUMMARY:Colorado vs UTEP (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909764/utep-
+ colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909764/ut
+ ep-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909765@sports-teams-calendar
+DTSTART:20261206T030000Z
+DTEND:20261206T051500Z
+SUMMARY:Colorado vs Colorado St (TNT)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401909765/colorad
+ o-st-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909765/co
+ lorado-st-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909766@sports-teams-calendar
+DTSTART:20261213T020000Z
+DTEND:20261213T041500Z
+SUMMARY:Colorado vs C Arkansas (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909766/c-ark
+ ansas-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909766/c-
+ arkansas-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909767@sports-teams-calendar
+DTSTART:20261216T020000Z
+DTEND:20261216T041500Z
+SUMMARY:Colorado vs Cal Poly (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909767/cal-p
+ oly-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909767/ca
+ l-poly-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909768@sports-teams-calendar
+DTSTART:20261219T223000Z
+DTEND:20261220T004500Z
+SUMMARY:Colorado vs Purdue (FS1 / Fox One)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Indy Classic\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401909768/colorado-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909768/co
+ lorado-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909769@sports-teams-calendar
+DTSTART:20261222T200000Z
+DTEND:20261222T221500Z
+SUMMARY:Colorado vs North Dakota (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909769/north
+ -dakota-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909769/no
+ rth-dakota-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909770@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Colorado vs Denver (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909770/denve
+ r-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909770/de
+ nver-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922771@sports-teams-calendar
+DTSTART:20270103T010000Z
+DTEND:20270103T031500Z
+SUMMARY:Colorado @ Oklahoma St (CBS Sports Network)
+LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1922771/colorado-oklahoma-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922771/co
+ lorado-oklahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922779@sports-teams-calendar
+DTSTART:20270106T040000Z
+DTEND:20270106T061500Z
+SUMMARY:Colorado vs Iowa State (ESPN2 / ESPN app)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401922779/iowa-state-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/io
+ wa-state-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922791@sports-teams-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T221500Z
+SUMMARY:Colorado vs West Virginia (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922791/west-
+ virginia-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922791/we
+ st-virginia-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922799@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T041500Z
+SUMMARY:Colorado @ Kansas
+LOCATION:Allen Fieldhouse\, Lawrence\, KS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22799/colorado-kansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922799/co
+ lorado-kansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922804@sports-teams-calendar
+DTSTART:20270117T010000Z
+DTEND:20270117T031500Z
+SUMMARY:Colorado vs Houston
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22804/houston-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922804/ho
+ uston-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922810@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Colorado @ UCF (ESPN+)
+LOCATION:Addition Financial Arena\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922810/color
+ ado-ucf
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922810/co
+ lorado-ucf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922817@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Colorado vs Cincinnati (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922817/cinci
+ nnati-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922817/ci
+ ncinnati-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922826@sports-teams-calendar
+DTSTART:20270128T010000Z
+DTEND:20270128T031500Z
+SUMMARY:Colorado @ Baylor (CBS Sports Network)
+LOCATION:Foster Pavilion\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1922826/colorado-baylor
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922826/co
+ lorado-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922697@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:Colorado @ TCU (ESPN+)
+LOCATION:Schollmaier Arena\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922697/color
+ ado-tcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922697/co
+ lorado-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922702@sports-teams-calendar
+DTSTART:20270203T040000Z
+DTEND:20270203T061500Z
+SUMMARY:Colorado vs Texas Tech (ESPN / ESPN app)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401922702/texas-tech-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922702/te
+ xas-tech-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922709@sports-teams-calendar
+DTSTART:20270206T220000Z
+DTEND:20270207T001500Z
+SUMMARY:Colorado @ Kansas St
+LOCATION:Bramlage Coliseum\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22709/colorado-kansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922709/co
+ lorado-kansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922720@sports-teams-calendar
+DTSTART:20270213T200000Z
+DTEND:20270213T221500Z
+SUMMARY:Colorado vs Baylor
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22720/baylor-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922720/ba
+ ylor-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922733@sports-teams-calendar
+DTSTART:20270218T020000Z
+DTEND:20270218T041500Z
+SUMMARY:Colorado vs BYU (Peacock)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401922733/byu
+ -colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922733/by
+ u-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922735@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T021500Z
+SUMMARY:Colorado @ Utah
+LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22735/colorado-utah
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922735/co
+ lorado-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922744@sports-teams-calendar
+DTSTART:20270225T020000Z
+DTEND:20270225T041500Z
+SUMMARY:Colorado @ Houston
+LOCATION:Fertitta Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22744/colorado-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922744/co
+ lorado-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922749@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T221500Z
+SUMMARY:Colorado vs Arizona St (TNT)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401922749/arizona
+ -st-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922749/ar
+ izona-st-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922759@sports-teams-calendar
+DTSTART:20270304T020000Z
+DTEND:20270304T041500Z
+SUMMARY:Colorado @ Arizona (FS1 / Fox One)
+LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922759/colorado-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922759/co
+ lorado-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922767@sports-teams-calendar
+DTSTART:20270306T200000Z
+DTEND:20270306T221500Z
+SUMMARY:Colorado vs Utah
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22767/utah-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922767/ut
+ ah-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

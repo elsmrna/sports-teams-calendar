@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arkansas State Red Wolves football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869936@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T233000Z
+SUMMARY:Arkansas St vs UL Monroe (ESPN+)
+LOCATION:Centennial Bank Stadium\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869936/ul-monroe-arkansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869936/ul-monroe
+ -arkansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869937@sports-teams-calendar
+DTSTART:20261114T180000Z
+DTEND:20261114T213000Z
+SUMMARY:Arkansas St @ Coastal (ESPN+)
+LOCATION:Brooks Stadium (SC)\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869937/arkansas-st-coastal
+URL:https://www.espn.com/college-football/game/_/gameId/401869937/arkansas-
+ st-coastal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869938@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T033000Z
+SUMMARY:Arkansas St @ Louisiana Tech (ESPN+)
+LOCATION:Joe Aillet Stadium\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869938/arkansas-st-louisiana-
+ tech
+URL:https://www.espn.com/college-football/game/_/gameId/401869938/arkansas-
+ st-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869939@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T233000Z
+SUMMARY:Arkansas St vs Troy (ESPN+)
+LOCATION:Centennial Bank Stadium\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869939/troy-arkansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869939/troy-arka
+ nsas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

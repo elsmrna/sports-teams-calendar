@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Milwaukee Panthers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926771@sports-teams-calendar
+DTSTART:20261103T033000Z
+DTEND:20261103T054500Z
+SUMMARY:Milwaukee @ USC (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401926771/milwau
+ kee-usc
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926771/mi
+ lwaukee-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917513@sports-teams-calendar
+DTSTART:20261105T030000Z
+DTEND:20261105T051500Z
+SUMMARY:Milwaukee @ Santa Clara (ESPN+)
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917513/milwa
+ ukee-santa-clara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917513/mi
+ lwaukee-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926867@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T201500Z
+SUMMARY:Milwaukee vs Ripon (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926867/ripon
+ -milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926867/ri
+ pon-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926868@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:Milwaukee @ Indiana St (ESPN+)
+LOCATION:Hulman Center\, Terre Haute\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926868/milwa
+ ukee-indiana-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926868/mi
+ lwaukee-indiana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919049@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T031500Z
+SUMMARY:Milwaukee @ TCU (ESPN+)
+LOCATION:Schollmaier Arena\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919049/milwa
+ ukee-tcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919049/mi
+ lwaukee-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920846@sports-teams-calendar
+DTSTART:20261121T200000Z
+DTEND:20261121T221500Z
+SUMMARY:Milwaukee vs St Thomas (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920846/st-th
+ omas-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920846/st
+ -thomas-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906774@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T021500Z
+SUMMARY:Milwaukee @ Florida (SEC Network+ / ESPN app)
+LOCATION:Tower Hill Arena\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906774/milwaukee-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906774/mi
+ lwaukee-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926869@sports-teams-calendar
+DTSTART:20261129T193000Z
+DTEND:20261129T214500Z
+SUMMARY:Milwaukee @ Oregon St (USA Network)
+LOCATION:Gill Coliseum\, Corvallis\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401926869
+ /milwaukee-oregon-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926869/mi
+ lwaukee-oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919207@sports-teams-calendar
+DTSTART:20261204T010000Z
+DTEND:20261204T031500Z
+SUMMARY:Milwaukee vs Wright St (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919207/wrigh
+ t-st-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919207/wr
+ ight-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919208@sports-teams-calendar
+DTSTART:20261205T200000Z
+DTEND:20261205T221500Z
+SUMMARY:Milwaukee @ N Illinois (ESPN+)
+LOCATION:NIU Convocation Center\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919208/milwa
+ ukee-n-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919208/mi
+ lwaukee-n-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926870@sports-teams-calendar
+DTSTART:20261209T010000Z
+DTEND:20261209T031500Z
+SUMMARY:Milwaukee @ S Dakota St
+LOCATION:First Bank & Trust Arena\, Brookings\, SD
+DESCRIPTION:WHERE TO WATCH\nS Dakota St broadcast: Summit League Network\, 
+ Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens
+ -college-basketball/game/_/gameId/401926870/milwaukee-s-dakota-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926870/mi
+ lwaukee-s-dakota-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926871@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T221500Z
+SUMMARY:Milwaukee vs UIC (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926871/uic-m
+ ilwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926871/ui
+ c-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926872@sports-teams-calendar
+DTSTART:20261216T010000Z
+DTEND:20261216T031500Z
+SUMMARY:Milwaukee @ Little Rock (ESPN+)
+LOCATION:Jack Stephens Center\, Little Rock\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926872/milwa
+ ukee-little-rock
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926872/mi
+ lwaukee-little-rock
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921829@sports-teams-calendar
+DTSTART:20261221T220000Z
+DTEND:20261222T001500Z
+SUMMARY:Milwaukee @ Vanderbilt (SEC Network+ / ESPN app)
+LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921829/milwaukee-vanderbilt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921829/mi
+ lwaukee-vanderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919215@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:Milwaukee @ Detroit Mercy (ESPN+)
+LOCATION:Calihan Hall\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919215/milwa
+ ukee-detroit-mercy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919215/mi
+ lwaukee-detroit-mercy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919221@sports-teams-calendar
+DTSTART:20270103T200000Z
+DTEND:20270103T221500Z
+SUMMARY:Milwaukee @ Oakland (ESPN+)
+LOCATION:OU Credit Union O'rena\, Rochester\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919221/milwa
+ ukee-oakland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919221/mi
+ lwaukee-oakland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919229@sports-teams-calendar
+DTSTART:20270108T010000Z
+DTEND:20270108T031500Z
+SUMMARY:Milwaukee vs Purdue FW (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919229/purdu
+ e-fw-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919229/pu
+ rdue-fw-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919233@sports-teams-calendar
+DTSTART:20270110T010000Z
+DTEND:20270110T031500Z
+SUMMARY:Milwaukee vs N Kentucky (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919233/n-ken
+ tucky-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919233/n-
+ kentucky-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919238@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:Milwaukee @ Cleveland St (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919238/milwa
+ ukee-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919238/mi
+ lwaukee-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919246@sports-teams-calendar
+DTSTART:20270117T200000Z
+DTEND:20270117T221500Z
+SUMMARY:Milwaukee vs Youngstown St (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919246/young
+ stown-st-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919246/yo
+ ungstown-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919253@sports-teams-calendar
+DTSTART:20270121T010000Z
+DTEND:20270121T031500Z
+SUMMARY:Milwaukee vs Oakland (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919253/oakla
+ nd-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919253/oa
+ kland-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919256@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Milwaukee @ Green Bay (ESPN+)
+LOCATION:Kress Center\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919256/milwa
+ ukee-green-bay
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919256/mi
+ lwaukee-green-bay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919265@sports-teams-calendar
+DTSTART:20270128T010000Z
+DTEND:20270128T031500Z
+SUMMARY:Milwaukee vs Robert Morris (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919265/rober
+ t-morris-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919265/ro
+ bert-morris-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919268@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T231500Z
+SUMMARY:Milwaukee vs N Illinois (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919268/n-ill
+ inois-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919268/n-
+ illinois-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919274@sports-teams-calendar
+DTSTART:20270205T000000Z
+DTEND:20270205T021500Z
+SUMMARY:Milwaukee @ Purdue FW
+LOCATION:Memorial Coliseum (IN)\, Fort Wayne\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19274/milwaukee-purdue-fw
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919274/mi
+ lwaukee-purdue-fw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919280@sports-teams-calendar
+DTSTART:20270207T200000Z
+DTEND:20270207T221500Z
+SUMMARY:Milwaukee vs Green Bay
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19280/green-bay-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919280/gr
+ een-bay-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919289@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:Milwaukee @ N Kentucky
+LOCATION:Truist Arena\, Highland Heights\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19289/milwaukee-n-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919289/mi
+ lwaukee-n-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919293@sports-teams-calendar
+DTSTART:20270214T000000Z
+DTEND:20270214T021500Z
+SUMMARY:Milwaukee @ Wright St
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19293/milwaukee-wright-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919293/mi
+ lwaukee-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919302@sports-teams-calendar
+DTSTART:20270220T010000Z
+DTEND:20270220T031500Z
+SUMMARY:Milwaukee vs IU Indy
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19302/iu-indy-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919302/iu
+ -indy-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919308@sports-teams-calendar
+DTSTART:20270221T200000Z
+DTEND:20270221T221500Z
+SUMMARY:Milwaukee vs Cleveland St
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19308/cleveland-st-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919308/cl
+ eveland-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919311@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Milwaukee @ Robert Morris
+LOCATION:UPMC Events Center\, Moon Township\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19311/milwaukee-robert-morris
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919311/mi
+ lwaukee-robert-morris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919317@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Milwaukee @ Youngstown St
+LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19317/milwaukee-youngstown-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919317/mi
+ lwaukee-youngstown-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Virginia Cavaliers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858295@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Virginia vs California (ACC Network / ESPN app)
+LOCATION:Scott Stadium\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858295/california-virginia
+URL:https://www.espn.com/college-football/game/_/gameId/401858295/californi
+ a-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858305@sports-teams-calendar
+DTSTART:20261121T173000Z
+DTEND:20261121T210000Z
+SUMMARY:Virginia vs North Carolina (The CW)
+LOCATION:Scott Stadium\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858305/north-carolina-virgin
+ ia
+URL:https://www.espn.com/college-football/game/_/gameId/401858305/north-car
+ olina-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858317@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T233000Z
+SUMMARY:Virginia @ Virginia Tech (The CW)
+LOCATION:Lane Stadium\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858317/virginia-virginia-tec
+ h
+URL:https://www.espn.com/college-football/game/_/gameId/401858317/virginia-
+ virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874417@sports-teams-calendar
+DTSTART:20261226T170000Z
+DTEND:20261226T203000Z
+SUMMARY:Virginia vs Northwestern (ABC / ESPN app)
+LOCATION:Yankee Stadium\, Bronx\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · Bad Boy Mowers Pinstripe Bowl\nhttps://www.es
+ pn.com/college-football/game/_/gameId/401874417/virginia-northwestern
+URL:https://www.espn.com/college-football/game/_/gameId/401874417/virginia-
+ northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

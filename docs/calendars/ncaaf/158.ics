@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nebraska Cornhuskers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858510@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T043000Z
+SUMMARY:Nebraska @ Illinois (Fox / Fox One)
+LOCATION:Gies Memorial Stadium\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858510/
+ nebraska-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401858510/nebraska-
+ illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858525@sports-teams-calendar
+DTSTART:20261114T173000Z
+DTEND:20261114T210000Z
+SUMMARY:Nebraska @ Rutgers (Big Ten Network / Fox One)
+LOCATION:SHI Stadium\, Piscataway\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858525/nebraska-rutgers
+URL:https://www.espn.com/college-football/game/_/gameId/401858525/nebraska-
+ rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858531@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Nebraska vs Ohio State (Fox / Fox One)
+LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858531/
+ ohio-state-nebraska
+URL:https://www.espn.com/college-football/game/_/gameId/401858531/ohio-stat
+ e-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858536@sports-teams-calendar
+DTSTART:20261127T170800Z
+DTEND:20261127T203800Z
+SUMMARY:Nebraska @ Iowa (CBS / Paramount+)
+LOCATION:Kinnick Stadium\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 36/nebraska-iowa
+URL:https://www.espn.com/college-football/game/_/gameId/401858536/nebraska-
+ iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874429@sports-teams-calendar
+DTSTART:20261231T170000Z
+DTEND:20261231T203000Z
+SUMMARY:Nebraska vs Florida (ESPN / ESPN app)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · ReliaQuest Bowl\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401874429/florida-nebraska
+URL:https://www.espn.com/college-football/game/_/gameId/401874429/florida-n
+ ebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

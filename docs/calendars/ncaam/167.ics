@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Mexico Lobos men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924894@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T041500Z
+SUMMARY:New Mexico vs Utah Tech (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924894/utah-te
+ ch-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924894/ut
+ ah-tech-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924895@sports-teams-calendar
+DTSTART:20261107T230000Z
+DTEND:20261108T011500Z
+SUMMARY:New Mexico vs N Arizona (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924895/n-arizo
+ na-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924895/n-
+ arizona-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924896@sports-teams-calendar
+DTSTART:20261111T020000Z
+DTEND:20261111T041500Z
+SUMMARY:New Mexico vs Little Rock (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924896/little-
+ rock-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924896/li
+ ttle-rock-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917530@sports-teams-calendar
+DTSTART:20261115T030000Z
+DTEND:20261115T051500Z
+SUMMARY:New Mexico @ Santa Clara (ESPN+)
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917530/new-m
+ exico-santa-clara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917530/ne
+ w-mexico-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919031@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:New Mexico @ Wichita St (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919031/new-m
+ exico-wichita-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919031/ne
+ w-mexico-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924897@sports-teams-calendar
+DTSTART:20261126T020000Z
+DTEND:20261126T041500Z
+SUMMARY:New Mexico vs Miss Valley St (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924897/miss-va
+ lley-st-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924897/mi
+ ss-valley-st-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924898@sports-teams-calendar
+DTSTART:20261129T190000Z
+DTEND:20261129T211500Z
+SUMMARY:New Mexico vs Utah State (The CW)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401924898/utah
+ -state-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924898/ut
+ ah-state-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924899@sports-teams-calendar
+DTSTART:20261205T191500Z
+DTEND:20261205T213000Z
+SUMMARY:New Mexico vs New Mexico St (The CW)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401924899/new-
+ mexico-st-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924899/ne
+ w-mexico-st-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917568@sports-teams-calendar
+DTSTART:20261212T233000Z
+DTEND:20261213T014500Z
+SUMMARY:New Mexico vs Saint Mary's (CBS Sports Network)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1917568/saint-marys-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917568/sa
+ int-marys-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924900@sports-teams-calendar
+DTSTART:20261216T020000Z
+DTEND:20261216T041500Z
+SUMMARY:New Mexico vs Mercer (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924900/mercer-
+ new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924900/me
+ rcer-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929626@sports-teams-calendar
+DTSTART:20261219T030000Z
+DTEND:20261219T051500Z
+SUMMARY:New Mexico @ UC Irvine (ESPN+)
+LOCATION:Bren Events Center\, Irvine\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929626/new-m
+ exico-uc-irvine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929626/ne
+ w-mexico-uc-irvine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929194@sports-teams-calendar
+DTSTART:20261222T010000Z
+DTEND:20261222T031500Z
+SUMMARY:New Mexico vs Oregon St (MW+)
+LOCATION:Pavilion (CA)\, San Juan Capistrano\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401929194/new-mex
+ ico-oregon-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929194/ne
+ w-mexico-oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929173@sports-teams-calendar
+DTSTART:20261223T203000Z
+DTEND:20261223T224500Z
+SUMMARY:New Mexico vs Boise St (USA Network)
+LOCATION:Pavilion (CA)\, San Juan Capistrano\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401929173
+ /new-mexico-boise-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929173/ne
+ w-mexico-boise-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401944365@sports-teams-calendar
+DTSTART:20261230T020000Z
+DTEND:20261230T041500Z
+SUMMARY:New Mexico vs Northern NM (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401944365/norther
+ n-nm-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401944365/no
+ rthern-nm-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911537@sports-teams-calendar
+DTSTART:20270103T010000Z
+DTEND:20270103T031500Z
+SUMMARY:New Mexico @ UTEP (FS1 / Fox One)
+LOCATION:Don Haskins Center\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401911537/new-mexico-utep
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911537/ne
+ w-mexico-utep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911439@sports-teams-calendar
+DTSTART:20270106T030000Z
+DTEND:20270106T051500Z
+SUMMARY:New Mexico vs Nevada (CBS Sports Network)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1911439/nevada-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911439/ne
+ vada-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924901@sports-teams-calendar
+DTSTART:20270109T234500Z
+DTEND:20270110T020000Z
+SUMMARY:New Mexico vs UC Davis (The CW)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401924901/uc-d
+ avis-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924901/uc
+ -davis-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924902@sports-teams-calendar
+DTSTART:20270113T040000Z
+DTEND:20270113T061500Z
+SUMMARY:New Mexico @ UNLV
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24902/new-mexico-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924902/ne
+ w-mexico-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924886@sports-teams-calendar
+DTSTART:20270116T213000Z
+DTEND:20270116T234500Z
+SUMMARY:New Mexico @ Air Force (The CW)
+LOCATION:Clune Arena\, Colorado Springs\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401924886/new-
+ mexico-air-force
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924886/ne
+ w-mexico-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911483@sports-teams-calendar
+DTSTART:20270121T040000Z
+DTEND:20270121T061500Z
+SUMMARY:New Mexico vs San José St
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11483/san-jose-st-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911483/sa
+ n-jose-st-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911405@sports-teams-calendar
+DTSTART:20270123T213000Z
+DTEND:20270123T234500Z
+SUMMARY:New Mexico vs Grand Canyon (The CW)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401911405/gran
+ d-canyon-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911405/gr
+ and-canyon-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911428@sports-teams-calendar
+DTSTART:20270127T045900Z
+DTEND:20270127T071400Z
+SUMMARY:New Mexico @ Hawai'i
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11428/new-mexico-hawaii
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911428/ne
+ w-mexico-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924888@sports-teams-calendar
+DTSTART:20270131T013000Z
+DTEND:20270131T034500Z
+SUMMARY:New Mexico vs Air Force
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24888/air-force-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924888/ai
+ r-force-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911485@sports-teams-calendar
+DTSTART:20270203T030000Z
+DTEND:20270203T051500Z
+SUMMARY:New Mexico @ San José St
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11485/new-mexico-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911485/ne
+ w-mexico-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911365@sports-teams-calendar
+DTSTART:20270206T233000Z
+DTEND:20270207T014500Z
+SUMMARY:New Mexico @ Grand Canyon
+LOCATION:Global Credit Union Arena\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11365/new-mexico-grand-canyon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911365/ne
+ w-mexico-grand-canyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924903@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T011500Z
+SUMMARY:New Mexico vs UNLV
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24903/unlv-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924903/un
+ lv-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924904@sports-teams-calendar
+DTSTART:20270217T040000Z
+DTEND:20270217T061500Z
+SUMMARY:New Mexico @ Wyoming
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24904/new-mexico-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924904/ne
+ w-mexico-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911545@sports-teams-calendar
+DTSTART:20270221T033000Z
+DTEND:20270221T054500Z
+SUMMARY:New Mexico vs UTEP
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11545/utep-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911545/ut
+ ep-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911435@sports-teams-calendar
+DTSTART:20270225T010000Z
+DTEND:20270225T031500Z
+SUMMARY:New Mexico vs Hawai'i
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11435/hawaii-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911435/ha
+ waii-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924905@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T021500Z
+SUMMARY:New Mexico @ UC Davis
+LOCATION:University Credit Union Center\, Davis\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24905/new-mexico-uc-davis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924905/ne
+ w-mexico-uc-davis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924906@sports-teams-calendar
+DTSTART:20270303T030000Z
+DTEND:20270303T051500Z
+SUMMARY:New Mexico vs Wyoming
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24906/wyoming-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924906/wy
+ oming-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911451@sports-teams-calendar
+DTSTART:20270307T020000Z
+DTEND:20270307T041500Z
+SUMMARY:New Mexico @ Nevada
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11451/new-mexico-nevada
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911451/ne
+ w-mexico-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

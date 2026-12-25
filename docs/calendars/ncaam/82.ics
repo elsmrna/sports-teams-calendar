@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UIC Flames men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928858@sports-teams-calendar
+DTSTART:20261102T220000Z
+DTEND:20261103T001500Z
+SUMMARY:UIC vs St Francis IL (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928858/st-fr
+ ancis-il-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928858/st
+ -francis-il-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928823@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:UIC vs Robert Morris (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928823/rober
+ t-morris-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928823/ro
+ bert-morris-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926181@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:UIC vs UNC Greensboro (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926181/unc-g
+ reensboro-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926181/un
+ c-greensboro-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917525@sports-teams-calendar
+DTSTART:20261114T030000Z
+DTEND:20261114T051500Z
+SUMMARY:UIC @ Saint Mary's (ESPN+)
+LOCATION:University Credit Union Pavilion\, Moraga\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917525/uic-s
+ aint-marys
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917525/ui
+ c-saint-marys
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919735@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:UIC vs Chicago St (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919735/chica
+ go-st-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919735/ch
+ icago-st-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911024@sports-teams-calendar
+DTSTART:20261122T170000Z
+DTEND:20261122T191500Z
+SUMMARY:UIC vs Miami OH
+LOCATION:The Reef\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball · Jacksonville Classic\nhttps://www.espn.com/mens-college-baske
+ tball/game/_/gameId/401911024/miami-oh-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911024/mi
+ ami-oh-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928859@sports-teams-calendar
+DTSTART:20261124T183000Z
+DTEND:20261124T204500Z
+SUMMARY:UIC vs Rice
+LOCATION:The Reef\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nRice broadcast: Spiideo\n\nMen’s college bask
+ etball · Jacksonville Classic\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401928859/uic-rice
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928859/ui
+ c-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920280@sports-teams-calendar
+DTSTART:20261129T183000Z
+DTEND:20261129T204500Z
+SUMMARY:UIC vs Canisius (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920280/canis
+ ius-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920280/ca
+ nisius-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922510@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:UIC vs Valparaiso (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922510/valpa
+ raiso-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922510/va
+ lparaiso-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928860@sports-teams-calendar
+DTSTART:20261206T200000Z
+DTEND:20261206T221500Z
+SUMMARY:UIC vs Calumet (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928860/calum
+ et-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928860/ca
+ lumet-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926871@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T221500Z
+SUMMARY:UIC @ Milwaukee (ESPN+)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926871/uic-m
+ ilwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926871/ui
+ c-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922512@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:UIC vs Indiana St (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922512/india
+ na-st-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922512/in
+ diana-st-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925825@sports-teams-calendar
+DTSTART:20261218T170000Z
+DTEND:20261218T191500Z
+SUMMARY:UIC vs Charlotte (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925825/charl
+ otte-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925825/ch
+ arlotte-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928628@sports-teams-calendar
+DTSTART:20261221T200000Z
+DTEND:20261221T221500Z
+SUMMARY:UIC @ Missouri St (ESPN+)
+LOCATION:Great Southern Bank Arena\, Springfield\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928628/uic-m
+ issouri-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928628/ui
+ c-missouri-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922523@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:UIC @ Murray St (ESPN+)
+LOCATION:CFSB Center\, Murray\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922523/uic-m
+ urray-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922523/ui
+ c-murray-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922527@sports-teams-calendar
+DTSTART:20270101T220000Z
+DTEND:20270102T001500Z
+SUMMARY:UIC @ Belmont (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922527/uic-b
+ elmont
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922527/ui
+ c-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922533@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:UIC vs S Illinois (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922533/s-ill
+ inois-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922533/s-
+ illinois-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922537@sports-teams-calendar
+DTSTART:20270109T020000Z
+DTEND:20270109T041500Z
+SUMMARY:UIC @ Valparaiso (ESPNU / ESPN app)
+LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401922537/uic-valparaiso
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922537/ui
+ c-valparaiso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922548@sports-teams-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T231500Z
+SUMMARY:UIC @ Evansville (ESPN+)
+LOCATION:Ford Center\, Evansville\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922548/uic-e
+ vansville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922548/ui
+ c-evansville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922555@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:UIC vs Bradley (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922555/bradl
+ ey-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922555/br
+ adley-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922557@sports-teams-calendar
+DTSTART:20270122T003000Z
+DTEND:20270122T024500Z
+SUMMARY:UIC @ Drake (ESPN+)
+LOCATION:Knapp Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922557/uic-d
+ rake
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922557/ui
+ c-drake
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922561@sports-teams-calendar
+DTSTART:20270124T200000Z
+DTEND:20270124T221500Z
+SUMMARY:UIC vs Belmont (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922561/belmo
+ nt-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922561/be
+ lmont-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922568@sports-teams-calendar
+DTSTART:20270128T020000Z
+DTEND:20270128T041500Z
+SUMMARY:UIC @ Northern Iowa (ESPN+)
+LOCATION:McLeod Center\, Cedar Falls\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922568/uic-n
+ orthern-iowa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922568/ui
+ c-northern-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922572@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T231500Z
+SUMMARY:UIC vs Illinois St (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922572/illin
+ ois-st-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922572/il
+ linois-st-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922577@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:UIC vs Murray St
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22577/murray-st-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922577/mu
+ rray-st-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922583@sports-teams-calendar
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:UIC @ Bradley
+LOCATION:Carver Arena\, Peoria\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401922583/uic-bradley
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922583/ui
+ c-bradley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922594@sports-teams-calendar
+DTSTART:20270213T200000Z
+DTEND:20270213T221500Z
+SUMMARY:UIC vs Northern Iowa
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22594/northern-iowa-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922594/no
+ rthern-iowa-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922597@sports-teams-calendar
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:UIC @ Illinois St
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401922597/uic-illinois-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922597/ui
+ c-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922602@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T021500Z
+SUMMARY:UIC vs Evansville
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22602/evansville-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922602/ev
+ ansville-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922608@sports-teams-calendar
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:UIC @ Indiana St
+LOCATION:Hulman Center\, Terre Haute\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401922608/uic-indiana-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922608/ui
+ c-indiana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922611@sports-teams-calendar
+DTSTART:20270225T020000Z
+DTEND:20270225T041500Z
+SUMMARY:UIC @ S Illinois
+LOCATION:Banterra Center\, Carbondale\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22611/uic-s-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922611/ui
+ c-s-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922617@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:UIC vs Drake
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401922617/drake-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922617/dr
+ ake-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

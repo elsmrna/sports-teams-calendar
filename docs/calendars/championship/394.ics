@@ -1,0 +1,484 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Preston North End
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880180@sports-teams-calendar
+DTSTART:20261103T194500Z
+DTEND:20261103T214500Z
+SUMMARY:Preston vs Sheffield Utd
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880180/sheffield-united-pre
+ ston-north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880180/sheffield-united-p
+ reston-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880165@sports-teams-calendar
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:Preston vs Southampton
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880165/southampton-preston-
+ north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880165/southampton-presto
+ n-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880150@sports-teams-calendar
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Preston @ West Ham (Paramount+)
+LOCATION:London Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880150/preston-north-end-west-ham
+ -united
+URL:https://www.espn.com/soccer/match/_/gameId/401880150/preston-north-end-
+ west-ham-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880147@sports-teams-calendar
+DTSTART:20261124T194500Z
+DTEND:20261124T214500Z
+SUMMARY:Preston @ Cardiff
+LOCATION:Cardiff City Stadium\, Cardiff
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880147/preston-north-end-ca
+ rdiff-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880147/preston-north-end-
+ cardiff-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880131@sports-teams-calendar
+DTSTART:20261128T123000Z
+DTEND:20261128T143000Z
+SUMMARY:Preston vs Norwich City (Paramount+)
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880131/norwich-city-preston-north
+ -end
+URL:https://www.espn.com/soccer/match/_/gameId/401880131/norwich-city-prest
+ on-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880122@sports-teams-calendar
+DTSTART:20261206T120000Z
+DTEND:20261206T140000Z
+SUMMARY:Preston @ Burnley (Paramount+)
+LOCATION:Turf Moor\, Burnley
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880122/preston-north-end-burnley
+URL:https://www.espn.com/soccer/match/_/gameId/401880122/preston-north-end-
+ burnley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880102@sports-teams-calendar
+DTSTART:20261209T194500Z
+DTEND:20261209T214500Z
+SUMMARY:Preston vs Portsmouth
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880102/portsmouth-preston-n
+ orth-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880102/portsmouth-preston
+ -north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880094@sports-teams-calendar
+DTSTART:20261212T123000Z
+DTEND:20261212T143000Z
+SUMMARY:Preston vs Boro (Paramount+)
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880094/middlesbrough-preston-nort
+ h-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880094/middlesbrough-pres
+ ton-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880080@sports-teams-calendar
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Preston @ Swansea (CBS Sports Network / Paramount+)
+LOCATION:Swansea.com Stadium\, Swansea
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nEF
+ L Championship\nhttps://www.espn.com/soccer/match/_/gameId/401880080/prest
+ on-north-end-swansea-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880080/preston-north-end-
+ swansea-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880070@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Preston vs Derby
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880070/derby-county-preston
+ -north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880070/derby-county-prest
+ on-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879667@sports-teams-calendar
+DTSTART:20261229T194500Z
+DTEND:20261229T214500Z
+SUMMARY:Preston @ West Brom
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401879667/preston-north-end-we
+ st-bromwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401879667/preston-north-end-
+ west-bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879661@sports-teams-calendar
+DTSTART:20270101T150000Z
+DTEND:20270101T170000Z
+SUMMARY:Preston @ Boro
+LOCATION:Riverside Stadium\, Middlesbrough
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401879661/preston-north-end-mi
+ ddlesbrough
+URL:https://www.espn.com/soccer/match/_/gameId/401879661/preston-north-end-
+ middlesbrough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401939109@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Preston vs West Ham (ESPN+)
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nEFL Championship · FA Cup\n
+ https://www.espn.com/soccer/match/_/gameId/401939109/west-ham-united-prest
+ on-north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401939109/west-ham-united-pr
+ eston-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880571@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Preston vs Wrexham
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880571/wrexham-preston-nort
+ h-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880571/wrexham-preston-no
+ rth-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880584@sports-teams-calendar
+DTSTART:20270122T200000Z
+DTEND:20270122T220000Z
+SUMMARY:Preston vs Stoke
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880584/stoke-city-preston-n
+ orth-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880584/stoke-city-preston
+ -north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880594@sports-teams-calendar
+DTSTART:20270126T194500Z
+DTEND:20270126T214500Z
+SUMMARY:Preston @ Sheffield Utd
+LOCATION:Bramall Lane\, Sheffield
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880594/preston-north-end-sh
+ effield-united
+URL:https://www.espn.com/soccer/match/_/gameId/401880594/preston-north-end-
+ sheffield-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880549@sports-teams-calendar
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:Preston @ Southampton
+LOCATION:St. Mary's Stadium\, Southampton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880549/preston-north-end-so
+ uthampton
+URL:https://www.espn.com/soccer/match/_/gameId/401880549/preston-north-end-
+ southampton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880537@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Preston vs West Ham
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880537/west-ham-united-pres
+ ton-north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880537/west-ham-united-pr
+ eston-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880528@sports-teams-calendar
+DTSTART:20270213T173000Z
+DTEND:20270213T193000Z
+SUMMARY:Preston @ Lincoln City
+LOCATION:LNER Stadium\, Lincoln
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880528/preston-north-end-li
+ ncoln-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880528/preston-north-end-
+ lincoln-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880517@sports-teams-calendar
+DTSTART:20270216T194500Z
+DTEND:20270216T214500Z
+SUMMARY:Preston vs Birmingham
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880517/birmingham-city-pres
+ ton-north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880517/birmingham-city-pr
+ eston-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880503@sports-teams-calendar
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Preston vs QPR
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880503/queens-park-rangers-
+ preston-north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880503/queens-park-ranger
+ s-preston-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880491@sports-teams-calendar
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Preston @ Millwall
+LOCATION:The Den\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880491/preston-north-end-mi
+ llwall
+URL:https://www.espn.com/soccer/match/_/gameId/401880491/preston-north-end-
+ millwall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880473@sports-teams-calendar
+DTSTART:20270303T194500Z
+DTEND:20270303T214500Z
+SUMMARY:Preston @ Wolves
+LOCATION:Molineux Stadium\, Wolverhampton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880473/preston-north-end-wo
+ lverhampton-wanderers
+URL:https://www.espn.com/soccer/match/_/gameId/401880473/preston-north-end-
+ wolverhampton-wanderers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880467@sports-teams-calendar
+DTSTART:20270306T150000Z
+DTEND:20270306T170000Z
+SUMMARY:Preston vs Bolton
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880467/bolton-wanderers-pre
+ ston-north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880467/bolton-wanderers-p
+ reston-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880454@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Preston @ Norwich City
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880454/preston-north-end-no
+ rwich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880454/preston-north-end-
+ norwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880446@sports-teams-calendar
+DTSTART:20270316T194500Z
+DTEND:20270316T214500Z
+SUMMARY:Preston vs Burnley
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880446/burnley-preston-nort
+ h-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880446/burnley-preston-no
+ rth-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880433@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Preston @ Derby
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880433/preston-north-end-de
+ rby-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880433/preston-north-end-
+ derby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880418@sports-teams-calendar
+DTSTART:20270403T140000Z
+DTEND:20270403T160000Z
+SUMMARY:Preston vs Swansea
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880418/swansea-city-preston
+ -north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880418/swansea-city-prest
+ on-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880403@sports-teams-calendar
+DTSTART:20270407T184500Z
+DTEND:20270407T204500Z
+SUMMARY:Preston vs Watford
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880403/watford-preston-nort
+ h-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880403/watford-preston-no
+ rth-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880400@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Preston @ Blackburn
+LOCATION:Ewood Park\, Blackburn
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880400/preston-north-end-bl
+ ackburn-rovers
+URL:https://www.espn.com/soccer/match/_/gameId/401880400/preston-north-end-
+ blackburn-rovers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880383@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Preston vs Charlton
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880383/charlton-athletic-pr
+ eston-north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880383/charlton-athletic-
+ preston-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880367@sports-teams-calendar
+DTSTART:20270421T184500Z
+DTEND:20270421T204500Z
+SUMMARY:Preston @ Bristol City
+LOCATION:Ashton Gate\, Bristol
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880367/preston-north-end-br
+ istol-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880367/preston-north-end-
+ bristol-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880357@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Preston @ Portsmouth
+LOCATION:Fratton Park\, Portsmouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880357/preston-north-end-po
+ rtsmouth
+URL:https://www.espn.com/soccer/match/_/gameId/401880357/preston-north-end-
+ portsmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880347@sports-teams-calendar
+DTSTART:20270501T113000Z
+DTEND:20270501T133000Z
+SUMMARY:Preston vs Cardiff
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880347/cardiff-city-preston
+ -north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880347/cardiff-city-prest
+ on-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

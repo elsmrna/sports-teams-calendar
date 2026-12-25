@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vanderbilt Commodores football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856742@sports-teams-calendar
+DTSTART:20261107T211500Z
+DTEND:20261108T004500Z
+SUMMARY:Vanderbilt @ Mississippi St (SEC Network / ESPN app)
+LOCATION:Davis Wade Stadium\, Starkville\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856742/vanderbilt-mississippi-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856742/vanderbil
+ t-mississippi-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856889@sports-teams-calendar
+DTSTART:20261114T174500Z
+DTEND:20261114T211500Z
+SUMMARY:Vanderbilt vs Alabama (SEC Network / ESPN app)
+LOCATION:FirstBank Stadium\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856889/alabama-vanderbilt
+URL:https://www.espn.com/college-football/game/_/gameId/401856889/alabama-v
+ anderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856748@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Vanderbilt @ Florida (SEC Network / ESPN app)
+LOCATION:Ben Hill Griffin Stadium\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856748/vanderbilt-florida
+URL:https://www.espn.com/college-football/game/_/gameId/401856748/vanderbil
+ t-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856765@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T033000Z
+SUMMARY:Vanderbilt vs Tennessee (ESPN / ESPN app)
+LOCATION:FirstBank Stadium\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185676
+ 5/tennessee-vanderbilt
+URL:https://www.espn.com/college-football/game/_/gameId/401856765/tennessee
+ -vanderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

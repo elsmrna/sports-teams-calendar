@@ -1,0 +1,299 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Cross Crusaders men’s hockey
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904439@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T023000Z
+SUMMARY:Holy Cross @ Merrimack (ESPN+)
+LOCATION:Lawler Arena\, North Andover\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nMerrimack broadcast: FloHockey
+ \n\nMen’s college hockey\nhttps://www.espn.com/mens-college-hockey/score
+ board
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904440@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T023000Z
+SUMMARY:Holy Cross vs Northeastern (FloHockey / ESPN+)
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nHoly Cross broadcast: FloHocke
+ y\n\nMen’s college hockey\nhttps://www.espn.com/mens-college-hockey/scor
+ eboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904441@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T023000Z
+SUMMARY:Holy Cross @ Niagara
+LOCATION:Dwyer Arena\, Niagara University\, NY
+DESCRIPTION:WHERE TO WATCH\nNiagara broadcast: FloSports\n\nMen’s college
+  hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904442@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T013000Z
+SUMMARY:Holy Cross @ Niagara
+LOCATION:Dwyer Arena\, Niagara University\, NY
+DESCRIPTION:WHERE TO WATCH\nNiagara broadcast: FloSports\n\nMen’s college
+  hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904988@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261121T230000Z
+SUMMARY:Holy Cross @ Quinnipiac (ESPN+)
+LOCATION:M&T Bank Arena\, Hamden\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904351@sports-teams-calendar
+DTSTART:20261128T000500Z
+DTEND:20261128T023500Z
+SUMMARY:Holy Cross vs Air Force (FloSports)
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nHoly Cross broadcast: FloSports\n\nMen’s coll
+ ege hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904352@sports-teams-calendar
+DTSTART:20261128T220500Z
+DTEND:20261129T003500Z
+SUMMARY:Holy Cross vs Air Force (FloSports)
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nHoly Cross broadcast: FloSports\n\nMen’s coll
+ ege hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904444@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T023000Z
+SUMMARY:Holy Cross @ Cornell (ESPN+)
+LOCATION:Lynah Rink\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904445@sports-teams-calendar
+DTSTART:20261215T233000Z
+DTEND:20261216T020000Z
+SUMMARY:Holy Cross @ Dartmouth (ESPN+)
+LOCATION:Thompson Arena\, Hanover\, NH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401921568@sports-teams-calendar
+DTSTART:20270103T230000Z
+DTEND:20270104T013000Z
+SUMMARY:Holy Cross vs Maryville (Mo)
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904423@sports-teams-calendar
+DTSTART:20270109T000000Z
+DTEND:20270109T023000Z
+SUMMARY:Holy Cross @ Canisius
+LOCATION:LECOM Harborcenter\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904424@sports-teams-calendar
+DTSTART:20270109T220000Z
+DTEND:20270110T003000Z
+SUMMARY:Holy Cross @ Canisius
+LOCATION:LECOM Harborcenter\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904448@sports-teams-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T023000Z
+SUMMARY:Holy Cross vs Niagara
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904449@sports-teams-calendar
+DTSTART:20270116T230000Z
+DTEND:20270117T013000Z
+SUMMARY:Holy Cross vs Niagara
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904450@sports-teams-calendar
+DTSTART:20270123T000500Z
+DTEND:20270123T023500Z
+SUMMARY:Holy Cross @ RIT
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904451@sports-teams-calendar
+DTSTART:20270123T220500Z
+DTEND:20270124T003500Z
+SUMMARY:Holy Cross @ RIT
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904452@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T233000Z
+SUMMARY:Holy Cross vs Robert Morris
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904453@sports-teams-calendar
+DTSTART:20270131T190000Z
+DTEND:20270131T213000Z
+SUMMARY:Holy Cross vs Robert Morris
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904395@sports-teams-calendar
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:Holy Cross @ Bentley
+LOCATION:Bentley Arena\, Waltham\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904396@sports-teams-calendar
+DTSTART:20270207T000000Z
+DTEND:20270207T023000Z
+SUMMARY:Holy Cross vs Bentley
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904365@sports-teams-calendar
+DTSTART:20270213T020500Z
+DTEND:20270213T043500Z
+SUMMARY:Holy Cross @ Air Force
+LOCATION:Cadet Ice Arena\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904366@sports-teams-calendar
+DTSTART:20270214T000500Z
+DTEND:20270214T023500Z
+SUMMARY:Holy Cross @ Air Force
+LOCATION:Cadet Ice Arena\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904454@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T023000Z
+SUMMARY:Holy Cross @ Sacred Heart
+LOCATION:Martire Family Arena\, Fairfield\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904455@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T023000Z
+SUMMARY:Holy Cross vs Sacred Heart
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

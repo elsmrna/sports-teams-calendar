@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seton Hall Pirates men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920886@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Seton Hall vs Saint Peter's (ESPN+)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920886/saint
+ -peters-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920886/sa
+ int-peters-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919804@sports-teams-calendar
+DTSTART:20261105T233000Z
+DTEND:20261106T014500Z
+SUMMARY:Seton Hall vs Long Island (truTV)
+LOCATION:Walsh Gymnasium\, South Orange\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919804/long-
+ island-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919804/lo
+ ng-island-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920887@sports-teams-calendar
+DTSTART:20261110T020000Z
+DTEND:20261110T041500Z
+SUMMARY:Seton Hall vs Charlotte (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920887/seton
+ -hall-charlotte
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920887/se
+ ton-hall-charlotte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906760@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T041500Z
+SUMMARY:Seton Hall @ Alabama (SEC Network / ESPN app)
+LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906760/seton-hall-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906760/se
+ ton-hall-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920888@sports-teams-calendar
+DTSTART:20261120T013000Z
+DTEND:20261120T034500Z
+SUMMARY:Seton Hall vs Wisconsin (CBS Sports Network)
+LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Baha Mar Championship\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401920888/seton-hall-wisconsin
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920888/se
+ ton-hall-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921691@sports-teams-calendar
+DTSTART:20261121T023000Z
+DTEND:20261121T044500Z
+SUMMARY:Seton Hall vs NC State (CBS Sports Network)
+LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Baha Mar Championship - Championship\nhttps://www.espn.com/
+ mens-college-basketball/game/_/gameId/401921691/seton-hall-nc-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921691/se
+ ton-hall-nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920889@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T021500Z
+SUMMARY:Seton Hall vs New Hampshire (ESPN+)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920889/new-h
+ ampshire-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920889/ne
+ w-hampshire-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920890@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T191500Z
+SUMMARY:Seton Hall vs Siena (ESPN+)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920890/siena
+ -seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920890/si
+ ena-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909801@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T021500Z
+SUMMARY:Seton Hall vs Kansas St (truTV)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909801/kansa
+ s-st-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909801/ka
+ nsas-st-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920871@sports-teams-calendar
+DTSTART:20261208T000000Z
+DTEND:20261208T021500Z
+SUMMARY:Seton Hall vs NJIT (ESPN+)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920871/njit-
+ seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920871/nj
+ it-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920891@sports-teams-calendar
+DTSTART:20261212T213000Z
+DTEND:20261212T234500Z
+SUMMARY:Seton Hall @ Rutgers (FS1 / Fox One)
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Garden State Hardwood Classic\nhttps://www.espn.co
+ m/mens-college-basketball/game/_/gameId/401920891/seton-hall-rutgers
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920891/se
+ ton-hall-rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920892@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:Seton Hall vs UNC Greensboro (ESPN+)
+LOCATION:Walsh Gymnasium\, South Orange\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920892/unc-g
+ reensboro-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920892/un
+ c-greensboro-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920571@sports-teams-calendar
+DTSTART:20261219T170000Z
+DTEND:20261219T191500Z
+SUMMARY:Seton Hall @ Georgetown (truTV)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920571/seton
+ -hall-georgetown
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920571/se
+ ton-hall-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920577@sports-teams-calendar
+DTSTART:20261224T010000Z
+DTEND:20261224T031500Z
+SUMMARY:Seton Hall vs St John's (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920577/st-johns-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920577/st
+ -johns-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920580@sports-teams-calendar
+DTSTART:20261230T210000Z
+DTEND:20261230T231500Z
+SUMMARY:Seton Hall @ DePaul (truTV)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920580/seton
+ -hall-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920580/se
+ ton-hall-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920585@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T191500Z
+SUMMARY:Seton Hall @ Xavier (FS1 / Fox One)
+LOCATION:Cintas Center\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920585/seton-hall-xavier
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920585/se
+ ton-hall-xavier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920590@sports-teams-calendar
+DTSTART:20270106T230000Z
+DTEND:20270107T011500Z
+SUMMARY:Seton Hall vs Creighton (Peacock)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920590/cre
+ ighton-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920590/cr
+ eighton-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920595@sports-teams-calendar
+DTSTART:20270110T000000Z
+DTEND:20270110T021500Z
+SUMMARY:Seton Hall vs UConn (Peacock)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920595/uco
+ nn-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920595/uc
+ onn-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920601@sports-teams-calendar
+DTSTART:20270112T230000Z
+DTEND:20270113T011500Z
+SUMMARY:Seton Hall @ Villanova (Peacock)
+LOCATION:Finneran Pavilion\, Villanova\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920601/set
+ on-hall-villanova
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920601/se
+ ton-hall-villanova
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920604@sports-teams-calendar
+DTSTART:20270116T010000Z
+DTEND:20270116T031500Z
+SUMMARY:Seton Hall vs Georgetown (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920604/georgetown-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920604/ge
+ orgetown-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920618@sports-teams-calendar
+DTSTART:20270123T170000Z
+DTEND:20270123T191500Z
+SUMMARY:Seton Hall @ St John's (Peacock)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920618/set
+ on-hall-st-johns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920618/se
+ ton-hall-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920622@sports-teams-calendar
+DTSTART:20270127T233000Z
+DTEND:20270128T014500Z
+SUMMARY:Seton Hall vs Marquette (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920622/marquette-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920622/ma
+ rquette-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920627@sports-teams-calendar
+DTSTART:20270130T170000Z
+DTEND:20270130T191500Z
+SUMMARY:Seton Hall @ Providence (FS1 / Fox One)
+LOCATION:Amica Mutual Pavilion\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920627/seton-hall-providence
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920627/se
+ ton-hall-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920632@sports-teams-calendar
+DTSTART:20270203T233000Z
+DTEND:20270204T014500Z
+SUMMARY:Seton Hall vs Butler (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920632/butler-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920632/bu
+ tler-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920638@sports-teams-calendar
+DTSTART:20270207T193000Z
+DTEND:20270207T214500Z
+SUMMARY:Seton Hall vs DePaul (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920638/depaul-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920638/de
+ paul-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920643@sports-teams-calendar
+DTSTART:20270211T010000Z
+DTEND:20270211T031500Z
+SUMMARY:Seton Hall vs Villanova (Peacock)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920643/vil
+ lanova-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920643/vi
+ llanova-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920648@sports-teams-calendar
+DTSTART:20270214T200000Z
+DTEND:20270214T221500Z
+SUMMARY:Seton Hall @ Creighton (FS1 / Fox One)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920648/seton-hall-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920648/se
+ ton-hall-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920652@sports-teams-calendar
+DTSTART:20270218T010000Z
+DTEND:20270218T031500Z
+SUMMARY:Seton Hall @ UConn (Peacock)
+LOCATION:M&T Bank Center at Gampel Pavilion\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920652/set
+ on-hall-uconn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920652/se
+ ton-hall-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920657@sports-teams-calendar
+DTSTART:20270221T013000Z
+DTEND:20270221T034500Z
+SUMMARY:Seton Hall vs Providence (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920657/providence-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920657/pr
+ ovidence-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920660@sports-teams-calendar
+DTSTART:20270224T020000Z
+DTEND:20270224T041500Z
+SUMMARY:Seton Hall @ Marquette (TNT)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920660/seton-h
+ all-marquette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920660/se
+ ton-hall-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920668@sports-teams-calendar
+DTSTART:20270228T170000Z
+DTEND:20270228T191500Z
+SUMMARY:Seton Hall vs Xavier (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920668/xavier-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920668/xa
+ vier-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920678@sports-teams-calendar
+DTSTART:20270306T183000Z
+DTEND:20270306T204500Z
+SUMMARY:Seton Hall @ Butler (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920678/seton-hall-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920678/se
+ ton-hall-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

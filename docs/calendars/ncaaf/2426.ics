@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Navy Midshipmen football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862820@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Navy vs Temple (CBS Sports Network)
+LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401862820/temple-na
+ vy
+URL:https://www.espn.com/college-football/game/_/gameId/401862820/temple-na
+ vy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862834@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Navy vs Memphis (ESPN2 / ESPN app)
+LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 34/memphis-navy
+URL:https://www.espn.com/college-football/game/_/gameId/401862834/memphis-n
+ avy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862842@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Navy @ Charlotte (ESPN+)
+LOCATION:Jerry Richardson Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862842/navy-charlotte
+URL:https://www.espn.com/college-football/game/_/gameId/401862842/navy-char
+ lotte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862844@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T233000Z
+SUMMARY:Navy vs Army (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 44/navy-army
+URL:https://www.espn.com/college-football/game/_/gameId/401862844/navy-army
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

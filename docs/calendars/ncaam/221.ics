@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pittsburgh Panthers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909705@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Pitt vs Rider (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909705/rider-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909705/ri
+ der-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909706@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Pitt vs Buffalo (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909706/buffalo-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909706/bu
+ ffalo-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909707@sports-teams-calendar
+DTSTART:20261109T010000Z
+DTEND:20261109T031500Z
+SUMMARY:Pitt vs Penn State (ESPN2 / ESPN app)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401909707/pitt-penn-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909707/pi
+ tt-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902278@sports-teams-calendar
+DTSTART:20261113T233000Z
+DTEND:20261114T014500Z
+SUMMARY:Pitt @ Butler (Peacock)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401902278/pit
+ t-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902278/pi
+ tt-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909708@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Pitt vs Villanova (ACC Network / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909708/villanova-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909708/vi
+ llanova-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909709@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Pitt vs C Michigan (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909709/c-michigan-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909709/c-
+ michigan-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906806@sports-teams-calendar
+DTSTART:20261124T183000Z
+DTEND:20261124T204500Z
+SUMMARY:Pitt vs Oklahoma (FS2 / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: FS2\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401906806/oklahoma-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906806/ok
+ lahoma-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909506@sports-teams-calendar
+DTSTART:20261127T000000Z
+DTEND:20261127T021500Z
+SUMMARY:Pitt vs DePaul (FS1 / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401909506/depaul-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909506/de
+ paul-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909710@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T021500Z
+SUMMARY:Pitt @ Missouri (SEC Network / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn
+ .com/mens-college-basketball/game/_/gameId/401909710/pitt-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909710/pi
+ tt-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909711@sports-teams-calendar
+DTSTART:20261205T200000Z
+DTEND:20261205T221500Z
+SUMMARY:Pitt vs Tarleton St (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909711/tarleton-st-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909711/ta
+ rleton-st-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909712@sports-teams-calendar
+DTSTART:20261209T230000Z
+DTEND:20261210T011500Z
+SUMMARY:Pitt vs West Virginia (ESPN2 / ESPN app)
+LOCATION:PPG Paints Arena\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Backyard Basketball Classic\nhttps://www.espn.c
+ om/mens-college-basketball/game/_/gameId/401909712/west-virginia-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909712/we
+ st-virginia-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909713@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:Pitt vs Drexel (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909713/drexel-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909713/dr
+ exel-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909714@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T021500Z
+SUMMARY:Pitt vs Georgia St (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909714/georgia-st-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909714/ge
+ orgia-st-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909715@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T021500Z
+SUMMARY:Pitt vs Cleveland St (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909715/cleveland-st-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909715/cl
+ eveland-st-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918103@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Pitt vs Miami
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18103/miami-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918103/mi
+ ami-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918115@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:Pitt @ NC State
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18115/pitt-nc-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918115/pi
+ tt-nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918120@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Pitt @ Duke
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18120/pitt-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918120/pi
+ tt-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918127@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Pitt vs Syracuse
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18127/syracuse-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918127/sy
+ racuse-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918137@sports-teams-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T231500Z
+SUMMARY:Pitt vs Clemson
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18137/clemson-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918137/cl
+ emson-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918146@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T021500Z
+SUMMARY:Pitt @ Notre Dame
+LOCATION:Purcell Pavilion\, South Bend\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18146/pitt-notre-dame
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918146/pi
+ tt-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918151@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T021500Z
+SUMMARY:Pitt vs Boston College (ACC Network / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918151/boston-college-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918151/bo
+ ston-college-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918159@sports-teams-calendar
+DTSTART:20270128T020000Z
+DTEND:20270128T041500Z
+SUMMARY:Pitt vs Virginia Tech
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18159/virginia-tech-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918159/vi
+ rginia-tech-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918168@sports-teams-calendar
+DTSTART:20270130T200000Z
+DTEND:20270130T221500Z
+SUMMARY:Pitt @ Florida St (ACC Network / ESPN app)
+LOCATION:Donald L. Tucker Center\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918168/pitt-florida-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918168/pi
+ tt-florida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918174@sports-teams-calendar
+DTSTART:20270203T020000Z
+DTEND:20270203T041500Z
+SUMMARY:Pitt @ Louisville
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18174/pitt-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918174/pi
+ tt-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918191@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Pitt vs Virginia (ACC Network / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918191/virginia-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918191/vi
+ rginia-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918200@sports-teams-calendar
+DTSTART:20270214T000000Z
+DTEND:20270214T021500Z
+SUMMARY:Pitt @ Wake Forest (ACC Network / ESPN app)
+LOCATION:LJVM Coliseum\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918200/pitt-wake-forest
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918200/pi
+ tt-wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918210@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Pitt vs California (ACC Network / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918210/california-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918210/ca
+ lifornia-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918216@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T031500Z
+SUMMARY:Pitt vs Georgia Tech (ESPN2 / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918216/georgia-tech-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918216/ge
+ orgia-tech-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918223@sports-teams-calendar
+DTSTART:20270224T010000Z
+DTEND:20270224T031500Z
+SUMMARY:Pitt @ Syracuse (ACC Network / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918223/pitt-syracuse
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918223/pi
+ tt-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918233@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Pitt @ Miami
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918233/pitt-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918233/pi
+ tt-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918241@sports-teams-calendar
+DTSTART:20270303T020000Z
+DTEND:20270303T041500Z
+SUMMARY:Pitt vs North Carolina
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18241/north-carolina-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918241/no
+ rth-carolina-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918253@sports-teams-calendar
+DTSTART:20270306T230000Z
+DTEND:20270307T011500Z
+SUMMARY:Pitt @ SMU (ESPNU / ESPN app)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918253/pitt-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918253/pi
+ tt-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

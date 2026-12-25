@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NC State Wolfpack football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858286@sports-teams-calendar
+DTSTART:20261107T173000Z
+DTEND:20261107T210000Z
+SUMMARY:NC State vs Duke (The CW)
+LOCATION:Carter-Finley Stadium\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858286/duke-nc-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858286/duke-nc-s
+ tate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858300@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:NC State vs Syracuse (ACC Network / ESPN app)
+LOCATION:Carter-Finley Stadium\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858300/syracuse-nc-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858300/syracuse-
+ nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858304@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:NC State @ Florida St (ACC Network / ESPN app)
+LOCATION:Doak Campbell Stadium\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858304/nc-state-florida-st
+URL:https://www.espn.com/college-football/game/_/gameId/401858304/nc-state-
+ florida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858313@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:NC State @ North Carolina (ACC Network / ESPN app)
+LOCATION:Kenan Stadium\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858313/nc-state-north-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401858313/nc-state-
+ north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

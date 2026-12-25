@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florida State Seminoles football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858289@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Florida St @ Boston College (ACC Network / ESPN app)
+LOCATION:Alumni Stadium (Chestnut Hill\, MA)\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858289/florida-st-boston-college
+URL:https://www.espn.com/college-football/game/_/gameId/401858289/florida-s
+ t-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858293@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T033000Z
+SUMMARY:Florida St @ Pitt (ESPN / ESPN app)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185829
+ 3/florida-st-pitt
+URL:https://www.espn.com/college-football/game/_/gameId/401858293/florida-s
+ t-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858304@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Florida St vs NC State (ACC Network / ESPN app)
+LOCATION:Doak Campbell Stadium\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858304/nc-state-florida-st
+URL:https://www.espn.com/college-football/game/_/gameId/401858304/nc-state-
+ florida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856759@sports-teams-calendar
+DTSTART:20261127T203000Z
+DTEND:20261128T000000Z
+SUMMARY:Florida St vs Florida (ABC / ESPN app)
+LOCATION:Doak Campbell Stadium\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856759
+ /florida-florida-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856759/florida-f
+ lorida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

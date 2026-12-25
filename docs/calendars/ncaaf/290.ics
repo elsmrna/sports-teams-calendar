@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Georgia Southern Eagles football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869951@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:GA Southern vs Marshall (ESPN+)
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869951/marshall-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401869951/marshall-
+ ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869952@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:GA Southern @ Georgia St (ESPN+)
+LOCATION:Center Parc Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869952/ga-southern-georgia-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869952/ga-southe
+ rn-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869953@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261122T003000Z
+SUMMARY:GA Southern @ Troy (ESPN+)
+LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869953/ga-southern-troy
+URL:https://www.espn.com/college-football/game/_/gameId/401869953/ga-southe
+ rn-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869954@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:GA Southern vs Louisiana Tech (ESPNU / ESPN app)
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018699
+ 54/louisiana-tech-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401869954/louisiana
+ -tech-ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869546@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T033000Z
+SUMMARY:GA Southern vs Louisiana Tech (ESPN / ESPN app)
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Sun Belt Championship\nhttps://www.espn.com/college-footba
+ ll/game/_/gameId/401869546/louisiana-tech-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401869546/louisiana
+ -tech-ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874410@sports-teams-calendar
+DTSTART:20261222T220000Z
+DTEND:20261223T013000Z
+SUMMARY:GA Southern vs Toledo (ESPN / ESPN app)
+LOCATION:Acrisure Bounce House\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · StaffDNA Cure Bowl\nhttps://www.espn.com/col
+ lege-football/game/_/gameId/401874410/toledo-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401874410/toledo-ga
+ -southern
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

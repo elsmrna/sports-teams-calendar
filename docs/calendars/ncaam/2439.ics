@@ -1,0 +1,471 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UNLV Rebels men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924911@sports-teams-calendar
+DTSTART:20261104T030000Z
+DTEND:20261104T051500Z
+SUMMARY:UNLV vs N Arizona (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924911/n-arizo
+ na-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924911/n-
+ arizona-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924912@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T231500Z
+SUMMARY:UNLV vs Samford (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924912/samford
+ -unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924912/sa
+ mford-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921728@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T041500Z
+SUMMARY:UNLV vs Stanford (CBS Sports Network)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1921728/stanford-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921728/st
+ anford-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909787@sports-teams-calendar
+DTSTART:20261118T023000Z
+DTEND:20261118T044500Z
+SUMMARY:UNLV vs Kansas (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 8\nhttps://www.espn.com/mens-colleg
+ e-basketball/game/_/gameId/401909787/unlv-kansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909787/un
+ lv-kansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920516@sports-teams-calendar
+DTSTART:20261119T033000Z
+DTEND:20261119T054500Z
+SUMMARY:UNLV vs Auburn (ESPN2 / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 8\nhttps://www.espn.com/mens-colleg
+ e-basketball/game/_/gameId/401920516/unlv-auburn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920516/un
+ lv-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920520@sports-teams-calendar
+DTSTART:20261120T013000Z
+DTEND:20261120T034500Z
+SUMMARY:UNLV vs Rutgers (ESPN2 / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 8 - Seventh Place\nhttps://www.espn
+ .com/mens-college-basketball/game/_/gameId/401920520/rutgers-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920520/ru
+ tgers-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920721@sports-teams-calendar
+DTSTART:20261124T030000Z
+DTEND:20261124T051500Z
+SUMMARY:UNLV vs E Washington (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920721/e-washi
+ ngton-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920721/e-
+ washington-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924913@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T221500Z
+SUMMARY:UNLV vs UT Rio Grande (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924913/ut-rio-
+ grande-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924913/ut
+ -rio-grande-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921066@sports-teams-calendar
+DTSTART:20261203T030000Z
+DTEND:20261203T051500Z
+SUMMARY:UNLV @ San Francisco (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921066/unlv-
+ san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921066/un
+ lv-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924914@sports-teams-calendar
+DTSTART:20261205T213000Z
+DTEND:20261205T234500Z
+SUMMARY:UNLV @ San Diego St (USA Network)
+LOCATION:Viejas Arena\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401924914
+ /unlv-san-diego-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924914/un
+ lv-san-diego-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924915@sports-teams-calendar
+DTSTART:20261212T204500Z
+DTEND:20261212T230000Z
+SUMMARY:UNLV vs Washington St (The CW)
+LOCATION:Lee's Family Forum\, Henderson\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball 
+ · Jack Jones Classic\nhttps://www.espn.com/mens-college-basketball/game/_
+ /gameId/401924915/washington-st-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924915/wa
+ shington-st-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918975@sports-teams-calendar
+DTSTART:20261219T203000Z
+DTEND:20261219T224500Z
+SUMMARY:UNLV vs SMU (The CW)
+LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball 
+ · Desert Diamond Hall of Fame Series - Phoenix\nhttps://www.espn.com/mens
+ -college-basketball/game/_/gameId/401918975/smu-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918975/sm
+ u-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920127@sports-teams-calendar
+DTSTART:20261223T030000Z
+DTEND:20261223T051500Z
+SUMMARY:UNLV vs Cal Poly (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920127/cal-pol
+ y-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920127/ca
+ l-poly-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924916@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021500Z
+SUMMARY:UNLV vs Westminster UT (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924916/westmin
+ ster-ut-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924916/we
+ stminster-ut-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924917@sports-teams-calendar
+DTSTART:20270103T010000Z
+DTEND:20270103T031500Z
+SUMMARY:UNLV vs North Dakota (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924917/north-d
+ akota-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924917/no
+ rth-dakota-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911357@sports-teams-calendar
+DTSTART:20270106T033000Z
+DTEND:20270106T054500Z
+SUMMARY:UNLV @ Grand Canyon (FS1 / Fox One)
+LOCATION:Global Credit Union Arena\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401911357/unlv-grand-canyon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911357/un
+ lv-grand-canyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911481@sports-teams-calendar
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:UNLV @ San José St
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911481/unlv-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911481/un
+ lv-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924902@sports-teams-calendar
+DTSTART:20270113T040000Z
+DTEND:20270113T061500Z
+SUMMARY:UNLV vs New Mexico
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24902/new-mexico-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924902/ne
+ w-mexico-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911540@sports-teams-calendar
+DTSTART:20270117T030000Z
+DTEND:20270117T051500Z
+SUMMARY:UNLV vs UTEP
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11540/utep-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911540/ut
+ ep-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924908@sports-teams-calendar
+DTSTART:20270120T020000Z
+DTEND:20270120T041500Z
+SUMMARY:UNLV @ UC Davis
+LOCATION:University Credit Union Center\, Davis\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24908/unlv-uc-davis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924908/un
+ lv-uc-davis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911427@sports-teams-calendar
+DTSTART:20270124T030000Z
+DTEND:20270124T051500Z
+SUMMARY:UNLV vs Hawai'i
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11427/hawaii-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911427/ha
+ waii-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924918@sports-teams-calendar
+DTSTART:20270127T020000Z
+DTEND:20270127T041500Z
+SUMMARY:UNLV @ Wyoming
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24918/unlv-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924918/un
+ lv-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911444@sports-teams-calendar
+DTSTART:20270131T030000Z
+DTEND:20270131T051500Z
+SUMMARY:UNLV vs Nevada (The CW)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401911444/neva
+ da-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911444/ne
+ vada-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924889@sports-teams-calendar
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:UNLV @ Air Force
+LOCATION:Clune Arena\, Colorado Springs\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401924889/unlv-air-force
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924889/un
+ lv-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911486@sports-teams-calendar
+DTSTART:20270206T230000Z
+DTEND:20270207T011500Z
+SUMMARY:UNLV vs San José St
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11486/san-jose-st-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911486/sa
+ n-jose-st-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924919@sports-teams-calendar
+DTSTART:20270211T040000Z
+DTEND:20270211T061500Z
+SUMMARY:UNLV vs Wyoming
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24919/wyoming-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924919/wy
+ oming-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924903@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T011500Z
+SUMMARY:UNLV @ New Mexico
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24903/unlv-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924903/un
+ lv-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911544@sports-teams-calendar
+DTSTART:20270217T010000Z
+DTEND:20270217T031500Z
+SUMMARY:UNLV @ UTEP
+LOCATION:Don Haskins Center\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11544/unlv-utep
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911544/un
+ lv-utep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911408@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T031500Z
+SUMMARY:UNLV vs Grand Canyon
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11408/grand-canyon-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911408/gr
+ and-canyon-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924892@sports-teams-calendar
+DTSTART:20270225T033000Z
+DTEND:20270225T054500Z
+SUMMARY:UNLV vs Air Force
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24892/air-force-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924892/ai
+ r-force-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911449@sports-teams-calendar
+DTSTART:20270228T033000Z
+DTEND:20270228T054500Z
+SUMMARY:UNLV @ Nevada
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11449/unlv-nevada
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911449/un
+ lv-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924910@sports-teams-calendar
+DTSTART:20270303T030000Z
+DTEND:20270303T051500Z
+SUMMARY:UNLV vs UC Davis
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24910/uc-davis-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924910/uc
+ -davis-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911437@sports-teams-calendar
+DTSTART:20270307T045900Z
+DTEND:20270307T071400Z
+SUMMARY:UNLV @ Hawai'i
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11437/unlv-hawaii
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911437/un
+ lv-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Denver Pioneers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920893@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Denver @ Wisconsin (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401920893/denver
+ -wisconsin
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920893/de
+ nver-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926227@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T024500Z
+SUMMARY:Denver @ UC Riverside (ESPN+)
+LOCATION:SRC Arena\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926227/denve
+ r-uc-riverside
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926227/de
+ nver-uc-riverside
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924921@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T221500Z
+SUMMARY:Denver vs Wyoming (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924921/wyomi
+ ng-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924921/wy
+ oming-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926228@sports-teams-calendar
+DTSTART:20261117T030000Z
+DTEND:20261117T051500Z
+SUMMARY:Denver vs UC Col Springs (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926228/uc-co
+ l-springs-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926228/uc
+ -col-springs-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920948@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T201500Z
+SUMMARY:Denver @ E Michigan (ESPN+)
+LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920948/denve
+ r-e-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920948/de
+ nver-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909788@sports-teams-calendar
+DTSTART:20261124T010000Z
+DTEND:20261124T031500Z
+SUMMARY:Denver @ Kansas (ESPN+)
+LOCATION:Allen Fieldhouse\, Lawrence\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909788/denve
+ r-kansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909788/de
+ nver-kansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926229@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T221500Z
+SUMMARY:Denver @ New Mexico St (ESPN+)
+LOCATION:Pan American Center\, Las Cruces\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926229/denve
+ r-new-mexico-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926229/de
+ nver-new-mexico-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911339@sports-teams-calendar
+DTSTART:20261202T020000Z
+DTEND:20261202T041500Z
+SUMMARY:Denver @ Air Force (MW+)
+LOCATION:Clune Arena\, Colorado Springs\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911339/denver-
+ air-force
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911339/de
+ nver-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926147@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261205T231500Z
+SUMMARY:Denver @ SIUE (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926147/denve
+ r-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926147/de
+ nver-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921012@sports-teams-calendar
+DTSTART:20261208T233000Z
+DTEND:20261209T014500Z
+SUMMARY:Denver @ Kansas City
+LOCATION:Swinney Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nKansas City broadcast: Summit League Network\, 
+ Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens
+ -college-basketball/game/_/gameId/401921012/denver-kansas-city
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921012/de
+ nver-kansas-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926230@sports-teams-calendar
+DTSTART:20261209T210000Z
+DTEND:20261209T231500Z
+SUMMARY:Denver vs Sam Houston (YouTube)
+LOCATION:Swinney Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401926230/sam
+ -houston-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926230/sa
+ m-houston-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926231@sports-teams-calendar
+DTSTART:20261211T170000Z
+DTEND:20261211T191500Z
+SUMMARY:Denver @ UTSA (ESPN+)
+LOCATION:UTSA Convocation Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926231/denve
+ r-utsa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926231/de
+ nver-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925945@sports-teams-calendar
+DTSTART:20261215T020000Z
+DTEND:20261215T041500Z
+SUMMARY:Denver @ Utah Tech (ESPN+)
+LOCATION:Burns Arena\, St. George\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925945/denve
+ r-utah-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925945/de
+ nver-utah-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926232@sports-teams-calendar
+DTSTART:20261217T020000Z
+DTEND:20261217T041500Z
+SUMMARY:Denver vs CO Christian (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926232/co-ch
+ ristian-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926232/co
+ -christian-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921102@sports-teams-calendar
+DTSTART:20261219T200000Z
+DTEND:20261219T221500Z
+SUMMARY:Denver vs Rice (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921102/rice-
+ denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921102/ri
+ ce-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909770@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Denver @ Colorado (ESPN+)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909770/denve
+ r-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909770/de
+ nver-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917599@sports-teams-calendar
+DTSTART:20270103T000000Z
+DTEND:20270103T021500Z
+SUMMARY:Denver @ San Francisco (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917599/denve
+ r-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917599/de
+ nver-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917601@sports-teams-calendar
+DTSTART:20270107T020000Z
+DTEND:20270107T041500Z
+SUMMARY:Denver vs Saint Mary's (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917601/saint
+ -marys-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917601/sa
+ int-marys-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917606@sports-teams-calendar
+DTSTART:20270110T000000Z
+DTEND:20270110T021500Z
+SUMMARY:Denver vs Seattle U (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917606/seatt
+ le-u-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917606/se
+ attle-u-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917610@sports-teams-calendar
+DTSTART:20270114T023000Z
+DTEND:20270114T044500Z
+SUMMARY:Denver @ Pepperdine (ESPN+)
+LOCATION:The Mountain at Mullin Park\, Malibu\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917610/denve
+ r-pepperdine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917610/de
+ nver-pepperdine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917613@sports-teams-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T231500Z
+SUMMARY:Denver @ San Diego (ESPN+)
+LOCATION:Jenny Craig Pavilion\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917613/denve
+ r-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917613/de
+ nver-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917618@sports-teams-calendar
+DTSTART:20270121T020000Z
+DTEND:20270121T041500Z
+SUMMARY:Denver vs Portland (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917618/portl
+ and-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917618/po
+ rtland-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917629@sports-teams-calendar
+DTSTART:20270128T030000Z
+DTEND:20270128T051500Z
+SUMMARY:Denver @ Pacific (ESPN+)
+LOCATION:Alex G. Spanos Center\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917629/denve
+ r-pacific
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917629/de
+ nver-pacific
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917634@sports-teams-calendar
+DTSTART:20270131T020000Z
+DTEND:20270131T041500Z
+SUMMARY:Denver @ LMU (ESPN+)
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917634/denve
+ r-lmu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917634/de
+ nver-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917637@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T041500Z
+SUMMARY:Denver vs San Francisco
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17637/san-francisco-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917637/sa
+ n-francisco-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917642@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:Denver vs Pepperdine
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17642/pepperdine-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917642/pe
+ pperdine-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917647@sports-teams-calendar
+DTSTART:20270211T030000Z
+DTEND:20270211T051500Z
+SUMMARY:Denver @ Santa Clara
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17647/denver-santa-clara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917647/de
+ nver-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917649@sports-teams-calendar
+DTSTART:20270214T010000Z
+DTEND:20270214T031500Z
+SUMMARY:Denver vs Pacific
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17649/pacific-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917649/pa
+ cific-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917654@sports-teams-calendar
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Denver @ Portland
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401917654/denver-portland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917654/de
+ nver-portland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917658@sports-teams-calendar
+DTSTART:20270221T030000Z
+DTEND:20270221T051500Z
+SUMMARY:Denver @ Seattle U
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17658/denver-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917658/de
+ nver-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917662@sports-teams-calendar
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Denver vs LMU
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401917662/lmu-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917662/lm
+ u-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917666@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Denver vs San Diego
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401917666/san-diego-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917666/sa
+ n-diego-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

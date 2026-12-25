@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kent State Golden Flashes football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866459@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T033000Z
+SUMMARY:Kent State @ Bowling Green (ESPNU / ESPN app)
+LOCATION:Doyt L. Perry Stadium\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 59/kent-state-bowling-green
+URL:https://www.espn.com/college-football/game/_/gameId/401866459/kent-stat
+ e-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866466@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T033000Z
+SUMMARY:Kent State vs Miami OH (ESPNU / ESPN app)
+LOCATION:Zoeller Field at Dix Stadium\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 66/miami-oh-kent-state
+URL:https://www.espn.com/college-football/game/_/gameId/401866466/miami-oh-
+ kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866470@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T033000Z
+SUMMARY:Kent State @ E Michigan (ESPN+)
+LOCATION:Rynearson Stadium\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401866470/kent-state-e-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866470/kent-stat
+ e-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

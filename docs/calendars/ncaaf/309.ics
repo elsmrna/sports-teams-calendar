@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louisiana Ragin' Cajuns football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869968@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T013000Z
+SUMMARY:Louisiana vs South Alabama (ESPN+)
+LOCATION:Our Lady of Lourdes Stadium\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869968/south-alabama-louisian
+ a
+URL:https://www.espn.com/college-football/game/_/gameId/401869968/south-ala
+ bama-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869969@sports-teams-calendar
+DTSTART:20261113T020000Z
+DTEND:20261113T053000Z
+SUMMARY:Louisiana @ UL Monroe (ESPN2 / ESPN app)
+LOCATION:Malone Stadium\, Monroe\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018699
+ 69/louisiana-ul-monroe
+URL:https://www.espn.com/college-football/game/_/gameId/401869969/louisiana
+ -ul-monroe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869946@sports-teams-calendar
+DTSTART:20261121T200000Z
+DTEND:20261121T233000Z
+SUMMARY:Louisiana vs Coastal (ESPN+)
+LOCATION:Our Lady of Lourdes Stadium\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869946/coastal-louisiana
+URL:https://www.espn.com/college-football/game/_/gameId/401869946/coastal-l
+ ouisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869959@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Louisiana @ Georgia St (ESPN+)
+LOCATION:Center Parc Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869959/louisiana-georgia-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869959/louisiana
+ -georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874412@sports-teams-calendar
+DTSTART:20261223T190000Z
+DTEND:20261223T223000Z
+SUMMARY:Louisiana vs Jax State (ESPN / ESPN app)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · AWM New Orleans Bowl\nhttps://www.espn.com/c
+ ollege-football/game/_/gameId/401874412/louisiana-jax-state
+URL:https://www.espn.com/college-football/game/_/gameId/401874412/louisiana
+ -jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cal State Northridge Matadors baseball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401950356@sports-teams-calendar
+DTSTART:20270224T013000Z
+DTEND:20270224T043000Z
+SUMMARY:CSU Northridge vs Fresno St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401944425@sports-teams-calendar
+DTSTART:20270313T010000Z
+DTEND:20270313T040000Z
+SUMMARY:CSU Northridge @ Utah
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401944426@sports-teams-calendar
+DTSTART:20270313T210000Z
+DTEND:20270314T000000Z
+SUMMARY:CSU Northridge @ Utah
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401944427@sports-teams-calendar
+DTSTART:20270314T190000Z
+DTEND:20270314T220000Z
+SUMMARY:CSU Northridge @ Utah
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401944428@sports-teams-calendar
+DTSTART:20270315T180000Z
+DTEND:20270315T210000Z
+SUMMARY:CSU Northridge @ Utah
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401946102@sports-teams-calendar
+DTSTART:20270330T013000Z
+DTEND:20270330T043000Z
+SUMMARY:CSU Northridge @ USC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401950374@sports-teams-calendar
+DTSTART:20270407T010500Z
+DTEND:20270407T040500Z
+SUMMARY:CSU Northridge @ Fresno St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

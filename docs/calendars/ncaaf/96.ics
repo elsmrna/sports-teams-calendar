@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kentucky Wildcats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856745@sports-teams-calendar
+DTSTART:20261107T231500Z
+DTEND:20261108T024500Z
+SUMMARY:Kentucky @ Tennessee (ESPN / ESPN app)
+LOCATION:Neyland Stadium\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185674
+ 5/kentucky-tennessee
+URL:https://www.espn.com/college-football/game/_/gameId/401856745/kentucky-
+ tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856884@sports-teams-calendar
+DTSTART:20261114T231500Z
+DTEND:20261115T024500Z
+SUMMARY:Kentucky vs Florida (ESPN / ESPN app)
+LOCATION:Kroger Field\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185688
+ 4/florida-kentucky
+URL:https://www.espn.com/college-football/game/_/gameId/401856884/florida-k
+ entucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856751@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Kentucky @ Missouri (SEC Network / ESPN app)
+LOCATION:Memorial Stadium\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856751/kentucky-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401856751/kentucky-
+ missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856761@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Kentucky vs Louisville (ESPN2 / ESPN app)
+LOCATION:Kroger Field\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018567
+ 61/louisville-kentucky
+URL:https://www.espn.com/college-football/game/_/gameId/401856761/louisvill
+ e-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874428@sports-teams-calendar
+DTSTART:20261230T200000Z
+DTEND:20261230T233000Z
+SUMMARY:Kentucky vs Penn State (ESPN / ESPN app)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Liberty Mutual Music City Bowl\nhttps://www.
+ espn.com/college-football/game/_/gameId/401874428/penn-state-kentucky
+URL:https://www.espn.com/college-football/game/_/gameId/401874428/penn-stat
+ e-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

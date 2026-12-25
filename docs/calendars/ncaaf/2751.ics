@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wyoming Cowboys football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864535@sports-teams-calendar
+DTSTART:20261108T033000Z
+DTEND:20261108T070000Z
+SUMMARY:Wyoming @ UNLV (CBS Sports Network)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864535/wyoming-u
+ nlv
+URL:https://www.espn.com/college-football/game/_/gameId/401864535/wyoming-u
+ nlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864540@sports-teams-calendar
+DTSTART:20261115T030000Z
+DTEND:20261115T063000Z
+SUMMARY:Wyoming @ UTEP (FS1 / Fox One)
+LOCATION:Sun Bowl\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864540/
+ wyoming-utep
+URL:https://www.espn.com/college-football/game/_/gameId/401864540/wyoming-u
+ tep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864542@sports-teams-calendar
+DTSTART:20261121T020000Z
+DTEND:20261121T053000Z
+SUMMARY:Wyoming vs New Mexico (FS1 / Fox One)
+LOCATION:War Memorial Stadium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864542/
+ new-mexico-wyoming
+URL:https://www.espn.com/college-football/game/_/gameId/401864542/new-mexic
+ o-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401861969@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Wyoming vs UConn (FS1 / Fox One)
+LOCATION:War Memorial Stadium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401861969/
+ uconn-wyoming
+URL:https://www.espn.com/college-football/game/_/gameId/401861969/uconn-wyo
+ ming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874415@sports-teams-calendar
+DTSTART:20261224T193000Z
+DTEND:20261224T230000Z
+SUMMARY:Wyoming vs Tulane (ESPN / ESPN app)
+LOCATION:University Stadium (NM)\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Isleta New Mexico Bowl\nhttps://www.espn.com
+ /college-football/game/_/gameId/401874415/wyoming-tulane
+URL:https://www.espn.com/college-football/game/_/gameId/401874415/wyoming-t
+ ulane
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

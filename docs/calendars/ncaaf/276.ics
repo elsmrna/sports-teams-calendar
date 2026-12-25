@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marshall Thundering Herd football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869951@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Marshall @ GA Southern (ESPN+)
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869951/marshall-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401869951/marshall-
+ ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869928@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T023000Z
+SUMMARY:Marshall vs App State (ESPN+)
+LOCATION:Joan C. Edwards Stadium\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869928/app-state-marshall
+URL:https://www.espn.com/college-football/game/_/gameId/401869928/app-state
+ -marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869958@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261122T003000Z
+SUMMARY:Marshall vs Georgia St (ESPN+)
+LOCATION:Joan C. Edwards Stadium\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869958/georgia-st-marshall
+URL:https://www.espn.com/college-football/game/_/gameId/401869958/georgia-s
+ t-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871102@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T213000Z
+SUMMARY:Marshall @ UL Monroe (ESPN+)
+LOCATION:Malone Stadium\, Monroe\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871102/marshall-ul-monroe
+URL:https://www.espn.com/college-football/game/_/gameId/401871102/marshall-
+ ul-monroe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874420@sports-teams-calendar
+DTSTART:20261226T223000Z
+DTEND:20261227T020000Z
+SUMMARY:Marshall vs C Michigan (ESPN / ESPN app)
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · 68 Ventures Bowl\nhttps://www.espn.com/colle
+ ge-football/game/_/gameId/401874420/marshall-c-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401874420/marshall-
+ c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

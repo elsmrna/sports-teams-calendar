@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UC Santa Barbara Gauchos baseball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401946013@sports-teams-calendar
+DTSTART:20270220T030000Z
+DTEND:20270220T060000Z
+SUMMARY:Santa Barbara vs Nebraska
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball 
+ · Surprise College Baseball Classic\nhttps://www.espn.com/college-basebal
+ l/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401939716@sports-teams-calendar
+DTSTART:20270221T030000Z
+DTEND:20270221T060000Z
+SUMMARY:Santa Barbara vs Vanderbilt
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball 
+ · Surprise College Baseball Classic\nhttps://www.espn.com/college-basebal
+ l/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401950411@sports-teams-calendar
+DTSTART:20270221T233000Z
+DTEND:20270222T023000Z
+SUMMARY:Santa Barbara vs Oregon St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball 
+ · Surprise College Baseball Classic\nhttps://www.espn.com/college-basebal
+ l/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401943409@sports-teams-calendar
+DTSTART:20270306T003500Z
+DTEND:20270306T033500Z
+SUMMARY:Santa Barbara vs Oregon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401943410@sports-teams-calendar
+DTSTART:20270306T230500Z
+DTEND:20270307T020500Z
+SUMMARY:Santa Barbara vs Oregon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401943411@sports-teams-calendar
+DTSTART:20270307T210800Z
+DTEND:20270308T000800Z
+SUMMARY:Santa Barbara vs Oregon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401943060@sports-teams-calendar
+DTSTART:20270313T003500Z
+DTEND:20270313T033500Z
+SUMMARY:Santa Barbara vs Xavier
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401943061@sports-teams-calendar
+DTSTART:20270313T230500Z
+DTEND:20270314T020500Z
+SUMMARY:Santa Barbara vs Xavier
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401943062@sports-teams-calendar
+DTSTART:20270314T200500Z
+DTEND:20270314T230500Z
+SUMMARY:Santa Barbara vs Xavier
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401946070@sports-teams-calendar
+DTSTART:20270407T010000Z
+DTEND:20270407T040000Z
+SUMMARY:Santa Barbara @ UCLA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401946111@sports-teams-calendar
+DTSTART:20270414T013000Z
+DTEND:20270414T043000Z
+SUMMARY:Santa Barbara @ USC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaabase-401946116@sports-teams-calendar
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Santa Barbara vs USC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

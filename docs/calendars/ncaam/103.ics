@@ -1,0 +1,459 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boston College Eagles men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909551@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T021500Z
+SUMMARY:Boston College vs Wagner (ACC Network Extra / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909551/wagner-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909551/wa
+ gner-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909552@sports-teams-calendar
+DTSTART:20261106T210000Z
+DTEND:20261106T231500Z
+SUMMARY:Boston College vs UMass (ESPN+)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Hall of Fame Series - Boston\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401909552/umass-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909552/um
+ ass-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909553@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Boston College vs MD Eastern (ACC Network Extra / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909553/md-eastern-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909553/md
+ -eastern-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909554@sports-teams-calendar
+DTSTART:20261115T183000Z
+DTEND:20261115T204500Z
+SUMMARY:Boston College vs New Hampshire (ACC Network Extra / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909554/new-hampshire-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909554/ne
+ w-hampshire-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909555@sports-teams-calendar
+DTSTART:20261119T010000Z
+DTEND:20261119T031500Z
+SUMMARY:Boston College @ Harvard (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909555/bosto
+ n-college-harvard
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909555/bo
+ ston-college-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909556@sports-teams-calendar
+DTSTART:20261122T220000Z
+DTEND:20261123T001500Z
+SUMMARY:Boston College vs NJIT (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909556/njit-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909556/nj
+ it-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929282@sports-teams-calendar
+DTSTART:20261126T183000Z
+DTEND:20261126T204500Z
+SUMMARY:Boston College vs UCF (ESPN2 / ESPN app)
+LOCATION:State Farm Field House\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · ESPN Events Invitational - Magic Bracket\nhttps
+ ://www.espn.com/mens-college-basketball/game/_/gameId/401929282/boston-col
+ lege-ucf
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929282/bo
+ ston-college-ucf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929283@sports-teams-calendar
+DTSTART:20261127T213000Z
+DTEND:20261127T234500Z
+SUMMARY:Boston College vs Cincinnati (ACC Network / ESPN app)
+LOCATION:State Farm Field House\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball · ESPN Events Invitational - Magic Bracket\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401929283/cinc
+ innati-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929283/ci
+ ncinnati-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906785@sports-teams-calendar
+DTSTART:20261201T220000Z
+DTEND:20261202T001500Z
+SUMMARY:Boston College @ Georgia (ESPN2 / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401906785/boston-college-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906785/bo
+ ston-college-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909557@sports-teams-calendar
+DTSTART:20261206T000000Z
+DTEND:20261206T021500Z
+SUMMARY:Boston College vs UMass Lowell (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909557/umass-lowell-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909557/um
+ ass-lowell-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909558@sports-teams-calendar
+DTSTART:20261210T020000Z
+DTEND:20261210T041500Z
+SUMMARY:Boston College vs Northeastern (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909558/northeastern-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909558/no
+ rtheastern-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909559@sports-teams-calendar
+DTSTART:20261212T170000Z
+DTEND:20261212T191500Z
+SUMMARY:Boston College vs G Washington (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909559/g-washington-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909559/g-
+ washington-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909560@sports-teams-calendar
+DTSTART:20261220T170000Z
+DTEND:20261220T191500Z
+SUMMARY:Boston College vs New Haven (ACC Network Extra / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909560/new-haven-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909560/ne
+ w-haven-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909561@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T021500Z
+SUMMARY:Boston College vs Stonehill (ACC Network Extra / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909561/stonehill-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909561/st
+ onehill-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918107@sports-teams-calendar
+DTSTART:20270102T210000Z
+DTEND:20270102T231500Z
+SUMMARY:Boston College vs North Carolina
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18107/north-carolina-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918107/no
+ rth-carolina-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918110@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T041500Z
+SUMMARY:Boston College vs Clemson (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918110/clemson-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918110/cl
+ emson-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918122@sports-teams-calendar
+DTSTART:20270110T010000Z
+DTEND:20270110T031500Z
+SUMMARY:Boston College @ Virginia Tech (ACC Network / ESPN app)
+LOCATION:Cassell Coliseum\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918122/boston-college-virginia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918122/bo
+ ston-college-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918133@sports-teams-calendar
+DTSTART:20270114T010000Z
+DTEND:20270114T031500Z
+SUMMARY:Boston College @ Virginia (The CW)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918133/bost
+ on-college-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918133/bo
+ ston-college-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918140@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:Boston College vs Duke (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918140/duke-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918140/du
+ ke-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918145@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Boston College @ Syracuse (ACC Network / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918145/boston-college-syracuse
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918145/bo
+ ston-college-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918151@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T021500Z
+SUMMARY:Boston College @ Pitt (ACC Network / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918151/boston-college-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918151/bo
+ ston-college-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918161@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Boston College vs Louisville (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918161/louisville-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918161/lo
+ uisville-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918176@sports-teams-calendar
+DTSTART:20270202T230000Z
+DTEND:20270203T011500Z
+SUMMARY:Boston College @ Wake Forest (ACC Network / ESPN app)
+LOCATION:LJVM Coliseum\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918176/boston-college-wake-forest
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918176/bo
+ ston-college-wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918188@sports-teams-calendar
+DTSTART:20270206T223000Z
+DTEND:20270207T004500Z
+SUMMARY:Boston College vs Notre Dame (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918188/notre-dame-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918188/no
+ tre-dame-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918192@sports-teams-calendar
+DTSTART:20270210T020000Z
+DTEND:20270210T041500Z
+SUMMARY:Boston College vs Georgia Tech (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918192/georgia-tech-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918192/ge
+ orgia-tech-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918202@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:Boston College @ NC State (The CW)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918202/bost
+ on-college-nc-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918202/bo
+ ston-college-nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918206@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Boston College vs SMU (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918206/smu-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918206/sm
+ u-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918219@sports-teams-calendar
+DTSTART:20270220T170000Z
+DTEND:20270220T191500Z
+SUMMARY:Boston College vs Virginia Tech (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918219/virginia-tech-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918219/vi
+ rginia-tech-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918226@sports-teams-calendar
+DTSTART:20270225T020000Z
+DTEND:20270225T041500Z
+SUMMARY:Boston College @ California (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918226/boston-college-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918226/bo
+ ston-college-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918231@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Boston College @ Stanford (ESPN2 / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nSta
+ rt time not set yet\n\nMen’s college basketball\nhttps://www.espn.com/me
+ ns-college-basketball/game/_/gameId/401918231/boston-college-stanford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918231/bo
+ ston-college-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918243@sports-teams-calendar
+DTSTART:20270303T233000Z
+DTEND:20270304T014500Z
+SUMMARY:Boston College vs Florida St (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918243/florida-st-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918243/fl
+ orida-st-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918247@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Boston College @ Notre Dame (ACC Network / ESPN app)
+LOCATION:Purcell Pavilion\, South Bend\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918247/boston-college-notre-dame
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918247/bo
+ ston-college-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

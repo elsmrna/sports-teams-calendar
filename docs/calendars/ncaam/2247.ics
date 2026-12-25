@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Georgia State Panthers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401910994@sports-teams-calendar
+DTSTART:20261102T230000Z
+DTEND:20261103T011500Z
+SUMMARY:Georgia St vs Bowling Green (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401910994/bowling-green-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401910994/bo
+ wling-green-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925819@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Georgia St @ Charlotte (ESPN+)
+LOCATION:Halton Arena\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925819/georg
+ ia-st-charlotte
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925819/ge
+ orgia-st-charlotte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929449@sports-teams-calendar
+DTSTART:20261107T180000Z
+DTEND:20261107T201500Z
+SUMMARY:Georgia St vs Andrew (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929449/andre
+ w-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929449/an
+ drew-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929180@sports-teams-calendar
+DTSTART:20261111T020000Z
+DTEND:20261111T041500Z
+SUMMARY:Georgia St @ Fresno St (YouTube)
+LOCATION:Save Mart Center\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401929180/geo
+ rgia-st-fresno-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929180/ge
+ orgia-st-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925896@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:Georgia St vs Norfolk St (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925896/norfo
+ lk-st-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925896/no
+ rfolk-st-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926782@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Georgia St @ Jax State (ESPN+)
+LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926782/georg
+ ia-st-jax-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926782/ge
+ orgia-st-jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919006@sports-teams-calendar
+DTSTART:20261123T210000Z
+DTEND:20261123T231500Z
+SUMMARY:Georgia St vs Tulane (PTB Live)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nGeorgia St broadcast: PTB Live\n\nMen’s colle
+ ge basketball · Fort Myers Tip-Off - Palms Division\nhttps://www.espn.com
+ /mens-college-basketball/game/_/gameId/401919006/tulane-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919006/tu
+ lane-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921703@sports-teams-calendar
+DTSTART:20261125T210000Z
+DTEND:20261125T231500Z
+SUMMARY:Georgia St vs FGCU
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nFGCU broadcast: PTB Live\n\nMen’s college bas
+ ketball · Fort Myers Tip-Off - Palms Division\nhttps://www.espn.com/mens-
+ college-basketball/game/_/gameId/401921703/georgia-st-fgcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921703/ge
+ orgia-st-fgcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929390@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T021500Z
+SUMMARY:Georgia St vs Mercer (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929390/merce
+ r-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929390/me
+ rcer-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911944@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Georgia St @ UL Monroe (ESPN+)
+LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911944/georg
+ ia-st-ul-monroe
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911944/ge
+ orgia-st-ul-monroe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926790@sports-teams-calendar
+DTSTART:20261210T000000Z
+DTEND:20261210T021500Z
+SUMMARY:Georgia St vs Kennesaw St (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926790/kenne
+ saw-st-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926790/ke
+ nnesaw-st-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929415@sports-teams-calendar
+DTSTART:20261212T202500Z
+DTEND:20261212T224000Z
+SUMMARY:Georgia St vs Texas Southern (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929415/texas
+ -southern-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929415/te
+ xas-southern-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911946@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Georgia St @ James Madison (ESPN+)
+LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911946/georg
+ ia-st-james-madison
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911946/ge
+ orgia-st-james-madison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909714@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T021500Z
+SUMMARY:Georgia St @ Pitt (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909714/georgia-st-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909714/ge
+ orgia-st-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929451@sports-teams-calendar
+DTSTART:20261222T180000Z
+DTEND:20261222T201500Z
+SUMMARY:Georgia St vs Coastal GA (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929451/coast
+ al-ga-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929451/co
+ astal-ga-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911960@sports-teams-calendar
+DTSTART:20261231T180000Z
+DTEND:20261231T201500Z
+SUMMARY:Georgia St vs Southern Miss (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911960/south
+ ern-miss-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911960/so
+ uthern-miss-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911967@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+SUMMARY:Georgia St vs Louisiana (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911967/louis
+ iana-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911967/lo
+ uisiana-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911971@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:Georgia St @ Troy (ESPN+)
+LOCATION:Trojan Arena\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911971/georg
+ ia-st-troy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911971/ge
+ orgia-st-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911981@sports-teams-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T221500Z
+SUMMARY:Georgia St @ Arkansas St (ESPN+)
+LOCATION:First National Bank Arena\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911981/georg
+ ia-st-arkansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911981/ge
+ orgia-st-arkansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911988@sports-teams-calendar
+DTSTART:20270114T200000Z
+DTEND:20270114T221500Z
+SUMMARY:Georgia St vs Marshall (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911988/marsh
+ all-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911988/ma
+ rshall-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911991@sports-teams-calendar
+DTSTART:20270116T180000Z
+DTEND:20270116T201500Z
+SUMMARY:Georgia St @ App State (ESPN+)
+LOCATION:Holmes Convocation Center\, Boone\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911991/georg
+ ia-st-app-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911991/ge
+ orgia-st-app-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911999@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T021500Z
+SUMMARY:Georgia St vs GA Southern (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911999/ga-so
+ uthern-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911999/ga
+ -southern-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912006@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Georgia St vs James Madison (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912006/james
+ -madison-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912006/ja
+ mes-madison-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912015@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Georgia St @ Marshall (ESPN+)
+LOCATION:Cam Henderson Center\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912015/georg
+ ia-st-marshall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912015/ge
+ orgia-st-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912018@sports-teams-calendar
+DTSTART:20270131T010000Z
+DTEND:20270131T031500Z
+SUMMARY:Georgia St vs Coastal (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912018/coast
+ al-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912018/co
+ astal-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912026@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Georgia St @ Old Dominion
+LOCATION:Chartway Arena\, Norfolk\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12026/georgia-st-old-dominion
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912026/ge
+ orgia-st-old-dominion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912039@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:Georgia St vs South Alabama
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12039/south-alabama-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912039/so
+ uth-alabama-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912043@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Georgia St @ Coastal
+LOCATION:The HTC Center\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12043/georgia-st-coastal
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912043/ge
+ orgia-st-coastal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912049@sports-teams-calendar
+DTSTART:20270220T200000Z
+DTEND:20270220T221500Z
+SUMMARY:Georgia St vs App State
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12049/app-state-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912049/ap
+ p-state-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912058@sports-teams-calendar
+DTSTART:20270223T230000Z
+DTEND:20270224T011500Z
+SUMMARY:Georgia St vs Old Dominion
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12058/old-dominion-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912058/ol
+ d-dominion-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912063@sports-teams-calendar
+DTSTART:20270227T010000Z
+DTEND:20270227T031500Z
+SUMMARY:Georgia St @ GA Southern
+LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12063/georgia-st-ga-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912063/ge
+ orgia-st-ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,430 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louisiana Ragin' Cajuns men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401910993@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Louisiana vs Akron (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401910993/akron-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401910993/ak
+ ron-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925097@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:Louisiana vs Texas A&M-CC (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925097/texas
+ -am-cc-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925097/te
+ xas-am-cc-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929455@sports-teams-calendar
+DTSTART:20261110T010000Z
+DTEND:20261110T031500Z
+SUMMARY:Louisiana vs Southern NO (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929455/south
+ ern-no-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929455/so
+ uthern-no-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926864@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T021500Z
+SUMMARY:Postponed: Louisiana @ UNC Wilmington
+LOCATION:Trask Coliseum\, Wilmington\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 26864/louisiana-unc-wilmington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926864/lo
+ uisiana-unc-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921064@sports-teams-calendar
+DTSTART:20261119T030000Z
+DTEND:20261119T051500Z
+SUMMARY:Louisiana @ San Francisco (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921064/louis
+ iana-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921064/lo
+ uisiana-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926774@sports-teams-calendar
+DTSTART:20261123T010000Z
+DTEND:20261123T031500Z
+SUMMARY:Louisiana @ USC (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401926774/louisi
+ ana-usc
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926774/lo
+ uisiana-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929456@sports-teams-calendar
+DTSTART:20261125T013000Z
+DTEND:20261125T034500Z
+SUMMARY:Louisiana vs LA Christian (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929456/la-ch
+ ristian-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929456/la
+ -christian-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925033@sports-teams-calendar
+DTSTART:20261128T210000Z
+DTEND:20261128T231500Z
+SUMMARY:Louisiana vs McNeese (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925033/mcnee
+ se-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925033/mc
+ neese-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924955@sports-teams-calendar
+DTSTART:20261203T010000Z
+DTEND:20261203T031500Z
+SUMMARY:Louisiana vs Hou Christian (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924955/hou-c
+ hristian-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924955/ho
+ u-christian-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919009@sports-teams-calendar
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+SUMMARY:Louisiana @ Tulane (ESPN+)
+LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
+ A
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919009/louis
+ iana-tulane
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919009/lo
+ uisiana-tulane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929401@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T221500Z
+SUMMARY:Louisiana @ Oral Roberts
+LOCATION:Mabee Center\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nOral Roberts broadcast: Summit League Network\,
+  Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401929401/louisiana-oral-roberts
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929401/lo
+ uisiana-oral-roberts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911949@sports-teams-calendar
+DTSTART:20261217T010000Z
+DTEND:20261217T031500Z
+SUMMARY:Louisiana vs UL Monroe (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911949/ul-mo
+ nroe-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911949/ul
+ -monroe-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911955@sports-teams-calendar
+DTSTART:20261219T210000Z
+DTEND:20261219T231500Z
+SUMMARY:Louisiana vs Marshall (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911955/marsh
+ all-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911955/ma
+ rshall-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921813@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:Louisiana @ LSU (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921813/louisiana-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921813/lo
+ uisiana-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911959@sports-teams-calendar
+DTSTART:20261231T200000Z
+DTEND:20261231T221500Z
+SUMMARY:Louisiana @ GA Southern (ESPN+)
+LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911959/louis
+ iana-ga-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911959/lo
+ uisiana-ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911967@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+SUMMARY:Louisiana @ Georgia St (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911967/louis
+ iana-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911967/lo
+ uisiana-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911977@sports-teams-calendar
+DTSTART:20270108T010000Z
+DTEND:20270108T031500Z
+SUMMARY:Louisiana vs Old Dominion (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911977/old-d
+ ominion-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911977/ol
+ d-dominion-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911982@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:Louisiana vs James Madison (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911982/james
+ -madison-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911982/ja
+ mes-madison-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911992@sports-teams-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T021500Z
+SUMMARY:Louisiana @ Coastal (ESPN+)
+LOCATION:The HTC Center\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911992/louis
+ iana-coastal
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911992/lo
+ uisiana-coastal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912002@sports-teams-calendar
+DTSTART:20270122T013000Z
+DTEND:20270122T034500Z
+SUMMARY:Louisiana vs South Alabama (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912002/south
+ -alabama-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912002/so
+ uth-alabama-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912009@sports-teams-calendar
+DTSTART:20270123T220000Z
+DTEND:20270124T001500Z
+SUMMARY:Louisiana vs Troy (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912009/troy-
+ louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912009/tr
+ oy-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912013@sports-teams-calendar
+DTSTART:20270128T010000Z
+DTEND:20270128T031500Z
+SUMMARY:Louisiana @ Arkansas St (ESPN+)
+LOCATION:First National Bank Arena\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912013/louis
+ iana-arkansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912013/lo
+ uisiana-arkansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912022@sports-teams-calendar
+DTSTART:20270130T200000Z
+DTEND:20270130T221500Z
+SUMMARY:Louisiana @ Southern Miss (ESPN+)
+LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912022/louis
+ iana-southern-miss
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912022/lo
+ uisiana-southern-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912027@sports-teams-calendar
+DTSTART:20270204T010000Z
+DTEND:20270204T031500Z
+SUMMARY:Louisiana vs Louisiana Tech
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12027/louisiana-tech-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912027/lo
+ uisiana-tech-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912032@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Louisiana @ Troy
+LOCATION:Trojan Arena\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12032/louisiana-troy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912032/lo
+ uisiana-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912041@sports-teams-calendar
+DTSTART:20270213T220000Z
+DTEND:20270214T001500Z
+SUMMARY:Louisiana vs Southern Miss
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12041/southern-miss-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912041/so
+ uthern-miss-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912045@sports-teams-calendar
+DTSTART:20270218T010000Z
+DTEND:20270218T031500Z
+SUMMARY:Louisiana vs Arkansas St
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12045/arkansas-st-louisiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912045/ar
+ kansas-st-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912054@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Louisiana @ South Alabama
+LOCATION:Mitchell Center\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12054/louisiana-south-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912054/lo
+ uisiana-south-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912059@sports-teams-calendar
+DTSTART:20270225T003000Z
+DTEND:20270225T024500Z
+SUMMARY:Louisiana @ Louisiana Tech
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12059/louisiana-louisiana-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912059/lo
+ uisiana-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912066@sports-teams-calendar
+DTSTART:20270227T003000Z
+DTEND:20270227T024500Z
+SUMMARY:Louisiana @ UL Monroe
+LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 12066/louisiana-ul-monroe
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912066/lo
+ uisiana-ul-monroe
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

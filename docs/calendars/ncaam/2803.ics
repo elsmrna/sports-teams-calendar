@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bryant Bulldogs men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401923269@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Bryant vs Siena (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401923269/siena
+ -bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401923269/si
+ ena-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921680@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Bryant @ Quinnipiac (ESPN+)
+LOCATION:M&T Bank Arena\, Hamden\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · America East-Metro Challenge\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401921680/bryant-quinnipiac
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921680/br
+ yant-quinnipiac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921683@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T201500Z
+SUMMARY:Bryant vs Fairfield (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · America East-Metro Challenge\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401921683/fairfield-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921683/fa
+ irfield-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909533@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Bryant @ Providence (ESPN+)
+LOCATION:Amica Mutual Pavilion\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909533/bryan
+ t-providence
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909533/br
+ yant-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401923270@sports-teams-calendar
+DTSTART:20261113T230000Z
+DTEND:20261114T011500Z
+SUMMARY:Bryant @ Rutgers (B1G+)
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401923270/bryant
+ -rutgers
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401923270/br
+ yant-rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911020@sports-teams-calendar
+DTSTART:20261118T003000Z
+DTEND:20261118T024500Z
+SUMMARY:Bryant @ UMass (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911020/bryan
+ t-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911020/br
+ yant-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929460@sports-teams-calendar
+DTSTART:20261120T230000Z
+DTEND:20261121T011500Z
+SUMMARY:Bryant vs Worcester St (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929460/worce
+ ster-st-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929460/wo
+ rcester-st-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401923271@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T021500Z
+SUMMARY:Bryant @ Marist (ESPN+)
+LOCATION:McCann Arena\, Poughkeepsie\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401923271/bryan
+ t-marist
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401923271/br
+ yant-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921192@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T231500Z
+SUMMARY:Bryant vs Iona (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921192/iona-
+ bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921192/io
+ na-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929615@sports-teams-calendar
+DTSTART:20261201T230000Z
+DTEND:20261202T011500Z
+SUMMARY:Bryant vs Vassar (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929615/vassa
+ r-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929615/va
+ ssar-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911314@sports-teams-calendar
+DTSTART:20261204T230000Z
+DTEND:20261205T011500Z
+SUMMARY:Bryant vs Brown (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911314/brown
+ -bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911314/br
+ own-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921806@sports-teams-calendar
+DTSTART:20261209T003000Z
+DTEND:20261209T024500Z
+SUMMARY:Bryant @ Kentucky (ESPN2 / ESPN app)
+LOCATION:Rupp Arena\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921806/bryant-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921806/br
+ yant-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911206@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T021500Z
+SUMMARY:Bryant @ Fordham (ESPN+)
+LOCATION:Rose Hill Gym\, Bronx\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911206/bryan
+ t-fordham
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911206/br
+ yant-fordham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920910@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T201500Z
+SUMMARY:Bryant vs Delaware (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920910/delaw
+ are-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920910/de
+ laware-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920082@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T021500Z
+SUMMARY:Bryant @ George Mason (ESPN+)
+LOCATION:EagleBank Arena\, Fairfax\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920082/bryan
+ t-george-mason
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920082/br
+ yant-george-mason
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920361@sports-teams-calendar
+DTSTART:20261229T190000Z
+DTEND:20261229T211500Z
+SUMMARY:Bryant vs Harvard (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920361/harva
+ rd-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920361/ha
+ rvard-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913271@sports-teams-calendar
+DTSTART:20270102T210000Z
+DTEND:20270102T231500Z
+SUMMARY:Bryant vs Maine (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913271/maine
+ -bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913271/ma
+ ine-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913277@sports-teams-calendar
+DTSTART:20270107T233000Z
+DTEND:20270108T014500Z
+SUMMARY:Bryant @ UAlbany (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913277/bryan
+ t-ualbany
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913277/br
+ yant-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913282@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Bryant @ UMass Lowell (ESPN+)
+LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913282/bryan
+ t-umass-lowell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913282/br
+ yant-umass-lowell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913283@sports-teams-calendar
+DTSTART:20270114T230000Z
+DTEND:20270115T011500Z
+SUMMARY:Bryant vs UMBC (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913283/umbc-
+ bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913283/um
+ bc-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913290@sports-teams-calendar
+DTSTART:20270118T190000Z
+DTEND:20270118T211500Z
+SUMMARY:Bryant @ Vermont (ESPN+)
+LOCATION:Patrick Gymnasium\, Burlington\, VT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913290/bryan
+ t-vermont
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913290/br
+ yant-vermont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913292@sports-teams-calendar
+DTSTART:20270121T230000Z
+DTEND:20270122T011500Z
+SUMMARY:Bryant vs NJIT (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913292/njit-
+ bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913292/nj
+ it-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913300@sports-teams-calendar
+DTSTART:20270128T230000Z
+DTEND:20270129T011500Z
+SUMMARY:Bryant @ New Hampshire (ESPN+)
+LOCATION:Lundholm Gymnasium\, Durham\, NH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913300/bryan
+ t-new-hampshire
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913300/br
+ yant-new-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913305@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T231500Z
+SUMMARY:Bryant vs Binghamton (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913305/bingh
+ amton-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913305/bi
+ nghamton-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913309@sports-teams-calendar
+DTSTART:20270204T230000Z
+DTEND:20270205T011500Z
+SUMMARY:Bryant @ UMBC
+LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13309/bryant-umbc
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913309/br
+ yant-umbc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913312@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:Bryant vs Vermont
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13312/vermont-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913312/ve
+ rmont-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913315@sports-teams-calendar
+DTSTART:20270211T230000Z
+DTEND:20270212T011500Z
+SUMMARY:Bryant vs UAlbany
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13315/ualbany-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913315/ua
+ lbany-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913323@sports-teams-calendar
+DTSTART:20270217T230000Z
+DTEND:20270218T011500Z
+SUMMARY:Bryant @ Maine
+LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13323/bryant-maine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913323/br
+ yant-maine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913327@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Bryant @ Binghamton
+LOCATION:Events Center (Binghamton)\, Binghamton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13327/bryant-binghamton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913327/br
+ yant-binghamton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913332@sports-teams-calendar
+DTSTART:20270225T230000Z
+DTEND:20270226T011500Z
+SUMMARY:Bryant vs UMass Lowell
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13332/umass-lowell-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913332/um
+ ass-lowell-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913337@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T231500Z
+SUMMARY:Bryant @ NJIT
+LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13337/bryant-njit
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913337/br
+ yant-njit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913339@sports-teams-calendar
+DTSTART:20270302T230000Z
+DTEND:20270303T011500Z
+SUMMARY:Bryant vs New Hampshire
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13339/new-hampshire-bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913339/ne
+ w-hampshire-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

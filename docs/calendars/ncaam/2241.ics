@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gardner-Webb Runnin' Bulldogs men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911390@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T041500Z
+SUMMARY:Gardner-Webb @ UConn (Peacock)
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401911390/gar
+ dner-webb-uconn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911390/ga
+ rdner-webb-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906864@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T031500Z
+SUMMARY:Gardner-Webb @ Texas (SEC Network+ / ESPN app)
+LOCATION:Moody Center\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906864/gardner-webb-texas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906864/ga
+ rdner-webb-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911391@sports-teams-calendar
+DTSTART:20261112T013500Z
+DTEND:20261112T035000Z
+SUMMARY:Gardner-Webb vs Erskine (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911391/erski
+ ne-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911391/er
+ skine-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911392@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T211500Z
+SUMMARY:Gardner-Webb @ South Carolina (SEC Network+ / ESPN app)
+LOCATION:Colonial Life Arena\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401911392/gardner-webb-south-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911392/ga
+ rdner-webb-south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911393@sports-teams-calendar
+DTSTART:20261119T010000Z
+DTEND:20261119T031500Z
+SUMMARY:Gardner-Webb vs UNC Greensboro (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911393/unc-g
+ reensboro-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911393/un
+ c-greensboro-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911394@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T021500Z
+SUMMARY:Gardner-Webb @ VMI (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911394/gardn
+ er-webb-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911394/ga
+ rdner-webb-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911027@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T021500Z
+SUMMARY:Gardner-Webb @ Bowling Green (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911027/gardn
+ er-webb-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911027/ga
+ rdner-webb-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911395@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T201500Z
+SUMMARY:Gardner-Webb vs NC Central (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911395/nc-ce
+ ntral-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911395/nc
+ -central-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911396@sports-teams-calendar
+DTSTART:20261202T160000Z
+DTEND:20261202T181500Z
+SUMMARY:Gardner-Webb vs Bob Jones (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911396/bob-j
+ ones-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911396/bo
+ b-jones-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911397@sports-teams-calendar
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+SUMMARY:Gardner-Webb vs Queens (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911397/queen
+ s-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911397/qu
+ eens-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911398@sports-teams-calendar
+DTSTART:20261212T180000Z
+DTEND:20261212T201500Z
+SUMMARY:Gardner-Webb vs Campbell (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911398/campb
+ ell-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911398/ca
+ mpbell-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909734@sports-teams-calendar
+DTSTART:20261216T020000Z
+DTEND:20261216T041500Z
+SUMMARY:Gardner-Webb @ Wake Forest (ACC Network / ESPN app)
+LOCATION:LJVM Coliseum\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909734/gardner-webb-wake-forest
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909734/ga
+ rdner-webb-wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911399@sports-teams-calendar
+DTSTART:20261218T230000Z
+DTEND:20261219T011500Z
+SUMMARY:Gardner-Webb vs Toccoa Falls (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911399/tocco
+ a-falls-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911399/to
+ ccoa-falls-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906789@sports-teams-calendar
+DTSTART:20261220T190000Z
+DTEND:20261220T211500Z
+SUMMARY:Gardner-Webb @ Georgia (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906789/gardner-webb-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906789/ga
+ rdner-webb-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911400@sports-teams-calendar
+DTSTART:20261229T000000Z
+DTEND:20261229T021500Z
+SUMMARY:Gardner-Webb @ Kentucky (SEC Network / ESPN app)
+LOCATION:Rupp Arena\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401911400/gardner-webb-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911400/ga
+ rdner-webb-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924032@sports-teams-calendar
+DTSTART:20270101T190000Z
+DTEND:20270101T211500Z
+SUMMARY:Gardner-Webb @ Winthrop (ESPN+)
+LOCATION:Winthrop Coliseum\, Rock Hill\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924032/gardn
+ er-webb-winthrop
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924032/ga
+ rdner-webb-winthrop
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924039@sports-teams-calendar
+DTSTART:20270106T160000Z
+DTEND:20270106T181500Z
+SUMMARY:Gardner-Webb @ Charleston So (ESPN+)
+LOCATION:Buccaneer Fieldhouse\, Charleston\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924039/gardn
+ er-webb-charleston-so
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924039/ga
+ rdner-webb-charleston-so
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924044@sports-teams-calendar
+DTSTART:20270109T180000Z
+DTEND:20270109T201500Z
+SUMMARY:Gardner-Webb vs Presbyterian (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924044/presb
+ yterian-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924044/pr
+ esbyterian-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924048@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Gardner-Webb @ High Point (ESPN+)
+LOCATION:Qubein Center\, High Point\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924048/gardn
+ er-webb-high-point
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924048/ga
+ rdner-webb-high-point
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924053@sports-teams-calendar
+DTSTART:20270116T180000Z
+DTEND:20270116T201500Z
+SUMMARY:Gardner-Webb vs UNC Asheville
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24053/unc-asheville-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924053/un
+ c-asheville-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924055@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T021500Z
+SUMMARY:Gardner-Webb @ Longwood (ESPN+)
+LOCATION:Joan Perry Brock Center\, Farmville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924055/gardn
+ er-webb-longwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924055/ga
+ rdner-webb-longwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924060@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Gardner-Webb @ SC Upstate (ESPN+)
+LOCATION:G.B. Hodge Center\, Spartanburg\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924060/gardn
+ er-webb-sc-upstate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924060/ga
+ rdner-webb-sc-upstate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924064@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Gardner-Webb vs Radford
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24064/radford-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924064/ra
+ dford-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924068@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Gardner-Webb @ Presbyterian (ESPN+)
+LOCATION:Templeton Center\, Clinton\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924068/gardn
+ er-webb-presbyterian
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924068/ga
+ rdner-webb-presbyterian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924071@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Gardner-Webb vs Charleston So
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24071/charleston-so-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924071/ch
+ arleston-so-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924080@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:Gardner-Webb vs Longwood
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24080/longwood-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924080/lo
+ ngwood-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924084@sports-teams-calendar
+DTSTART:20270213T213000Z
+DTEND:20270213T234500Z
+SUMMARY:Gardner-Webb vs High Point
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24084/high-point-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924084/hi
+ gh-point-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924088@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T021500Z
+SUMMARY:Gardner-Webb @ Radford
+LOCATION:The Dedmon Center\, Radford\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24088/gardner-webb-radford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924088/ga
+ rdner-webb-radford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924091@sports-teams-calendar
+DTSTART:20270220T180000Z
+DTEND:20270220T201500Z
+SUMMARY:Gardner-Webb vs Winthrop
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24091/winthrop-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924091/wi
+ nthrop-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924096@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T021500Z
+SUMMARY:Gardner-Webb vs SC Upstate
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24096/sc-upstate-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924096/sc
+ -upstate-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924100@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Gardner-Webb @ UNC Asheville
+LOCATION:Kimmel Arena\, Asheville\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24100/gardner-webb-unc-asheville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924100/ga
+ rdner-webb-unc-asheville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

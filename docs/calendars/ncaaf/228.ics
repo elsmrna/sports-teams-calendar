@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clemson Tigers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858285@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Clemson @ Syracuse (ESPN2 / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018582
+ 85/clemson-syracuse
+URL:https://www.espn.com/college-football/game/_/gameId/401858285/clemson-s
+ yracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858297@sports-teams-calendar
+DTSTART:20261114T173000Z
+DTEND:20261114T210000Z
+SUMMARY:Clemson vs Georgia Tech (The CW)
+LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858297/georgia-tech-clemson
+URL:https://www.espn.com/college-football/game/_/gameId/401858297/georgia-t
+ ech-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858303@sports-teams-calendar
+DTSTART:20261121T003000Z
+DTEND:20261121T040000Z
+SUMMARY:Clemson @ Duke (ESPN / ESPN app)
+LOCATION:Wallace Wade Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185830
+ 3/clemson-duke
+URL:https://www.espn.com/college-football/game/_/gameId/401858303/clemson-d
+ uke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856764@sports-teams-calendar
+DTSTART:20261128T201000Z
+DTEND:20261128T234000Z
+SUMMARY:Clemson vs South Carolina (ESPN2 / ESPN app)
+LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018567
+ 64/south-carolina-clemson
+URL:https://www.espn.com/college-football/game/_/gameId/401856764/south-car
+ olina-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874425@sports-teams-calendar
+DTSTART:20261229T223000Z
+DTEND:20261230T020000Z
+SUMMARY:Clemson vs Oklahoma St (ESPN / ESPN app)
+LOCATION:Camping World Stadium\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Pop-Tarts Bowl\nhttps://www.espn.com/college
+ -football/game/_/gameId/401874425/oklahoma-st-clemson
+URL:https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-
+ st-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

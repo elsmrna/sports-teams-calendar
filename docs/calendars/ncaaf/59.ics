@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Georgia Tech Yellow Jackets football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858287@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Georgia Tech vs Louisville (ACC Network / ESPN app)
+LOCATION:Bobby Dodd Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858287/louisville-georgia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401858287/louisvill
+ e-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858297@sports-teams-calendar
+DTSTART:20261114T173000Z
+DTEND:20261114T210000Z
+SUMMARY:Georgia Tech @ Clemson (The CW)
+LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858297/georgia-tech-clemson
+URL:https://www.espn.com/college-football/game/_/gameId/401858297/georgia-t
+ ech-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858310@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Georgia Tech vs Wake Forest (ESPN / ESPN app)
+LOCATION:Bobby Dodd Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185831
+ 0/wake-forest-georgia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401858310/wake-fore
+ st-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856760@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Georgia Tech @ Georgia (ABC / ESPN app)
+LOCATION:Sanford Stadium\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856760
+ /georgia-tech-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401856760/georgia-t
+ ech-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

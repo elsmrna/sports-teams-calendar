@@ -1,0 +1,429 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cornell Big Red men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924717@sports-teams-calendar
+DTSTART:20261102T230000Z
+DTEND:20261103T011500Z
+SUMMARY:Cornell vs Pepperdine (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924717/peppe
+ rdine-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924717/pe
+ pperdine-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924718@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Cornell @ Lehigh (ESPN+)
+LOCATION:Stabler Arena\, Bethlehem\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924718/corne
+ ll-lehigh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924718/co
+ rnell-lehigh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924719@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:Cornell vs Keuka (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924719/keuka
+ -cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924719/ke
+ uka-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911263@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:Cornell @ St Bonaventure (ESPN+)
+LOCATION:Reilly Center\, Saint Bonaventure\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911263/corne
+ ll-st-bonaventure
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911263/co
+ rnell-st-bonaventure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924720@sports-teams-calendar
+DTSTART:20261114T160000Z
+DTEND:20261114T181500Z
+SUMMARY:Postponed: Cornell vs UNC Greensboro
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924720/unc-g
+ reensboro-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924720/un
+ c-greensboro-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924721@sports-teams-calendar
+DTSTART:20261119T010000Z
+DTEND:20261119T031500Z
+SUMMARY:Cornell @ Syracuse (ACC Network / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401924721/cornell-syracuse
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924721/co
+ rnell-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924722@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:Cornell @ Morgan St
+LOCATION:Hill Field House\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24722/cornell-morgan-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924722/co
+ rnell-morgan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924723@sports-teams-calendar
+DTSTART:20261125T013000Z
+DTEND:20261125T034500Z
+SUMMARY:Cornell vs Bucknell (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924723/buckn
+ ell-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924723/bu
+ cknell-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924724@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T021500Z
+SUMMARY:Cornell vs St Lawrence (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924724/st-la
+ wrence-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924724/st
+ -lawrence-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919810@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Cornell @ Long Island
+LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nLong Island broadcast: NEC Front Row\n\nMen’s
+  college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/g
+ ameId/401919810/cornell-long-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919810/co
+ rnell-long-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920777@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Cornell @ Colgate (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920777/corne
+ ll-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920777/co
+ rnell-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401923318@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:Cornell vs UAlbany (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401923318/ualba
+ ny-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401923318/ua
+ lbany-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401937694@sports-teams-calendar
+DTSTART:20261210T000000Z
+DTEND:20261210T021500Z
+SUMMARY:Cornell vs Bryant Str-Syr (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401937694/bryan
+ t-str-syr-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401937694/br
+ yant-str-syr-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924725@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T021500Z
+SUMMARY:Cornell @ Monmouth
+LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
+DESCRIPTION:WHERE TO WATCH\nMonmouth broadcast: SNY\, FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401924725/cornell-monmouth
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924725/co
+ rnell-monmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924726@sports-teams-calendar
+DTSTART:20261229T030000Z
+DTEND:20261229T051500Z
+SUMMARY:Cornell @ Washington (NBCSN / Peacock)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401924726/cornell-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924726/co
+ rnell-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924727@sports-teams-calendar
+DTSTART:20270101T010000Z
+DTEND:20270101T031500Z
+SUMMARY:Cornell @ Gonzaga (The CW)
+LOCATION:McCarthey Athletic Center\, Spokane\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401924727/corn
+ ell-gonzaga
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924727/co
+ rnell-gonzaga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924710@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Cornell @ Columbia (ESPN+)
+LOCATION:Levien Gymnasium\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924710/corne
+ ll-columbia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924710/co
+ rnell-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920245@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Cornell @ Dartmouth (ESPN+)
+LOCATION:Leede Arena\, Hanover\, NH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920245/corne
+ ll-dartmouth
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920245/co
+ rnell-dartmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911321@sports-teams-calendar
+DTSTART:20270115T230000Z
+DTEND:20270116T011500Z
+SUMMARY:Cornell vs Brown (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911321/brown
+ -cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911321/br
+ own-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924728@sports-teams-calendar
+DTSTART:20270118T233000Z
+DTEND:20270119T014500Z
+SUMMARY:Cornell vs Yale (ESPNU / ESPN app)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\, ESPN+\nStreaming app: ESPN ap
+ p\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401924728/yale-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924728/ya
+ le-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920364@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Cornell vs Harvard (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920364/harva
+ rd-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920364/ha
+ rvard-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911414@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T021500Z
+SUMMARY:Cornell @ Penn (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911414/corne
+ ll-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911414/co
+ rnell-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924729@sports-teams-calendar
+DTSTART:20270130T230000Z
+DTEND:20270131T011500Z
+SUMMARY:Cornell @ Princeton (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924729/corne
+ ll-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924729/co
+ rnell-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924714@sports-teams-calendar
+DTSTART:20270205T230000Z
+DTEND:20270206T011500Z
+SUMMARY:Cornell vs Columbia (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924714/colum
+ bia-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924714/co
+ lumbia-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911417@sports-teams-calendar
+DTSTART:20270212T230000Z
+DTEND:20270213T011500Z
+SUMMARY:Cornell vs Penn (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911417/penn-
+ cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911417/pe
+ nn-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924730@sports-teams-calendar
+DTSTART:20270213T220000Z
+DTEND:20270214T001500Z
+SUMMARY:Cornell vs Princeton (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924730/princ
+ eton-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924730/pr
+ inceton-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920367@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Cornell @ Harvard (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920367/corne
+ ll-harvard
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920367/co
+ rnell-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911330@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T021500Z
+SUMMARY:Cornell @ Brown (ESPN+)
+LOCATION:Pizzitola Sports Center\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911330/corne
+ ll-brown
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911330/co
+ rnell-brown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924731@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T021500Z
+SUMMARY:Cornell @ Yale (ESPN+)
+LOCATION:John J. Lee Amphitheater\, New Haven\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924731/corne
+ ll-yale
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924731/co
+ rnell-yale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920294@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Cornell vs Dartmouth (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920294/dartm
+ outh-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920294/da
+ rtmouth-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

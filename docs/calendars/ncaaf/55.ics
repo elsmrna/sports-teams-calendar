@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jacksonville State Gamecocks football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871075@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T033000Z
+SUMMARY:Jax State vs Sam Houston (CBS Sports Network)
+LOCATION:AmFirst Stadium\, Jacksonville\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401871075/sam-houst
+ on-jax-state
+URL:https://www.espn.com/college-football/game/_/gameId/401871075/sam-houst
+ on-jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870752@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Jax State @ Western KY (ESPN+)
+LOCATION:Houchens Industries-L.T. Smith Stadium\, Bowling Green\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870752/jax-state-western-ky
+URL:https://www.espn.com/college-football/game/_/gameId/401870752/jax-state
+ -western-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871079@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T223000Z
+SUMMARY:Jax State vs Missouri St (ESPN+)
+LOCATION:AmFirst Stadium\, Jacksonville\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871079/missouri-st-jax-state
+URL:https://www.espn.com/college-football/game/_/gameId/401871079/missouri-
+ st-jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871062@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Jax State @ Delaware (CBS Sports Network)
+LOCATION:Delaware Stadium\, Newark\, DE
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401871062/jax-state
+ -delaware
+URL:https://www.espn.com/college-football/game/_/gameId/401871062/jax-state
+ -delaware
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869535@sports-teams-calendar
+DTSTART:20261204T230000Z
+DTEND:20261205T023000Z
+SUMMARY:Jax State @ Liberty (CBS Sports Network)
+LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l · Conference USA Championship\nhttps://www.espn.com/college-football/ga
+ me/_/gameId/401869535/jax-state-liberty
+URL:https://www.espn.com/college-football/game/_/gameId/401869535/jax-state
+ -liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874412@sports-teams-calendar
+DTSTART:20261223T190000Z
+DTEND:20261223T223000Z
+SUMMARY:Jax State vs Louisiana (ESPN / ESPN app)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · AWM New Orleans Bowl\nhttps://www.espn.com/c
+ ollege-football/game/_/gameId/401874412/louisiana-jax-state
+URL:https://www.espn.com/college-football/game/_/gameId/401874412/louisiana
+ -jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

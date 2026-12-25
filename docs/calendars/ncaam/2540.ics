@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UC Santa Barbara Gauchos men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928351@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T041500Z
+SUMMARY:Santa Barbara vs San Fran St (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928351/san-f
+ ran-st-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928351/sa
+ n-fran-st-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928352@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T231500Z
+SUMMARY:Santa Barbara vs Oakland (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928352/oakla
+ nd-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928352/oa
+ kland-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911454@sports-teams-calendar
+DTSTART:20261112T020000Z
+DTEND:20261112T041500Z
+SUMMARY:Santa Barbara vs Nevada (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911454/nevad
+ a-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911454/ne
+ vada-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928353@sports-teams-calendar
+DTSTART:20261115T210000Z
+DTEND:20261115T231500Z
+SUMMARY:Santa Barbara vs UC Merced (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928353/uc-me
+ rced-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928353/uc
+ -merced-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928354@sports-teams-calendar
+DTSTART:20261120T020000Z
+DTEND:20261120T041500Z
+SUMMARY:Santa Barbara @ Pepperdine (ESPN+)
+LOCATION:Firestone Fieldhouse\, Malibu\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928354/santa
+ -barbara-pepperdine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928354/sa
+ nta-barbara-pepperdine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926184@sports-teams-calendar
+DTSTART:20261125T020000Z
+DTEND:20261125T041500Z
+SUMMARY:Santa Barbara vs UNC Greensboro (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926184/unc-g
+ reensboro-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926184/un
+ c-greensboro-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926756@sports-teams-calendar
+DTSTART:20261128T000000Z
+DTEND:20261128T021500Z
+SUMMARY:Santa Barbara vs Lehigh (BallerTV)
+LOCATION:Gilbert Arena\, Thousand Oaks\, CA
+DESCRIPTION:WHERE TO WATCH\nSanta Barbara broadcast: BallerTV\n\nMen’s co
+ llege basketball · Gratitude Thanksgiving Classic\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401926756/lehigh-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926756/le
+ high-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917378@sports-teams-calendar
+DTSTART:20261204T023000Z
+DTEND:20261204T044500Z
+SUMMARY:Santa Barbara @ Bakersfield (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917378/santa
+ -barbara-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917378/sa
+ nta-barbara-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917380@sports-teams-calendar
+DTSTART:20261206T020000Z
+DTEND:20261206T041500Z
+SUMMARY:Santa Barbara vs Cal Poly (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917380/cal-p
+ oly-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917380/ca
+ l-poly-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924747@sports-teams-calendar
+DTSTART:20261213T010000Z
+DTEND:20261213T031500Z
+SUMMARY:Santa Barbara vs Yale (BallerTV)
+LOCATION:Lee's Family Forum\, Henderson\, NV
+DESCRIPTION:WHERE TO WATCH\nSanta Barbara broadcast: BallerTV\n\nMen’s co
+ llege basketball · Jack Jones Classic\nhttps://www.espn.com/mens-college-
+ basketball/game/_/gameId/401924747/yale-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924747/ya
+ le-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925952@sports-teams-calendar
+DTSTART:20261219T020000Z
+DTEND:20261219T041500Z
+SUMMARY:Santa Barbara vs Weber St (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925952/weber
+ -st-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925952/we
+ ber-st-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928355@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T021500Z
+SUMMARY:Santa Barbara @ Fresno St (YouTube)
+LOCATION:Save Mart Center\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401928355/san
+ ta-barbara-fresno-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928355/sa
+ nta-barbara-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917389@sports-teams-calendar
+DTSTART:20270101T020000Z
+DTEND:20270101T041500Z
+SUMMARY:Santa Barbara @ CA Baptist (ESPN+)
+LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917389/santa
+ -barbara-ca-baptist
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917389/sa
+ nta-barbara-ca-baptist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917395@sports-teams-calendar
+DTSTART:20270102T210000Z
+DTEND:20270102T231500Z
+SUMMARY:Santa Barbara @ UC Riverside (ESPN+)
+LOCATION:SRC Arena\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917395/santa
+ -barbara-uc-riverside
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917395/sa
+ nta-barbara-uc-riverside
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917398@sports-teams-calendar
+DTSTART:20270108T020000Z
+DTEND:20270108T041500Z
+SUMMARY:Santa Barbara vs Fullerton (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917398/fulle
+ rton-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917398/fu
+ llerton-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917404@sports-teams-calendar
+DTSTART:20270110T020000Z
+DTEND:20270110T041500Z
+SUMMARY:Santa Barbara vs Long Beach St (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917404/long-
+ beach-st-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917404/lo
+ ng-beach-st-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917411@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T031500Z
+SUMMARY:Santa Barbara @ Utah Valley (ESPN+)
+LOCATION:UCCU Center\, Orem\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917411/santa
+ -barbara-utah-valley
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917411/sa
+ nta-barbara-utah-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917420@sports-teams-calendar
+DTSTART:20270117T030000Z
+DTEND:20270117T051500Z
+SUMMARY:Santa Barbara @ Sacramento St (ESPN+)
+LOCATION:Hornet Pavilion\, Sacramento\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917420/santa
+ -barbara-sacramento-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917420/sa
+ nta-barbara-sacramento-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917427@sports-teams-calendar
+DTSTART:20270122T020000Z
+DTEND:20270122T041500Z
+SUMMARY:Santa Barbara vs CSU Northridge (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917427/csu-n
+ orthridge-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917427/cs
+ u-northridge-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917431@sports-teams-calendar
+DTSTART:20270124T020000Z
+DTEND:20270124T041500Z
+SUMMARY:Santa Barbara vs Bakersfield (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917431/baker
+ sfield-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917431/ba
+ kersfield-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917435@sports-teams-calendar
+DTSTART:20270129T020000Z
+DTEND:20270129T041500Z
+SUMMARY:Santa Barbara vs UC San Diego (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917435/uc-sa
+ n-diego-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917435/uc
+ -san-diego-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917442@sports-teams-calendar
+DTSTART:20270131T020000Z
+DTEND:20270131T041500Z
+SUMMARY:Santa Barbara vs UC Irvine (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917442/uc-ir
+ vine-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917442/uc
+ -irvine-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917450@sports-teams-calendar
+DTSTART:20270205T030000Z
+DTEND:20270205T051500Z
+SUMMARY:Santa Barbara @ Long Beach St
+LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17450/santa-barbara-long-beach-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917450/sa
+ nta-barbara-long-beach-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917456@sports-teams-calendar
+DTSTART:20270207T000000Z
+DTEND:20270207T021500Z
+SUMMARY:Santa Barbara @ Fullerton
+LOCATION:Titan Gym\, Fullerton\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17456/santa-barbara-fullerton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917456/sa
+ nta-barbara-fullerton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917458@sports-teams-calendar
+DTSTART:20270212T020000Z
+DTEND:20270212T041500Z
+SUMMARY:Santa Barbara vs UC Riverside
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17458/uc-riverside-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917458/uc
+ -riverside-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917466@sports-teams-calendar
+DTSTART:20270214T020000Z
+DTEND:20270214T041500Z
+SUMMARY:Santa Barbara vs CA Baptist
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17466/ca-baptist-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917466/ca
+ -baptist-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917475@sports-teams-calendar
+DTSTART:20270219T030000Z
+DTEND:20270219T051500Z
+SUMMARY:Santa Barbara @ CSU Northridge
+LOCATION:Premier America Credit Union Arena\, Northridge\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17475/santa-barbara-csu-northridge
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917475/sa
+ nta-barbara-csu-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917476@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T021500Z
+SUMMARY:Santa Barbara @ Cal Poly
+LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17476/santa-barbara-cal-poly
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917476/sa
+ nta-barbara-cal-poly
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917486@sports-teams-calendar
+DTSTART:20270226T030000Z
+DTEND:20270226T051500Z
+SUMMARY:Santa Barbara @ UC Irvine
+LOCATION:Bren Events Center\, Irvine\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17486/santa-barbara-uc-irvine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917486/sa
+ nta-barbara-uc-irvine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917492@sports-teams-calendar
+DTSTART:20270228T020000Z
+DTEND:20270228T041500Z
+SUMMARY:Santa Barbara @ UC San Diego
+LOCATION:LionTree Arena\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17492/santa-barbara-uc-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917492/sa
+ nta-barbara-uc-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917496@sports-teams-calendar
+DTSTART:20270305T020000Z
+DTEND:20270305T041500Z
+SUMMARY:Santa Barbara vs Sacramento St
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17496/sacramento-st-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917496/sa
+ cramento-st-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917501@sports-teams-calendar
+DTSTART:20270307T020000Z
+DTEND:20270307T041500Z
+SUMMARY:Santa Barbara vs Utah Valley
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17501/utah-valley-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917501/ut
+ ah-valley-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

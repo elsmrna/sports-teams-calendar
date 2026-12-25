@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Francisco Dons men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921060@sports-teams-calendar
+DTSTART:20261103T030000Z
+DTEND:20261103T051500Z
+SUMMARY:San Francisco vs Radford (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921060/radfo
+ rd-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921060/ra
+ dford-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921061@sports-teams-calendar
+DTSTART:20261107T030000Z
+DTEND:20261107T051500Z
+SUMMARY:San Francisco vs N Dakota St (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921061/n-dak
+ ota-st-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921061/n-
+ dakota-st-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921062@sports-teams-calendar
+DTSTART:20261111T030000Z
+DTEND:20261111T051500Z
+SUMMARY:San Francisco vs Montana (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921062/monta
+ na-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921062/mo
+ ntana-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921063@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T021500Z
+SUMMARY:San Francisco vs Portland St (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921063/portl
+ and-st-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921063/po
+ rtland-st-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921064@sports-teams-calendar
+DTSTART:20261119T030000Z
+DTEND:20261119T051500Z
+SUMMARY:San Francisco vs Louisiana (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921064/louis
+ iana-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921064/lo
+ uisiana-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911457@sports-teams-calendar
+DTSTART:20261123T213000Z
+DTEND:20261123T234500Z
+SUMMARY:San Francisco vs Nevada
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNevada broadcast: FloSports\n\nMen’s college 
+ basketball · Acrisure Series\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401911457/san-francisco-nevada
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911457/sa
+ n-francisco-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917676@sports-teams-calendar
+DTSTART:20261124T190000Z
+DTEND:20261124T211500Z
+SUMMARY:San Francisco vs Oregon St (CBS Sports Network)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Acrisure Series\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401917676/san-francisco-oregon-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917676/sa
+ n-francisco-oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921065@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T021500Z
+SUMMARY:San Francisco vs Bethune (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921065/bethu
+ ne-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921065/be
+ thune-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921066@sports-teams-calendar
+DTSTART:20261203T030000Z
+DTEND:20261203T051500Z
+SUMMARY:San Francisco vs UNLV (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921066/unlv-
+ san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921066/un
+ lv-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921067@sports-teams-calendar
+DTSTART:20261206T000000Z
+DTEND:20261206T021500Z
+SUMMARY:San Francisco vs South Dakota (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921067/south
+ -dakota-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921067/so
+ uth-dakota-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929457@sports-teams-calendar
+DTSTART:20261209T030000Z
+DTEND:20261209T051500Z
+SUMMARY:San Francisco vs Grace (CA) (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929457/grace
+ -ca-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929457/gr
+ ace-ca-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921068@sports-teams-calendar
+DTSTART:20261212T213000Z
+DTEND:20261212T234500Z
+SUMMARY:San Francisco @ Fresno St (USA Network)
+LOCATION:Save Mart Center\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921068
+ /san-francisco-fresno-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921068/sa
+ n-francisco-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921069@sports-teams-calendar
+DTSTART:20261217T013000Z
+DTEND:20261217T034500Z
+SUMMARY:San Francisco @ Texas St (YouTube)
+LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921069/san
+ -francisco-texas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921069/sa
+ n-francisco-texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911215@sports-teams-calendar
+DTSTART:20261219T230000Z
+DTEND:20261220T011500Z
+SUMMARY:San Francisco vs G Washington (CBS Sports Network)
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Texas Legends Classic\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401911215/san-francisco-g-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911215/sa
+ n-francisco-g-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917677@sports-teams-calendar
+DTSTART:20261221T210000Z
+DTEND:20261221T231500Z
+SUMMARY:San Francisco vs Tulsa (CBS Sports Network)
+LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Texas Legends Classic\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401917677/san-francisco-tulsa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917677/sa
+ n-francisco-tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921070@sports-teams-calendar
+DTSTART:20261230T030000Z
+DTEND:20261230T051500Z
+SUMMARY:San Francisco vs Yale (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921070/yale-
+ san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921070/ya
+ le-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917599@sports-teams-calendar
+DTSTART:20270103T000000Z
+DTEND:20270103T021500Z
+SUMMARY:San Francisco vs Denver (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917599/denve
+ r-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917599/de
+ nver-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917602@sports-teams-calendar
+DTSTART:20270108T040000Z
+DTEND:20270108T061500Z
+SUMMARY:San Francisco @ Santa Clara (ESPN2 / ESPN app)
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401917602/san-francisco-santa-clara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917602/sa
+ n-francisco-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917608@sports-teams-calendar
+DTSTART:20270114T030000Z
+DTEND:20270114T051500Z
+SUMMARY:San Francisco @ Seattle U (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917608/san-f
+ rancisco-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917608/sa
+ n-francisco-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917617@sports-teams-calendar
+DTSTART:20270117T010000Z
+DTEND:20270117T031500Z
+SUMMARY:San Francisco @ Portland (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917617/san-f
+ rancisco-portland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917617/sa
+ n-francisco-portland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917620@sports-teams-calendar
+DTSTART:20270120T030000Z
+DTEND:20270120T051500Z
+SUMMARY:San Francisco vs LMU
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17620/lmu-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917620/lm
+ u-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917624@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T021500Z
+SUMMARY:San Francisco vs Pepperdine (ESPN+)
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917624/peppe
+ rdine-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917624/pe
+ pperdine-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917630@sports-teams-calendar
+DTSTART:20270128T040000Z
+DTEND:20270128T061500Z
+SUMMARY:San Francisco vs Saint Mary's
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17630/saint-marys-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917630/sa
+ int-marys-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917631@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T231500Z
+SUMMARY:San Francisco @ San Diego (ESPN+)
+LOCATION:Jenny Craig Pavilion\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917631/san-f
+ rancisco-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917631/sa
+ n-francisco-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917637@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T041500Z
+SUMMARY:San Francisco @ Denver
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17637/san-francisco-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917637/sa
+ n-francisco-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917643@sports-teams-calendar
+DTSTART:20270207T040000Z
+DTEND:20270207T061500Z
+SUMMARY:San Francisco vs Pacific
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17643/pacific-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917643/pa
+ cific-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917645@sports-teams-calendar
+DTSTART:20270210T040000Z
+DTEND:20270210T061500Z
+SUMMARY:San Francisco @ Saint Mary's
+LOCATION:University Credit Union Pavilion\, Moraga\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17645/san-francisco-saint-marys
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917645/sa
+ n-francisco-saint-marys
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917650@sports-teams-calendar
+DTSTART:20270214T000000Z
+DTEND:20270214T021500Z
+SUMMARY:San Francisco vs Portland
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17650/portland-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917650/po
+ rtland-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917655@sports-teams-calendar
+DTSTART:20270218T030000Z
+DTEND:20270218T051500Z
+SUMMARY:San Francisco @ LMU
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17655/san-francisco-lmu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917655/sa
+ n-francisco-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917661@sports-teams-calendar
+DTSTART:20270222T010000Z
+DTEND:20270222T031500Z
+SUMMARY:San Francisco @ Pacific
+LOCATION:Alex G. Spanos Center\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17661/san-francisco-pacific
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917661/sa
+ n-francisco-pacific
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917665@sports-teams-calendar
+DTSTART:20270225T040000Z
+DTEND:20270225T061500Z
+SUMMARY:San Francisco vs Santa Clara
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17665/santa-clara-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917665/sa
+ nta-clara-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917668@sports-teams-calendar
+DTSTART:20270228T010000Z
+DTEND:20270228T031500Z
+SUMMARY:San Francisco vs Seattle U
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17668/seattle-u-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917668/se
+ attle-u-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

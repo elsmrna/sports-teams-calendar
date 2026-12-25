@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Surprise Saguaros
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867664@sports-teams-calendar
+DTSTART:20261103T013000Z
+DTEND:20261103T043000Z
+SUMMARY:Saguaros @ Solar Sox (MLB Video)
+LOCATION:Sloan Park\, Mesa\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nSolar Sox broadc
+ ast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb
+ .com/gameday/867664
+URL:https://www.milb.com/gameday/867664
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867660@sports-teams-calendar
+DTSTART:20261104T013000Z
+DTEND:20261104T043000Z
+SUMMARY:Saguaros @ Scorpions (MLB Video)
+LOCATION:Scottsdale Stadium\, Scottsdale\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nScorpions broadc
+ ast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb
+ .com/gameday/867660
+URL:https://www.milb.com/gameday/867660
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867656@sports-teams-calendar
+DTSTART:20261105T013000Z
+DTEND:20261105T043000Z
+SUMMARY:Saguaros @ Desert Dogs (MLB Video)
+LOCATION:Camelback Ranch\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nDesert Dogs broa
+ dcast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.mi
+ lb.com/gameday/867656
+URL:https://www.milb.com/gameday/867656
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867647@sports-teams-calendar
+DTSTART:20261106T013000Z
+DTEND:20261106T043000Z
+SUMMARY:Saguaros vs Scorpions (MLB Video)
+LOCATION:Surprise Stadium\, Surprise\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nScorpions broadc
+ ast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb
+ .com/gameday/867647
+URL:https://www.milb.com/gameday/867647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867650@sports-teams-calendar
+DTSTART:20261107T013000Z
+DTEND:20261107T043000Z
+SUMMARY:Saguaros vs Rafters (MLB Video)
+LOCATION:Surprise Stadium\, Surprise\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nRafters broadcas
+ t: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.c
+ om/gameday/867650
+URL:https://www.milb.com/gameday/867650
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867644@sports-teams-calendar
+DTSTART:20261110T203000Z
+DTEND:20261110T233000Z
+SUMMARY:Saguaros vs Scorpions (MLB Video)
+LOCATION:Surprise Stadium\, Surprise\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nScorpions broadc
+ ast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb
+ .com/gameday/867644
+URL:https://www.milb.com/gameday/867644
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867646@sports-teams-calendar
+DTSTART:20261111T203000Z
+DTEND:20261111T233000Z
+SUMMARY:Saguaros @ Javelinas (MLB Video)
+LOCATION:Peoria Stadium\, Peoria\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nJavelinas broadc
+ ast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb
+ .com/gameday/867646
+URL:https://www.milb.com/gameday/867646
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867640@sports-teams-calendar
+DTSTART:20261113T203000Z
+DTEND:20261113T233000Z
+SUMMARY:Saguaros vs Desert Dogs (MLB Video)
+LOCATION:Peoria Stadium\, Peoria\, AZ
+DESCRIPTION:WHERE TO WATCH\nSaguaros broadcast: MLB Video\nDesert Dogs broa
+ dcast: MLB Video\n\nWinter Baseball · Playoffs · Arizona Fall League\nht
+ tps://www.milb.com/gameday/867640
+URL:https://www.milb.com/gameday/867640
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867638@sports-teams-calendar
+DTSTART:20261115T010000Z
+DTEND:20261115T040000Z
+SUMMARY:Saguaros @ Javelinas (MLB Network)
+LOCATION:Peoria Stadium\, Peoria\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: MLB Network\n\nWinter Baseball · Pla
+ yoffs · Arizona Fall League\nhttps://www.milb.com/gameday/867638
+URL:https://www.milb.com/gameday/867638
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

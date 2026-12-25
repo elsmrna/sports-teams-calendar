@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colorado State Rams football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860911@sports-teams-calendar
+DTSTART:20261107T230000Z
+DTEND:20261108T023000Z
+SUMMARY:Colorado St vs Boise St (USA Network)
+LOCATION:Canvas Stadium\, Fort Collins\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860911/boise-st-colorad
+ o-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860911/boise-st-
+ colorado-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860917@sports-teams-calendar
+DTSTART:20261115T034500Z
+DTEND:20261115T071500Z
+SUMMARY:Colorado St @ Washington St (CBS Sports Network)
+LOCATION:Martin Stadium\, Pullman\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401860917/colorado-
+ st-washington-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860917/colorado-
+ st-washington-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860918@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Colorado St @ Fresno St (The CW)
+LOCATION:Valley Children's Stadium\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860918/colorado-st-fresno-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860918/colorado-
+ st-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860926@sports-teams-calendar
+DTSTART:20261128T230000Z
+DTEND:20261129T023000Z
+SUMMARY:Colorado St vs Boise St (USA Network)
+LOCATION:Canvas Stadium\, Fort Collins\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860926/boise-st-colorad
+ o-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860926/boise-st-
+ colorado-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

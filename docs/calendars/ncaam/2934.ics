@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cal State Bakersfield Roadrunners men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920133@sports-teams-calendar
+DTSTART:20261106T023000Z
+DTEND:20261106T044500Z
+SUMMARY:Bakersfield vs Stanton (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920133/stant
+ on-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920133/st
+ anton-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920134@sports-teams-calendar
+DTSTART:20261108T230000Z
+DTEND:20261109T011500Z
+SUMMARY:Bakersfield vs N Dakota St (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920134/n-dak
+ ota-st-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920134/n-
+ dakota-st-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920135@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T021500Z
+SUMMARY:Bakersfield @ W Illinois (ESPN+)
+LOCATION:Western Hall\, Macomb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920135/baker
+ sfield-w-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920135/ba
+ kersfield-w-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920136@sports-teams-calendar
+DTSTART:20261115T190000Z
+DTEND:20261115T211500Z
+SUMMARY:Bakersfield @ N Dakota St
+LOCATION:Scheels Center\, Fargo\, ND
+DESCRIPTION:WHERE TO WATCH\nN Dakota St broadcast: Summit League Network\, 
+ WDAY\, Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.c
+ om/mens-college-basketball/game/_/gameId/401920136/bakersfield-n-dakota-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920136/ba
+ kersfield-n-dakota-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920137@sports-teams-calendar
+DTSTART:20261121T020000Z
+DTEND:20261121T041500Z
+SUMMARY:Bakersfield @ Idaho (ESPN+)
+LOCATION:ICCU Arena\, Moscow\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920137/baker
+ sfield-idaho
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920137/ba
+ kersfield-idaho
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920138@sports-teams-calendar
+DTSTART:20261126T010000Z
+DTEND:20261126T031500Z
+SUMMARY:Bakersfield @ Pepperdine (ESPN+)
+LOCATION:Firestone Fieldhouse\, Malibu\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920138/baker
+ sfield-pepperdine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920138/ba
+ kersfield-pepperdine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920139@sports-teams-calendar
+DTSTART:20261128T220000Z
+DTEND:20261129T001500Z
+SUMMARY:Bakersfield vs N Arizona (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920139/n-ari
+ zona-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920139/n-
+ arizona-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917378@sports-teams-calendar
+DTSTART:20261204T023000Z
+DTEND:20261204T044500Z
+SUMMARY:Bakersfield vs Santa Barbara (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917378/santa
+ -barbara-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917378/sa
+ nta-barbara-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917385@sports-teams-calendar
+DTSTART:20261205T220000Z
+DTEND:20261206T001500Z
+SUMMARY:Bakersfield vs CSU Northridge (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917385/csu-n
+ orthridge-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917385/cs
+ u-northridge-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920140@sports-teams-calendar
+DTSTART:20261213T023000Z
+DTEND:20261213T044500Z
+SUMMARY:Bakersfield vs Whittier (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920140/whitt
+ ier-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920140/wh
+ ittier-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917581@sports-teams-calendar
+DTSTART:20261220T020000Z
+DTEND:20261220T041500Z
+SUMMARY:Bakersfield @ LMU (ESPN+)
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917581/baker
+ sfield-lmu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917581/ba
+ kersfield-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917584@sports-teams-calendar
+DTSTART:20261222T210000Z
+DTEND:20261222T231500Z
+SUMMARY:Bakersfield @ San Diego (ESPN+)
+LOCATION:Jenny Craig Pavilion\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917584/baker
+ sfield-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917584/ba
+ kersfield-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917390@sports-teams-calendar
+DTSTART:20261231T210000Z
+DTEND:20261231T231500Z
+SUMMARY:Bakersfield @ Utah Valley (ESPN+)
+LOCATION:UCCU Center\, Orem\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917390/baker
+ sfield-utah-valley
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917390/ba
+ kersfield-utah-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917392@sports-teams-calendar
+DTSTART:20270103T030000Z
+DTEND:20270103T051500Z
+SUMMARY:Bakersfield @ Sacramento St (ESPN+)
+LOCATION:Hornet Pavilion\, Sacramento\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917392/baker
+ sfield-sacramento-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917392/ba
+ kersfield-sacramento-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917401@sports-teams-calendar
+DTSTART:20270108T023000Z
+DTEND:20270108T044500Z
+SUMMARY:Bakersfield vs UC Riverside (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917401/uc-ri
+ verside-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917401/uc
+ -riverside-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917408@sports-teams-calendar
+DTSTART:20270109T220000Z
+DTEND:20270110T001500Z
+SUMMARY:Bakersfield vs CA Baptist (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917408/ca-ba
+ ptist-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917408/ca
+ -baptist-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917414@sports-teams-calendar
+DTSTART:20270115T030000Z
+DTEND:20270115T051500Z
+SUMMARY:Bakersfield @ Fullerton (ESPN+)
+LOCATION:Titan Gym\, Fullerton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917414/baker
+ sfield-fullerton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917414/ba
+ kersfield-fullerton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917416@sports-teams-calendar
+DTSTART:20270117T020000Z
+DTEND:20270117T041500Z
+SUMMARY:Bakersfield @ Long Beach St (ESPN+)
+LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917416/baker
+ sfield-long-beach-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917416/ba
+ kersfield-long-beach-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917424@sports-teams-calendar
+DTSTART:20270122T020000Z
+DTEND:20270122T041500Z
+SUMMARY:Bakersfield @ Cal Poly (ESPN+)
+LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917424/baker
+ sfield-cal-poly
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917424/ba
+ kersfield-cal-poly
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917431@sports-teams-calendar
+DTSTART:20270124T020000Z
+DTEND:20270124T041500Z
+SUMMARY:Bakersfield @ Santa Barbara (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917431/baker
+ sfield-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917431/ba
+ kersfield-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917438@sports-teams-calendar
+DTSTART:20270129T040000Z
+DTEND:20270129T061500Z
+SUMMARY:Bakersfield vs Sacramento St (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917438/sacra
+ mento-st-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917438/sa
+ cramento-st-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917444@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:Bakersfield vs Utah Valley (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917444/utah-
+ valley-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917444/ut
+ ah-valley-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917447@sports-teams-calendar
+DTSTART:20270205T030000Z
+DTEND:20270205T051500Z
+SUMMARY:Bakersfield @ UC Irvine
+LOCATION:Bren Events Center\, Irvine\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17447/bakersfield-uc-irvine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917447/ba
+ kersfield-uc-irvine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917455@sports-teams-calendar
+DTSTART:20270207T020000Z
+DTEND:20270207T041500Z
+SUMMARY:Bakersfield @ UC San Diego
+LOCATION:LionTree Arena\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17455/bakersfield-uc-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917455/ba
+ kersfield-uc-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917462@sports-teams-calendar
+DTSTART:20270212T023000Z
+DTEND:20270212T044500Z
+SUMMARY:Bakersfield vs Long Beach St
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17462/long-beach-st-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917462/lo
+ ng-beach-st-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917468@sports-teams-calendar
+DTSTART:20270214T023000Z
+DTEND:20270214T044500Z
+SUMMARY:Bakersfield vs Fullerton
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17468/fullerton-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917468/fu
+ llerton-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917474@sports-teams-calendar
+DTSTART:20270218T190000Z
+DTEND:20270218T211500Z
+SUMMARY:Bakersfield vs Cal Poly
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17474/cal-poly-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917474/ca
+ l-poly-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917481@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T031500Z
+SUMMARY:Bakersfield @ CSU Northridge
+LOCATION:Premier America Credit Union Arena\, Northridge\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17481/bakersfield-csu-northridge
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917481/ba
+ kersfield-csu-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917483@sports-teams-calendar
+DTSTART:20270226T030000Z
+DTEND:20270226T051500Z
+SUMMARY:Bakersfield @ CA Baptist
+LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17483/bakersfield-ca-baptist
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917483/ba
+ kersfield-ca-baptist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917491@sports-teams-calendar
+DTSTART:20270228T010000Z
+DTEND:20270228T031500Z
+SUMMARY:Bakersfield @ UC Riverside
+LOCATION:SRC Arena\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17491/bakersfield-uc-riverside
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917491/ba
+ kersfield-uc-riverside
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917498@sports-teams-calendar
+DTSTART:20270305T023000Z
+DTEND:20270305T044500Z
+SUMMARY:Bakersfield vs UC San Diego
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17498/uc-san-diego-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917498/uc
+ -san-diego-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917504@sports-teams-calendar
+DTSTART:20270306T220000Z
+DTEND:20270307T001500Z
+SUMMARY:Bakersfield vs UC Irvine
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17504/uc-irvine-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917504/uc
+ -irvine-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

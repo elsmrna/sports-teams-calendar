@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Siena Saints men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401923269@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Siena @ Bryant (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401923269/siena
+ -bryant
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401923269/si
+ ena-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924734@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T201500Z
+SUMMARY:Siena vs Princeton (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924734/princ
+ eton-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924734/pr
+ inceton-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911187@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Siena @ Dayton (ESPN+)
+LOCATION:UD Arena\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nDayton broadcast: Spectrum New
+ s 1\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-baske
+ tball/game/_/gameId/401911187/siena-dayton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911187/si
+ ena-dayton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911308@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T021500Z
+SUMMARY:Siena vs Brown (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911308/brown
+ -siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911308/br
+ own-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920682@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:Siena @ St John's (truTV)
+LOCATION:Carnesecca Arena\, Queens\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920682/siena
+ -st-johns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920682/si
+ ena-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924884@sports-teams-calendar
+DTSTART:20261121T160000Z
+DTEND:20261121T181500Z
+SUMMARY:Siena @ Bucknell (ESPN+)
+LOCATION:Sojka Pavilion\, Lewisburg\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924884/siena
+ -bucknell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924884/si
+ ena-bucknell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920695@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T021500Z
+SUMMARY:Siena vs Vermont (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920695/vermo
+ nt-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920695/ve
+ rmont-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920890@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T191500Z
+SUMMARY:Siena @ Seton Hall (ESPN+)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920890/siena
+ -seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920890/si
+ ena-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924812@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T021500Z
+SUMMARY:Siena vs Merrimack (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924812/merri
+ mack-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924812/me
+ rrimack-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924860@sports-teams-calendar
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+SUMMARY:Siena @ Quinnipiac (ESPN+)
+LOCATION:M&T Bank Arena\, Hamden\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924860/siena
+ -quinnipiac
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924860/si
+ ena-quinnipiac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911266@sports-teams-calendar
+DTSTART:20261210T000000Z
+DTEND:20261210T021500Z
+SUMMARY:Siena vs St Bonaventure (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911266/st-bo
+ naventure-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911266/st
+ -bonaventure-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401923319@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T021500Z
+SUMMARY:Siena @ UAlbany (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401923319/siena
+ -ualbany
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401923319/si
+ ena-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924885@sports-teams-calendar
+DTSTART:20261215T220000Z
+DTEND:20261216T001500Z
+SUMMARY:Siena @ Monmouth
+LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
+DESCRIPTION:WHERE TO WATCH\nMonmouth broadcast: FloSports\n\nMen’s colleg
+ e basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4
+ 01924885/siena-monmouth
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924885/si
+ ena-monmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920779@sports-teams-calendar
+DTSTART:20261220T170000Z
+DTEND:20261220T191500Z
+SUMMARY:Siena @ Colgate (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920779/siena
+ -colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920779/si
+ ena-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924767@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021500Z
+SUMMARY:Siena @ Fairfield (ESPN+)
+LOCATION:Leo D. Mahoney Arena\, Fairfield\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924767/siena
+ -fairfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924767/si
+ ena-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921197@sports-teams-calendar
+DTSTART:20270101T200000Z
+DTEND:20270101T221500Z
+SUMMARY:Siena vs Iona (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921197/iona-
+ siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921197/io
+ na-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924879@sports-teams-calendar
+DTSTART:20270109T000000Z
+DTEND:20270109T021500Z
+SUMMARY:Siena vs Sacred Heart (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924879/sacre
+ d-heart-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924879/sa
+ cred-heart-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920932@sports-teams-calendar
+DTSTART:20270110T190000Z
+DTEND:20270110T211500Z
+SUMMARY:Siena @ Mount St Marys (ESPN+)
+LOCATION:Knott Arena\, Emmitsburg\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920932/siena
+ -mount-st-marys
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920932/si
+ ena-mount-st-marys
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924770@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Siena vs Fairfield (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924770/fairf
+ ield-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924770/fa
+ irfield-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924883@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Siena @ Saint Peter's (ESPN+)
+LOCATION:Yanitelli Center\, Jersey City\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924883/siena
+ -saint-peters
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924883/si
+ ena-saint-peters
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924788@sports-teams-calendar
+DTSTART:20270118T190000Z
+DTEND:20270118T211500Z
+SUMMARY:Siena vs Manhattan (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924788/manha
+ ttan-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924788/ma
+ nhattan-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924852@sports-teams-calendar
+DTSTART:20270122T233000Z
+DTEND:20270123T014500Z
+SUMMARY:Siena @ Niagara (ESPN+)
+LOCATION:Gallagher Center\, Niagara Falls\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924852/siena
+ -niagara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924852/si
+ ena-niagara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924867@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T021500Z
+SUMMARY:Siena vs Quinnipiac (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924867/quinn
+ ipiac-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924867/qu
+ innipiac-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924805@sports-teams-calendar
+DTSTART:20270131T190000Z
+DTEND:20270131T211500Z
+SUMMARY:Siena @ Marist (ESPN+)
+LOCATION:McCann Arena\, Poughkeepsie\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924805/siena
+ -marist
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924805/si
+ ena-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920940@sports-teams-calendar
+DTSTART:20270206T000000Z
+DTEND:20270206T021500Z
+SUMMARY:Siena vs Mount St Marys
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20940/mount-st-marys-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920940/mo
+ unt-st-marys-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921226@sports-teams-calendar
+DTSTART:20270207T180000Z
+DTEND:20270207T201500Z
+SUMMARY:Siena @ Iona
+LOCATION:Hynes Athletics Center\, New Rochelle\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 21226/siena-iona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921226/si
+ ena-iona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924819@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:Siena @ Merrimack
+LOCATION:Lawler Arena\, North Andover\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24819/siena-merrimack
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924819/si
+ ena-merrimack
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920397@sports-teams-calendar
+DTSTART:20270213T210000Z
+DTEND:20270213T231500Z
+SUMMARY:Siena vs Canisius
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20397/canisius-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920397/ca
+ nisius-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924874@sports-teams-calendar
+DTSTART:20270220T000000Z
+DTEND:20270220T021500Z
+SUMMARY:Siena vs Rider
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24874/rider-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924874/ri
+ der-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924881@sports-teams-calendar
+DTSTART:20270221T170000Z
+DTEND:20270221T191500Z
+SUMMARY:Siena @ Sacred Heart
+LOCATION:William H. Pitt Center\, Fairfield\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24881/siena-sacred-heart
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924881/si
+ ena-sacred-heart
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924795@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T021500Z
+SUMMARY:Siena @ Manhattan
+LOCATION:Draddy Gymnasium\, Riverdale\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24795/siena-manhattan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924795/si
+ ena-manhattan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924809@sports-teams-calendar
+DTSTART:20270228T190000Z
+DTEND:20270228T211500Z
+SUMMARY:Siena vs Marist
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24809/marist-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924809/ma
+ rist-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

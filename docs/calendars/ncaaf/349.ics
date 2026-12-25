@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Army Black Knights football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862823@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Army vs Air Force (CBS / Paramount+)
+LOCATION:Michie Stadium\, West Point\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 23/air-force-army
+URL:https://www.espn.com/college-football/game/_/gameId/401862823/air-force
+ -army
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862831@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Army vs East Carolina (CBS Sports Network)
+LOCATION:Michie Stadium\, West Point\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401862831/east-caro
+ lina-army
+URL:https://www.espn.com/college-football/game/_/gameId/401862831/east-caro
+ lina-army
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862841@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Army @ Rice (ESPN+)
+LOCATION:First Community Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862841/army-rice
+URL:https://www.espn.com/college-football/game/_/gameId/401862841/army-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862844@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T233000Z
+SUMMARY:Army vs Navy (CBS / Paramount+)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 44/navy-army
+URL:https://www.espn.com/college-football/game/_/gameId/401862844/navy-army
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874423@sports-teams-calendar
+DTSTART:20261228T190000Z
+DTEND:20261228T223000Z
+SUMMARY:Army vs Virginia Tech (ESPN / ESPN app)
+LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Freedom Mortgage Military Bowl\nhttps://www.
+ espn.com/college-football/game/_/gameId/401874423/army-virginia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401874423/army-virg
+ inia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

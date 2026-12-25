@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lipscomb Bisons men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920701@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Lipscomb @ SE Missouri (ESPN+)
+LOCATION:Show Me Center\, Cape Girardeau\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920701/lipsc
+ omb-se-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920701/li
+ pscomb-se-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920702@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:Lipscomb @ Iowa (Big Ten Network / Fox One)
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401920702/lipscomb-iowa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920702/li
+ pscomb-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920703@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T001500Z
+SUMMARY:Lipscomb vs SIUE (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920703/siue-
+ lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920703/si
+ ue-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920704@sports-teams-calendar
+DTSTART:20261111T010000Z
+DTEND:20261111T031500Z
+SUMMARY:Lipscomb vs Belmont (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920704/belmo
+ nt-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920704/be
+ lmont-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920705@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T021500Z
+SUMMARY:Lipscomb @ W Carolina (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920705/lipsc
+ omb-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920705/li
+ pscomb-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920706@sports-teams-calendar
+DTSTART:20261117T233000Z
+DTEND:20261118T014500Z
+SUMMARY:Lipscomb @ Purdue (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401920706/lipscomb-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920706/li
+ pscomb-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920707@sports-teams-calendar
+DTSTART:20261121T010000Z
+DTEND:20261121T031500Z
+SUMMARY:Lipscomb @ Alabama A&M
+LOCATION:Event Center\, Huntsville\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama A&M broadcast: SWAC TV\n\nMen’s colle
+ ge basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/
+ 401920707/lipscomb-alabama-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920707/li
+ pscomb-alabama-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920708@sports-teams-calendar
+DTSTART:20261122T220000Z
+DTEND:20261123T001500Z
+SUMMARY:Lipscomb vs Milligan (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920708/milli
+ gan-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920708/mi
+ lligan-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920709@sports-teams-calendar
+DTSTART:20261125T010000Z
+DTEND:20261125T031500Z
+SUMMARY:Lipscomb @ Auburn (SEC Network+ / ESPN app)
+LOCATION:Neville Arena\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401920709/lipscomb-auburn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920709/li
+ pscomb-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916320@sports-teams-calendar
+DTSTART:20261129T223000Z
+DTEND:20261130T004500Z
+SUMMARY:Lipscomb @ Ohio State (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401916320/lipscomb-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916320/li
+ pscomb-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920710@sports-teams-calendar
+DTSTART:20261203T010000Z
+DTEND:20261203T031500Z
+SUMMARY:Lipscomb vs UNC Asheville (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920710/unc-a
+ sheville-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920710/un
+ c-asheville-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920711@sports-teams-calendar
+DTSTART:20261205T220000Z
+DTEND:20261206T001500Z
+SUMMARY:Lipscomb vs Rhodes (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920711/rhode
+ s-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920711/rh
+ odes-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920712@sports-teams-calendar
+DTSTART:20261213T210000Z
+DTEND:20261213T231500Z
+SUMMARY:Lipscomb @ E Kentucky (ESPN+)
+LOCATION:Baptist Health Arena\, Richmond\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920712/lipsc
+ omb-e-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920712/li
+ pscomb-e-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920713@sports-teams-calendar
+DTSTART:20261217T003000Z
+DTEND:20261217T024500Z
+SUMMARY:Lipscomb @ Western KY (ESPN+)
+LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920713/lipsc
+ omb-western-ky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920713/li
+ pscomb-western-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920714@sports-teams-calendar
+DTSTART:20261219T220000Z
+DTEND:20261220T001500Z
+SUMMARY:Lipscomb vs SE Missouri (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920714/se-mi
+ ssouri-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920714/se
+ -missouri-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917958@sports-teams-calendar
+DTSTART:20261222T010000Z
+DTEND:20261222T031500Z
+SUMMARY:Lipscomb @ Austin Peay (ESPN+)
+LOCATION:F&M Bank Arena\, Clarksville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917958/lipsc
+ omb-austin-peay
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917958/li
+ pscomb-austin-peay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917911@sports-teams-calendar
+DTSTART:20261231T200000Z
+DTEND:20261231T221500Z
+SUMMARY:Lipscomb vs West Georgia (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917911/west-
+ georgia-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917911/we
+ st-georgia-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920715@sports-teams-calendar
+DTSTART:20270102T220000Z
+DTEND:20270103T001500Z
+SUMMARY:Lipscomb vs North Alabama (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920715/north
+ -alabama-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920715/no
+ rth-alabama-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905402@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:Lipscomb @ Jacksonville (ESPN+)
+LOCATION:Swisher Gymnasium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905402/lipsc
+ omb-jacksonville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905402/li
+ pscomb-jacksonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905404@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Lipscomb @ North Florida (ESPN+)
+LOCATION:UNF Arena\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905404/lipsc
+ omb-north-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905404/li
+ pscomb-north-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905408@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T031500Z
+SUMMARY:Lipscomb vs Stetson (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905408/stets
+ on-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905408/st
+ etson-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905412@sports-teams-calendar
+DTSTART:20270116T220000Z
+DTEND:20270117T001500Z
+SUMMARY:Lipscomb vs FGCU (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905412/fgcu-
+ lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905412/fg
+ cu-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905417@sports-teams-calendar
+DTSTART:20270124T010000Z
+DTEND:20270124T031500Z
+SUMMARY:Lipscomb vs Bellarmine (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905417/bella
+ rmine-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905417/be
+ llarmine-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905422@sports-teams-calendar
+DTSTART:20270128T230000Z
+DTEND:20270129T011500Z
+SUMMARY:Lipscomb @ West Florida (ESPN+)
+LOCATION:UWF Field House\, Pensacola\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905422/lipsc
+ omb-west-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905422/li
+ pscomb-west-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905426@sports-teams-calendar
+DTSTART:20270130T200000Z
+DTEND:20270130T221500Z
+SUMMARY:Lipscomb @ Queens (ESPN+)
+LOCATION:Curry Arena\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905426/lipsc
+ omb-queens
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905426/li
+ pscomb-queens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905430@sports-teams-calendar
+DTSTART:20270205T010000Z
+DTEND:20270205T031500Z
+SUMMARY:Lipscomb vs North Florida
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05430/north-florida-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905430/no
+ rth-florida-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905432@sports-teams-calendar
+DTSTART:20270206T220000Z
+DTEND:20270207T001500Z
+SUMMARY:Lipscomb vs Jacksonville
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05432/jacksonville-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905432/ja
+ cksonville-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905436@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:Lipscomb @ FGCU
+LOCATION:Alico Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05436/lipscomb-fgcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905436/li
+ pscomb-fgcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905440@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Lipscomb @ Stetson
+LOCATION:Insight Credit Union Arena at Edmunds Center\, DeLand\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05440/lipscomb-stetson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905440/li
+ pscomb-stetson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905445@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T021500Z
+SUMMARY:Lipscomb @ Bellarmine
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05445/lipscomb-bellarmine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905445/li
+ pscomb-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905450@sports-teams-calendar
+DTSTART:20270226T010000Z
+DTEND:20270226T031500Z
+SUMMARY:Lipscomb vs Queens
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05450/queens-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905450/qu
+ eens-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905454@sports-teams-calendar
+DTSTART:20270227T220000Z
+DTEND:20270228T001500Z
+SUMMARY:Lipscomb vs West Florida
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05454/west-florida-lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905454/we
+ st-florida-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

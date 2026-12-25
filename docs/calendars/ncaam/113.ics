@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Massachusetts Minutemen men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911001@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:UMass @ Troy (ESPN+)
+LOCATION:Trojan Arena\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401911001/umass-troy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911001/um
+ ass-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909552@sports-teams-calendar
+DTSTART:20261106T210000Z
+DTEND:20261106T231500Z
+SUMMARY:UMass vs Boston College (ESPN+)
+LOCATION:TD Garden\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Hall of Fame Series - Boston\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401909552/umass-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909552/um
+ ass-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911012@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:UMass vs UMass Lowell (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911012/umass
+ -lowell-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911012/um
+ ass-lowell-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911020@sports-teams-calendar
+DTSTART:20261118T003000Z
+DTEND:20261118T024500Z
+SUMMARY:UMass vs Bryant (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911020/bryan
+ t-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911020/br
+ yant-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911023@sports-teams-calendar
+DTSTART:20261121T230000Z
+DTEND:20261122T011500Z
+SUMMARY:UMass vs Maine (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911023/maine
+ -umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911023/ma
+ ine-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927392@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T201500Z
+SUMMARY:UMass vs Loyola Chicago (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927392/loyol
+ a-chicago-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927392/lo
+ yola-chicago-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911037@sports-teams-calendar
+DTSTART:20261202T233000Z
+DTEND:20261203T014500Z
+SUMMARY:UMass @ E Michigan (ESPN+)
+LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911037/umass
+ -e-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911037/um
+ ass-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909732@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T201500Z
+SUMMARY:UMass vs Wake Forest (ESPN2 / ESPN app)
+LOCATION:MassMutual Center\, Springfield\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · 2026 MGM Springfield Basketball Hall of Fame Cl
+ assic\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40190973
+ 2/wake-forest-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909732/wa
+ ke-forest-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911044@sports-teams-calendar
+DTSTART:20261210T000000Z
+DTEND:20261210T021500Z
+SUMMARY:UMass vs W Michigan (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911044/w-mic
+ higan-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911044/w-
+ michigan-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911051@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T021500Z
+SUMMARY:UMass @ Kent State (ESPN+)
+LOCATION:M.A.C. Center\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911051/umass
+ -kent-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911051/um
+ ass-kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911059@sports-teams-calendar
+DTSTART:20261219T180000Z
+DTEND:20261219T201500Z
+SUMMARY:UMass vs Stonehill (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911059/stone
+ hill-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911059/st
+ onehill-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911060@sports-teams-calendar
+DTSTART:20261221T160000Z
+DTEND:20261221T181500Z
+SUMMARY:UMass vs UMass Boston (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911060/umass
+ -boston-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911060/um
+ ass-boston-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911067@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021500Z
+SUMMARY:UMass vs Akron (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911067/akron
+ -umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911067/ak
+ ron-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911069@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:UMass vs Ball State (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911069/ball-
+ state-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911069/ba
+ ll-state-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911076@sports-teams-calendar
+DTSTART:20270105T233000Z
+DTEND:20270106T014500Z
+SUMMARY:UMass @ Buffalo (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911076/umass
+ -buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911076/um
+ ass-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911086@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:UMass @ Ohio (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911086/umass
+ -ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911086/um
+ ass-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911087@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:UMass vs Toledo (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911087/toled
+ o-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911087/to
+ ledo-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911097@sports-teams-calendar
+DTSTART:20270116T203000Z
+DTEND:20270116T224500Z
+SUMMARY:UMass vs C Michigan
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11097/c-michigan-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911097/c-
+ michigan-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911104@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:UMass @ Bowling Green
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11104/umass-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911104/um
+ ass-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911109@sports-teams-calendar
+DTSTART:20270123T170000Z
+DTEND:20270123T191500Z
+SUMMARY:UMass vs Ohio (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911109/ohio-
+ umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911109/oh
+ io-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911111@sports-teams-calendar
+DTSTART:20270126T230000Z
+DTEND:20270127T011500Z
+SUMMARY:UMass vs Miami OH (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911111/miami
+ -oh-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911111/mi
+ ami-oh-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911118@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:UMass @ Akron (ESPN+)
+LOCATION:James A. Rhodes Arena\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911118/umass
+ -akron
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911118/um
+ ass-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911128@sports-teams-calendar
+DTSTART:20270203T000000Z
+DTEND:20270203T021500Z
+SUMMARY:UMass @ C Michigan
+LOCATION:McGuirk Arena\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11128/umass-c-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911128/um
+ ass-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911130@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:UMass vs Kent State
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11130/kent-state-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911130/ke
+ nt-state-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911139@sports-teams-calendar
+DTSTART:20270213T173000Z
+DTEND:20270213T194500Z
+SUMMARY:UMass vs E Michigan
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11139/e-michigan-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911139/e-
+ michigan-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911145@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:UMass @ Ball State
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11145/umass-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911145/um
+ ass-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911150@sports-teams-calendar
+DTSTART:20270220T193000Z
+DTEND:20270220T214500Z
+SUMMARY:UMass @ W Michigan
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11150/umass-w-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911150/um
+ ass-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911154@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:UMass vs Buffalo
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11154/buffalo-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911154/bu
+ ffalo-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911162@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T011500Z
+SUMMARY:UMass vs Bowling Green
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11162/bowling-green-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911162/bo
+ wling-green-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911167@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:UMass @ Toledo
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11167/umass-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911167/um
+ ass-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911175@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T021500Z
+SUMMARY:UMass @ Miami OH
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11175/umass-miami-oh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911175/um
+ ass-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

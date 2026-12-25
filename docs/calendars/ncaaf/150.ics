@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Duke Blue Devils football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858286@sports-teams-calendar
+DTSTART:20261107T173000Z
+DTEND:20261107T210000Z
+SUMMARY:Duke @ NC State (The CW)
+LOCATION:Carter-Finley Stadium\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858286/duke-nc-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858286/duke-nc-s
+ tate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858296@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Duke @ Miami (ABC / ESPN app)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401858296
+ /duke-miami
+URL:https://www.espn.com/college-football/game/_/gameId/401858296/duke-miam
+ i
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858303@sports-teams-calendar
+DTSTART:20261121T003000Z
+DTEND:20261121T040000Z
+SUMMARY:Duke vs Clemson (ESPN / ESPN app)
+LOCATION:Wallace Wade Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185830
+ 3/clemson-duke
+URL:https://www.espn.com/college-football/game/_/gameId/401858303/clemson-d
+ uke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858312@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Duke @ Wake Forest (ESPN / ESPN app)
+LOCATION:Allegacy Federal Credit Union Stadium\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858312/duke-wake-forest
+URL:https://www.espn.com/college-football/game/_/gameId/401858312/duke-wake
+ -forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401915453@sports-teams-calendar
+DTSTART:20261228T220000Z
+DTEND:20261229T013000Z
+SUMMARY:Duke vs Arizona (The CW)
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football · Postsea
+ son · The Onion Holiday Bowl\nhttps://www.espn.com/college-football/game/
+ _/gameId/401915453/duke-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401915453/duke-ariz
+ ona
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

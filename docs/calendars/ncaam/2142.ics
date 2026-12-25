@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colgate Raiders men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920769@sports-teams-calendar
+DTSTART:20261103T030000Z
+DTEND:20261103T051500Z
+SUMMARY:Colgate @ Washington (B1G+)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401920769/colgat
+ e-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920769/co
+ lgate-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920770@sports-teams-calendar
+DTSTART:20261107T190000Z
+DTEND:20261107T211500Z
+SUMMARY:Colgate @ Drexel
+LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nDrexel broadcast: FloSports\n\nMen’s college 
+ basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401
+ 920770/colgate-drexel
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920770/co
+ lgate-drexel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920680@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:Colgate @ St John's (Peacock)
+LOCATION:Carnesecca Arena\, Queens\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920680/col
+ gate-st-johns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920680/co
+ lgate-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920771@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:Colgate @ Delaware (ESPN+)
+LOCATION:Bob Carpenter Center\, Newark\, DE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920771/colga
+ te-delaware
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920771/co
+ lgate-delaware
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920772@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:Colgate vs Utica (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920772/utica
+ -colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920772/ut
+ ica-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920773@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:Colgate vs PSU Behrend (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920773/psu-b
+ ehrend-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920773/ps
+ u-behrend-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920774@sports-teams-calendar
+DTSTART:20261127T203000Z
+DTEND:20261127T224500Z
+SUMMARY:Colgate @ Hofstra
+LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
+DESCRIPTION:WHERE TO WATCH\nHofstra broadcast: FloSports\n\nMen’s college
+  basketball · The Island Invitational\nhttps://www.espn.com/mens-college-
+ basketball/game/_/gameId/401920774/colgate-hofstra
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920774/co
+ lgate-hofstra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920775@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T201500Z
+SUMMARY:Colgate vs Vermont (FloSports)
+LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
+DESCRIPTION:WHERE TO WATCH\nColgate broadcast: FloSports\n\nMen’s college
+  basketball · The Island Invitational\nhttps://www.espn.com/mens-college-
+ basketball/game/_/gameId/401920775/vermont-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920775/ve
+ rmont-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920776@sports-teams-calendar
+DTSTART:20261129T170000Z
+DTEND:20261129T191500Z
+SUMMARY:Colgate vs Merrimack (FloSports)
+LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
+DESCRIPTION:WHERE TO WATCH\nColgate broadcast: FloSports\n\nMen’s college
+  basketball · The Island Invitational\nhttps://www.espn.com/mens-college-
+ basketball/game/_/gameId/401920776/merrimack-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920776/me
+ rrimack-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920777@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Colgate vs Cornell (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920777/corne
+ ll-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920777/co
+ rnell-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909721@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:Colgate @ Syracuse (ACC Network Extra / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909721/colgate-syracuse
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909721/co
+ lgate-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920778@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T021500Z
+SUMMARY:Colgate @ Iona (ESPN+)
+LOCATION:Hynes Athletics Center\, New Rochelle\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920778/colga
+ te-iona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920778/co
+ lgate-iona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920779@sports-teams-calendar
+DTSTART:20261220T170000Z
+DTEND:20261220T191500Z
+SUMMARY:Colgate vs Siena (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920779/siena
+ -colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920779/si
+ ena-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918082@sports-teams-calendar
+DTSTART:20261222T190000Z
+DTEND:20261222T211500Z
+SUMMARY:Colgate @ Clemson (ACC Network Extra / ESPN app)
+LOCATION:Littlejohn Coliseum\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918082/colgate-clemson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918082/co
+ lgate-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920780@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:Colgate @ Bucknell (ESPN+)
+LOCATION:Sojka Pavilion\, Lewisburg\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920780/colga
+ te-bucknell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920780/co
+ lgate-bucknell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920781@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+SUMMARY:Colgate @ Lafayette (ESPN+)
+LOCATION:Kirby Sports Center\, Easton\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920781/colga
+ te-lafayette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920781/co
+ lgate-lafayette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920782@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:Colgate vs American (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920782/ameri
+ can-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920782/am
+ erican-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920783@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Colgate vs Army
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20783/army-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920783/ar
+ my-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920784@sports-teams-calendar
+DTSTART:20270113T230000Z
+DTEND:20270114T011500Z
+SUMMARY:Colgate @ Navy
+LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20784/colgate-navy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920784/co
+ lgate-navy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920785@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Colgate @ Holy Cross (ESPN+)
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920785/colga
+ te-holy-cross
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920785/co
+ lgate-holy-cross
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920786@sports-teams-calendar
+DTSTART:20270118T220000Z
+DTEND:20270119T001500Z
+SUMMARY:Colgate vs Boston U
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20786/boston-u-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920786/bo
+ ston-u-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920787@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Colgate vs Bucknell (ESPN+)
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920787/buckn
+ ell-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920787/bu
+ cknell-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920788@sports-teams-calendar
+DTSTART:20270125T233000Z
+DTEND:20270126T014500Z
+SUMMARY:Colgate @ Lehigh (ESPN+)
+LOCATION:Stabler Arena\, Bethlehem\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920788/colga
+ te-lehigh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920788/co
+ lgate-lehigh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920789@sports-teams-calendar
+DTSTART:20270130T180000Z
+DTEND:20270130T201500Z
+SUMMARY:Colgate vs Navy
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20789/navy-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920789/na
+ vy-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920790@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Colgate @ Loyola MD
+LOCATION:Reitz Arena\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20790/colgate-loyola-md
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920790/co
+ lgate-loyola-md
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920791@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:Colgate vs Lafayette
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20791/lafayette-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920791/la
+ fayette-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920792@sports-teams-calendar
+DTSTART:20270210T230000Z
+DTEND:20270211T011500Z
+SUMMARY:Colgate @ Boston U
+LOCATION:Case Gym\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20792/colgate-boston-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920792/co
+ lgate-boston-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920793@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:Colgate @ Army
+LOCATION:Christl Arena\, West Point\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20793/colgate-army
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920793/co
+ lgate-army
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920794@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Colgate vs Holy Cross
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20794/holy-cross-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920794/ho
+ ly-cross-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920795@sports-teams-calendar
+DTSTART:20270221T190000Z
+DTEND:20270221T211500Z
+SUMMARY:Colgate @ American
+LOCATION:Bender Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20795/colgate-american
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920795/co
+ lgate-american
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920796@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Colgate vs Lehigh
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20796/lehigh-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920796/le
+ high-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920797@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Colgate vs Loyola MD
+LOCATION:Cotterell Court\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20797/loyola-md-colgate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920797/lo
+ yola-md-colgate
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

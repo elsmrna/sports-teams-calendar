@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:One Knoxville
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-usl1-401931663@sports-teams-calendar
+DTSTART:20261102T010000Z
+DTEND:20261102T030000Z
+SUMMARY:Knoxville @ Boise (ESPN+)
+LOCATION:Athletic Club Boise Soccer Stadium\, Boise
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL League One · Playoffs\n
+ https://www.espn.com/soccer/match/_/gameId/401931663/one-knoxville-athleti
+ c-club-boise
+URL:https://www.espn.com/soccer/match/_/gameId/401931663/one-knoxville-athl
+ etic-club-boise
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

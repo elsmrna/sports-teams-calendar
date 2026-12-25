@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liberty Flames football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870795@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T043000Z
+SUMMARY:Liberty @ New Mexico St (ESPNU / ESPN app)
+LOCATION:Aggie Memorial Stadium\, Las Cruces\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018707
+ 95/liberty-new-mexico-st
+URL:https://www.espn.com/college-football/game/_/gameId/401870795/liberty-n
+ ew-mexico-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871061@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Liberty vs MTSU (CBS Sports Network)
+LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401871061/mtsu-libe
+ rty
+URL:https://www.espn.com/college-football/game/_/gameId/401871061/mtsu-libe
+ rty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871080@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T213000Z
+SUMMARY:Liberty vs Western KY (ESPN+)
+LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871080/western-ky-liberty
+URL:https://www.espn.com/college-football/game/_/gameId/401871080/western-k
+ y-liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871063@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Liberty @ Missouri St (ESPN+)
+LOCATION:Robert W. Plaster Stadium\, Springfield\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871063/liberty-missouri-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871063/liberty-m
+ issouri-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869535@sports-teams-calendar
+DTSTART:20261204T230000Z
+DTEND:20261205T023000Z
+SUMMARY:Liberty vs Jax State (CBS Sports Network)
+LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l · Conference USA Championship\nhttps://www.espn.com/college-football/ga
+ me/_/gameId/401869535/jax-state-liberty
+URL:https://www.espn.com/college-football/game/_/gameId/401869535/jax-state
+ -liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874414@sports-teams-calendar
+DTSTART:20261224T020000Z
+DTEND:20261224T053000Z
+SUMMARY:Liberty vs New Mexico (ESPN / ESPN app)
+LOCATION:Ford Center At The Star\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Frisco Bowl\nhttps://www.espn.com/college-fo
+ otball/game/_/gameId/401874414/liberty-new-mexico
+URL:https://www.espn.com/college-football/game/_/gameId/401874414/liberty-n
+ ew-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

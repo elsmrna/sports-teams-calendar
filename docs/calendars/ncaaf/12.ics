@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arizona Wildcats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856855@sports-teams-calendar
+DTSTART:20261107T031500Z
+DTEND:20261107T064500Z
+SUMMARY:Arizona vs TCU (ESPN / ESPN app)
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185685
+ 5/tcu-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401856855/tcu-arizo
+ na
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856864@sports-teams-calendar
+DTSTART:20261115T033000Z
+DTEND:20261115T070000Z
+SUMMARY:Arizona vs Utah (Fox / Fox One)
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856864/
+ utah-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401856864/utah-ariz
+ ona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856865@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T033000Z
+SUMMARY:Arizona @ Kansas St (FS1 / Fox One)
+LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856865/
+ arizona-kansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856865/arizona-k
+ ansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856873@sports-teams-calendar
+DTSTART:20261129T020000Z
+DTEND:20261129T053000Z
+SUMMARY:Arizona vs Arizona St (Fox / Fox One)
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856873/
+ arizona-st-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401856873/arizona-s
+ t-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401915453@sports-teams-calendar
+DTSTART:20261228T220000Z
+DTEND:20261229T013000Z
+SUMMARY:Arizona vs Duke (The CW)
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football · Postsea
+ son · The Onion Holiday Bowl\nhttps://www.espn.com/college-football/game/
+ _/gameId/401915453/duke-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401915453/duke-ariz
+ ona
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

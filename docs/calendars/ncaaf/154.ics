@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wake Forest Demon Deacons football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858290@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Wake Forest vs Merrimack (ACC Network / ESPN app)
+LOCATION:Allegacy Federal Credit Union Stadium\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858290/merrimack-wake-forest
+URL:https://www.espn.com/college-football/game/_/gameId/401858290/merrimack
+ -wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858301@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Wake Forest @ SMU (ESPN / ESPN app)
+LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858301/wake-forest-smu
+URL:https://www.espn.com/college-football/game/_/gameId/401858301/wake-fore
+ st-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858310@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Wake Forest @ Georgia Tech (ESPN / ESPN app)
+LOCATION:Bobby Dodd Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185831
+ 0/wake-forest-georgia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401858310/wake-fore
+ st-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858312@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Wake Forest vs Duke (ESPN / ESPN app)
+LOCATION:Allegacy Federal Credit Union Stadium\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858312/duke-wake-forest
+URL:https://www.espn.com/college-football/game/_/gameId/401858312/duke-wake
+ -forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858318@sports-teams-calendar
+DTSTART:20261205T170000Z
+DTEND:20261205T203000Z
+SUMMARY:Wake Forest vs Miami (ABC / ESPN app)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · ACC Championship\nhttps://www.espn.com/college-football/gam
+ e/_/gameId/401858318/wake-forest-miami
+URL:https://www.espn.com/college-football/game/_/gameId/401858318/wake-fore
+ st-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874321@sports-teams-calendar
+DTSTART:20270102T010000Z
+DTEND:20270102T043000Z
+SUMMARY:Wake Forest vs Texas (ESPN / ESPN app)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · College Football Playoff Quarterfinal at the
+  Rose Bowl Game Pres. by Prudential\nhttps://www.espn.com/college-football
+ /game/_/gameId/401874321/texas-wake-forest
+URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
+ e-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

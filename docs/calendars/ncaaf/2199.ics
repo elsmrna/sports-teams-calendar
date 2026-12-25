@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eastern Michigan Eagles football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866456@sports-teams-calendar
+DTSTART:20261105T003000Z
+DTEND:20261105T040000Z
+SUMMARY:E Michigan vs C Michigan (ESPN2 / ESPN app)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 56/c-michigan-e-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866456/c-michiga
+ n-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866465@sports-teams-calendar
+DTSTART:20261117T230000Z
+DTEND:20261118T023000Z
+SUMMARY:E Michigan @ W Michigan (ESPN2 / ESPN app)
+LOCATION:Waldo Stadium\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 65/e-michigan-w-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866465/e-michiga
+ n-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866470@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T033000Z
+SUMMARY:E Michigan vs Kent State (ESPN+)
+LOCATION:Rynearson Stadium\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401866470/kent-state-e-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866470/kent-stat
+ e-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

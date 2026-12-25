@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stanford Cardinal women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913054@sports-teams-calendar
+DTSTART:20261102T183000Z
+DTEND:20261102T204500Z
+SUMMARY:Stanford vs Arizona (CBS Sports Network)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nWomen’s colle
+ ge basketball · Hall of Fame Series - Las Vegas\nhttps://www.espn.com/wom
+ ens-college-basketball/game/_/gameId/401913054/arizona-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913054/
+ arizona-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915978@sports-teams-calendar
+DTSTART:20261105T030000Z
+DTEND:20261105T051500Z
+SUMMARY:Stanford vs Saint Mary's (ACC Network Extra / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915978/saint-marys-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915978/
+ saint-marys-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915979@sports-teams-calendar
+DTSTART:20261108T220000Z
+DTEND:20261109T001500Z
+SUMMARY:Stanford vs UC Davis (ACC Network Extra / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915979/uc-davis-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915979/
+ uc-davis-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915980@sports-teams-calendar
+DTSTART:20261114T030000Z
+DTEND:20261114T051500Z
+SUMMARY:Stanford @ Santa Clara (ESPN+)
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915980/s
+ tanford-santa-clara
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915980/
+ stanford-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915981@sports-teams-calendar
+DTSTART:20261115T220000Z
+DTEND:20261116T001500Z
+SUMMARY:Stanford vs Gonzaga (ACC Network Extra / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915981/gonzaga-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915981/
+ gonzaga-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915982@sports-teams-calendar
+DTSTART:20261121T030000Z
+DTEND:20261121T051500Z
+SUMMARY:Stanford @ Washington (Peacock / NBCSN)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, NBCSN\n\nWomen’s college 
+ basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/4
+ 01915982/stanford-washington
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915982/
+ stanford-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915983@sports-teams-calendar
+DTSTART:20261122T220000Z
+DTEND:20261123T001500Z
+SUMMARY:Stanford @ Portland (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915983/s
+ tanford-portland
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915983/
+ stanford-portland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915984@sports-teams-calendar
+DTSTART:20261128T003000Z
+DTEND:20261128T024500Z
+SUMMARY:Stanford vs Columbia
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · Rainbow Wahine Showdown\nhttps://www.espn.com/womens-colleg
+ e-basketball/game/_/gameId/401915984/columbia-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915984/
+ columbia-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915985@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T024500Z
+SUMMARY:Stanford vs San Diego St
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · Rainbow Wahine Showdown\nhttps://www.espn.com/womens-colleg
+ e-basketball/game/_/gameId/401915985/san-diego-st-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915985/
+ san-diego-st-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915986@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T231500Z
+SUMMARY:Stanford @ Hawai'i (MW+)
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball 
+ · Rainbow Wahine Showdown\nhttps://www.espn.com/womens-college-basketball
+ /game/_/gameId/401915986/stanford-hawaii
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915986/
+ stanford-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915987@sports-teams-calendar
+DTSTART:20261203T001500Z
+DTEND:20261203T023000Z
+SUMMARY:Stanford @ Auburn (SEC Network / ESPN app)
+LOCATION:Neville Arena\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nWomen’s college basketball · SEC/ACC Women's Challenge\nhttps://www.
+ espn.com/womens-college-basketball/game/_/gameId/401915987/stanford-auburn
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915987/
+ stanford-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918263@sports-teams-calendar
+DTSTART:20261213T210000Z
+DTEND:20261213T231500Z
+SUMMARY:Stanford @ California (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
+ tball/game/_/gameId/401918263/stanford-california
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918263/
+ stanford-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915988@sports-teams-calendar
+DTSTART:20261218T030000Z
+DTEND:20261218T051500Z
+SUMMARY:Stanford vs Arizona St (ACC Network Extra / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915988/arizona-st-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915988/
+ arizona-st-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915989@sports-teams-calendar
+DTSTART:20261221T013000Z
+DTEND:20261221T034500Z
+SUMMARY:Stanford vs Ohio State (Big Ten Network / Fox One)
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball · Bay Area Women's Classic\nhttps://ww
+ w.espn.com/womens-college-basketball/game/_/gameId/401915989/ohio-state-st
+ anford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915989/
+ ohio-state-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915990@sports-teams-calendar
+DTSTART:20261228T220000Z
+DTEND:20261229T001500Z
+SUMMARY:Stanford vs Cal Poly (ACC Network Extra / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915990/cal-poly-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915990/
+ cal-poly-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918276@sports-teams-calendar
+DTSTART:20261231T230000Z
+DTEND:20270101T011500Z
+SUMMARY:Stanford @ Clemson (ACC Network Extra / ESPN app)
+LOCATION:Littlejohn Coliseum\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401918276/stanford-clemson
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918276/
+ stanford-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918284@sports-teams-calendar
+DTSTART:20270103T200000Z
+DTEND:20270103T221500Z
+SUMMARY:Stanford @ SMU (ACC Network Extra / ESPN app)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401918284/stanford-smu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918284/
+ stanford-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918288@sports-teams-calendar
+DTSTART:20270108T030000Z
+DTEND:20270108T051500Z
+SUMMARY:Stanford vs Miami
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918288/miami-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918288/
+ miami-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918316@sports-teams-calendar
+DTSTART:20270110T190000Z
+DTEND:20270110T211500Z
+SUMMARY:Stanford vs NC State (ACC Network / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
+ tball/game/_/gameId/401918316/nc-state-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918316/
+ nc-state-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918325@sports-teams-calendar
+DTSTART:20270114T230000Z
+DTEND:20270115T011500Z
+SUMMARY:Stanford @ Wake Forest (ACC Network Extra / ESPN app)
+LOCATION:LJVM Coliseum\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401918325/stanford-wake-forest
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918325/
+ stanford-wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918332@sports-teams-calendar
+DTSTART:20270117T170000Z
+DTEND:20270117T191500Z
+SUMMARY:Stanford @ Duke (ACC Network / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
+ tball/game/_/gameId/401918332/stanford-duke
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918332/
+ stanford-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918340@sports-teams-calendar
+DTSTART:20270122T030000Z
+DTEND:20270122T051500Z
+SUMMARY:Stanford vs Syracuse
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918340/syracuse-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918340/
+ syracuse-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918345@sports-teams-calendar
+DTSTART:20270124T190000Z
+DTEND:20270124T211500Z
+SUMMARY:Stanford vs North Carolina
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918345/north-carolina-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918345/
+ north-carolina-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918355@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Stanford @ Louisville (ACC Network Extra / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401918355/stanford-louisville
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918355/
+ stanford-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918359@sports-teams-calendar
+DTSTART:20270131T180000Z
+DTEND:20270131T201500Z
+SUMMARY:Stanford @ Notre Dame (The CW)
+LOCATION:Purcell Pavilion\, South Bend\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nWomen’s college basketbal
+ l\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918359/
+ stanford-notre-dame
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918359/
+ stanford-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918364@sports-teams-calendar
+DTSTART:20270205T030000Z
+DTEND:20270205T051500Z
+SUMMARY:Stanford vs Georgia Tech
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918364/georgia-tech-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918364/
+ georgia-tech-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918370@sports-teams-calendar
+DTSTART:20270207T210000Z
+DTEND:20270207T231500Z
+SUMMARY:Stanford vs Florida St (ACC Network / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
+ tball/game/_/gameId/401918370/florida-st-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918370/
+ florida-st-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918378@sports-teams-calendar
+DTSTART:20270212T030000Z
+DTEND:20270212T051500Z
+SUMMARY:Stanford vs California
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918378/california-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918378/
+ california-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918396@sports-teams-calendar
+DTSTART:20270218T230000Z
+DTEND:20270219T011500Z
+SUMMARY:Stanford @ Virginia Tech
+LOCATION:Cassell Coliseum\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918396/stanford-virginia-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918396/
+ stanford-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918402@sports-teams-calendar
+DTSTART:20270221T190000Z
+DTEND:20270221T211500Z
+SUMMARY:Stanford @ Virginia (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
+ tball/game/_/gameId/401918402/stanford-virginia
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918402/
+ stanford-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918408@sports-teams-calendar
+DTSTART:20270226T030000Z
+DTEND:20270226T051500Z
+SUMMARY:Stanford vs Pitt
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918408/pitt-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918408/
+ pitt-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918072@sports-teams-calendar
+DTSTART:20270228T220000Z
+DTEND:20270301T001500Z
+SUMMARY:Stanford vs Boston College
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401918072/boston-college-stanford
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918072/
+ boston-college-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

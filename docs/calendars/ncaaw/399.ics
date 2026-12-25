@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UAlbany Great Danes women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913797@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:UAlbany @ Northeastern
+LOCATION:Cabot Center\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNortheastern broadcast: FloSports\n\nWomen’s 
+ college basketball\nhttps://www.espn.com/womens-college-basketball/game/_/
+ gameId/401913797/ualbany-northeastern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913797/
+ ualbany-northeastern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913798@sports-teams-calendar
+DTSTART:20261105T233000Z
+DTEND:20261106T014500Z
+SUMMARY:UAlbany vs Manhattan (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+  · America East-Metro Challenge\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401913798/manhattan-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913798/
+ manhattan-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913799@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:UAlbany @ Mount St Marys (ESPN+)
+LOCATION:Knott Arena\, Emmitsburg\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+  · America East-Metro Challenge\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401913799/ualbany-mount-st-marys
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913799/
+ ualbany-mount-st-marys
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913800@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:UAlbany @ Ole Miss (SEC Network+ / ESPN app)
+LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401913800/ualbany-ole-miss
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913800/
+ ualbany-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913007@sports-teams-calendar
+DTSTART:20261117T000000Z
+DTEND:20261117T021500Z
+SUMMARY:UAlbany @ Rutgers (B1G+)
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913007/ua
+ lbany-rutgers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913007/
+ ualbany-rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913801@sports-teams-calendar
+DTSTART:20261118T160000Z
+DTEND:20261118T181500Z
+SUMMARY:UAlbany vs Bucknell (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913801/b
+ ucknell-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913801/
+ bucknell-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913802@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:UAlbany vs Cornell (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913802/c
+ ornell-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913802/
+ cornell-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913803@sports-teams-calendar
+DTSTART:20261125T190000Z
+DTEND:20261125T211500Z
+SUMMARY:UAlbany vs Union (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913803/u
+ nion-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913803/
+ union-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913804@sports-teams-calendar
+DTSTART:20261129T190000Z
+DTEND:20261129T211500Z
+SUMMARY:UAlbany vs Stonehill (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913804/s
+ tonehill-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913804/
+ stonehill-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913805@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:UAlbany @ Siena (ESPN+)
+LOCATION:UHY Center\, Loudonville\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913805/u
+ albany-siena
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913805/
+ ualbany-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913806@sports-teams-calendar
+DTSTART:20261208T233000Z
+DTEND:20261209T014500Z
+SUMMARY:UAlbany vs Colgate (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913806/c
+ olgate-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913806/
+ colgate-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913807@sports-teams-calendar
+DTSTART:20261212T190000Z
+DTEND:20261212T211500Z
+SUMMARY:UAlbany @ Hofstra
+LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
+DESCRIPTION:WHERE TO WATCH\nHofstra broadcast: FloSports\n\nWomen’s colle
+ ge basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameI
+ d/401913807/ualbany-hofstra
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913807/
+ ualbany-hofstra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913808@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:UAlbany @ South Carolina (SEC Network+ / ESPN app)
+LOCATION:Colonial Life Arena\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401913808/ualbany-south-carolina
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913808/
+ ualbany-south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911774@sports-teams-calendar
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+SUMMARY:UAlbany vs St Bonaventure (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911774/s
+ t-bonaventure-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911774/
+ st-bonaventure-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913809@sports-teams-calendar
+DTSTART:20261221T183000Z
+DTEND:20261221T204500Z
+SUMMARY:UAlbany @ UMass (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913809/u
+ albany-umass
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913809/
+ ualbany-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913346@sports-teams-calendar
+DTSTART:20261231T190000Z
+DTEND:20261231T211500Z
+SUMMARY:UAlbany @ UMass Lowell (ESPN+)
+LOCATION:Kennedy Family Athletic Complex\, Lowell\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913346/u
+ albany-umass-lowell
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913346/
+ ualbany-umass-lowell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913351@sports-teams-calendar
+DTSTART:20270107T230000Z
+DTEND:20270108T011500Z
+SUMMARY:UAlbany @ Bryant (ESPN+)
+LOCATION:Chace Athletic Center\, Smithfield\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913351/u
+ albany-bryant
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913351/
+ ualbany-bryant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913358@sports-teams-calendar
+DTSTART:20270109T180000Z
+DTEND:20270109T201500Z
+SUMMARY:UAlbany vs Binghamton
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913358/binghamton-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913358/
+ binghamton-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913361@sports-teams-calendar
+DTSTART:20270114T233000Z
+DTEND:20270115T014500Z
+SUMMARY:UAlbany vs NJIT (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913361/n
+ jit-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913361/
+ njit-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913366@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:UAlbany vs UMBC (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913366/u
+ mbc-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913366/
+ umbc-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913368@sports-teams-calendar
+DTSTART:20270121T160000Z
+DTEND:20270121T181500Z
+SUMMARY:UAlbany @ New Hampshire (ESPN+)
+LOCATION:Lundholm Gymnasium\, Durham\, NH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913368/u
+ albany-new-hampshire
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913368/
+ ualbany-new-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913371@sports-teams-calendar
+DTSTART:20270123T180000Z
+DTEND:20270123T201500Z
+SUMMARY:UAlbany @ Maine (ESPN+)
+LOCATION:Skip Chappelle Court in Memorial Gymnasium\, Orono\, ME
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913371/u
+ albany-maine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913371/
+ ualbany-maine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913377@sports-teams-calendar
+DTSTART:20270128T233000Z
+DTEND:20270129T014500Z
+SUMMARY:UAlbany vs UMass Lowell (ESPN+)
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913377/u
+ mass-lowell-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913377/
+ umass-lowell-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913380@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:UAlbany vs Vermont
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913380/vermont-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913380/
+ vermont-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913386@sports-teams-calendar
+DTSTART:20270204T230000Z
+DTEND:20270205T011500Z
+SUMMARY:UAlbany @ NJIT
+LOCATION:Joel & Diane Bloom Wellness and Events Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913386/ualbany-njit
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913386/
+ ualbany-njit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913387@sports-teams-calendar
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:UAlbany @ UMBC
+LOCATION:Chesapeake Employers Insurance Arena\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401913387/ualbany-umbc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913387/
+ ualbany-umbc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913394@sports-teams-calendar
+DTSTART:20270211T160000Z
+DTEND:20270211T181500Z
+SUMMARY:UAlbany vs Bryant
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913394/bryant-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913394/
+ bryant-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913398@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T011500Z
+SUMMARY:UAlbany @ Vermont
+LOCATION:Patrick Gymnasium\, Burlington\, VT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913398/ualbany-vermont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913398/
+ ualbany-vermont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913399@sports-teams-calendar
+DTSTART:20270218T230000Z
+DTEND:20270219T011500Z
+SUMMARY:UAlbany @ Binghamton
+LOCATION:Events Center (Binghamton)\, Binghamton\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913399/ualbany-binghamton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913399/
+ ualbany-binghamton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913409@sports-teams-calendar
+DTSTART:20270225T233000Z
+DTEND:20270226T014500Z
+SUMMARY:UAlbany vs New Hampshire
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913409/new-hampshire-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913409/
+ new-hampshire-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913413@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T021500Z
+SUMMARY:UAlbany vs Maine
+LOCATION:Broadview Center\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913413/maine-ualbany
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913413/
+ maine-ualbany
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

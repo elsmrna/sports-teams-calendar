@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arkansas-Pine Bluff Golden Lions men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929372@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:AR-Pine Bluff @ Arkansas (SEC Network+ / ESPN app)
+LOCATION:Bud Walton Arena\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401929372/ar-pine-bluff-arkansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929372/ar
+ -pine-bluff-arkansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909751@sports-teams-calendar
+DTSTART:20261106T220000Z
+DTEND:20261107T001500Z
+SUMMARY:AR-Pine Bluff @ Baylor (ESPN+)
+LOCATION:Foster Pavilion\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909751/ar-pi
+ ne-bluff-baylor
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909751/ar
+ -pine-bluff-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401930177@sports-teams-calendar
+DTSTART:20261112T020000Z
+DTEND:20261112T041500Z
+SUMMARY:AR-Pine Bluff @ UCLA (Peacock)
+LOCATION:Pauley Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401930177/ar-
+ pine-bluff-ucla
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401930177/ar
+ -pine-bluff-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920345@sports-teams-calendar
+DTSTART:20261114T033000Z
+DTEND:20261114T054500Z
+SUMMARY:AR-Pine Bluff @ CA Baptist (ESPN+)
+LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920345/ar-pi
+ ne-bluff-ca-baptist
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920345/ar
+ -pine-bluff-ca-baptist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926772@sports-teams-calendar
+DTSTART:20261116T000000Z
+DTEND:20261116T021500Z
+SUMMARY:AR-Pine Bluff @ USC (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401926772/ar-pin
+ e-bluff-usc
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926772/ar
+ -pine-bluff-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928398@sports-teams-calendar
+DTSTART:20261119T010000Z
+DTEND:20261119T031500Z
+SUMMARY:AR-Pine Bluff @ Arkansas St (ESPN+)
+LOCATION:First National Bank Arena\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928398/ar-pi
+ ne-bluff-arkansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928398/ar
+ -pine-bluff-arkansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929406@sports-teams-calendar
+DTSTART:20261125T190000Z
+DTEND:20261125T211500Z
+SUMMARY:AR-Pine Bluff @ South Dakota
+LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
+DESCRIPTION:WHERE TO WATCH\nSouth Dakota broadcast: Summit League Network\,
+  Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401929406/ar-pine-bluff-south-dakota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929406/ar
+ -pine-bluff-south-dakota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921818@sports-teams-calendar
+DTSTART:20261127T210000Z
+DTEND:20261127T231500Z
+SUMMARY:AR-Pine Bluff @ Missouri (SEC Network+ / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921818/ar-pine-bluff-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921818/ar
+ -pine-bluff-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911256@sports-teams-calendar
+DTSTART:20261203T010000Z
+DTEND:20261203T031500Z
+SUMMARY:AR-Pine Bluff @ Saint Louis (ESPN+)
+LOCATION:Chaifetz Arena\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911256/ar-pi
+ ne-bluff-saint-louis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911256/ar
+ -pine-bluff-saint-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920812@sports-teams-calendar
+DTSTART:20261206T210000Z
+DTEND:20261206T231500Z
+SUMMARY:AR-Pine Bluff @ Texas A&M (SEC Network / ESPN app)
+LOCATION:Reed Arena\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401920812/ar-pine-bluff-texas-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920812/ar
+ -pine-bluff-texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927384@sports-teams-calendar
+DTSTART:20261210T010000Z
+DTEND:20261210T031500Z
+SUMMARY:AR-Pine Bluff @ Murray St (ESPN+)
+LOCATION:CFSB Center\, Murray\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927384/ar-pi
+ ne-bluff-murray-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927384/ar
+ -pine-bluff-murray-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926071@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T221500Z
+SUMMARY:AR-Pine Bluff @ E Illinois (ESPN+)
+LOCATION:Groniger Arena\, Charleston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926071/ar-pi
+ ne-bluff-e-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926071/ar
+ -pine-bluff-e-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928400@sports-teams-calendar
+DTSTART:20261216T170000Z
+DTEND:20261216T191500Z
+SUMMARY:AR-Pine Bluff vs Ecclesia (SWAC TV)
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nAR-Pine Bluff broadcast: SWAC TV\n\nMen’s col
+ lege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameI
+ d/401928400/ecclesia-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928400/ec
+ clesia-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928401@sports-teams-calendar
+DTSTART:20261218T170000Z
+DTEND:20261218T191500Z
+SUMMARY:AR-Pine Bluff vs Champ Chrstn (SWAC TV)
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nAR-Pine Bluff broadcast: SWAC TV\n\nMen’s col
+ lege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameI
+ d/401928401/champ-chrstn-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928401/ch
+ amp-chrstn-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925645@sports-teams-calendar
+DTSTART:20270102T210000Z
+DTEND:20270102T231500Z
+SUMMARY:AR-Pine Bluff @ Alabama A&M
+LOCATION:Event Center\, Huntsville\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama A&M broadcast: SWAC TV\n\nMen’s colle
+ ge basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/
+ 401925645/ar-pine-bluff-alabama-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925645/ar
+ -pine-bluff-alabama-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925669@sports-teams-calendar
+DTSTART:20270105T000000Z
+DTEND:20270105T021500Z
+SUMMARY:AR-Pine Bluff @ Alabama St
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama St broadcast: Hornets Sports Network\n\
+ nMen’s college basketball\nhttps://www.espn.com/mens-college-basketball/
+ game/_/gameId/401925669/ar-pine-bluff-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925669/ar
+ -pine-bluff-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928402@sports-teams-calendar
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:AR-Pine Bluff vs Texas Southern
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928402/texas-southern-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928402/te
+ xas-southern-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926124@sports-teams-calendar
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:AR-Pine Bluff vs Prairie View
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401926124/prairie-view-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926124/pr
+ airie-view-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928403@sports-teams-calendar
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:AR-Pine Bluff @ Florida A&M
+LOCATION:Al Lawson Center\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928403/ar-pine-bluff-florida-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928403/ar
+ -pine-bluff-florida-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925723@sports-teams-calendar
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:AR-Pine Bluff @ Bethune
+LOCATION:Moore Gymnasium (FL)\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925723/ar-pine-bluff-bethune
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925723/ar
+ -pine-bluff-bethune
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928367@sports-teams-calendar
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:AR-Pine Bluff vs Southern
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928367/southern-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928367/so
+ uthern-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928396@sports-teams-calendar
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:AR-Pine Bluff vs Grambling
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928396/grambling-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928396/gr
+ ambling-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925746@sports-teams-calendar
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:AR-Pine Bluff vs Miss Valley St
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925746/miss-valley-st-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925746/mi
+ ss-valley-st-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925696@sports-teams-calendar
+DTSTART:20270206T180000Z
+DTEND:20270206T201500Z
+SUMMARY:AR-Pine Bluff @ Alcorn St
+LOCATION:Davey L. Whitney Complex\, Lorman\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25696/ar-pine-bluff-alcorn-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925696/ar
+ -pine-bluff-alcorn-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921052@sports-teams-calendar
+DTSTART:20270209T010000Z
+DTEND:20270209T031500Z
+SUMMARY:AR-Pine Bluff @ Jackson St
+LOCATION:Lee E. Williams Athletics and Assembly Center\, Jackson\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 21052/ar-pine-bluff-jackson-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921052/ar
+ -pine-bluff-jackson-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925677@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:AR-Pine Bluff vs Alabama St
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925677/alabama-st-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925677/al
+ abama-st-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925655@sports-teams-calendar
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:AR-Pine Bluff vs Alabama A&M
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925655/alabama-am-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925655/al
+ abama-am-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926129@sports-teams-calendar
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:AR-Pine Bluff @ Prairie View
+LOCATION:William J. Nicks Building\, Prairie View\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401926129/ar-pine-bluff-prairie-view
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926129/ar
+ -pine-bluff-prairie-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925749@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:AR-Pine Bluff @ Miss Valley St
+LOCATION:R.W. Harrison HPER Complex\, Itta Bena\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925749/ar-pine-bluff-miss-valley-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925749/ar
+ -pine-bluff-miss-valley-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921058@sports-teams-calendar
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:AR-Pine Bluff vs Jackson St
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401921058/jackson-st-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921058/ja
+ ckson-st-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925701@sports-teams-calendar
+DTSTART:20270305T010000Z
+DTEND:20270305T031500Z
+SUMMARY:AR-Pine Bluff vs Alcorn St
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25701/alcorn-st-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925701/al
+ corn-st-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,460 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northwestern Wildcats men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920732@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Northwestern vs Binghamton (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401920732/bingha
+ mton-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920732/bi
+ nghamton-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920733@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:Northwestern vs Stony Brook (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401920733/stony-
+ brook-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920733/st
+ ony-brook-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920734@sports-teams-calendar
+DTSTART:20261110T010000Z
+DTEND:20261110T031500Z
+SUMMARY:Northwestern vs Boston U (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401920734/boston-u-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920734/bo
+ ston-u-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909503@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T041500Z
+SUMMARY:Northwestern vs DePaul (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401909503/depaul-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909503/de
+ paul-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920735@sports-teams-calendar
+DTSTART:20261117T010000Z
+DTEND:20261117T031500Z
+SUMMARY:Northwestern vs Columbia (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401920735/columb
+ ia-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920735/co
+ lumbia-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920380@sports-teams-calendar
+DTSTART:20261120T200000Z
+DTEND:20261120T221500Z
+SUMMARY:Northwestern vs Virginia Tech (ESPN2 / ESPN app)
+LOCATION:TD Arena\, Charleston\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Shriners Children's Charleston Classic\nhttps:/
+ /www.espn.com/mens-college-basketball/game/_/gameId/401920380/northwestern
+ -virginia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920380/no
+ rthwestern-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920736@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T201500Z
+SUMMARY:Northwestern vs Dayton (ESPN2 / ESPN app)
+LOCATION:TD Arena\, Charleston\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Shriners Children's Charleston Classic\nhttps:/
+ /www.espn.com/mens-college-basketball/game/_/gameId/401920736/dayton-north
+ western
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920736/da
+ yton-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920737@sports-teams-calendar
+DTSTART:20261128T010000Z
+DTEND:20261128T031500Z
+SUMMARY:Northwestern vs Northeastern (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401920737/northeastern-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920737/no
+ rtheastern-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921876@sports-teams-calendar
+DTSTART:20261202T020000Z
+DTEND:20261202T041500Z
+SUMMARY:Northwestern vs Wisconsin (Peacock)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921876/wis
+ consin-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921876/wi
+ sconsin-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920738@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261205T231500Z
+SUMMARY:Northwestern vs BYU (Peacock)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+  · Bad Boy Mowers Series\nhttps://www.espn.com/mens-college-basketball/ga
+ me/_/gameId/401920738/northwestern-byu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920738/no
+ rthwestern-byu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921889@sports-teams-calendar
+DTSTART:20261212T213000Z
+DTEND:20261212T234500Z
+SUMMARY:Northwestern @ Michigan (Fox / Fox One)
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921889/northwestern-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921889/no
+ rthwestern-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919834@sports-teams-calendar
+DTSTART:20261217T010000Z
+DTEND:20261217T031500Z
+SUMMARY:Northwestern vs Mercyhurst (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401919834/mercyh
+ urst-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919834/me
+ rcyhurst-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919045@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T201500Z
+SUMMARY:Northwestern vs Oklahoma St (ESPNU / ESPN app)
+LOCATION:BOK Center\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Tulsa Hoops Showdown\nhttps://www.espn.com/mens
+ -college-basketball/game/_/gameId/401919045/northwestern-oklahoma-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919045/no
+ rthwestern-oklahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919743@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Northwestern vs Chicago St (NBCSN / Peacock)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401919743/chicago-st-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919743/ch
+ icago-st-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921899@sports-teams-calendar
+DTSTART:20270104T003000Z
+DTEND:20270104T024500Z
+SUMMARY:Northwestern vs Minnesota (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921899/minnesota-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921899/mi
+ nnesota-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921906@sports-teams-calendar
+DTSTART:20270106T233000Z
+DTEND:20270107T014500Z
+SUMMARY:Northwestern @ Ohio State (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921906/northwestern-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921906/no
+ rthwestern-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921913@sports-teams-calendar
+DTSTART:20270110T170000Z
+DTEND:20270110T191500Z
+SUMMARY:Northwestern @ Penn State (Big Ten Network / Fox One)
+LOCATION:Bryce Jordan Center\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921913/northwestern-penn-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921913/no
+ rthwestern-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921918@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T041500Z
+SUMMARY:Northwestern vs Illinois (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921918/illinois-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921918/il
+ linois-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921923@sports-teams-calendar
+DTSTART:20270116T180000Z
+DTEND:20270116T201500Z
+SUMMARY:Northwestern vs Rutgers (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921923/rutgers-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921923/ru
+ tgers-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921931@sports-teams-calendar
+DTSTART:20270121T033000Z
+DTEND:20270121T054500Z
+SUMMARY:Northwestern @ Washington (Big Ten Network / Fox One)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921931/northwestern-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921931/no
+ rthwestern-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921935@sports-teams-calendar
+DTSTART:20270124T000000Z
+DTEND:20270124T021500Z
+SUMMARY:Northwestern @ Oregon (Peacock)
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921935/nor
+ thwestern-oregon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921935/no
+ rthwestern-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921789@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Northwestern vs Indiana (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921789/indiana-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921789/in
+ diana-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921949@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Northwestern vs USC (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921949/usc-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921949/us
+ c-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921958@sports-teams-calendar
+DTSTART:20270206T170000Z
+DTEND:20270206T191500Z
+SUMMARY:Northwestern @ Purdue (FS1 / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921958/northwestern-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921958/no
+ rthwestern-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921793@sports-teams-calendar
+DTSTART:20270210T003000Z
+DTEND:20270210T024500Z
+SUMMARY:Northwestern @ Indiana (Big Ten Network / Fox One)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921793/northwestern-indiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921793/no
+ rthwestern-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921972@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Northwestern vs Iowa (FS1 / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921972/iowa-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921972/io
+ wa-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921975@sports-teams-calendar
+DTSTART:20270217T020000Z
+DTEND:20270217T041500Z
+SUMMARY:Northwestern @ Illinois (Big Ten Network / Fox One)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921975/northwestern-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921975/no
+ rthwestern-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921988@sports-teams-calendar
+DTSTART:20270221T190000Z
+DTEND:20270221T211500Z
+SUMMARY:Northwestern @ Minnesota (Peacock)
+LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
+ , MN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921988/nor
+ thwestern-minnesota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921988/no
+ rthwestern-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921994@sports-teams-calendar
+DTSTART:20270225T013000Z
+DTEND:20270225T034500Z
+SUMMARY:Northwestern vs UCLA (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921994/ucla-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921994/uc
+ la-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921999@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T221500Z
+SUMMARY:Northwestern vs Nebraska (Fox / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921999/nebraska-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921999/ne
+ braska-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922005@sports-teams-calendar
+DTSTART:20270303T013000Z
+DTEND:20270303T034500Z
+SUMMARY:Northwestern vs Michigan St (FS1 / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922005/michigan-st-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922005/mi
+ chigan-st-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922014@sports-teams-calendar
+DTSTART:20270307T180000Z
+DTEND:20270307T201500Z
+SUMMARY:Northwestern @ Maryland (Big Ten Network / Fox One)
+LOCATION:XFINITY Center\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401922014/northwestern-maryland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922014/no
+ rthwestern-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LSU Tigers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856740@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:LSU vs Alabama (ABC / ESPN app)
+LOCATION:Tiger Stadium (LA)\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, Disney+\nStreaming app: ESPN ap
+ p\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId
+ /401856740/alabama-lsu
+URL:https://www.espn.com/college-football/game/_/gameId/401856740/alabama-l
+ su
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856885@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:LSU vs Texas (ABC / ESPN app)
+LOCATION:Tiger Stadium (LA)\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856885
+ /texas-lsu
+URL:https://www.espn.com/college-football/game/_/gameId/401856885/texas-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856754@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:LSU @ Tennessee (ABC / ESPN app)
+LOCATION:Neyland Stadium\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856754
+ /lsu-tennessee
+URL:https://www.espn.com/college-football/game/_/gameId/401856754/lsu-tenne
+ ssee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856758@sports-teams-calendar
+DTSTART:20261128T174500Z
+DTEND:20261128T211500Z
+SUMMARY:LSU @ Arkansas (SEC Network / ESPN app)
+LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856758/lsu-arkansas
+URL:https://www.espn.com/college-football/game/_/gameId/401856758/lsu-arkan
+ sas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874395@sports-teams-calendar
+DTSTART:20270103T003000Z
+DTEND:20270103T040000Z
+SUMMARY:LSU vs Iowa State (ABC / ESPN app)
+LOCATION:Simmons Bank Liberty Stadium\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · AutoZone Liberty Bowl\nhttps://www.espn.com/c
+ ollege-football/game/_/gameId/401874395/iowa-state-lsu
+URL:https://www.espn.com/college-football/game/_/gameId/401874395/iowa-stat
+ e-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

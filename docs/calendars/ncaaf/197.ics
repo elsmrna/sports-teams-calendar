@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oklahoma State Cowboys football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856854@sports-teams-calendar
+DTSTART:20261107T180000Z
+DTEND:20261107T213000Z
+SUMMARY:Oklahoma St @ Kansas St (TNT)
+LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401856854/oklahoma-st-kansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856854/oklahoma-
+ st-kansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856863@sports-teams-calendar
+DTSTART:20261115T023000Z
+DTEND:20261115T060000Z
+SUMMARY:Oklahoma St vs Texas Tech (ESPN / ESPN app)
+LOCATION:Boone Pickens Stadium\, Stillwater\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185686
+ 3/texas-tech-oklahoma-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856863/texas-tec
+ h-oklahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856870@sports-teams-calendar
+DTSTART:20261122T033000Z
+DTEND:20261122T070000Z
+SUMMARY:Oklahoma St @ Arizona St (ESPN / ESPN app)
+LOCATION:Mountain America Stadium\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185687
+ 0/oklahoma-st-arizona-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856870/oklahoma-
+ st-arizona-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856877@sports-teams-calendar
+DTSTART:20261128T231500Z
+DTEND:20261129T024500Z
+SUMMARY:Oklahoma St vs Kansas (ESPN2 / ESPN app)
+LOCATION:Boone Pickens Stadium\, Stillwater\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 77/kansas-oklahoma-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856877/kansas-ok
+ lahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874425@sports-teams-calendar
+DTSTART:20261229T223000Z
+DTEND:20261230T020000Z
+SUMMARY:Oklahoma St vs Clemson (ESPN / ESPN app)
+LOCATION:Camping World Stadium\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Pop-Tarts Bowl\nhttps://www.espn.com/college
+ -football/game/_/gameId/401874425/oklahoma-st-clemson
+URL:https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-
+ st-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

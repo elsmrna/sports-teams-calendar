@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ohio Bobcats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866453@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T033000Z
+SUMMARY:Ohio @ Akron (ESPN2 / ESPN app)
+LOCATION:InfoCision Stadium\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 53/ohio-akron
+URL:https://www.espn.com/college-football/game/_/gameId/401866453/ohio-akro
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866460@sports-teams-calendar
+DTSTART:20261111T010000Z
+DTEND:20261111T043000Z
+SUMMARY:Ohio @ Miami OH (ESPN2 / ESPN app)
+LOCATION:Yager Stadium\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 60/ohio-miami-oh
+URL:https://www.espn.com/college-football/game/_/gameId/401866460/ohio-miam
+ i-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866464@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T033000Z
+SUMMARY:Ohio vs Ball State (CBS Sports Network)
+LOCATION:Peden Stadium\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866464/ball-stat
+ e-ohio
+URL:https://www.espn.com/college-football/game/_/gameId/401866464/ball-stat
+ e-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866473@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:Ohio vs Toledo (ESPNU / ESPN app)
+LOCATION:Peden Stadium\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 73/toledo-ohio
+URL:https://www.espn.com/college-football/game/_/gameId/401866473/toledo-oh
+ io
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401923399@sports-teams-calendar
+DTSTART:20270102T213000Z
+DTEND:20270103T010000Z
+SUMMARY:Ohio vs N Dakota St (The CW)
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football · Postsea
+ son · Snoop Dogg Arizona Bowl\nhttps://www.espn.com/college-football/game
+ /_/gameId/401923399/ohio-n-dakota-st
+URL:https://www.espn.com/college-football/game/_/gameId/401923399/ohio-n-da
+ kota-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

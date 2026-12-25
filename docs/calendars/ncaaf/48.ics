@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delaware Blue Hens football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871073@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T233000Z
+SUMMARY:Delaware @ Kennesaw St (ESPN+)
+LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871073/delaware-kennesaw-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871073/delaware-
+ kennesaw-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871060@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T233000Z
+SUMMARY:Delaware vs FIU (ESPN+)
+LOCATION:Delaware Stadium\, Newark\, DE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871060/fiu-delaware
+URL:https://www.espn.com/college-football/game/_/gameId/401871060/fiu-delaw
+ are
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871077@sports-teams-calendar
+DTSTART:20261121T200000Z
+DTEND:20261121T233000Z
+SUMMARY:Delaware @ New Mexico St (ESPN+)
+LOCATION:Aggie Memorial Stadium\, Las Cruces\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871077/delaware-new-mexico-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871077/delaware-
+ new-mexico-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871062@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Delaware vs Jax State (CBS Sports Network)
+LOCATION:Delaware Stadium\, Newark\, DE
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401871062/jax-state
+ -delaware
+URL:https://www.espn.com/college-football/game/_/gameId/401871062/jax-state
+ -delaware
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874409@sports-teams-calendar
+DTSTART:20261222T183000Z
+DTEND:20261222T220000Z
+SUMMARY:Delaware vs Miami OH (ESPN / ESPN app)
+LOCATION:Juan Ramón Loubriel Stadium\, Bayamon
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Sanders Grossman Law Puerto Rico Bowl\nhttps
+ ://www.espn.com/college-football/game/_/gameId/401874409/delaware-miami-oh
+URL:https://www.espn.com/college-football/game/_/gameId/401874409/delaware-
+ miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

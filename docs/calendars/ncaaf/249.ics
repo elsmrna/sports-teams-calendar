@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Texas Mean Green football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862821@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:North Texas vs Rice (ESPNU / ESPN app)
+LOCATION:DATCU Stadium\, Denton\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 21/rice-north-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401862821/rice-nort
+ h-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862827@sports-teams-calendar
+DTSTART:20261115T020000Z
+DTEND:20261115T053000Z
+SUMMARY:North Texas @ UTSA (ESPNU / ESPN app)
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 27/north-texas-utsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862827/north-tex
+ as-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862835@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:North Texas @ Tulane (ESPNU / ESPN app)
+LOCATION:Yulman Stadium\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 35/north-texas-tulane
+URL:https://www.espn.com/college-football/game/_/gameId/401862835/north-tex
+ as-tulane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862843@sports-teams-calendar
+DTSTART:20261128T210000Z
+DTEND:20261129T003000Z
+SUMMARY:North Texas vs UAB (ESPNU / ESPN app)
+LOCATION:DATCU Stadium\, Denton\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 43/uab-north-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401862843/uab-north
+ -texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869532@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T043000Z
+SUMMARY:North Texas @ UTSA (ABC / ESPN app)
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · American Championship\nhttps://www.espn.com/college-footbal
+ l/game/_/gameId/401869532/north-texas-utsa
+URL:https://www.espn.com/college-football/game/_/gameId/401869532/north-tex
+ as-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874404@sports-teams-calendar
+DTSTART:20261216T020000Z
+DTEND:20261216T053000Z
+SUMMARY:North Texas vs Buffalo (ESPN / ESPN app)
+LOCATION:Ford Center At The Star\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Frisco Football Classic\nhttps://www.espn.co
+ m/college-football/game/_/gameId/401874404/buffalo-north-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401874404/buffalo-n
+ orth-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

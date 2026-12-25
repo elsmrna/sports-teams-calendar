@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Utah Utes football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856849@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Utah vs BYU (ABC / ESPN app)
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856849
+ /byu-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401856849/byu-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856864@sports-teams-calendar
+DTSTART:20261115T033000Z
+DTEND:20261115T070000Z
+SUMMARY:Utah @ Arizona (Fox / Fox One)
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856864/
+ utah-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401856864/utah-ariz
+ ona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856872@sports-teams-calendar
+DTSTART:20261122T020000Z
+DTEND:20261122T053000Z
+SUMMARY:Utah @ TCU (Fox / Fox One)
+LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856872/
+ utah-tcu
+URL:https://www.espn.com/college-football/game/_/gameId/401856872/utah-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856880@sports-teams-calendar
+DTSTART:20261128T020000Z
+DTEND:20261128T053000Z
+SUMMARY:Utah vs West Virginia (Fox / Fox One)
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856880/
+ west-virginia-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401856880/west-virg
+ inia-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869533@sports-teams-calendar
+DTSTART:20261205T010000Z
+DTEND:20261205T043000Z
+SUMMARY:Utah vs Texas Tech (ABC / ESPN app)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Edward Jones Big 12 Championship\nhttps://www.espn.com/coll
+ ege-football/game/_/gameId/401869533/texas-tech-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401869533/texas-tec
+ h-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874299@sports-teams-calendar
+DTSTART:20261231T003000Z
+DTEND:20261231T040000Z
+SUMMARY:Utah vs Miami (TNT)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football · Postseason
+  · College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\nhttps:/
+ /www.espn.com/college-football/game/_/gameId/401874299/miami-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401874299/miami-uta
+ h
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

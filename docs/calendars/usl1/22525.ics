@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Naples
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-usl1-401931677@sports-teams-calendar
+DTSTART:20261102T000000Z
+DTEND:20261102T020000Z
+SUMMARY:FC Naples @ Charlotte (ESPN+)
+LOCATION:American Legion Memorial Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL League One · Playoffs\n
+ https://www.espn.com/soccer/match/_/gameId/401931677/fc-naples-charlotte-i
+ ndependence
+URL:https://www.espn.com/soccer/match/_/gameId/401931677/fc-naples-charlott
+ e-independence
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minnesota Golden Gophers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858512@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Minnesota vs UCLA (Fox / Fox One)
+LOCATION:Huntington Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858512/
+ ucla-minnesota
+URL:https://www.espn.com/college-football/game/_/gameId/401858512/ucla-minn
+ esota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858524@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:Minnesota @ Penn State (FS1 / Fox One)
+LOCATION:Beaver Stadium\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858524/
+ minnesota-penn-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858524/minnesota
+ -penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858530@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Minnesota vs Northwestern (FS1 / Fox One)
+LOCATION:Huntington Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858530/
+ northwestern-minnesota
+URL:https://www.espn.com/college-football/game/_/gameId/401858530/northwest
+ ern-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858544@sports-teams-calendar
+DTSTART:20261128T003000Z
+DTEND:20261128T040000Z
+SUMMARY:Minnesota @ Wisconsin (NBC / Peacock)
+LOCATION:Camp Randall Stadium\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858544/
+ minnesota-wisconsin
+URL:https://www.espn.com/college-football/game/_/gameId/401858544/minnesota
+ -wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874422@sports-teams-calendar
+DTSTART:20261227T003000Z
+DTEND:20261227T040000Z
+SUMMARY:Minnesota vs UCF (ABC / ESPN app)
+LOCATION:Mountain America Stadium\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · Cactus Bowl\nhttps://www.espn.com/college-foo
+ tball/game/_/gameId/401874422/minnesota-ucf
+URL:https://www.espn.com/college-football/game/_/gameId/401874422/minnesota
+ -ucf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

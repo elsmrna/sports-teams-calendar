@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Illinois Fighting Illini football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858510@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T043000Z
+SUMMARY:Illinois vs Nebraska (Fox / Fox One)
+LOCATION:Gies Memorial Stadium\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858510/
+ nebraska-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401858510/nebraska-
+ illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858526@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T053000Z
+SUMMARY:Illinois @ UCLA (Fox / Fox One)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858526/
+ illinois-ucla
+URL:https://www.espn.com/college-football/game/_/gameId/401858526/illinois-
+ ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858527@sports-teams-calendar
+DTSTART:20261121T193000Z
+DTEND:20261121T230000Z
+SUMMARY:Illinois vs Iowa (Big Ten Network / Fox One)
+LOCATION:Gies Memorial Stadium\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858527/iowa-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401858527/iowa-illi
+ nois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858537@sports-teams-calendar
+DTSTART:20261128T173000Z
+DTEND:20261128T210000Z
+SUMMARY:Illinois @ Northwestern (Big Ten Network / Fox One)
+LOCATION:Ryan Field\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858537/illinois-northwestern
+URL:https://www.espn.com/college-football/game/_/gameId/401858537/illinois-
+ northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874419@sports-teams-calendar
+DTSTART:20261226T203000Z
+DTEND:20261227T000000Z
+SUMMARY:Illinois vs North Carolina (ABC / ESPN app)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · Duke's Mayo Bowl\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401874419/illinois-north-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401874419/illinois-
+ north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UNLV Rebels football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864535@sports-teams-calendar
+DTSTART:20261108T033000Z
+DTEND:20261108T070000Z
+SUMMARY:UNLV vs Wyoming (CBS Sports Network)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864535/wyoming-u
+ nlv
+URL:https://www.espn.com/college-football/game/_/gameId/401864535/wyoming-u
+ nlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864539@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:UNLV @ New Mexico (The CW)
+LOCATION:University Stadium (NM)\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864539/unlv-new-mexico
+URL:https://www.espn.com/college-football/game/_/gameId/401864539/unlv-new-
+ mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864544@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T033000Z
+SUMMARY:UNLV @ San José St (CBS Sports Network)
+LOCATION:CEFCU Stadium\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864544/unlv-san-
+ jose-st
+URL:https://www.espn.com/college-football/game/_/gameId/401864544/unlv-san-
+ jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864548@sports-teams-calendar
+DTSTART:20261129T020000Z
+DTEND:20261129T053000Z
+SUMMARY:UNLV vs Nevada (CBS Sports Network)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864548/nevada-un
+ lv
+URL:https://www.espn.com/college-football/game/_/gameId/401864548/nevada-un
+ lv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874416@sports-teams-calendar
+DTSTART:20261225T000000Z
+DTEND:20261225T033000Z
+SUMMARY:UNLV vs San Diego St (ESPN / ESPN app)
+LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Sheraton Hawaiʻi Bowl\nhttps://www.espn.com
+ /college-football/game/_/gameId/401874416/san-diego-st-unlv
+URL:https://www.espn.com/college-football/game/_/gameId/401874416/san-diego
+ -st-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

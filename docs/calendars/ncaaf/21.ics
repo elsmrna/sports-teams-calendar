@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Diego State Aztecs football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860915@sports-teams-calendar
+DTSTART:20261115T023000Z
+DTEND:20261115T060000Z
+SUMMARY:San Diego St vs Utah State (USA Network)
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860915/utah-state-san-d
+ iego-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860915/utah-stat
+ e-san-diego-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860925@sports-teams-calendar
+DTSTART:20261122T023000Z
+DTEND:20261122T060000Z
+SUMMARY:San Diego St @ Boise St (USA Network)
+LOCATION:Albertsons Stadium\, Boise\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860925/san-diego-st-boi
+ se-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860925/san-diego
+ -st-boise-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860929@sports-teams-calendar
+DTSTART:20261128T233000Z
+DTEND:20261129T030000Z
+SUMMARY:San Diego St @ Washington St (The CW)
+LOCATION:Martin Stadium\, Pullman\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860929/san-diego-st-washingt
+ on-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860929/san-diego
+ -st-washington-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869542@sports-teams-calendar
+DTSTART:20261205T010000Z
+DTEND:20261205T043000Z
+SUMMARY:San Diego St @ Boise St (CBS / Paramount+)
+LOCATION:Albertsons Stadium\, Boise\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football · Pac-12 Championship\nhttps://www.espn.com/college-footbal
+ l/game/_/gameId/401869542/san-diego-st-boise-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869542/san-diego
+ -st-boise-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874416@sports-teams-calendar
+DTSTART:20261225T000000Z
+DTEND:20261225T033000Z
+SUMMARY:San Diego St vs UNLV (ESPN / ESPN app)
+LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Sheraton Hawaiʻi Bowl\nhttps://www.espn.com
+ /college-football/game/_/gameId/401874416/san-diego-st-unlv
+URL:https://www.espn.com/college-football/game/_/gameId/401874416/san-diego
+ -st-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

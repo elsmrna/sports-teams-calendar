@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LSU Tigers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921808@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:LSU vs LSU N Orleans (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921808/lsu-n-orleans-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921808/ls
+ u-n-orleans-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921809@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:LSU vs Texas Southern (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921809/texas-southern-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921809/te
+ xas-southern-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921810@sports-teams-calendar
+DTSTART:20261110T010000Z
+DTEND:20261110T031500Z
+SUMMARY:LSU vs Louisiana Tech (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921810/louisiana-tech-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921810/lo
+ uisiana-tech-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921689@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261114T224500Z
+SUMMARY:LSU @ Gonzaga (USA Network)
+LOCATION:Spokane Numerica Veterans Arena\, Spokane\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball · Bad Boy Mowers Series\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921689/lsu-gonzaga
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921689/ls
+ u-gonzaga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917982@sports-teams-calendar
+DTSTART:20261119T010000Z
+DTEND:20261119T031500Z
+SUMMARY:LSU vs UL Monroe (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball · LSU win vacated\nhttps://www.espn.com/me
+ ns-college-basketball/game/_/gameId/401917982/ul-monroe-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917982/ul
+ -monroe-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921811@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T201500Z
+SUMMARY:LSU vs Queens (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921811/queens-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921811/qu
+ eens-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921669@sports-teams-calendar
+DTSTART:20261125T190000Z
+DTEND:20261125T211500Z
+SUMMARY:LSU vs Arizona St (CBS Sports Network)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Acrisure Series\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921669/lsu-arizona-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921669/ls
+ u-arizona-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918972@sports-teams-calendar
+DTSTART:20261127T000000Z
+DTEND:20261127T021500Z
+SUMMARY:LSU vs SMU (CBS Sports Network)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Acrisure Series\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401918972/lsu-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918972/ls
+ u-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909731@sports-teams-calendar
+DTSTART:20261202T020000Z
+DTEND:20261202T041500Z
+SUMMARY:LSU vs Wake Forest (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn
+ .com/mens-college-basketball/game/_/gameId/401909731/wake-forest-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909731/wa
+ ke-forest-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921812@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:LSU vs Hofstra (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921812/hofstra-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921812/ho
+ fstra-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921705@sports-teams-calendar
+DTSTART:20261213T203000Z
+DTEND:20261213T224500Z
+SUMMARY:LSU vs Houston (ESPN / ESPN app)
+LOCATION:Toyota Center (Houston)\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Houston Hoopfest\nhttps://www.espn.com/mens-col
+ lege-basketball/game/_/gameId/401921705/lsu-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921705/ls
+ u-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920419@sports-teams-calendar
+DTSTART:20261219T010000Z
+DTEND:20261219T031500Z
+SUMMARY:LSU vs High Point (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401920419/high-point-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920419/hi
+ gh-point-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921813@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:LSU vs Louisiana (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921813/louisiana-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921813/lo
+ uisiana-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921814@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T031500Z
+SUMMARY:LSU vs Washington St (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921814/washington-st-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921814/wa
+ shington-st-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902304@sports-teams-calendar
+DTSTART:20270102T203000Z
+DTEND:20270102T224500Z
+SUMMARY:LSU vs South Carolina (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902304/south-carolina-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902304/so
+ uth-carolina-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902311@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:LSU @ Alabama (SEC Network / ESPN app)
+LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902311/lsu-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902311/ls
+ u-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902321@sports-teams-calendar
+DTSTART:20270110T013000Z
+DTEND:20270110T034500Z
+SUMMARY:LSU vs Tennessee (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902321/tennessee-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902321/te
+ nnessee-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902333@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:LSU @ Kentucky (SEC Network / ESPN app)
+LOCATION:Rupp Arena\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902333/lsu-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902333/ls
+ u-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902338@sports-teams-calendar
+DTSTART:20270116T230000Z
+DTEND:20270117T011500Z
+SUMMARY:LSU @ Texas A&M (SEC Network / ESPN app)
+LOCATION:Reed Arena\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902338/lsu-texas-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902338/ls
+ u-texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902343@sports-teams-calendar
+DTSTART:20270120T020000Z
+DTEND:20270120T041500Z
+SUMMARY:LSU vs Texas (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902343/texas-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902343/te
+ xas-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902351@sports-teams-calendar
+DTSTART:20270123T203000Z
+DTEND:20270123T224500Z
+SUMMARY:LSU vs Auburn (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902351/auburn-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902351/au
+ burn-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902360@sports-teams-calendar
+DTSTART:20270127T020000Z
+DTEND:20270127T041500Z
+SUMMARY:LSU @ Arkansas (SEC Network / ESPN app)
+LOCATION:Bud Walton Arena\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902360/lsu-arkansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902360/ls
+ u-arkansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902368@sports-teams-calendar
+DTSTART:20270130T203000Z
+DTEND:20270130T224500Z
+SUMMARY:LSU @ Georgia (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902368/lsu-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902368/ls
+ u-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902374@sports-teams-calendar
+DTSTART:20270203T020000Z
+DTEND:20270203T041500Z
+SUMMARY:LSU vs Vanderbilt (ESPNU / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902374/vanderbilt-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902374/va
+ nderbilt-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902378@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:LSU vs Ole Miss (ESPN2 / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902378/ole-miss-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902378/ol
+ e-miss-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902393@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:LSU @ Oklahoma (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902393/lsu-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902393/ls
+ u-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902403@sports-teams-calendar
+DTSTART:20270218T010000Z
+DTEND:20270218T031500Z
+SUMMARY:LSU vs Florida (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902403/florida-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902403/fl
+ orida-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902408@sports-teams-calendar
+DTSTART:20270220T230000Z
+DTEND:20270221T011500Z
+SUMMARY:LSU @ Mississippi St (SEC Network / ESPN app)
+LOCATION:Humphrey Coliseum\, Starkville\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902408/lsu-mississippi-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902408/ls
+ u-mississippi-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902419@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:LSU @ Auburn (SEC Network / ESPN app)
+LOCATION:Neville Arena\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902419/lsu-auburn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902419/ls
+ u-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902425@sports-teams-calendar
+DTSTART:20270228T013000Z
+DTEND:20270228T034500Z
+SUMMARY:LSU vs Texas A&M (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902425/texas-am-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902425/te
+ xas-am-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902431@sports-teams-calendar
+DTSTART:20270303T020000Z
+DTEND:20270303T041500Z
+SUMMARY:LSU vs Arkansas (ESPNU / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902431/arkansas-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902431/ar
+ kansas-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902441@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:LSU @ Missouri (SEC Network / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902441/lsu-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902441/ls
+ u-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

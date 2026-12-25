@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Carolina Gamecocks football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856744@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T233000Z
+SUMMARY:South Carolina vs Texas A&M (ESPN / ESPN app)
+LOCATION:Williams-Brice Stadium\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185674
+ 4/texas-am-south-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401856744/texas-am-
+ south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856882@sports-teams-calendar
+DTSTART:20261115T004500Z
+DTEND:20261115T041500Z
+SUMMARY:South Carolina @ Arkansas (SEC Network / ESPN app)
+LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856882/south-carolina-arkansas
+URL:https://www.espn.com/college-football/game/_/gameId/401856882/south-car
+ olina-arkansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856753@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:South Carolina vs Georgia (ABC / ESPN app)
+LOCATION:Williams-Brice Stadium\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856753
+ /georgia-south-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401856753/georgia-s
+ outh-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856764@sports-teams-calendar
+DTSTART:20261128T201000Z
+DTEND:20261128T234000Z
+SUMMARY:South Carolina @ Clemson (ESPN2 / ESPN app)
+LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018567
+ 64/south-carolina-clemson
+URL:https://www.espn.com/college-football/game/_/gameId/401856764/south-car
+ olina-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874424@sports-teams-calendar
+DTSTART:20261229T190000Z
+DTEND:20261229T223000Z
+SUMMARY:South Carolina vs East Carolina (ESPN / ESPN app)
+LOCATION:Protective Stadium\, Birmingham\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · JLab Birmingham Bowl\nhttps://www.espn.com/c
+ ollege-football/game/_/gameId/401874424/east-carolina-south-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401874424/east-caro
+ lina-south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

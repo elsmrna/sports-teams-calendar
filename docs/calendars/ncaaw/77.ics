@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northwestern Wildcats women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921442@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:Northwestern vs Milwaukee (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921442/mi
+ lwaukee-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921442/
+ milwaukee-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913016@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T031500Z
+SUMMARY:Northwestern vs Xavier (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913016/xa
+ vier-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913016/
+ xavier-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921443@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:Northwestern @ UIC (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921443/n
+ orthwestern-uic
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921443/
+ northwestern-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401907166@sports-teams-calendar
+DTSTART:20261113T223000Z
+DTEND:20261114T004500Z
+SUMMARY:Northwestern vs West Virginia (CBS Sports Network)
+LOCATION:Colonial Hall\, White Sulphur Springs\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nWomen’s colle
+ ge basketball · Greenbrier Tip-Off\nhttps://www.espn.com/womens-college-b
+ asketball/game/_/gameId/401907166/northwestern-west-virginia
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401907166/
+ northwestern-west-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918715@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T011500Z
+SUMMARY:Northwestern vs App State
+LOCATION:Colonial Hall\, White Sulphur Springs\, WV
+DESCRIPTION:WHERE TO WATCH\nApp State broadcast: PTB Live\n\nWomen’s coll
+ ege basketball · Greenbrier Tip-Off\nhttps://www.espn.com/womens-college-
+ basketball/game/_/gameId/401918715/northwestern-app-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918715/
+ northwestern-app-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918542@sports-teams-calendar
+DTSTART:20261118T233000Z
+DTEND:20261119T014500Z
+SUMMARY:Northwestern @ Abilene Chrstn (ESPN+)
+LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918542/n
+ orthwestern-abilene-chrstn
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918542/
+ northwestern-abilene-chrstn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919969@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:Northwestern vs N Illinois (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919969/n-
+ illinois-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919969/
+ n-illinois-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921444@sports-teams-calendar
+DTSTART:20261124T000000Z
+DTEND:20261124T021500Z
+SUMMARY:Northwestern vs Oakland (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921444/oa
+ kland-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921444/
+ oakland-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913050@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T191500Z
+SUMMARY:Northwestern vs DePaul (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913050/de
+ paul-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913050/
+ depaul-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919695@sports-teams-calendar
+DTSTART:20261201T000000Z
+DTEND:20261201T021500Z
+SUMMARY:Northwestern vs Illinois St (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919695/il
+ linois-st-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919695/
+ illinois-st-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921847@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Northwestern vs Indiana (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401921847/indiana-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921847/
+ indiana-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401906971@sports-teams-calendar
+DTSTART:20261213T200000Z
+DTEND:20261213T221500Z
+SUMMARY:Northwestern @ Kansas (ESPN+)
+LOCATION:Allen Fieldhouse\, Lawrence\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401906971/n
+ orthwestern-kansas
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906971/
+ northwestern-kansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911763@sports-teams-calendar
+DTSTART:20261216T170000Z
+DTEND:20261216T191500Z
+SUMMARY:Northwestern @ Loyola Chicago (ESPN+)
+LOCATION:Gentile Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911763/n
+ orthwestern-loyola-chicago
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911763/
+ northwestern-loyola-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913673@sports-teams-calendar
+DTSTART:20261218T170000Z
+DTEND:20261218T191500Z
+SUMMARY:Northwestern vs G Washington (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913673/g-
+ washington-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913673/
+ g-washington-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921445@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T021500Z
+SUMMARY:Northwestern vs E Illinois (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921445/e-
+ illinois-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921445/
+ e-illinois-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922065@sports-teams-calendar
+DTSTART:20261231T020000Z
+DTEND:20261231T041500Z
+SUMMARY:Northwestern @ UCLA (B1G+)
+LOCATION:Pauley Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922065/no
+ rthwestern-ucla
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922065/
+ northwestern-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922073@sports-teams-calendar
+DTSTART:20270102T220000Z
+DTEND:20270103T001500Z
+SUMMARY:Northwestern @ USC (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922073/no
+ rthwestern-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922073/
+ northwestern-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922081@sports-teams-calendar
+DTSTART:20270108T010000Z
+DTEND:20270108T031500Z
+SUMMARY:Northwestern vs Michigan St (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922081/michigan-st-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922081/
+ michigan-st-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922092@sports-teams-calendar
+DTSTART:20270110T190000Z
+DTEND:20270110T211500Z
+SUMMARY:Northwestern vs Washington
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922092/washington-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922092/
+ washington-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922100@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T031500Z
+SUMMARY:Northwestern @ Iowa
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922100/northwestern-iowa
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922100/
+ northwestern-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922107@sports-teams-calendar
+DTSTART:20270117T200000Z
+DTEND:20270117T221500Z
+SUMMARY:Northwestern @ Wisconsin
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922107/northwestern-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922107/
+ northwestern-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922113@sports-teams-calendar
+DTSTART:20270121T010000Z
+DTEND:20270121T031500Z
+SUMMARY:Northwestern vs Nebraska
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922113/nebraska-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922113/
+ nebraska-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922119@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Northwestern vs Illinois
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922119/illinois-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922119/
+ illinois-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922133@sports-teams-calendar
+DTSTART:20270128T233000Z
+DTEND:20270129T014500Z
+SUMMARY:Northwestern @ Ohio State
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922133/northwestern-ohio-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922133/
+ northwestern-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922137@sports-teams-calendar
+DTSTART:20270131T190000Z
+DTEND:20270131T211500Z
+SUMMARY:Northwestern @ Rutgers
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922137/northwestern-rutgers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922137/
+ northwestern-rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922149@sports-teams-calendar
+DTSTART:20270205T010000Z
+DTEND:20270205T031500Z
+SUMMARY:Northwestern vs Penn State (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922149/penn-state-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922149/
+ penn-state-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922156@sports-teams-calendar
+DTSTART:20270207T210000Z
+DTEND:20270207T231500Z
+SUMMARY:Northwestern @ Illinois (Big Ten Network / Fox One)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922156/northwestern-illinois
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922156/
+ northwestern-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922166@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T021500Z
+SUMMARY:Northwestern @ Michigan
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922166/northwestern-michigan
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922166/
+ northwestern-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922174@sports-teams-calendar
+DTSTART:20270217T010000Z
+DTEND:20270217T031500Z
+SUMMARY:Northwestern vs Oregon
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922174/oregon-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922174/
+ oregon-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922187@sports-teams-calendar
+DTSTART:20270221T180000Z
+DTEND:20270221T201500Z
+SUMMARY:Northwestern vs Maryland (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922187/maryland-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922187/
+ maryland-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922196@sports-teams-calendar
+DTSTART:20270226T010000Z
+DTEND:20270226T031500Z
+SUMMARY:Northwestern vs Minnesota
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922196/minnesota-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922196/
+ minnesota-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922205@sports-teams-calendar
+DTSTART:20270228T170000Z
+DTEND:20270228T191500Z
+SUMMARY:Northwestern @ Purdue
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922205/northwestern-purdue
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922205/
+ northwestern-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

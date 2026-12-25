@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Illinois State Redbirds women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919689@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Illinois St vs Chicago St (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919689/c
+ hicago-st-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919689/
+ chicago-st-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919690@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Illinois St @ Dayton (ESPN+)
+LOCATION:UD Arena\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919690/i
+ llinois-st-dayton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919690/
+ illinois-st-dayton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919691@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T001500Z
+SUMMARY:Illinois St vs Augustana (IL) (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919691/a
+ ugustana-il-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919691/
+ augustana-il-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919692@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T024500Z
+SUMMARY:Illinois St vs Green Bay (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919692/g
+ reen-bay-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919692/
+ green-bay-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919693@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T211500Z
+SUMMARY:Illinois St @ Saint Louis (ESPN+)
+LOCATION:Chaifetz Arena\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919693/i
+ llinois-st-saint-louis
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919693/
+ illinois-st-saint-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911757@sports-teams-calendar
+DTSTART:20261117T170000Z
+DTEND:20261117T191500Z
+SUMMARY:Illinois St vs Loyola Chicago (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911757/l
+ oyola-chicago-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911757/
+ loyola-chicago-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919694@sports-teams-calendar
+DTSTART:20261122T190000Z
+DTEND:20261122T211500Z
+SUMMARY:Illinois St @ Stonehill
+LOCATION:Merkert Gymnasium\, South Easton\, MA
+DESCRIPTION:WHERE TO WATCH\nStonehill broadcast: NEC Front Row\n\nWomen’s
+  college basketball\nhttps://www.espn.com/womens-college-basketball/game/_
+ /gameId/401919694/illinois-st-stonehill
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919694/
+ illinois-st-stonehill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913862@sports-teams-calendar
+DTSTART:20261125T170000Z
+DTEND:20261125T191500Z
+SUMMARY:Illinois St @ Harvard (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913862/i
+ llinois-st-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913862/
+ illinois-st-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919695@sports-teams-calendar
+DTSTART:20261201T000000Z
+DTEND:20261201T021500Z
+SUMMARY:Illinois St @ Northwestern (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919695/il
+ linois-st-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919695/
+ illinois-st-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919696@sports-teams-calendar
+DTSTART:20261204T000000Z
+DTEND:20261204T021500Z
+SUMMARY:Illinois St @ E Illinois (ESPN+)
+LOCATION:Groniger Arena\, Charleston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919696/i
+ llinois-st-e-illinois
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919696/
+ illinois-st-e-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919697@sports-teams-calendar
+DTSTART:20261206T200000Z
+DTEND:20261206T221500Z
+SUMMARY:Illinois St vs S Dakota St (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919697/s
+ -dakota-st-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919697/
+ s-dakota-st-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918930@sports-teams-calendar
+DTSTART:20261213T190000Z
+DTEND:20261213T211500Z
+SUMMARY:Illinois St @ Indiana (B1G+)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918930/il
+ linois-st-indiana
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918930/
+ illinois-st-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922357@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T201500Z
+SUMMARY:Illinois St vs Valparaiso (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922357/v
+ alparaiso-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922357/
+ valparaiso-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922361@sports-teams-calendar
+DTSTART:20261230T003000Z
+DTEND:20261230T024500Z
+SUMMARY:Illinois St vs Belmont (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922361/b
+ elmont-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922361/
+ belmont-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922387@sports-teams-calendar
+DTSTART:20270101T000000Z
+DTEND:20270101T021500Z
+SUMMARY:Illinois St @ Murray St (ESPN+)
+LOCATION:CFSB Center\, Murray\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922387/i
+ llinois-st-murray-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922387/
+ illinois-st-murray-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922394@sports-teams-calendar
+DTSTART:20270103T200000Z
+DTEND:20270103T221500Z
+SUMMARY:Illinois St @ S Illinois (ESPN+)
+LOCATION:Banterra Center\, Carbondale\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922394/i
+ llinois-st-s-illinois
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922394/
+ illinois-st-s-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922397@sports-teams-calendar
+DTSTART:20270108T003000Z
+DTEND:20270108T024500Z
+SUMMARY:Illinois St vs Drake (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922397/d
+ rake-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922397/
+ drake-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922404@sports-teams-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T221500Z
+SUMMARY:Illinois St vs Northern Iowa (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922404/n
+ orthern-iowa-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922404/
+ northern-iowa-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922407@sports-teams-calendar
+DTSTART:20270113T003000Z
+DTEND:20270113T024500Z
+SUMMARY:Illinois St vs UIC (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922407/u
+ ic-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922407/
+ uic-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922412@sports-teams-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T021500Z
+SUMMARY:Illinois St @ Indiana St
+LOCATION:Hulman Center\, Terre Haute\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922412/illinois-st-indiana-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922412/
+ illinois-st-indiana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922416@sports-teams-calendar
+DTSTART:20270117T200000Z
+DTEND:20270117T221500Z
+SUMMARY:Illinois St @ Evansville
+LOCATION:Meeks Family Fieldhouse\, Evansville\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922416/illinois-st-evansville
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922416/
+ illinois-st-evansville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922422@sports-teams-calendar
+DTSTART:20270123T000000Z
+DTEND:20270123T021500Z
+SUMMARY:Illinois St @ Bradley
+LOCATION:Renaissance Coliseum\, Peoria\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922422/illinois-st-bradley
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922422/
+ illinois-st-bradley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922429@sports-teams-calendar
+DTSTART:20270124T200000Z
+DTEND:20270124T221500Z
+SUMMARY:Illinois St vs Murray St (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922429/m
+ urray-st-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922429/
+ murray-st-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922431@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Illinois St @ Drake (ESPN+)
+LOCATION:Knapp Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922431/i
+ llinois-st-drake
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922431/
+ illinois-st-drake
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922440@sports-teams-calendar
+DTSTART:20270131T200000Z
+DTEND:20270131T221500Z
+SUMMARY:Illinois St vs S Illinois (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922440/s
+ -illinois-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922440/
+ s-illinois-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922443@sports-teams-calendar
+DTSTART:20270205T010000Z
+DTEND:20270205T031500Z
+SUMMARY:Illinois St @ UIC
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922443/illinois-st-uic
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922443/
+ illinois-st-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922448@sports-teams-calendar
+DTSTART:20270207T200000Z
+DTEND:20270207T221500Z
+SUMMARY:Illinois St vs Evansville
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922448/evansville-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922448/
+ evansville-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922453@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T021500Z
+SUMMARY:Illinois St @ Valparaiso
+LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922453/illinois-st-valparaiso
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922453/
+ illinois-st-valparaiso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922460@sports-teams-calendar
+DTSTART:20270214T190000Z
+DTEND:20270214T211500Z
+SUMMARY:Illinois St vs Indiana St
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922460/indiana-st-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922460/
+ indiana-st-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922462@sports-teams-calendar
+DTSTART:20270219T003000Z
+DTEND:20270219T024500Z
+SUMMARY:Illinois St @ Belmont
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922462/illinois-st-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922462/
+ illinois-st-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922473@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T021500Z
+SUMMARY:Illinois St @ Northern Iowa
+LOCATION:McLeod Center\, Cedar Falls\, IA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922473/illinois-st-northern-iowa
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922473/
+ illinois-st-northern-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922477@sports-teams-calendar
+DTSTART:20270227T220000Z
+DTEND:20270228T001500Z
+SUMMARY:Illinois St vs Bradley
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922477/bradley-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922477/
+ bradley-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Missouri Tigers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856743@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Missouri vs Texas (ESPN / ESPN app)
+LOCATION:Memorial Stadium\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401856743/texas-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401856743/texas-mis
+ souri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856883@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Missouri @ Georgia (ABC / ESPN app)
+LOCATION:Sanford Stadium\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, Disney+\nStreaming app: ESPN ap
+ p\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId
+ /401856883/missouri-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401856883/missouri-
+ georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856751@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Missouri vs Kentucky (SEC Network / ESPN app)
+LOCATION:Memorial Stadium\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856751/kentucky-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401856751/kentucky-
+ missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856763@sports-teams-calendar
+DTSTART:20261128T211500Z
+DTEND:20261129T004500Z
+SUMMARY:Missouri vs Oklahoma (SEC Network / ESPN app)
+LOCATION:Memorial Stadium\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856763/oklahoma-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401856763/oklahoma-
+ missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874431@sports-teams-calendar
+DTSTART:20270101T003000Z
+DTEND:20270101T040000Z
+SUMMARY:Missouri vs Baylor (ESPN / ESPN app)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Kinder's Texas Bowl\nhttps://www.espn.com/co
+ llege-football/game/_/gameId/401874431/baylor-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401874431/baylor-mi
+ ssouri
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

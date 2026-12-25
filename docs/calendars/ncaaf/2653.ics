@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Troy Trojans football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871098@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:Troy vs Louisiana Tech (ESPN+)
+LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871098/louisiana-tech-troy
+URL:https://www.espn.com/college-football/game/_/gameId/401871098/louisiana
+ -tech-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871100@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:Troy @ South Alabama (ESPN+)
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871100/troy-south-alabama
+URL:https://www.espn.com/college-football/game/_/gameId/401871100/troy-sout
+ h-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869953@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261122T003000Z
+SUMMARY:Troy vs GA Southern (ESPN+)
+LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869953/ga-southern-troy
+URL:https://www.espn.com/college-football/game/_/gameId/401869953/ga-southe
+ rn-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869939@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T233000Z
+SUMMARY:Troy @ Arkansas St (ESPN+)
+LOCATION:Centennial Bank Stadium\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869939/troy-arkansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869939/troy-arka
+ nsas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Washington Huskies football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858516@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Washington vs Penn State (FS1 / Fox One)
+LOCATION:Husky Stadium\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858516/
+ penn-state-washington
+URL:https://www.espn.com/college-football/game/_/gameId/401858516/penn-stat
+ e-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858521@sports-teams-calendar
+DTSTART:20261114T223000Z
+DTEND:20261115T020000Z
+SUMMARY:Washington @ Michigan St (Big Ten Network / Fox One)
+LOCATION:Spartan Stadium\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858521/washington-michigan-st
+URL:https://www.espn.com/college-football/game/_/gameId/401858521/washingto
+ n-michigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858535@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Washington vs Indiana (Peacock)
+LOCATION:Husky Stadium\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nCollege football\nhttps://
+ www.espn.com/college-football/game/_/gameId/401858535/indiana-washington
+URL:https://www.espn.com/college-football/game/_/gameId/401858535/indiana-w
+ ashington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858541@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T040000Z
+SUMMARY:Washington @ Oregon (NBC / Peacock)
+LOCATION:Autzen Stadium\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858541/
+ washington-oregon
+URL:https://www.espn.com/college-football/game/_/gameId/401858541/washingto
+ n-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874411@sports-teams-calendar
+DTSTART:20261223T014000Z
+DTEND:20261223T051000Z
+SUMMARY:Washington vs Arizona St (ESPN / ESPN app)
+LOCATION:Independence Stadium\, Shreveport\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Radiance Technologies Independence Bowl\nhtt
+ ps://www.espn.com/college-football/game/_/gameId/401874411/arizona-st-wash
+ ington
+URL:https://www.espn.com/college-football/game/_/gameId/401874411/arizona-s
+ t-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

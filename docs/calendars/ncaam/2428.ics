@@ -1,0 +1,429 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Carolina Central Eagles men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906779@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:NC Central @ Georgia (SEC Network+ / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906779/nc-central-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906779/nc
+ -central-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922044@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T221500Z
+SUMMARY:NC Central @ Longwood (ESPN+)
+LOCATION:Joan Perry Brock Center\, Farmville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922044/nc-ce
+ ntral-longwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922044/nc
+ -central-longwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926202@sports-teams-calendar
+DTSTART:20261111T230000Z
+DTEND:20261112T011500Z
+SUMMARY:NC Central @ VMI (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926202/nc-ce
+ ntral-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926202/nc
+ -central-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926794@sports-teams-calendar
+DTSTART:20261114T003000Z
+DTEND:20261114T024500Z
+SUMMARY:NC Central @ Liberty (ESPN+)
+LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926794/nc-ce
+ ntral-liberty
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926794/nc
+ -central-liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927352@sports-teams-calendar
+DTSTART:20261117T000000Z
+DTEND:20261117T021500Z
+SUMMARY:NC Central vs VA Lynchburg
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27352/va-lynchburg-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927352/va
+ -lynchburg-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920075@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:NC Central @ George Mason (ESPN+)
+LOCATION:EagleBank Arena\, Fairfax\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920075/nc-ce
+ ntral-george-mason
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920075/nc
+ -central-george-mason
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927353@sports-teams-calendar
+DTSTART:20261124T003000Z
+DTEND:20261124T024500Z
+SUMMARY:NC Central vs Carolina U (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nMen’s c
+ ollege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gam
+ eId/401927353/carolina-u-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927353/ca
+ rolina-u-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911395@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T201500Z
+SUMMARY:NC Central @ Gardner-Webb (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911395/nc-ce
+ ntral-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911395/nc
+ -central-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927354@sports-teams-calendar
+DTSTART:20261202T003000Z
+DTEND:20261202T024500Z
+SUMMARY:NC Central vs Toccoa Falls (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nMen’s c
+ ollege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gam
+ eId/401927354/toccoa-falls-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927354/to
+ ccoa-falls-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922286@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:NC Central vs SC Upstate (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nMen’s c
+ ollege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gam
+ eId/401922286/sc-upstate-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922286/sc
+ -upstate-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920204@sports-teams-calendar
+DTSTART:20261208T000000Z
+DTEND:20261208T021500Z
+SUMMARY:NC Central @ VCU (ESPN+)
+LOCATION:Siegel Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nVCU broadcast: MASN\n\nMen’s
+  college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/g
+ ameId/401920204/nc-central-vcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920204/nc
+ -central-vcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927355@sports-teams-calendar
+DTSTART:20261212T003000Z
+DTEND:20261212T024500Z
+SUMMARY:NC Central @ Drake (ESPN+)
+LOCATION:Knapp Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927355/nc-ce
+ ntral-drake
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927355/nc
+ -central-drake
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909779@sports-teams-calendar
+DTSTART:20261213T230000Z
+DTEND:20261214T011500Z
+SUMMARY:NC Central @ Iowa State (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909779/nc-ce
+ ntral-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909779/nc
+ -central-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920418@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:NC Central @ High Point (ESPN+)
+LOCATION:Qubein Center\, High Point\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920418/nc-ce
+ ntral-high-point
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920418/nc
+ -central-high-point
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921823@sports-teams-calendar
+DTSTART:20261222T210000Z
+DTEND:20261222T231500Z
+SUMMARY:NC Central @ South Carolina (SEC Network+ / ESPN app)
+LOCATION:Colonial Life Arena\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921823/nc-central-south-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921823/nc
+ -central-south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927356@sports-teams-calendar
+DTSTART:20261228T190000Z
+DTEND:20261228T211500Z
+SUMMARY:NC Central vs Truett McCnnll
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27356/truett-mccnnll-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927356/tr
+ uett-mccnnll-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925904@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:NC Central @ Norfolk St (ESPNU / ESPN app)
+LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401925904/nc-central-norfolk-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925904/nc
+ -central-norfolk-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925637@sports-teams-calendar
+DTSTART:20270109T220000Z
+DTEND:20270110T001500Z
+SUMMARY:NC Central vs Coppin St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25637/coppin-st-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925637/co
+ ppin-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401930405@sports-teams-calendar
+DTSTART:20270112T000000Z
+DTEND:20270112T021500Z
+SUMMARY:NC Central vs Morgan St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 30405/morgan-st-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401930405/mo
+ rgan-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401930406@sports-teams-calendar
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:NC Central @ Howard
+LOCATION:Burr Gymnasium\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401930406/nc-central-howard
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401930406/nc
+ -central-howard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927347@sports-teams-calendar
+DTSTART:20270123T220000Z
+DTEND:20270124T001500Z
+SUMMARY:NC Central @ Delaware St
+LOCATION:Memorial Hall (DE)\, Dover\, DE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27347/nc-central-delaware-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927347/nc
+ -central-delaware-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925849@sports-teams-calendar
+DTSTART:20270125T230000Z
+DTEND:20270126T011500Z
+SUMMARY:NC Central @ MD Eastern
+LOCATION:Hytche Center\, Princess Anne\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25849/nc-central-md-eastern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925849/nc
+ -central-md-eastern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925934@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:NC Central vs SC State
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25934/sc-state-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925934/sc
+ -state-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925909@sports-teams-calendar
+DTSTART:20270206T220000Z
+DTEND:20270207T001500Z
+SUMMARY:NC Central vs Norfolk St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25909/norfolk-st-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925909/no
+ rfolk-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401930407@sports-teams-calendar
+DTSTART:20270208T220000Z
+DTEND:20270209T001500Z
+SUMMARY:NC Central vs Howard
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 30407/howard-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401930407/ho
+ ward-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925765@sports-teams-calendar
+DTSTART:20270213T220000Z
+DTEND:20270214T001500Z
+SUMMARY:NC Central @ Coppin St
+LOCATION:Physical Education Complex\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25765/nc-central-coppin-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925765/nc
+ -central-coppin-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928856@sports-teams-calendar
+DTSTART:20270216T000000Z
+DTEND:20270216T021500Z
+SUMMARY:NC Central @ Morgan St
+LOCATION:Hill Field House\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 28856/nc-central-morgan-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928856/nc
+ -central-morgan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927350@sports-teams-calendar
+DTSTART:20270227T220000Z
+DTEND:20270228T001500Z
+SUMMARY:NC Central vs Delaware St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27350/delaware-st-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927350/de
+ laware-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925855@sports-teams-calendar
+DTSTART:20270302T000000Z
+DTEND:20270302T021500Z
+SUMMARY:NC Central vs MD Eastern
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25855/md-eastern-nc-central
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925855/md
+ -eastern-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925938@sports-teams-calendar
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:NC Central @ SC State
+LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925938/nc-central-sc-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925938/nc
+ -central-sc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

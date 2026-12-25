@@ -1,0 +1,311 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RIT Tigers men’s hockey
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904379@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T023000Z
+SUMMARY:RIT @ Bentley
+LOCATION:Bentley Arena\, Waltham\, MA
+DESCRIPTION:WHERE TO WATCH\nBentley broadcast: FloHockey\n\nMen’s college
+  hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904380@sports-teams-calendar
+DTSTART:20261107T230000Z
+DTEND:20261108T013000Z
+SUMMARY:RIT @ Bentley
+LOCATION:Bentley Arena\, Waltham\, MA
+DESCRIPTION:WHERE TO WATCH\nBentley broadcast: FloSports\n\nMen’s college
+  hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904413@sports-teams-calendar
+DTSTART:20261114T220500Z
+DTEND:20261115T003500Z
+SUMMARY:RIT vs Canisius (FloSports)
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nRIT broadcast: FloSports\n\nMen’s college hoc
+ key\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904483@sports-teams-calendar
+DTSTART:20261128T003000Z
+DTEND:20261128T030000Z
+SUMMARY:RIT vs Clarkson (ESPN+)
+LOCATION:Herb Brooks Arena\, Lake Placid\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey · Ad
+ irondack Winter Invitational\nhttps://www.espn.com/mens-college-hockey/sco
+ reboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904484@sports-teams-calendar
+DTSTART:20261128T210000Z
+DTEND:20261128T233000Z
+SUMMARY:RIT vs St. Lawrence (ESPN+)
+LOCATION:Herb Brooks Arena\, Lake Placid\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey · Ad
+ irondack Winter Invitational\nhttps://www.espn.com/mens-college-hockey/sco
+ reboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904485@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T023000Z
+SUMMARY:RIT @ Colgate (ESPN+)
+LOCATION:Class of 1965 Arena\, Hamilton\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904486@sports-teams-calendar
+DTSTART:20261206T000000Z
+DTEND:20261206T023000Z
+SUMMARY:RIT @ Cornell (ESPN+)
+LOCATION:Lynah Rink\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904468@sports-teams-calendar
+DTSTART:20261212T220500Z
+DTEND:20261213T003500Z
+SUMMARY:RIT vs Niagara (FloSports)
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nRIT broadcast: FloSports\n\nMen’s college hoc
+ key\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904488@sports-teams-calendar
+DTSTART:20270103T000000Z
+DTEND:20270103T023000Z
+SUMMARY:RIT @ New Hampshire (ESPN+)
+LOCATION:Whittemore Center\, Durham\, NH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904489@sports-teams-calendar
+DTSTART:20270109T000500Z
+DTEND:20270109T023500Z
+SUMMARY:RIT vs Robert Morris
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904490@sports-teams-calendar
+DTSTART:20270110T000500Z
+DTEND:20270110T023500Z
+SUMMARY:RIT vs Robert Morris
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904359@sports-teams-calendar
+DTSTART:20270116T020500Z
+DTEND:20270116T043500Z
+SUMMARY:RIT @ Air Force
+LOCATION:Cadet Ice Arena\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904360@sports-teams-calendar
+DTSTART:20270117T000500Z
+DTEND:20270117T023500Z
+SUMMARY:RIT @ Air Force
+LOCATION:Cadet Ice Arena\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904450@sports-teams-calendar
+DTSTART:20270123T000500Z
+DTEND:20270123T023500Z
+SUMMARY:RIT vs Holy Cross
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904451@sports-teams-calendar
+DTSTART:20270123T220500Z
+DTEND:20270124T003500Z
+SUMMARY:RIT vs Holy Cross
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904491@sports-teams-calendar
+DTSTART:20270130T000500Z
+DTEND:20270130T023500Z
+SUMMARY:RIT vs Army
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904492@sports-teams-calendar
+DTSTART:20270130T220500Z
+DTEND:20270131T003500Z
+SUMMARY:RIT vs Army
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904493@sports-teams-calendar
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:RIT @ Sacred Heart
+LOCATION:Martire Family Arena\, Fairfield\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904494@sports-teams-calendar
+DTSTART:20270206T220000Z
+DTEND:20270207T003000Z
+SUMMARY:RIT @ Sacred Heart
+LOCATION:Martire Family Arena\, Fairfield\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904397@sports-teams-calendar
+DTSTART:20270213T000500Z
+DTEND:20270213T023500Z
+SUMMARY:RIT vs Bentley
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904398@sports-teams-calendar
+DTSTART:20270214T000500Z
+DTEND:20270214T023500Z
+SUMMARY:RIT vs Bentley
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904495@sports-teams-calendar
+DTSTART:20270220T000500Z
+DTEND:20270220T023500Z
+SUMMARY:RIT @ Robert Morris
+LOCATION:Clearview Arena\, Moon Township\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904496@sports-teams-calendar
+DTSTART:20270221T000500Z
+DTEND:20270221T023500Z
+SUMMARY:RIT @ Robert Morris
+LOCATION:Clearview Arena\, Moon Township\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904475@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T023000Z
+SUMMARY:RIT @ Niagara
+LOCATION:Dwyer Arena\, Niagara University\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904430@sports-teams-calendar
+DTSTART:20270227T220500Z
+DTEND:20270228T003500Z
+SUMMARY:RIT vs Canisius
+LOCATION:Gene Polisseni Center\, Rochester\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,653 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aguilas de Mexicali
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850501@sports-teams-calendar
+DTSTART:20261101T230000Z
+DTEND:20261102T020000Z
+SUMMARY:Mexicali @ Navojoa (MLB.TV)
+LOCATION:Estadio de los Yaquis\, Cd. Obregon
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/8505
+ 01
+URL:https://www.milb.com/gameday/850501
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850495@sports-teams-calendar
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Mexicali @ Navojoa (MLB.TV)
+LOCATION:Estadio Manuel Ciclon Echeverria\, Navojoa\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nStart time not set yet\n\nW
+ inter Baseball · Mexican Pacific League · Doubleheader\, game 2\nhttps:/
+ /www.milb.com/gameday/850495
+URL:https://www.milb.com/gameday/850495
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850485@sports-teams-calendar
+DTSTART:20261104T033000Z
+DTEND:20261104T063000Z
+SUMMARY:Mexicali vs Mazatlan (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850485
+URL:https://www.milb.com/gameday/850485
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850471@sports-teams-calendar
+DTSTART:20261105T033000Z
+DTEND:20261105T063000Z
+SUMMARY:Mexicali vs Mazatlan (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850471
+URL:https://www.milb.com/gameday/850471
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850476@sports-teams-calendar
+DTSTART:20261106T033000Z
+DTEND:20261106T063000Z
+SUMMARY:Mexicali vs Mazatlan (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850476
+URL:https://www.milb.com/gameday/850476
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850477@sports-teams-calendar
+DTSTART:20261107T023000Z
+DTEND:20261107T053000Z
+SUMMARY:Mexicali @ Los Mochis (MLB.TV)
+LOCATION:Chevron Park\, Los Mochis\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850477
+URL:https://www.milb.com/gameday/850477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850455@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T040000Z
+SUMMARY:Mexicali @ Los Mochis (MLB.TV)
+LOCATION:Chevron Park\, Los Mochis\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850455
+URL:https://www.milb.com/gameday/850455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850461@sports-teams-calendar
+DTSTART:20261109T000000Z
+DTEND:20261109T030000Z
+SUMMARY:Mexicali @ Los Mochis (MLB.TV)
+LOCATION:Chevron Park\, Los Mochis\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850461
+URL:https://www.milb.com/gameday/850461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850464@sports-teams-calendar
+DTSTART:20261111T033000Z
+DTEND:20261111T063000Z
+SUMMARY:Mexicali vs Culiacan (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850464
+URL:https://www.milb.com/gameday/850464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850443@sports-teams-calendar
+DTSTART:20261112T033000Z
+DTEND:20261112T063000Z
+SUMMARY:Mexicali vs Culiacan (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850443
+URL:https://www.milb.com/gameday/850443
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850449@sports-teams-calendar
+DTSTART:20261113T033000Z
+DTEND:20261113T063000Z
+SUMMARY:Mexicali vs Culiacan (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850449
+URL:https://www.milb.com/gameday/850449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850441@sports-teams-calendar
+DTSTART:20261114T023000Z
+DTEND:20261114T053000Z
+SUMMARY:Mexicali @ Guasave (MLB.TV)
+LOCATION:Kuroda Park\, Guasave\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850441
+URL:https://www.milb.com/gameday/850441
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850427@sports-teams-calendar
+DTSTART:20261115T010000Z
+DTEND:20261115T040000Z
+SUMMARY:Mexicali @ Guasave (MLB.TV)
+LOCATION:Kuroda Park\, Guasave\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850427
+URL:https://www.milb.com/gameday/850427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850434@sports-teams-calendar
+DTSTART:20261116T000000Z
+DTEND:20261116T030000Z
+SUMMARY:Mexicali @ Guasave (MLB.TV)
+LOCATION:Kuroda Park\, Guasave\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850434
+URL:https://www.milb.com/gameday/850434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850439@sports-teams-calendar
+DTSTART:20261118T033000Z
+DTEND:20261118T063000Z
+SUMMARY:Mexicali vs Hermosillo (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850439
+URL:https://www.milb.com/gameday/850439
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850419@sports-teams-calendar
+DTSTART:20261119T033000Z
+DTEND:20261119T063000Z
+SUMMARY:Mexicali vs Hermosillo (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850419
+URL:https://www.milb.com/gameday/850419
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850422@sports-teams-calendar
+DTSTART:20261120T033000Z
+DTEND:20261120T063000Z
+SUMMARY:Mexicali vs Hermosillo (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850422
+URL:https://www.milb.com/gameday/850422
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850405@sports-teams-calendar
+DTSTART:20261122T010000Z
+DTEND:20261122T040000Z
+SUMMARY:Mexicali @ Obregon (MLB.TV)
+LOCATION:Estadio de los Yaquis\, Cd. Obregon
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/8504
+ 05
+URL:https://www.milb.com/gameday/850405
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850397@sports-teams-calendar
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Mexicali @ Obregon (MLB.TV)
+LOCATION:Estadio de los Yaquis\, Cd. Obregon
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nStart time not set yet\n\nW
+ inter Baseball · Mexican Pacific League · Doubleheader\, game 2\nhttps:/
+ /www.milb.com/gameday/850397
+URL:https://www.milb.com/gameday/850397
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850402@sports-teams-calendar
+DTSTART:20261123T001000Z
+DTEND:20261123T031000Z
+SUMMARY:Mexicali @ Obregon (MLB.TV)
+LOCATION:Estadio de los Yaquis\, Cd. Obregon
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850402
+URL:https://www.milb.com/gameday/850402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850409@sports-teams-calendar
+DTSTART:20261125T033000Z
+DTEND:20261125T063000Z
+SUMMARY:Mexicali vs Jalisco (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850409
+URL:https://www.milb.com/gameday/850409
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850390@sports-teams-calendar
+DTSTART:20261126T033000Z
+DTEND:20261126T063000Z
+SUMMARY:Mexicali vs Jalisco (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850390
+URL:https://www.milb.com/gameday/850390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850395@sports-teams-calendar
+DTSTART:20261127T033000Z
+DTEND:20261127T063000Z
+SUMMARY:Mexicali vs Jalisco (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850395
+URL:https://www.milb.com/gameday/850395
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850380@sports-teams-calendar
+DTSTART:20261128T023000Z
+DTEND:20261128T053000Z
+SUMMARY:Mexicali @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850380
+URL:https://www.milb.com/gameday/850380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850370@sports-teams-calendar
+DTSTART:20261129T010000Z
+DTEND:20261129T040000Z
+SUMMARY:Mexicali @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850370
+URL:https://www.milb.com/gameday/850370
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850367@sports-teams-calendar
+DTSTART:20261130T000000Z
+DTEND:20261130T030000Z
+SUMMARY:Mexicali @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850367
+URL:https://www.milb.com/gameday/850367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850362@sports-teams-calendar
+DTSTART:20261203T033000Z
+DTEND:20261203T063000Z
+SUMMARY:Mexicali vs Nayarit (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850362
+URL:https://www.milb.com/gameday/850362
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850359@sports-teams-calendar
+DTSTART:20261204T010000Z
+DTEND:20261204T040000Z
+SUMMARY:Mexicali vs Nayarit (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/8503
+ 59
+URL:https://www.milb.com/gameday/850359
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850353@sports-teams-calendar
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mexicali vs Nayarit (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nStart time not set yet\n\nW
+ inter Baseball · Mexican Pacific League · Doubleheader\, game 2\nhttps:/
+ /www.milb.com/gameday/850353
+URL:https://www.milb.com/gameday/850353
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850335@sports-teams-calendar
+DTSTART:20261205T033000Z
+DTEND:20261205T063000Z
+SUMMARY:Mexicali vs Navojoa (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850335
+URL:https://www.milb.com/gameday/850335
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850340@sports-teams-calendar
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Mexicali vs Navojoa (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850340
+URL:https://www.milb.com/gameday/850340
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850341@sports-teams-calendar
+DTSTART:20261206T230000Z
+DTEND:20261207T020000Z
+SUMMARY:Mexicali vs Navojoa (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850341
+URL:https://www.milb.com/gameday/850341
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850333@sports-teams-calendar
+DTSTART:20261209T023000Z
+DTEND:20261209T053000Z
+SUMMARY:Mexicali @ Mazatlan (MLB.TV)
+LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850333
+URL:https://www.milb.com/gameday/850333
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850327@sports-teams-calendar
+DTSTART:20261210T023000Z
+DTEND:20261210T053000Z
+SUMMARY:Mexicali @ Mazatlan (MLB.TV)
+LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850327
+URL:https://www.milb.com/gameday/850327
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850329@sports-teams-calendar
+DTSTART:20261211T023000Z
+DTEND:20261211T053000Z
+SUMMARY:Mexicali @ Mazatlan (MLB.TV)
+LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850329
+URL:https://www.milb.com/gameday/850329
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850319@sports-teams-calendar
+DTSTART:20261212T033000Z
+DTEND:20261212T063000Z
+SUMMARY:Mexicali vs Los Mochis (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850319
+URL:https://www.milb.com/gameday/850319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850313@sports-teams-calendar
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Mexicali vs Los Mochis (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850313
+URL:https://www.milb.com/gameday/850313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850310@sports-teams-calendar
+DTSTART:20261213T230000Z
+DTEND:20261214T020000Z
+SUMMARY:Mexicali vs Los Mochis (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850310
+URL:https://www.milb.com/gameday/850310
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850304@sports-teams-calendar
+DTSTART:20261216T020500Z
+DTEND:20261216T050500Z
+SUMMARY:Mexicali @ Culiacan (MLB.TV)
+LOCATION:Estadio Juan Ley Fong\, Culiacan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850304
+URL:https://www.milb.com/gameday/850304
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850296@sports-teams-calendar
+DTSTART:20261217T020500Z
+DTEND:20261217T050500Z
+SUMMARY:Mexicali @ Culiacan (MLB.TV)
+LOCATION:Estadio Juan Ley Fong\, Culiacan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850296
+URL:https://www.milb.com/gameday/850296
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850288@sports-teams-calendar
+DTSTART:20261218T020500Z
+DTEND:20261218T050500Z
+SUMMARY:Mexicali @ Culiacan (MLB.TV)
+LOCATION:Estadio Juan Ley Fong\, Culiacan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850288
+URL:https://www.milb.com/gameday/850288
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850290@sports-teams-calendar
+DTSTART:20261219T033000Z
+DTEND:20261219T063000Z
+SUMMARY:Mexicali vs Guasave (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850290
+URL:https://www.milb.com/gameday/850290
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850280@sports-teams-calendar
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:Mexicali vs Guasave (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850280
+URL:https://www.milb.com/gameday/850280
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850272@sports-teams-calendar
+DTSTART:20261220T230000Z
+DTEND:20261221T020000Z
+SUMMARY:Mexicali vs Guasave (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850272
+URL:https://www.milb.com/gameday/850272
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850287@sports-teams-calendar
+DTSTART:20261222T023000Z
+DTEND:20261222T053000Z
+SUMMARY:Mexicali @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850287
+URL:https://www.milb.com/gameday/850287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850263@sports-teams-calendar
+DTSTART:20261223T023000Z
+DTEND:20261223T053000Z
+SUMMARY:Mexicali @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850263
+URL:https://www.milb.com/gameday/850263
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850259@sports-teams-calendar
+DTSTART:20261224T023000Z
+DTEND:20261224T053000Z
+SUMMARY:Mexicali @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850259
+URL:https://www.milb.com/gameday/850259
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850257@sports-teams-calendar
+DTSTART:20261227T000000Z
+DTEND:20261227T030000Z
+SUMMARY:Mexicali vs Obregon (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/8502
+ 57
+URL:https://www.milb.com/gameday/850257
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850258@sports-teams-calendar
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Mexicali vs Obregon (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nStart time not set yet\n\nW
+ inter Baseball · Mexican Pacific League · Doubleheader\, game 2\nhttps:/
+ /www.milb.com/gameday/850258
+URL:https://www.milb.com/gameday/850258
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850255@sports-teams-calendar
+DTSTART:20261227T230000Z
+DTEND:20261228T020000Z
+SUMMARY:Mexicali vs Obregon (MLB.TV)
+LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850255
+URL:https://www.milb.com/gameday/850255
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850240@sports-teams-calendar
+DTSTART:20261229T013000Z
+DTEND:20261229T043000Z
+SUMMARY:Mexicali @ Jalisco (MLB.TV)
+LOCATION:Estadio Panamericano de los Charros\, Jalisco\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850240
+URL:https://www.milb.com/gameday/850240
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850245@sports-teams-calendar
+DTSTART:20261230T013000Z
+DTEND:20261230T043000Z
+SUMMARY:Mexicali @ Jalisco (MLB.TV)
+LOCATION:Estadio Panamericano de los Charros\, Jalisco\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850245
+URL:https://www.milb.com/gameday/850245
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-850246@sports-teams-calendar
+DTSTART:20261231T013000Z
+DTEND:20261231T043000Z
+SUMMARY:Mexicali @ Jalisco (MLB.TV)
+LOCATION:Estadio Panamericano de los Charros\, Jalisco\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
+ Pacific League\nhttps://www.milb.com/gameday/850246
+URL:https://www.milb.com/gameday/850246
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

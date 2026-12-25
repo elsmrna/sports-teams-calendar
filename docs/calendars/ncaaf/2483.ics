@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oregon Ducks football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858514@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Oregon @ Ohio State (CBS / Paramount+)
+LOCATION:Ohio Stadium\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 14/oregon-ohio-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858514/oregon-oh
+ io-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858523@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Oregon vs Michigan (FS1 / Fox One)
+LOCATION:Autzen Stadium\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858523/
+ michigan-oregon
+URL:https://www.espn.com/college-football/game/_/gameId/401858523/michigan-
+ oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858529@sports-teams-calendar
+DTSTART:20261121T010000Z
+DTEND:20261121T043000Z
+SUMMARY:Oregon @ Michigan St (Fox / Fox One)
+LOCATION:Spartan Stadium\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858529/
+ oregon-michigan-st
+URL:https://www.espn.com/college-football/game/_/gameId/401858529/oregon-mi
+ chigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858541@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T040000Z
+SUMMARY:Oregon vs Washington (NBC / Peacock)
+LOCATION:Autzen Stadium\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858541/
+ washington-oregon
+URL:https://www.espn.com/college-football/game/_/gameId/401858541/washingto
+ n-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874426@sports-teams-calendar
+DTSTART:20261230T020000Z
+DTEND:20261230T053000Z
+SUMMARY:Oregon vs Houston (ESPN / ESPN app)
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Valero Alamo Bowl\nhttps://www.espn.com/coll
+ ege-football/game/_/gameId/401874426/houston-oregon
+URL:https://www.espn.com/college-football/game/_/gameId/401874426/houston-o
+ regon
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

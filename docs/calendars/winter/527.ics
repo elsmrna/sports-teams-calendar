@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salt River Rafters
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867663@sports-teams-calendar
+DTSTART:20261103T013000Z
+DTEND:20261103T043000Z
+SUMMARY:Rafters vs Scorpions (MLB Video)
+LOCATION:Salt River Fields at Talking Stick\, Scottsdale\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nScorpions broadca
+ st: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.
+ com/gameday/867663
+URL:https://www.milb.com/gameday/867663
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867662@sports-teams-calendar
+DTSTART:20261103T203000Z
+DTEND:20261103T233000Z
+SUMMARY:Rafters @ Javelinas (MLB Video)
+LOCATION:Peoria Stadium\, Peoria\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nJavelinas broadca
+ st: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.
+ com/gameday/867662
+URL:https://www.milb.com/gameday/867662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867655@sports-teams-calendar
+DTSTART:20261105T013000Z
+DTEND:20261105T043000Z
+SUMMARY:Rafters @ Scorpions (MLB Video)
+LOCATION:Scottsdale Stadium\, Scottsdale\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nScorpions broadca
+ st: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.
+ com/gameday/867655
+URL:https://www.milb.com/gameday/867655
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867653@sports-teams-calendar
+DTSTART:20261106T013000Z
+DTEND:20261106T043000Z
+SUMMARY:Rafters @ Javelinas (MLB Video)
+LOCATION:Peoria Stadium\, Peoria\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nJavelinas broadca
+ st: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.
+ com/gameday/867653
+URL:https://www.milb.com/gameday/867653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867650@sports-teams-calendar
+DTSTART:20261107T013000Z
+DTEND:20261107T043000Z
+SUMMARY:Rafters @ Saguaros (MLB Video)
+LOCATION:Surprise Stadium\, Surprise\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nSaguaros broadcas
+ t: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.c
+ om/gameday/867650
+URL:https://www.milb.com/gameday/867650
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867637@sports-teams-calendar
+DTSTART:20261111T013000Z
+DTEND:20261111T043000Z
+SUMMARY:Rafters vs Javelinas (MLB Video)
+LOCATION:Salt River Fields at Talking Stick\, Scottsdale\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nJavelinas broadca
+ st: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.
+ com/gameday/867637
+URL:https://www.milb.com/gameday/867637
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867645@sports-teams-calendar
+DTSTART:20261111T203000Z
+DTEND:20261111T233000Z
+SUMMARY:Rafters @ Solar Sox (MLB Video)
+LOCATION:Sloan Park\, Mesa\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nSolar Sox broadca
+ st: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.milb.
+ com/gameday/867645
+URL:https://www.milb.com/gameday/867645
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867641@sports-teams-calendar
+DTSTART:20261113T013000Z
+DTEND:20261113T043000Z
+SUMMARY:Rafters vs Solar Sox (MLB Video)
+LOCATION:Sloan Park\, Mesa\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nSolar Sox broadca
+ st: MLB Video\n\nWinter Baseball · Playoffs · Arizona Fall League\nhttps
+ ://www.milb.com/gameday/867641
+URL:https://www.milb.com/gameday/867641
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867639@sports-teams-calendar
+DTSTART:20261114T013000Z
+DTEND:20261114T043000Z
+SUMMARY:Rafters @ Javelinas (MLB Video)
+LOCATION:Peoria Stadium\, Peoria\, AZ
+DESCRIPTION:WHERE TO WATCH\nRafters broadcast: MLB Video\nJavelinas broadca
+ st: MLB Video\n\nWinter Baseball · Playoffs · Arizona Fall League\nhttps
+ ://www.milb.com/gameday/867639
+URL:https://www.milb.com/gameday/867639
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bowling Green Falcons men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401910994@sports-teams-calendar
+DTSTART:20261102T230000Z
+DTEND:20261103T011500Z
+SUMMARY:Bowling Green @ Georgia St (ESPN+)
+LOCATION:GSU Convocation Center\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401910994/bowling-green-georgia-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401910994/bo
+ wling-green-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911010@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Bowling Green vs Cleveland St (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911010/cleve
+ land-st-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911010/cl
+ eveland-st-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911013@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T021500Z
+SUMMARY:Bowling Green vs Niagara (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911013/niaga
+ ra-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911013/ni
+ agara-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911018@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Bowling Green @ William & Mary
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401911018/bowling-green-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911018/bo
+ wling-green-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911022@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:Bowling Green vs N Illinois (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911022/n-ill
+ inois-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911022/n-
+ illinois-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911027@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T021500Z
+SUMMARY:Bowling Green vs Gardner-Webb (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911027/gardn
+ er-webb-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911027/ga
+ rdner-webb-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911030@sports-teams-calendar
+DTSTART:20261127T230000Z
+DTEND:20261128T011500Z
+SUMMARY:Bowling Green @ Indiana (Big Ten Network / Fox One)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401911030/bowling-green-indiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911030/bo
+ wling-green-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911035@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Bowling Green @ Kent State (ESPN+)
+LOCATION:M.A.C. Center\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911035/bowli
+ ng-green-kent-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911035/bo
+ wling-green-kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911040@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Bowling Green vs W Michigan (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911040/w-mic
+ higan-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911040/w-
+ michigan-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911055@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Bowling Green vs Miami OH (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911055/miami
+ -oh-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911055/mi
+ ami-oh-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911056@sports-teams-calendar
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+SUMMARY:Bowling Green @ Akron (ESPN+)
+LOCATION:James A. Rhodes Arena\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911056/bowli
+ ng-green-akron
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911056/bo
+ wling-green-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911061@sports-teams-calendar
+DTSTART:20261222T190000Z
+DTEND:20261222T211500Z
+SUMMARY:Bowling Green vs Cornerstone (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911061/corne
+ rstone-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911061/co
+ rnerstone-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911065@sports-teams-calendar
+DTSTART:20261229T230000Z
+DTEND:20261230T011500Z
+SUMMARY:Bowling Green vs Aquinas (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911065/aquin
+ as-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911065/aq
+ uinas-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911073@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Bowling Green vs Ohio (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911073/ohio-
+ bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911073/oh
+ io-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911080@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Bowling Green @ C Michigan (ESPN+)
+LOCATION:McGuirk Arena\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911080/bowli
+ ng-green-c-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911080/bo
+ wling-green-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911084@sports-teams-calendar
+DTSTART:20270109T203000Z
+DTEND:20270109T224500Z
+SUMMARY:Bowling Green @ E Michigan (ESPN+)
+LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911084/bowli
+ ng-green-e-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911084/bo
+ wling-green-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911091@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Bowling Green vs Ball State (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911091/ball-
+ state-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911091/ba
+ ll-state-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911093@sports-teams-calendar
+DTSTART:20270116T193000Z
+DTEND:20270116T214500Z
+SUMMARY:Bowling Green @ Buffalo (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911093/bowli
+ ng-green-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911093/bo
+ wling-green-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911104@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Bowling Green vs UMass
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11104/umass-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911104/um
+ ass-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911106@sports-teams-calendar
+DTSTART:20270123T000000Z
+DTEND:20270123T021500Z
+SUMMARY:Bowling Green vs Kent State
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11106/kent-state-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911106/ke
+ nt-state-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911114@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T021500Z
+SUMMARY:Bowling Green @ W Michigan (ESPN+)
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911114/bowli
+ ng-green-w-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911114/bo
+ wling-green-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911119@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:Bowling Green vs Toledo (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911119/toled
+ o-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911119/to
+ ledo-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911126@sports-teams-calendar
+DTSTART:20270203T000000Z
+DTEND:20270203T021500Z
+SUMMARY:Bowling Green @ Ball State
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11126/bowling-green-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911126/bo
+ wling-green-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911129@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Bowling Green @ Miami OH
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11129/bowling-green-miami-oh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911129/bo
+ wling-green-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911136@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:Bowling Green vs Buffalo
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11136/buffalo-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911136/bu
+ ffalo-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911144@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Bowling Green vs Akron
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11144/akron-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911144/ak
+ ron-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911151@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Bowling Green @ Toledo
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11151/bowling-green-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911151/bo
+ wling-green-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911158@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Bowling Green vs C Michigan
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11158/c-michigan-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911158/c-
+ michigan-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911162@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T011500Z
+SUMMARY:Bowling Green @ UMass
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11162/bowling-green-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911162/bo
+ wling-green-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911165@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:Bowling Green @ Ohio
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11165/bowling-green-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911165/bo
+ wling-green-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911172@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T021500Z
+SUMMARY:Bowling Green vs E Michigan
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11172/e-michigan-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911172/e-
+ michigan-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

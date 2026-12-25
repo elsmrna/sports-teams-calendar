@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nevada Wolf Pack women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917682@sports-teams-calendar
+DTSTART:20261103T030000Z
+DTEND:20261103T051500Z
+SUMMARY:Nevada @ LMU (ESPN+)
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917682/n
+ evada-lmu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917682/
+ nevada-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920265@sports-teams-calendar
+DTSTART:20261108T020000Z
+DTEND:20261108T041500Z
+SUMMARY:Nevada vs Sacramento St (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401920265/sac
+ ramento-st-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920265/
+ sacramento-st-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920266@sports-teams-calendar
+DTSTART:20261111T020000Z
+DTEND:20261111T041500Z
+SUMMARY:Nevada vs Jessup (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401920266/jes
+ sup-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920266/
+ jessup-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920267@sports-teams-calendar
+DTSTART:20261114T210000Z
+DTEND:20261114T231500Z
+SUMMARY:Nevada @ Utah Valley (ESPN+)
+LOCATION:UCCU Center\, Orem\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920267/n
+ evada-utah-valley
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920267/
+ nevada-utah-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920268@sports-teams-calendar
+DTSTART:20261117T190000Z
+DTEND:20261117T211500Z
+SUMMARY:Nevada vs Pepperdine (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401920268/pep
+ perdine-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920268/
+ pepperdine-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920269@sports-teams-calendar
+DTSTART:20261121T020000Z
+DTEND:20261121T041500Z
+SUMMARY:Nevada vs Idaho (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401920269/ida
+ ho-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920269/
+ idaho-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920270@sports-teams-calendar
+DTSTART:20261128T020000Z
+DTEND:20261128T041500Z
+SUMMARY:Nevada vs New Mexico St (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball 
+ · Nugget Classic\nhttps://www.espn.com/womens-college-basketball/game/_/g
+ ameId/401920270/new-mexico-st-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920270/
+ new-mexico-st-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920271@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T231500Z
+SUMMARY:Nevada vs Troy (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball 
+ · Nugget Classic\nhttps://www.espn.com/womens-college-basketball/game/_/g
+ ameId/401920271/troy-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920271/
+ troy-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401903560@sports-teams-calendar
+DTSTART:20261202T020000Z
+DTEND:20261202T041500Z
+SUMMARY:Nevada vs Washington St (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401903560/was
+ hington-st-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401903560/
+ washington-st-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920272@sports-teams-calendar
+DTSTART:20261206T200000Z
+DTEND:20261206T221500Z
+SUMMARY:Nevada @ Texas St (YouTube)
+LOCATION:Strahan Arena at the University Events Center\, San Marcos\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
+ ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920272
+ /nevada-texas-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920272/
+ nevada-texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920273@sports-teams-calendar
+DTSTART:20261210T010000Z
+DTEND:20261210T031500Z
+SUMMARY:Nevada @ Denver (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920273/n
+ evada-denver
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920273/
+ nevada-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917750@sports-teams-calendar
+DTSTART:20261212T210000Z
+DTEND:20261212T231500Z
+SUMMARY:Nevada vs Saint Mary's (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401917750/sai
+ nt-marys-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917750/
+ saint-marys-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917759@sports-teams-calendar
+DTSTART:20261219T010000Z
+DTEND:20261219T031500Z
+SUMMARY:Nevada @ Pacific (ESPN+)
+LOCATION:Alex G. Spanos Center\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917759/n
+ evada-pacific
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917759/
+ nevada-pacific
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917771@sports-teams-calendar
+DTSTART:20261222T220000Z
+DTEND:20261223T001500Z
+SUMMARY:Nevada vs LMU (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401917771/lmu
+ -nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917771/
+ lmu-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928070@sports-teams-calendar
+DTSTART:20261231T040000Z
+DTEND:20261231T061500Z
+SUMMARY:Nevada @ Hawai'i (MW+)
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401928070/nev
+ ada-hawaii
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928070/
+ nevada-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928450@sports-teams-calendar
+DTSTART:20270102T220000Z
+DTEND:20270103T001500Z
+SUMMARY:Nevada vs Wyoming (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401928450/wyo
+ ming-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928450/
+ wyoming-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930165@sports-teams-calendar
+DTSTART:20270107T020000Z
+DTEND:20270107T041500Z
+SUMMARY:Nevada vs Air Force
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401930165/air-force-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930165/
+ air-force-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928440@sports-teams-calendar
+DTSTART:20270111T030000Z
+DTEND:20270111T051500Z
+SUMMARY:Nevada @ New Mexico
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928440/nevada-new-mexico
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928440/
+ nevada-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929249@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T041500Z
+SUMMARY:Nevada vs San José St
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401929249/san-jose-st-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929249/
+ san-jose-st-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928094@sports-teams-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T231500Z
+SUMMARY:Nevada @ UTEP
+LOCATION:Don Haskins Center\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928094/nevada-utep
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928094/
+ nevada-utep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930167@sports-teams-calendar
+DTSTART:20270121T013000Z
+DTEND:20270121T034500Z
+SUMMARY:Nevada @ Air Force
+LOCATION:Clune Arena\, Colorado Springs\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401930167/nevada-air-force
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930167/
+ nevada-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930168@sports-teams-calendar
+DTSTART:20270124T210000Z
+DTEND:20270124T231500Z
+SUMMARY:Nevada vs UNLV (The CW)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nWomen’s college basketbal
+ l\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401930168/
+ unlv-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930168/
+ unlv-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928034@sports-teams-calendar
+DTSTART:20270128T020000Z
+DTEND:20270128T041500Z
+SUMMARY:Nevada vs Grand Canyon
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928034/grand-canyon-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928034/
+ grand-canyon-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928098@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T231500Z
+SUMMARY:Nevada vs UTEP
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928098/utep-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928098/
+ utep-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928454@sports-teams-calendar
+DTSTART:20270204T013000Z
+DTEND:20270204T034500Z
+SUMMARY:Nevada @ Wyoming
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928454/nevada-wyoming
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928454/
+ nevada-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929251@sports-teams-calendar
+DTSTART:20270206T220000Z
+DTEND:20270207T001500Z
+SUMMARY:Nevada @ San José St
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401929251/nevada-san-jose-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929251/
+ nevada-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920485@sports-teams-calendar
+DTSTART:20270213T220000Z
+DTEND:20270214T001500Z
+SUMMARY:Nevada vs UC Davis
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401920485/uc-davis-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920485/
+ uc-davis-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928039@sports-teams-calendar
+DTSTART:20270218T020000Z
+DTEND:20270218T041500Z
+SUMMARY:Nevada @ Grand Canyon
+LOCATION:Global Credit Union Arena\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928039/nevada-grand-canyon
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928039/
+ nevada-grand-canyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928080@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Nevada vs Hawai'i
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928080/hawaii-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928080/
+ hawaii-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928447@sports-teams-calendar
+DTSTART:20270224T220000Z
+DTEND:20270225T001500Z
+SUMMARY:Nevada vs New Mexico
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401928447/new-mexico-nevada
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928447/
+ new-mexico-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930160@sports-teams-calendar
+DTSTART:20270227T220000Z
+DTEND:20270228T001500Z
+SUMMARY:Nevada @ UNLV
+LOCATION:The Pavilion\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401930160/nevada-unlv
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930160/
+ nevada-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920490@sports-teams-calendar
+DTSTART:20270303T020000Z
+DTEND:20270303T041500Z
+SUMMARY:Nevada @ UC Davis
+LOCATION:University Credit Union Center\, Davis\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401920490/nevada-uc-davis
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920490/
+ nevada-uc-davis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

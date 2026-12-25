@@ -1,0 +1,416 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Harvard Crimson women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913855@sports-teams-calendar
+DTSTART:20261102T230000Z
+DTEND:20261103T011500Z
+SUMMARY:Harvard @ Minnesota (B1G+)
+LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
+ , MN
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913855/ha
+ rvard-minnesota
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913855/
+ harvard-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401906032@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Harvard vs Boston College (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401906032/b
+ oston-college-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906032/
+ boston-college-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913856@sports-teams-calendar
+DTSTART:20261109T230000Z
+DTEND:20261110T011500Z
+SUMMARY:Harvard @ Holy Cross (ESPN+)
+LOCATION:Hart Center Arena\, Worcester\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nHoly Cross broadcast: Patriot 
+ League TV\n\nWomen’s college basketball\nhttps://www.espn.com/womens-col
+ lege-basketball/game/_/gameId/401913856/harvard-holy-cross
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913856/
+ harvard-holy-cross
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913857@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:Harvard vs UMass (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913857/u
+ mass-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913857/
+ umass-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913858@sports-teams-calendar
+DTSTART:20261115T190000Z
+DTEND:20261115T211500Z
+SUMMARY:Harvard vs Michigan St (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913858/m
+ ichigan-st-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913858/
+ michigan-st-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913859@sports-teams-calendar
+DTSTART:20261118T220000Z
+DTEND:20261119T001500Z
+SUMMARY:Harvard vs Syracuse (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913859/s
+ yracuse-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913859/
+ syracuse-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913860@sports-teams-calendar
+DTSTART:20261121T013000Z
+DTEND:20261121T034500Z
+SUMMARY:Harvard @ Colorado St (YouTube)
+LOCATION:Moby Arena\, Fort Collins\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
+ ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913860
+ /harvard-colorado-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913860/
+ harvard-colorado-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913861@sports-teams-calendar
+DTSTART:20261122T210000Z
+DTEND:20261122T231500Z
+SUMMARY:Harvard @ Wyoming (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401913861/har
+ vard-wyoming
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913861/
+ harvard-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913862@sports-teams-calendar
+DTSTART:20261125T170000Z
+DTEND:20261125T191500Z
+SUMMARY:Harvard vs Illinois St (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913862/i
+ llinois-st-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913862/
+ illinois-st-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913750@sports-teams-calendar
+DTSTART:20261128T233000Z
+DTEND:20261129T014500Z
+SUMMARY:Harvard vs Pitt (LehighSports.com)
+LOCATION:Stabler Arena\, Bethlehem\, PA
+DESCRIPTION:WHERE TO WATCH\nHarvard broadcast: LehighSports.com\n\nWomen’
+ s college basketball · Christmas City Classic\nhttps://www.espn.com/women
+ s-college-basketball/game/_/gameId/401913750/pitt-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913750/
+ pitt-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929638@sports-teams-calendar
+DTSTART:20261129T220000Z
+DTEND:20261130T001500Z
+SUMMARY:Harvard @ Lehigh
+LOCATION:Stabler Arena\, Bethlehem\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · Christmas City Classic\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401929638/harvard-lehigh
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929638/
+ harvard-lehigh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401907170@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T021500Z
+SUMMARY:Harvard @ West Virginia (ESPN+)
+LOCATION:Hope Coliseum\, Morgantown\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401907170/h
+ arvard-west-virginia
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401907170/
+ harvard-west-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913924@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T201500Z
+SUMMARY:Harvard @ Marshall (ESPN+)
+LOCATION:Cam Henderson Center\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913924/h
+ arvard-marshall
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913924/
+ harvard-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913925@sports-teams-calendar
+DTSTART:20261220T170000Z
+DTEND:20261220T191500Z
+SUMMARY:Harvard vs UC Davis (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913925/u
+ c-davis-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913925/
+ uc-davis-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913926@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T031500Z
+SUMMARY:Harvard @ Texas (SEC Network+ / ESPN app)
+LOCATION:Moody Center\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401913926/harvard-texas
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913926/
+ harvard-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913927@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Harvard vs Dartmouth (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913927/d
+ artmouth-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913927/
+ dartmouth-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913928@sports-teams-calendar
+DTSTART:20270109T000000Z
+DTEND:20270109T021500Z
+SUMMARY:Harvard @ Columbia (ESPN+)
+LOCATION:Levien Gymnasium\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913928/h
+ arvard-columbia
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913928/
+ harvard-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913929@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Harvard vs Princeton (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913929/p
+ rinceton-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913929/
+ princeton-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913930@sports-teams-calendar
+DTSTART:20270118T190000Z
+DTEND:20270118T211500Z
+SUMMARY:Harvard vs Penn (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913930/p
+ enn-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913930/
+ penn-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913931@sports-teams-calendar
+DTSTART:20270123T210000Z
+DTEND:20270123T231500Z
+SUMMARY:Harvard vs Cornell (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913931/c
+ ornell-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913931/
+ cornell-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911674@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T021500Z
+SUMMARY:Harvard @ Brown (ESPN+)
+LOCATION:Pizzitola Sports Center\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911674/h
+ arvard-brown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911674/
+ harvard-brown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913932@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:Harvard @ Yale (ESPN+)
+LOCATION:John J. Lee Amphitheater\, New Haven\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913932/h
+ arvard-yale
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913932/
+ harvard-yale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913933@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:Harvard @ Dartmouth
+LOCATION:Leede Arena\, Hanover\, NH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913933/harvard-dartmouth
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913933/
+ harvard-dartmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911677@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T021500Z
+SUMMARY:Harvard vs Brown
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401911677/brown-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911677/
+ brown-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913934@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T011500Z
+SUMMARY:Harvard vs Yale
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913934/yale-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913934/
+ yale-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913935@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Harvard @ Cornell
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401913935/harvard-cornell
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913935/
+ harvard-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913936@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T021500Z
+SUMMARY:Harvard @ Princeton
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913936/harvard-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913936/
+ harvard-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913937@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T231500Z
+SUMMARY:Harvard @ Penn
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913937/harvard-penn
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913937/
+ harvard-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913938@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Harvard vs Columbia
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913938/columbia-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913938/
+ columbia-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Central Michigan Chippewas football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866456@sports-teams-calendar
+DTSTART:20261105T003000Z
+DTEND:20261105T040000Z
+SUMMARY:C Michigan vs E Michigan (ESPN2 / ESPN app)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 56/c-michigan-e-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866456/c-michiga
+ n-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866462@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T040000Z
+SUMMARY:C Michigan vs Sacramento St (ESPNU / ESPN app)
+LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 62/sacramento-st-c-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866462/sacrament
+ o-st-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866469@sports-teams-calendar
+DTSTART:20261119T003000Z
+DTEND:20261119T040000Z
+SUMMARY:C Michigan @ Buffalo (ESPNU / ESPN app)
+LOCATION:Broadview Stadium\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 69/c-michigan-buffalo
+URL:https://www.espn.com/college-football/game/_/gameId/401866469/c-michiga
+ n-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866474@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:C Michigan @ Ball State (CBS Sports Network)
+LOCATION:Scheumann Stadium\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866474/c-michiga
+ n-ball-state
+URL:https://www.espn.com/college-football/game/_/gameId/401866474/c-michiga
+ n-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874420@sports-teams-calendar
+DTSTART:20261226T223000Z
+DTEND:20261227T020000Z
+SUMMARY:C Michigan vs Marshall (ESPN / ESPN app)
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · 68 Ventures Bowl\nhttps://www.espn.com/colle
+ ge-football/game/_/gameId/401874420/marshall-c-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401874420/marshall-
+ c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San José State Spartans men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911469@sports-teams-calendar
+DTSTART:20261102T200000Z
+DTEND:20261102T221500Z
+SUMMARY:San José St vs UTSA (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911469/utsa-sa
+ n-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911469/ut
+ sa-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911470@sports-teams-calendar
+DTSTART:20261108T030000Z
+DTEND:20261108T051500Z
+SUMMARY:San José St @ UC Irvine (ESPN+)
+LOCATION:Bren Events Center\, Irvine\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911470/san-j
+ ose-st-uc-irvine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911470/sa
+ n-jose-st-uc-irvine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911471@sports-teams-calendar
+DTSTART:20261113T030000Z
+DTEND:20261113T051500Z
+SUMMARY:San José St vs UC Riverside (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911471/uc-rive
+ rside-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911471/uc
+ -riverside-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911472@sports-teams-calendar
+DTSTART:20261116T020000Z
+DTEND:20261116T041500Z
+SUMMARY:San José St vs Alabama St (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911472/alabama
+ -st-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911472/al
+ abama-st-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911473@sports-teams-calendar
+DTSTART:20261119T020000Z
+DTEND:20261119T041500Z
+SUMMARY:San José St vs Fresno St (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911473/fresno-
+ st-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911473/fr
+ esno-st-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911233@sports-teams-calendar
+DTSTART:20261123T045900Z
+DTEND:20261123T071400Z
+SUMMARY:San José St vs Loyola Chicago (FloSports)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nSan José St broadcast: FloSports\n\nMen’s co
+ llege basketball · Acrisure Series\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911233/loyola-chicago-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911233/lo
+ yola-chicago-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921664@sports-teams-calendar
+DTSTART:20261124T045900Z
+DTEND:20261124T071400Z
+SUMMARY:San José St vs UC San Diego
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball · Acrisure Series - Third Place Game\nhttps://www.espn.com/mens
+ -college-basketball/game/_/gameId/401921664/san-jose-st-uc-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921664/sa
+ n-jose-st-uc-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920436@sports-teams-calendar
+DTSTART:20261128T210000Z
+DTEND:20261128T231500Z
+SUMMARY:San José St @ Utah Valley (ESPN+)
+LOCATION:UCCU Center\, Orem\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920436/san-j
+ ose-st-utah-valley
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920436/sa
+ n-jose-st-utah-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911474@sports-teams-calendar
+DTSTART:20261206T020000Z
+DTEND:20261206T041500Z
+SUMMARY:San José St vs Seattle U (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911474/seattle
+ -u-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911474/se
+ attle-u-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911475@sports-teams-calendar
+DTSTART:20261209T030000Z
+DTEND:20261209T051500Z
+SUMMARY:San José St vs Long Beach St (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911475/long-be
+ ach-st-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911475/lo
+ ng-beach-st-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911476@sports-teams-calendar
+DTSTART:20261213T020000Z
+DTEND:20261213T041500Z
+SUMMARY:San José St vs Southern Utah (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911476/souther
+ n-utah-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911476/so
+ uthern-utah-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911477@sports-teams-calendar
+DTSTART:20261219T030000Z
+DTEND:20261219T051500Z
+SUMMARY:San José St @ Stanford (ACC Network Extra / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911477/san-jose-st-stanford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911477/sa
+ n-jose-st-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911478@sports-teams-calendar
+DTSTART:20261223T003000Z
+DTEND:20261223T024500Z
+SUMMARY:San José St vs UC San Diego (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911478/uc-san-
+ diego-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911478/uc
+ -san-diego-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911479@sports-teams-calendar
+DTSTART:20261230T003000Z
+DTEND:20261230T024500Z
+SUMMARY:San José St vs Lincoln (CA) (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911479/lincoln
+ -ca-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911479/li
+ ncoln-ca-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911422@sports-teams-calendar
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:San José St vs Hawai'i (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nStart time not set yet\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401911422/hawaii-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911422/ha
+ waii-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911480@sports-teams-calendar
+DTSTART:20270106T013000Z
+DTEND:20270106T034500Z
+SUMMARY:San José St @ Air Force (MW+)
+LOCATION:Clune Arena\, Colorado Springs\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911480/san-jos
+ e-st-air-force
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911480/sa
+ n-jose-st-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911481@sports-teams-calendar
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:San José St vs UNLV
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911481/unlv-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911481/un
+ lv-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911404@sports-teams-calendar
+DTSTART:20270114T040000Z
+DTEND:20270114T061500Z
+SUMMARY:San José St vs Grand Canyon
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11404/grand-canyon-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911404/gr
+ and-canyon-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911482@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:San José St @ UC Davis
+LOCATION:University Credit Union Center\, Davis\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11482/san-jose-st-uc-davis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911482/sa
+ n-jose-st-uc-davis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911483@sports-teams-calendar
+DTSTART:20270121T040000Z
+DTEND:20270121T061500Z
+SUMMARY:San José St @ New Mexico
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11483/san-jose-st-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911483/sa
+ n-jose-st-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911442@sports-teams-calendar
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:San José St vs Nevada
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911442/nevada-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911442/ne
+ vada-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911484@sports-teams-calendar
+DTSTART:20270131T020000Z
+DTEND:20270131T041500Z
+SUMMARY:San José St @ UTEP
+LOCATION:Don Haskins Center\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11484/san-jose-st-utep
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911484/sa
+ n-jose-st-utep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911485@sports-teams-calendar
+DTSTART:20270203T030000Z
+DTEND:20270203T051500Z
+SUMMARY:San José St vs New Mexico
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11485/new-mexico-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911485/ne
+ w-mexico-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911486@sports-teams-calendar
+DTSTART:20270206T230000Z
+DTEND:20270207T011500Z
+SUMMARY:San José St @ UNLV
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11486/san-jose-st-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911486/sa
+ n-jose-st-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911487@sports-teams-calendar
+DTSTART:20270210T033000Z
+DTEND:20270210T054500Z
+SUMMARY:San José St vs UC Davis
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11487/uc-davis-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911487/uc
+ -davis-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911488@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:San José St vs Air Force
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911488/air-force-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911488/ai
+ r-force-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911433@sports-teams-calendar
+DTSTART:20270217T045900Z
+DTEND:20270217T071400Z
+SUMMARY:San José St @ Hawai'i
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11433/san-jose-st-hawaii
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911433/sa
+ n-jose-st-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911489@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:San José St vs Wyoming
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911489/wyoming-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911489/wy
+ oming-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911448@sports-teams-calendar
+DTSTART:20270224T030000Z
+DTEND:20270224T051500Z
+SUMMARY:San José St @ Nevada
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11448/san-jose-st-nevada
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911448/sa
+ n-jose-st-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911371@sports-teams-calendar
+DTSTART:20270227T040000Z
+DTEND:20270227T061500Z
+SUMMARY:San José St @ Grand Canyon
+LOCATION:Global Credit Union Arena\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11371/san-jose-st-grand-canyon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911371/sa
+ n-jose-st-grand-canyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911490@sports-teams-calendar
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:San José St vs UTEP
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911490/utep-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911490/ut
+ ep-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911491@sports-teams-calendar
+DTSTART:20270306T040000Z
+DTEND:20270306T061500Z
+SUMMARY:San José St @ Wyoming
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11491/san-jose-st-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911491/sa
+ n-jose-st-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

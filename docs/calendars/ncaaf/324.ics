@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coastal Carolina Chanticleers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869945@sports-teams-calendar
+DTSTART:20261107T180000Z
+DTEND:20261107T213000Z
+SUMMARY:Coastal vs Old Dominion (ESPN+)
+LOCATION:Brooks Stadium (SC)\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869945/old-dominion-coastal
+URL:https://www.espn.com/college-football/game/_/gameId/401869945/old-domin
+ ion-coastal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869937@sports-teams-calendar
+DTSTART:20261114T180000Z
+DTEND:20261114T213000Z
+SUMMARY:Coastal vs Arkansas St (ESPN+)
+LOCATION:Brooks Stadium (SC)\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869937/arkansas-st-coastal
+URL:https://www.espn.com/college-football/game/_/gameId/401869937/arkansas-
+ st-coastal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869946@sports-teams-calendar
+DTSTART:20261121T200000Z
+DTEND:20261121T233000Z
+SUMMARY:Coastal @ Louisiana (ESPN+)
+LOCATION:Our Lady of Lourdes Stadium\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869946/coastal-louisiana
+URL:https://www.espn.com/college-football/game/_/gameId/401869946/coastal-l
+ ouisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869947@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Coastal @ James Madison (ESPN+)
+LOCATION:Bridgeforth Stadium\, Harrisonburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869947/coastal-james-madison
+URL:https://www.espn.com/college-football/game/_/gameId/401869947/coastal-j
+ ames-madison
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Virginia Tech Hokies football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858288@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T033000Z
+SUMMARY:Virginia Tech @ SMU (ESPN / ESPN app)
+LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185828
+ 8/virginia-tech-smu
+URL:https://www.espn.com/college-football/game/_/gameId/401858288/virginia-
+ tech-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858299@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:Virginia Tech vs Stanford (ACC Network / ESPN app)
+LOCATION:Lane Stadium\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858299/stanford-virginia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401858299/stanford-
+ virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858302@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T033000Z
+SUMMARY:Virginia Tech @ Miami (ESPN / ESPN app)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858302/virginia-tech-miami
+URL:https://www.espn.com/college-football/game/_/gameId/401858302/virginia-
+ tech-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858317@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T233000Z
+SUMMARY:Virginia Tech vs Virginia (The CW)
+LOCATION:Lane Stadium\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858317/virginia-virginia-tec
+ h
+URL:https://www.espn.com/college-football/game/_/gameId/401858317/virginia-
+ virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874423@sports-teams-calendar
+DTSTART:20261228T190000Z
+DTEND:20261228T223000Z
+SUMMARY:Virginia Tech vs Army (ESPN / ESPN app)
+LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Freedom Mortgage Military Bowl\nhttps://www.
+ espn.com/college-football/game/_/gameId/401874423/army-virginia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401874423/army-virg
+ inia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,404 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guadalajara
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876902@sports-teams-calendar
+DTSTART:20261109T021000Z
+DTEND:20261109T041000Z
+SUMMARY:Guadalajara @ León
+LOCATION:Estadio León\, León de los Aldamas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876902/guadalajara-leon
+URL:https://www.espn.com/soccer/match/_/gameId/401876902/guadalajara-leon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401877047@sports-teams-calendar
+DTSTART:20261122T230700Z
+DTEND:20261123T010700Z
+SUMMARY:Guadalajara vs Cruz Azul
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931982@sports-teams-calendar
+DTSTART:20261127T010000Z
+DTEND:20261127T030000Z
+SUMMARY:Guadalajara @ Pachuca
+LOCATION:Estadio Hidalgo\, Pachuca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931982/guadalajara-pachuc
+ a
+URL:https://www.espn.com/soccer/match/_/gameId/401931982/guadalajara-pachuc
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931983@sports-teams-calendar
+DTSTART:20261130T010700Z
+DTEND:20261130T030700Z
+SUMMARY:Guadalajara vs Pachuca
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Guadalajara win 5-3 on aggregate\nhttps://www.espn.com/soccer/match/_/
+ gameId/401931983/pachuca-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401931983/pachuca-guadalajar
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931999@sports-teams-calendar
+DTSTART:20261204T030000Z
+DTEND:20261204T050000Z
+SUMMARY:Guadalajara @ Monterrey
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931999/guadalajara-monter
+ rey
+URL:https://www.espn.com/soccer/match/_/gameId/401931999/guadalajara-monter
+ rey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931987@sports-teams-calendar
+DTSTART:20261207T020700Z
+DTEND:20261207T040700Z
+SUMMARY:Guadalajara vs Monterrey
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Tied on aggregate - MTY win on away goals\nhttps://www.espn.com/soccer
+ /match/_/gameId/401931987/monterrey-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401931987/monterrey-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401938871@sports-teams-calendar
+DTSTART:20261211T020000Z
+DTEND:20261211T040000Z
+SUMMARY:Guadalajara @ Cruz Azul
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401938871/guadalajara-cruz-a
+ zul
+URL:https://www.espn.com/soccer/match/_/gameId/401938871/guadalajara-cruz-a
+ zul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401938872@sports-teams-calendar
+DTSTART:20261214T020700Z
+DTEND:20261214T040700Z
+SUMMARY:Guadalajara vs Cruz Azul (Telemundo)
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nNational: Telemundo\n\nLiga MX · 2nd Leg - Tie
+ d on aggregate - CAZ win 5-4 on penalties\nhttps://www.espn.com/soccer/mat
+ ch/_/gameId/401938872/cruz-azul-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401938872/cruz-azul-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944125@sports-teams-calendar
+DTSTART:20270110T030000Z
+DTEND:20270110T050000Z
+SUMMARY:Guadalajara @ Tijuana
+LOCATION:Estadio Caliente\, Tijuana
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944125/guadalajara-tijuana
+URL:https://www.espn.com/soccer/match/_/gameId/401944125/guadalajara-tijuan
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944088@sports-teams-calendar
+DTSTART:20270116T230700Z
+DTEND:20270117T010700Z
+SUMMARY:Guadalajara vs Atl. San Luis
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944088/atletico-de-san-luis-guadalaj
+ ara
+URL:https://www.espn.com/soccer/match/_/gameId/401944088/atletico-de-san-lu
+ is-guadalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944062@sports-teams-calendar
+DTSTART:20270124T030000Z
+DTEND:20270124T050000Z
+SUMMARY:Guadalajara @ Tigres
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944062/guadalajara-tigres-uanl
+URL:https://www.espn.com/soccer/match/_/gameId/401944062/guadalajara-tigres
+ -uanl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944066@sports-teams-calendar
+DTSTART:20270130T230000Z
+DTEND:20270131T010000Z
+SUMMARY:Guadalajara vs Puebla
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944066/puebla-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944066/puebla-guadalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401950285@sports-teams-calendar
+DTSTART:20270203T020000Z
+DTEND:20270203T040000Z
+SUMMARY:Guadalajara @ Saprissa
+LOCATION:Estadio Ricardo Saprissa\, Estadio Nacional de Costa Rica
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · Concac
+ af Champions Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1950285/guadalajara-saprissa
+URL:https://www.espn.com/soccer/match/_/gameId/401950285/guadalajara-sapris
+ sa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944094@sports-teams-calendar
+DTSTART:20270206T230000Z
+DTEND:20270207T010000Z
+SUMMARY:Guadalajara vs Pachuca
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944094/pachuca-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944094/pachuca-guadalajar
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401950264@sports-teams-calendar
+DTSTART:20270210T030000Z
+DTEND:20270210T050000Z
+SUMMARY:Guadalajara vs Saprissa
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · Concac
+ af Champions Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/socc
+ er/match/_/gameId/401950264/saprissa-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401950264/saprissa-guadalaja
+ ra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944100@sports-teams-calendar
+DTSTART:20270213T030000Z
+DTEND:20270213T050000Z
+SUMMARY:Guadalajara @ Juárez
+LOCATION:Estadio Olímpico Benito Juárez\, Ciudad Juárez
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944100/guadalajara-fc-juarez
+URL:https://www.espn.com/soccer/match/_/gameId/401944100/guadalajara-fc-jua
+ rez
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944110@sports-teams-calendar
+DTSTART:20270220T230000Z
+DTEND:20270221T010000Z
+SUMMARY:Guadalajara vs Santos
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944110/santos-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944110/santos-guadalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944317@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T010000Z
+SUMMARY:Guadalajara @ Queretaro
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944317/guadalajara-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944317/guadalajara-queret
+ aro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944351@sports-teams-calendar
+DTSTART:20270306T230000Z
+DTEND:20270307T010000Z
+SUMMARY:Guadalajara vs León
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944351/leon-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944351/leon-guadalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944323@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T050000Z
+SUMMARY:Guadalajara @ Cruz Azul
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944323/guadalajara-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944323/guadalajara-cruz-a
+ zul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944124@sports-teams-calendar
+DTSTART:20270321T030000Z
+DTEND:20270321T050000Z
+SUMMARY:Guadalajara vs Atlas
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944124/atlas-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944124/atlas-guadalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944337@sports-teams-calendar
+DTSTART:20270404T010000Z
+DTEND:20270404T030000Z
+SUMMARY:Guadalajara @ Toluca
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944337/guadalajara-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944337/guadalajara-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944119@sports-teams-calendar
+DTSTART:20270411T030000Z
+DTEND:20270411T050000Z
+SUMMARY:Guadalajara vs América
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944119/america-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944119/america-guadalajar
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944093@sports-teams-calendar
+DTSTART:20270418T010000Z
+DTEND:20270418T030000Z
+SUMMARY:Guadalajara @ UNAM
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944093/guadalajara-pumas-unam
+URL:https://www.espn.com/soccer/match/_/gameId/401944093/guadalajara-pumas-
+ unam
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944363@sports-teams-calendar
+DTSTART:20270424T030000Z
+DTEND:20270424T050000Z
+SUMMARY:Guadalajara @ Atlante
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944363/guadalajara-atlante
+URL:https://www.espn.com/soccer/match/_/gameId/401944363/guadalajara-atlant
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944147@sports-teams-calendar
+DTSTART:20270502T230000Z
+DTEND:20270503T010000Z
+SUMMARY:Guadalajara vs Monterrey
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944147/monterrey-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944147/monterrey-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944137@sports-teams-calendar
+DTSTART:20270510T010000Z
+DTEND:20270510T030000Z
+SUMMARY:Guadalajara @ Necaxa
+LOCATION:Estadio Victoria\, Aguascalientes
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944137/guadalajara-necaxa
+URL:https://www.espn.com/soccer/match/_/gameId/401944137/guadalajara-necaxa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941664@sports-teams-calendar
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Guadalajara vs Orlando
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941664/orlando-city-sc-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401941664/orlando-city-sc-gu
+ adalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941647@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Guadalajara vs Chicago
+LOCATION:Soldier Field\, Chicago\, Illinois
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941647/chicago-fire-fc-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401941647/chicago-fire-fc-gu
+ adalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941628@sports-teams-calendar
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Guadalajara vs New England
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941628/new-england-revolution-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401941628/new-england-revolu
+ tion-guadalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

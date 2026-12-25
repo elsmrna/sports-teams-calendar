@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BYU Cougars football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856849@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:BYU @ Utah (ABC / ESPN app)
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856849
+ /byu-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401856849/byu-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856858@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:BYU vs Baylor (Fox / Fox One)
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856858/
+ baylor-byu
+URL:https://www.espn.com/college-football/game/_/gameId/401856858/baylor-by
+ u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856866@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:BYU @ Kansas (ABC / ESPN app)
+LOCATION:David Booth Kansas Memorial Stadium\, Lawrence\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856866
+ /byu-kansas
+URL:https://www.espn.com/college-football/game/_/gameId/401856866/byu-kansa
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856876@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:BYU vs Cincinnati (Fox / Fox One)
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856876/
+ cincinnati-byu
+URL:https://www.espn.com/college-football/game/_/gameId/401856876/cincinnat
+ i-byu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874295@sports-teams-calendar
+DTSTART:20261219T010000Z
+DTEND:20261219T043000Z
+SUMMARY:BYU vs Indiana (ESPN / ESPN app)
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · College Football Playoff First Round Game\nh
+ ttps://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu
+URL:https://www.espn.com/college-football/game/_/gameId/401874295/indiana-b
+ yu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874342@sports-teams-calendar
+DTSTART:20270101T210000Z
+DTEND:20270102T003000Z
+SUMMARY:BYU vs Georgia (ABC / ESPN app)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN\nStreaming app: ESPN app\n
+ \nCollege football · Postseason · College Football Playoff Quarterfinal 
+ at the Chick-fil-A Peach Bowl\nhttps://www.espn.com/college-football/game/
+ _/gameId/401874342/byu-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

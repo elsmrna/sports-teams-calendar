@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Massachusetts Minutemen football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866455@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T033000Z
+SUMMARY:UMass vs Ball State (ESPNU / ESPN app)
+LOCATION:Warren McGuirk Alumni Stadium\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 55/ball-state-umass
+URL:https://www.espn.com/college-football/game/_/gameId/401866455/ball-stat
+ e-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866463@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T040000Z
+SUMMARY:UMass @ Toledo (CBS Sports Network)
+LOCATION:Glass Bowl\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866463/umass-tol
+ edo
+URL:https://www.espn.com/college-football/game/_/gameId/401866463/umass-tol
+ edo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866467@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T033000Z
+SUMMARY:UMass vs Akron (CBS Sports Network)
+LOCATION:Warren McGuirk Alumni Stadium\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866467/akron-uma
+ ss
+URL:https://www.espn.com/college-football/game/_/gameId/401866467/akron-uma
+ ss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866475@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:UMass @ Bowling Green (ESPN+)
+LOCATION:Doyt L. Perry Stadium\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401866475/umass-bowling-green
+URL:https://www.espn.com/college-football/game/_/gameId/401866475/umass-bow
+ ling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

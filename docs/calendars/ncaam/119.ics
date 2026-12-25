@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Towson Tigers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917509@sports-teams-calendar
+DTSTART:20261103T030000Z
+DTEND:20261103T051500Z
+SUMMARY:Towson @ Santa Clara (ESPN+)
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917509/towso
+ n-santa-clara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917509/to
+ wson-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921698@sports-teams-calendar
+DTSTART:20261106T020000Z
+DTEND:20261106T041500Z
+SUMMARY:Towson @ Utah (ESPN+)
+LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921698/towso
+ n-utah
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921698/to
+ wson-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919806@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Towson vs Long Island (FloSports)
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nTowson broadcast: FloSports\n\nMen’s college 
+ basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401
+ 919806/long-island-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919806/lo
+ ng-island-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920566@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T021500Z
+SUMMARY:Towson vs Loyola MD (FloSports)
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nTowson broadcast: FloSports\n\nMen’s college 
+ basketball · 410 Invitational\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401920566/loyola-md-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920566/lo
+ yola-md-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920568@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T024500Z
+SUMMARY:Towson vs UMBC (Monumental Sports Network)
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nTowson broadcast: Monumental Sports Network\n\n
+ Men’s college basketball · 410 Invitational - Championship\nhttps://www
+ .espn.com/mens-college-basketball/game/_/gameId/401920568/umbc-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920568/um
+ bc-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926838@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:Towson vs James Madison (FloSports)
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nTowson broadcast: FloSports\n\nMen’s college 
+ basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401
+ 926838/james-madison-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926838/ja
+ mes-madison-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912212@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T201500Z
+SUMMARY:Towson @ American (ESPN+)
+LOCATION:Bender Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912212/towso
+ n-american
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912212/to
+ wson-american
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921185@sports-teams-calendar
+DTSTART:20261127T234000Z
+DTEND:20261128T015500Z
+SUMMARY:Towson @ Penn (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Cathedral Classic\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921185/towson-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921185/to
+ wson-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911032@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261128T224500Z
+SUMMARY:Towson vs Buffalo (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Cathedral Classic\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401911032/buffalo-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911032/bu
+ ffalo-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926839@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Towson vs PSU York (FloSports)
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nTowson broadcast: FloSports\n\nMen’s college 
+ basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401
+ 926839/psu-york-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926839/ps
+ u-york-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926860@sports-teams-calendar
+DTSTART:20261215T000000Z
+DTEND:20261215T021500Z
+SUMMARY:Towson @ Howard
+LOCATION:Burr Gymnasium\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 26860/towson-howard
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926860/to
+ wson-howard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920081@sports-teams-calendar
+DTSTART:20261219T203000Z
+DTEND:20261219T224500Z
+SUMMARY:Towson vs George Mason
+LOCATION:CFG Bank Arena\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20081/george-mason-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920081/ge
+ orge-mason-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921759@sports-teams-calendar
+DTSTART:20261222T180000Z
+DTEND:20261222T201500Z
+SUMMARY:Towson @ UCF (ESPN+)
+LOCATION:Addition Financial Arena\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921759/towso
+ n-ucf
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921759/to
+ wson-ucf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926861@sports-teams-calendar
+DTSTART:20261228T230000Z
+DTEND:20261229T011500Z
+SUMMARY:Towson vs Johns Hopkins (FloSports)
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nTowson broadcast: FloSports\n\nMen’s college 
+ basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401
+ 926861/johns-hopkins-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926861/jo
+ hns-hopkins-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905219@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T191500Z
+SUMMARY:Towson @ Campbell (CBS Sports Network)
+LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1905219/towson-campbell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905219/to
+ wson-campbell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905222@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:Towson vs Hofstra
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05222/hofstra-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905222/ho
+ fstra-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905228@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:Towson @ Stony Brook
+LOCATION:Stony Brook Arena\, Stony Brook\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05228/towson-stony-brook
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905228/to
+ wson-stony-brook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905237@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:Towson vs Monmouth
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05237/monmouth-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905237/mo
+ nmouth-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905243@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:Towson @ UNC Wilmington
+LOCATION:Trask Coliseum\, Wilmington\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05243/towson-unc-wilmington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905243/to
+ wson-unc-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905249@sports-teams-calendar
+DTSTART:20270119T000000Z
+DTEND:20270119T021500Z
+SUMMARY:Towson @ Charleston
+LOCATION:TD Arena\, Charleston\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05249/towson-charleston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905249/to
+ wson-charleston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905254@sports-teams-calendar
+DTSTART:20270122T000000Z
+DTEND:20270122T021500Z
+SUMMARY:Towson vs NC A&T
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05254/nc-at-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905254/nc
+ -at-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905258@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Towson vs William & Mary
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05258/william-mary-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905258/wi
+ lliam-mary-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905266@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Towson @ Drexel
+LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05266/towson-drexel
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905266/to
+ wson-drexel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905273@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Towson vs Hampton
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05273/hampton-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905273/ha
+ mpton-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905282@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:Towson @ Hofstra
+LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05282/towson-hofstra
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905282/to
+ wson-hofstra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905290@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:Towson @ Monmouth
+LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05290/towson-monmouth
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905290/to
+ wson-monmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905292@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Towson vs Northeastern
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05292/northeastern-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905292/no
+ rtheastern-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905300@sports-teams-calendar
+DTSTART:20270218T233000Z
+DTEND:20270219T014500Z
+SUMMARY:Towson vs Elon
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05300/elon-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905300/el
+ on-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905308@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Towson vs UNC Wilmington
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05308/unc-wilmington-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905308/un
+ c-wilmington-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905312@sports-teams-calendar
+DTSTART:20270225T233000Z
+DTEND:20270226T014500Z
+SUMMARY:Towson @ William & Mary
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05312/towson-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905312/to
+ wson-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905318@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Towson @ Hampton
+LOCATION:Convocation Center (VA)\, Hampton\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05318/towson-hampton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905318/to
+ wson-hampton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905324@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:Towson vs Drexel
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05324/drexel-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905324/dr
+ exel-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

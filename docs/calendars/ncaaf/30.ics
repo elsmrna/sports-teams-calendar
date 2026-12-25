@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USC Trojans football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858518@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:USC @ Indiana (CBS / Paramount+)
+LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 18/usc-indiana
+URL:https://www.espn.com/college-football/game/_/gameId/401858518/usc-india
+ na
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858534@sports-teams-calendar
+DTSTART:20261121T231500Z
+DTEND:20261122T024500Z
+SUMMARY:USC vs Maryland (Big Ten Network / Fox One)
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858534/maryland-usc
+URL:https://www.espn.com/college-football/game/_/gameId/401858534/maryland-
+ usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858543@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:USC @ UCLA (CBS / Paramount+)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 43/usc-ucla
+URL:https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874430@sports-teams-calendar
+DTSTART:20261231T204500Z
+DTEND:20270101T001500Z
+SUMMARY:USC vs Ole Miss (ESPN / ESPN app)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Las Vegas Bowl\nhttps://www.espn.com/college
+ -football/game/_/gameId/401874430/usc-ole-miss
+URL:https://www.espn.com/college-football/game/_/gameId/401874430/usc-ole-m
+ iss
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

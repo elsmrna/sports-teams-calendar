@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Missouri State Bears football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871074@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:Missouri St @ FIU (ESPN+)
+LOCATION:Pitbull Stadium\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871074/missouri-st-fiu
+URL:https://www.espn.com/college-football/game/_/gameId/401871074/missouri-
+ st-fiu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870796@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T233000Z
+SUMMARY:Missouri St vs New Mexico St (ESPN+)
+LOCATION:Robert W. Plaster Stadium\, Springfield\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870796/new-mexico-st-missouri
+ -st
+URL:https://www.espn.com/college-football/game/_/gameId/401870796/new-mexic
+ o-st-missouri-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871079@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T223000Z
+SUMMARY:Missouri St @ Jax State (ESPN+)
+LOCATION:AmFirst Stadium\, Jacksonville\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871079/missouri-st-jax-state
+URL:https://www.espn.com/college-football/game/_/gameId/401871079/missouri-
+ st-jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871063@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Missouri St vs Liberty (ESPN+)
+LOCATION:Robert W. Plaster Stadium\, Springfield\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871063/liberty-missouri-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871063/liberty-m
+ issouri-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

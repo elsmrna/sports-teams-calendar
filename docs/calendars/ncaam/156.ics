@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Creighton Bluejays men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909490@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Creighton vs Kansas City (ESPN+)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909490/kansa
+ s-city-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909490/ka
+ nsas-city-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909491@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T031500Z
+SUMMARY:Creighton vs Le Moyne (ESPN+)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909491/le-mo
+ yne-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909491/le
+ -moyne-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909492@sports-teams-calendar
+DTSTART:20261111T020000Z
+DTEND:20261111T041500Z
+SUMMARY:Creighton @ Kansas St (FS1 / Fox One)
+LOCATION:Bramlage Coliseum\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401909492/creighton-kansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909492/cr
+ eighton-kansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909493@sports-teams-calendar
+DTSTART:20261115T200000Z
+DTEND:20261115T221500Z
+SUMMARY:Creighton vs Iowa (FS1 / Fox One)
+LOCATION:Casey's Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401909493/creighton-iowa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909493/cr
+ eighton-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909494@sports-teams-calendar
+DTSTART:20261119T020000Z
+DTEND:20261119T041500Z
+SUMMARY:Creighton vs Bethune (truTV)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909494/bethu
+ ne-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909494/be
+ thune-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909495@sports-teams-calendar
+DTSTART:20261124T225500Z
+DTEND:20261125T011000Z
+SUMMARY:Creighton vs Michigan (ESPN / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401909495/creighton-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909495/cr
+ eighton-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920538@sports-teams-calendar
+DTSTART:20261126T230000Z
+DTEND:20261127T011500Z
+SUMMARY:Creighton vs TCU (ESPN / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401920538/tcu-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920538/tc
+ u-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920544@sports-teams-calendar
+DTSTART:20261128T041500Z
+DTEND:20261128T063000Z
+SUMMARY:Creighton vs Gonzaga (ESPN / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16 - Bracket Final\nhttps://www.esp
+ n.com/mens-college-basketball/game/_/gameId/401920544/creighton-gonzaga
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920544/cr
+ eighton-gonzaga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920536@sports-teams-calendar
+DTSTART:20261129T033000Z
+DTEND:20261129T054500Z
+SUMMARY:Creighton vs Louisville (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16 - Championship\nhttps://www.espn
+ .com/mens-college-basketball/game/_/gameId/401920536/louisville-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920536/lo
+ uisville-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909497@sports-teams-calendar
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+SUMMARY:Creighton vs Nebraska (TNT)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401909497/nebrask
+ a-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909497/ne
+ braska-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909498@sports-teams-calendar
+DTSTART:20261213T030000Z
+DTEND:20261213T051500Z
+SUMMARY:Creighton vs Gonzaga (Fox / Fox One)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401909498/gonzaga-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909498/go
+ nzaga-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909499@sports-teams-calendar
+DTSTART:20261216T010000Z
+DTEND:20261216T031500Z
+SUMMARY:Creighton vs Mount St Marys (ESPN+)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909499/mount
+ -st-marys-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909499/mo
+ unt-st-marys-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920572@sports-teams-calendar
+DTSTART:20261220T010000Z
+DTEND:20261220T031500Z
+SUMMARY:Creighton vs Villanova (Fox / Fox One)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920572/villanova-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920572/vi
+ llanova-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920574@sports-teams-calendar
+DTSTART:20261223T013000Z
+DTEND:20261223T034500Z
+SUMMARY:Creighton @ Xavier (FS1 / Fox One)
+LOCATION:Cintas Center\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920574/creighton-xavier
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920574/cr
+ eighton-xavier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920582@sports-teams-calendar
+DTSTART:20261231T220000Z
+DTEND:20270101T001500Z
+SUMMARY:Creighton vs Marquette (NBCSN / Peacock)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401920582/marquette-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920582/ma
+ rquette-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920586@sports-teams-calendar
+DTSTART:20270103T190000Z
+DTEND:20270103T211500Z
+SUMMARY:Creighton vs UConn (NBC / Peacock)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920586/uconn-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920586/uc
+ onn-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920590@sports-teams-calendar
+DTSTART:20270106T230000Z
+DTEND:20270107T011500Z
+SUMMARY:Creighton @ Seton Hall (Peacock)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920590/cre
+ ighton-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920590/cr
+ eighton-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920596@sports-teams-calendar
+DTSTART:20270109T170000Z
+DTEND:20270109T191500Z
+SUMMARY:Creighton @ Georgetown (TNT)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920596/creight
+ on-georgetown
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920596/cr
+ eighton-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920603@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T041500Z
+SUMMARY:Creighton vs DePaul (FS1 / Fox One)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920603/depaul-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920603/de
+ paul-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920607@sports-teams-calendar
+DTSTART:20270116T203000Z
+DTEND:20270116T224500Z
+SUMMARY:Creighton vs St John's (TNT)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920607/st-john
+ s-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920607/st
+ -johns-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920612@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T021500Z
+SUMMARY:Creighton @ Marquette (FS1 / Fox One)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920612/creighton-marquette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920612/cr
+ eighton-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920621@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Creighton @ Villanova (Peacock)
+LOCATION:Finneran Pavilion\, Villanova\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920621/cre
+ ighton-villanova
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920621/cr
+ eighton-villanova
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920626@sports-teams-calendar
+DTSTART:20270130T203000Z
+DTEND:20270130T224500Z
+SUMMARY:Creighton vs Georgetown (TNT)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920626/georget
+ own-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920626/ge
+ orgetown-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920630@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T041500Z
+SUMMARY:Creighton vs Providence (Peacock)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920630/pro
+ vidence-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920630/pr
+ ovidence-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920637@sports-teams-calendar
+DTSTART:20270207T213000Z
+DTEND:20270207T234500Z
+SUMMARY:Creighton @ UConn (Fox / Fox One)
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920637/creighton-uconn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920637/cr
+ eighton-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920641@sports-teams-calendar
+DTSTART:20270210T233000Z
+DTEND:20270211T014500Z
+SUMMARY:Creighton @ St John's (FS1 / Fox One)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920641/creighton-st-johns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920641/cr
+ eighton-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920648@sports-teams-calendar
+DTSTART:20270214T200000Z
+DTEND:20270214T221500Z
+SUMMARY:Creighton vs Seton Hall (FS1 / Fox One)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920648/seton-hall-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920648/se
+ ton-hall-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920650@sports-teams-calendar
+DTSTART:20270218T013000Z
+DTEND:20270218T034500Z
+SUMMARY:Creighton @ Butler (truTV)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920650/creig
+ hton-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920650/cr
+ eighton-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920663@sports-teams-calendar
+DTSTART:20270225T013000Z
+DTEND:20270225T034500Z
+SUMMARY:Creighton vs Xavier (Peacock)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920663/xav
+ ier-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920663/xa
+ vier-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920666@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T021500Z
+SUMMARY:Creighton @ DePaul (Peacock)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920666/cre
+ ighton-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920666/cr
+ eighton-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920671@sports-teams-calendar
+DTSTART:20270303T023000Z
+DTEND:20270303T044500Z
+SUMMARY:Creighton vs Butler (TNT)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920671/butler-
+ creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920671/bu
+ tler-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920675@sports-teams-calendar
+DTSTART:20270307T010000Z
+DTEND:20270307T031500Z
+SUMMARY:Creighton @ Providence (FS1 / Fox One)
+LOCATION:Amica Mutual Pavilion\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920675/creighton-providence
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920675/cr
+ eighton-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

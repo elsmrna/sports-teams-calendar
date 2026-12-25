@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nebraska Cornhuskers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919780@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Nebraska vs Le Moyne (B1G+)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401919780/le-moy
+ ne-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919780/le
+ -moyne-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909532@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T021500Z
+SUMMARY:Nebraska vs Providence (FS1 / Fox One)
+LOCATION:Mohegan Sun Arena\, Uncasville\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Basketball Hall of Fame Tip-Off\nhttps://www.espn.
+ com/mens-college-basketball/game/_/gameId/401909532/providence-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909532/pr
+ ovidence-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926062@sports-teams-calendar
+DTSTART:20261112T020000Z
+DTEND:20261112T041500Z
+SUMMARY:Nebraska vs Lindenwood (FS1 / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401926062/lindenwood-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926062/li
+ ndenwood-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926063@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:Nebraska vs Boise St (Big Ten Network / Fox One)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926063/boise-st-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926063/bo
+ ise-st-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926064@sports-teams-calendar
+DTSTART:20261119T013000Z
+DTEND:20261119T034500Z
+SUMMARY:Nebraska vs South Dakota (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926064/south-dakota-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926064/so
+ uth-dakota-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902281@sports-teams-calendar
+DTSTART:20261122T170000Z
+DTEND:20261122T191500Z
+SUMMARY:Nebraska vs Butler (FS1 / Fox One)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Bad Boy Mowers Series\nhttps://www.espn.com/mens-c
+ ollege-basketball/game/_/gameId/401902281/nebraska-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902281/ne
+ braska-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926065@sports-teams-calendar
+DTSTART:20261125T220000Z
+DTEND:20261126T001500Z
+SUMMARY:Nebraska vs Southern (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926065/southern-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926065/so
+ uthern-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921878@sports-teams-calendar
+DTSTART:20261203T013000Z
+DTEND:20261203T034500Z
+SUMMARY:Nebraska vs Ohio State (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921878/ohio-state-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921878/oh
+ io-state-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909497@sports-teams-calendar
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+SUMMARY:Nebraska @ Creighton (TNT)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401909497/nebrask
+ a-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909497/ne
+ braska-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921884@sports-teams-calendar
+DTSTART:20261209T010900Z
+DTEND:20261209T032400Z
+SUMMARY:Nebraska @ Penn State (Big Ten Network / Fox One)
+LOCATION:Bryce Jordan Center\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921884/nebraska-penn-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921884/ne
+ braska-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921690@sports-teams-calendar
+DTSTART:20261213T000000Z
+DTEND:20261213T021500Z
+SUMMARY:Nebraska vs Missouri (ESPNU / ESPN app)
+LOCATION:T-Mobile Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Bad Boy Mowers Series\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401921690/missouri-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921690/mi
+ ssouri-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920927@sports-teams-calendar
+DTSTART:20261218T000000Z
+DTEND:20261218T021500Z
+SUMMARY:Nebraska vs Mount St Marys (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401920927/mount-st-marys-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920927/mo
+ unt-st-marys-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919766@sports-teams-calendar
+DTSTART:20261220T210000Z
+DTEND:20261220T231500Z
+SUMMARY:Nebraska vs FDU (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401919766/fdu-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919766/fd
+ u-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926066@sports-teams-calendar
+DTSTART:20261230T190000Z
+DTEND:20261230T211500Z
+SUMMARY:Nebraska vs New Haven (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926066/new-haven-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926066/ne
+ w-haven-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921896@sports-teams-calendar
+DTSTART:20270102T204500Z
+DTEND:20270102T230000Z
+SUMMARY:Nebraska vs Michigan St (CBS / Paramount+)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921896/michigan-st-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921896/mi
+ chigan-st-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921903@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Nebraska vs Michigan (NBCSN / Peacock)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921903/michigan-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921903/mi
+ chigan-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921912@sports-teams-calendar
+DTSTART:20270110T233000Z
+DTEND:20270111T014500Z
+SUMMARY:Nebraska @ Oregon (Big Ten Network / Fox One)
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921912/nebraska-oregon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921912/ne
+ braska-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921919@sports-teams-calendar
+DTSTART:20270114T040000Z
+DTEND:20270114T061500Z
+SUMMARY:Nebraska @ Washington (Big Ten Network / Fox One)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921919/nebraska-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921919/ne
+ braska-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921922@sports-teams-calendar
+DTSTART:20270117T010000Z
+DTEND:20270117T031500Z
+SUMMARY:Nebraska vs Iowa
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 21922/iowa-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921922/io
+ wa-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921927@sports-teams-calendar
+DTSTART:20270120T020000Z
+DTEND:20270120T041500Z
+SUMMARY:Nebraska @ Illinois (Peacock)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921927/neb
+ raska-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921927/ne
+ braska-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921932@sports-teams-calendar
+DTSTART:20270123T020000Z
+DTEND:20270123T041500Z
+SUMMARY:Nebraska vs UCLA (FS1 / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921932/ucla-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921932/uc
+ la-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921942@sports-teams-calendar
+DTSTART:20270126T230000Z
+DTEND:20270127T011500Z
+SUMMARY:Nebraska @ Purdue (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921942/neb
+ raska-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921942/ne
+ braska-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921946@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:Nebraska @ Iowa (Peacock)
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921946/neb
+ raska-iowa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921946/ne
+ braska-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921792@sports-teams-calendar
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Nebraska vs Indiana (Fox / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-
+ college-basketball/game/_/gameId/401921792/indiana-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921792/in
+ diana-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921962@sports-teams-calendar
+DTSTART:20270209T233000Z
+DTEND:20270210T014500Z
+SUMMARY:Nebraska @ Maryland (FS1 / Fox One)
+LOCATION:XFINITY Center\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921962/nebraska-maryland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921962/ne
+ braska-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921968@sports-teams-calendar
+DTSTART:20270213T023000Z
+DTEND:20270213T044500Z
+SUMMARY:Nebraska vs Penn State (FS1 / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921968/penn-state-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921968/pe
+ nn-state-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921978@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Nebraska vs Rutgers (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921978/rutgers-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921978/ru
+ tgers-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921983@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T031500Z
+SUMMARY:Nebraska @ Michigan St (Fox / Fox One)
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921983/nebraska-michigan-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921983/ne
+ braska-michigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921990@sports-teams-calendar
+DTSTART:20270224T020000Z
+DTEND:20270224T041500Z
+SUMMARY:Nebraska vs USC (Peacock)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921990/usc
+ -nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921990/us
+ c-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921999@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T221500Z
+SUMMARY:Nebraska @ Northwestern (Fox / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921999/nebraska-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921999/ne
+ braska-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921871@sports-teams-calendar
+DTSTART:20270304T013000Z
+DTEND:20270304T034500Z
+SUMMARY:Nebraska @ Wisconsin (Big Ten Network / Fox One)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921871/nebraska-wisconsin
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921871/ne
+ braska-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922015@sports-teams-calendar
+DTSTART:20270308T000000Z
+DTEND:20270308T021500Z
+SUMMARY:Nebraska vs Minnesota (FS1 / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922015/minnesota-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922015/mi
+ nnesota-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Mexico United
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslc-401931657@sports-teams-calendar
+DTSTART:20261102T013200Z
+DTEND:20261102T033200Z
+SUMMARY:New Mexico vs Phoenix (CBS Sports Network)
+LOCATION:Isotopes Park\, Albuquerque\, New Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nUSL Championshi
+ p · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401931657/phoeni
+ x-rising-fc-new-mexico-united
+URL:https://www.espn.com/soccer/match/_/gameId/401931657/phoenix-rising-fc-
+ new-mexico-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslc-401933009@sports-teams-calendar
+DTSTART:20261108T023000Z
+DTEND:20261108T043000Z
+SUMMARY:New Mexico vs Switchbacks FC (ESPN+)
+LOCATION:Isotopes Park\, Albuquerque\, New Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL Championship · Playoffs
+ \nhttps://www.espn.com/soccer/match/_/gameId/401933009/colorado-springs-sw
+ itchbacks-fc-new-mexico-united
+URL:https://www.espn.com/soccer/match/_/gameId/401933009/colorado-springs-s
+ witchbacks-fc-new-mexico-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslc-401933617@sports-teams-calendar
+DTSTART:20261117T020000Z
+DTEND:20261117T040000Z
+SUMMARY:New Mexico vs Sacramento (ESPN+)
+LOCATION:Isotopes Park\, Albuquerque\, New Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL Championship · Playoffs
+ \nhttps://www.espn.com/soccer/match/_/gameId/401933617/sacramento-republic
+ -fc-new-mexico-united
+URL:https://www.espn.com/soccer/match/_/gameId/401933617/sacramento-republi
+ c-fc-new-mexico-united
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

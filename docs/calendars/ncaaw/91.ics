@@ -1,0 +1,429 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bellarmine Knights women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401906074@sports-teams-calendar
+DTSTART:20261102T220000Z
+DTEND:20261103T001500Z
+SUMMARY:Bellarmine @ Louisville (ACC Network Extra / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401906074/bellarmine-louisville
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906074/
+ bellarmine-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926092@sports-teams-calendar
+DTSTART:20261105T233000Z
+DTEND:20261106T014500Z
+SUMMARY:Bellarmine vs Simmons (KY) (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926092/s
+ immons-ky-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926092/
+ simmons-ky-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926093@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T201500Z
+SUMMARY:Bellarmine @ Miami OH (ESPN+)
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926093/b
+ ellarmine-miami-oh
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926093/
+ bellarmine-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926094@sports-teams-calendar
+DTSTART:20261110T160000Z
+DTEND:20261110T181500Z
+SUMMARY:Bellarmine @ Bowling Green (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926094/b
+ ellarmine-bowling-green
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926094/
+ bellarmine-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919667@sports-teams-calendar
+DTSTART:20261114T220000Z
+DTEND:20261115T001500Z
+SUMMARY:Bellarmine vs Bradley (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919667/b
+ radley-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919667/
+ bradley-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919701@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Bellarmine @ Indiana St (ESPN+)
+LOCATION:Hulman Center\, Terre Haute\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919701/b
+ ellarmine-indiana-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919701/
+ bellarmine-indiana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926095@sports-teams-calendar
+DTSTART:20261120T233000Z
+DTEND:20261121T014500Z
+SUMMARY:Bellarmine vs Alice Lloyd (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926095/a
+ lice-lloyd-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926095/
+ alice-lloyd-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926096@sports-teams-calendar
+DTSTART:20261129T190000Z
+DTEND:20261129T211500Z
+SUMMARY:Bellarmine vs Brescia (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926096/b
+ rescia-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926096/
+ brescia-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401916190@sports-teams-calendar
+DTSTART:20261202T160000Z
+DTEND:20261202T181500Z
+SUMMARY:Bellarmine @ Cincinnati (ESPN+)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916190/b
+ ellarmine-cincinnati
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916190/
+ bellarmine-cincinnati
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926097@sports-teams-calendar
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+SUMMARY:Bellarmine @ Kentucky (SEC Network+ / ESPN app)
+LOCATION:Memorial Coliseum (KY)\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401926097/bellarmine-kentucky
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926097/
+ bellarmine-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918535@sports-teams-calendar
+DTSTART:20261210T003000Z
+DTEND:20261210T024500Z
+SUMMARY:Bellarmine vs Austin Peay (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918535/a
+ ustin-peay-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918535/
+ austin-peay-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926098@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T201500Z
+SUMMARY:Bellarmine vs Mercer (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926098/m
+ ercer-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926098/
+ mercer-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919715@sports-teams-calendar
+DTSTART:20261215T233000Z
+DTEND:20261216T014500Z
+SUMMARY:Bellarmine vs Murray St (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919715/m
+ urray-st-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919715/
+ murray-st-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918516@sports-teams-calendar
+DTSTART:20261221T233000Z
+DTEND:20261222T014500Z
+SUMMARY:Bellarmine vs E Kentucky (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918516/e
+ -kentucky-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918516/
+ e-kentucky-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926099@sports-teams-calendar
+DTSTART:20261231T190000Z
+DTEND:20261231T211500Z
+SUMMARY:Bellarmine @ North Alabama (ESPN+)
+LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926099/b
+ ellarmine-north-alabama
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926099/
+ bellarmine-north-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930164@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Bellarmine @ West Georgia (ESPN+)
+LOCATION:The Coliseum\, Carrollton\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401930164/b
+ ellarmine-west-georgia
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930164/
+ bellarmine-west-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905457@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Bellarmine vs Lipscomb (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401905457/l
+ ipscomb-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905457/
+ lipscomb-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905461@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:Bellarmine @ North Florida (ESPN+)
+LOCATION:UNF Arena\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401905461/b
+ ellarmine-north-florida
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905461/
+ bellarmine-north-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905465@sports-teams-calendar
+DTSTART:20270116T180000Z
+DTEND:20270116T201500Z
+SUMMARY:Bellarmine @ Jacksonville (ESPN+)
+LOCATION:Swisher Gymnasium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401905465/b
+ ellarmine-jacksonville
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905465/
+ bellarmine-jacksonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905469@sports-teams-calendar
+DTSTART:20270121T233000Z
+DTEND:20270122T014500Z
+SUMMARY:Bellarmine vs FGCU (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401905469/f
+ gcu-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905469/
+ fgcu-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905473@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Bellarmine vs Stetson (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401905473/s
+ tetson-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905473/
+ stetson-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905477@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Bellarmine vs Queens (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401905477/q
+ ueens-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905477/
+ queens-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905481@sports-teams-calendar
+DTSTART:20270130T170000Z
+DTEND:20270130T191500Z
+SUMMARY:Bellarmine vs West Florida (ESPN+)
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401905481/w
+ est-florida-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905481/
+ west-florida-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905485@sports-teams-calendar
+DTSTART:20270204T160000Z
+DTEND:20270204T181500Z
+SUMMARY:Bellarmine @ Stetson
+LOCATION:Insight Credit Union Arena at Edmunds Center\, DeLand\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401905485/bellarmine-stetson
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905485/
+ bellarmine-stetson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905487@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:Bellarmine @ FGCU
+LOCATION:Alico Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401905487/bellarmine-fgcu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905487/
+ bellarmine-fgcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905491@sports-teams-calendar
+DTSTART:20270211T233000Z
+DTEND:20270212T014500Z
+SUMMARY:Bellarmine vs Jacksonville
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401905491/jacksonville-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905491/
+ jacksonville-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905495@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Bellarmine vs North Florida
+LOCATION:Knights Hall\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401905495/north-florida-bellarmine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905495/
+ north-florida-bellarmine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905501@sports-teams-calendar
+DTSTART:20270220T200000Z
+DTEND:20270220T221500Z
+SUMMARY:Bellarmine @ Lipscomb
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401905501/bellarmine-lipscomb
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905501/
+ bellarmine-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905505@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T021500Z
+SUMMARY:Bellarmine @ West Florida
+LOCATION:UWF Field House\, Pensacola\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401905505/bellarmine-west-florida
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905505/
+ bellarmine-west-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401905509@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Bellarmine @ Queens
+LOCATION:Curry Arena\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401905509/bellarmine-queens
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401905509/
+ bellarmine-queens
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

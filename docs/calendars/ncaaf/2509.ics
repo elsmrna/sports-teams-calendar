@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Purdue Boilermakers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858515@sports-teams-calendar
+DTSTART:20261107T173000Z
+DTEND:20261107T210000Z
+SUMMARY:Purdue vs Maryland (Big Ten Network / Fox One)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858515/maryland-purdue
+URL:https://www.espn.com/college-football/game/_/gameId/401858515/maryland-
+ purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858519@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:Purdue @ Iowa (NBC / Peacock)
+LOCATION:Kinnick Stadium\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858519/
+ purdue-iowa
+URL:https://www.espn.com/college-football/game/_/gameId/401858519/purdue-io
+ wa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858533@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Purdue vs Wisconsin (NBC / Peacock)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858533/
+ wisconsin-purdue
+URL:https://www.espn.com/college-football/game/_/gameId/401858533/wisconsin
+ -purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858538@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T033000Z
+SUMMARY:Purdue @ Indiana (FS1 / Fox One)
+LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858538/
+ purdue-indiana
+URL:https://www.espn.com/college-football/game/_/gameId/401858538/purdue-in
+ diana
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

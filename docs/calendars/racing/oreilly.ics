@@ -1,0 +1,416 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NASCAR O’Reilly Auto Parts Series
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202611070335@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T010000Z
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Miami (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nNASCAR O’Reilly Auto Part
+ s Series\nhttps://www.espn.com/racing/schedule/_/series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702200306@sports-teams-calendar
+DTSTART:20270220T223000Z
+DTEND:20270221T013000Z
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Daytona (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nNASCAR O’Reilly Auto Part
+ s Series\nhttps://www.espn.com/racing/schedule/_/series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702270336@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Atlanta (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703063991@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Circuit of the Americas (The C
+ W)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703130311@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Phoenix (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703200330@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Las Vegas (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704030312@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Darlington (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704100324@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Bristol (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704173886@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Martinsville (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704240331@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Talledega (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705010310@sports-teams-calendar
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Texas (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705150327@sports-teams-calendar
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Dover (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705225830@sports-teams-calendar
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:NASCAR O'Reilly Auto Parts Series at North Wilkesboro (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705290314@sports-teams-calendar
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Charlotte (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706050316@sports-teams-calendar
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Nashville (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706120786@sports-teams-calendar
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Pocono (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706260760@sports-teams-calendar
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Chicago (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707030747@sports-teams-calendar
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Iowa (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707104246@sports-teams-calendar
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Sonoma (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707240342@sports-teams-calendar
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Indianapolis (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707315828@sports-teams-calendar
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:NASCAR O'Reilly Auto Parts Series at San Diego (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708130309@sports-teams-calendar
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Bristol (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708214258@sports-teams-calendar
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:NASCAR O'Reilly Auto Parts Series at World Wide Technology (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708270318@sports-teams-calendar
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Daytona (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709043894@sports-teams-calendar
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Darlington (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709100326@sports-teams-calendar
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Richmond (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709180322@sports-teams-calendar
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Watkins Glen (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710020343@sports-teams-calendar
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Kansas (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710090788@sports-teams-calendar
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Las Vegas (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710160329@sports-teams-calendar
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Charlotte (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710230334@sports-teams-calendar
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Phoenix (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710303965@sports-teams-calendar
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Talledega (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202711063994@sports-teams-calendar
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Martinsville (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202711130335@sports-teams-calendar
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:NASCAR O'Reilly Auto Parts Series at Miami (The CW)
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nStart time not set yet\n\nN
+ ASCAR O’Reilly Auto Parts Series\nhttps://www.espn.com/racing/schedule/_
+ /series/xfinity
+URL:https://www.espn.com/racing/schedule/_/series/xfinity
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

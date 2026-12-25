@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wisconsin Badgers women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918864@sports-teams-calendar
+DTSTART:20261104T003000Z
+DTEND:20261104T024500Z
+SUMMARY:Wisconsin vs Bradley (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918864/br
+ adley-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918864/
+ bradley-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918865@sports-teams-calendar
+DTSTART:20261106T003000Z
+DTEND:20261106T024500Z
+SUMMARY:Wisconsin vs Oakland (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918865/oa
+ kland-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918865/
+ oakland-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918866@sports-teams-calendar
+DTSTART:20261108T200000Z
+DTEND:20261108T221500Z
+SUMMARY:Wisconsin vs Grambling (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918866/gr
+ ambling-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918866/
+ grambling-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918867@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T024500Z
+SUMMARY:Wisconsin vs Delaware (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918867/de
+ laware-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918867/
+ delaware-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918888@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T211500Z
+SUMMARY:Wisconsin @ Green Bay (ESPN+)
+LOCATION:Kress Center\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918888/w
+ isconsin-green-bay
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918888/
+ wisconsin-green-bay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918889@sports-teams-calendar
+DTSTART:20261118T003000Z
+DTEND:20261118T024500Z
+SUMMARY:Wisconsin vs Marquette (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918889/ma
+ rquette-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918889/
+ marquette-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918890@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T201500Z
+SUMMARY:Wisconsin vs Lafayette (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918890/la
+ fayette-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918890/
+ lafayette-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918891@sports-teams-calendar
+DTSTART:20261125T173000Z
+DTEND:20261125T194500Z
+SUMMARY:Wisconsin vs Auburn
+LOCATION:Coliseo Guillermo Angulo\, Carolina\, Puerto Rico
+DESCRIPTION:WHERE TO WATCH\nAuburn broadcast: FloSports\n\nWomen’s colleg
+ e basketball · Puerto Rico Shootout\nhttps://www.espn.com/womens-college-
+ basketball/game/_/gameId/401918891/wisconsin-auburn
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918891/
+ wisconsin-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918892@sports-teams-calendar
+DTSTART:20261126T173000Z
+DTEND:20261126T194500Z
+SUMMARY:Wisconsin vs Syracuse (FloSports)
+LOCATION:Coliseo Guillermo Angulo\, Carolina\, Puerto Rico
+DESCRIPTION:WHERE TO WATCH\nWisconsin broadcast: FloSports\n\nWomen’s col
+ lege basketball · Puerto Rico Shootout\nhttps://www.espn.com/womens-colle
+ ge-basketball/game/_/gameId/401918892/syracuse-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918892/
+ syracuse-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918893@sports-teams-calendar
+DTSTART:20261203T003000Z
+DTEND:20261203T024500Z
+SUMMARY:Wisconsin vs W Michigan (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918893/w-
+ michigan-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918893/
+ w-michigan-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921851@sports-teams-calendar
+DTSTART:20261205T200000Z
+DTEND:20261205T221500Z
+SUMMARY:Wisconsin vs Illinois (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921851/il
+ linois-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921851/
+ illinois-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918894@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T021500Z
+SUMMARY:Wisconsin @ Valparaiso (ESPN+)
+LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918894/w
+ isconsin-valparaiso
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918894/
+ wisconsin-valparaiso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918895@sports-teams-calendar
+DTSTART:20261217T170000Z
+DTEND:20261217T191500Z
+SUMMARY:Wisconsin vs Delaware St (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918895/de
+ laware-st-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918895/
+ delaware-st-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918792@sports-teams-calendar
+DTSTART:20261220T170000Z
+DTEND:20261220T191500Z
+SUMMARY:Wisconsin vs Omaha (B1G+)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918792/om
+ aha-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918792/
+ omaha-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922062@sports-teams-calendar
+DTSTART:20261229T200000Z
+DTEND:20261229T221500Z
+SUMMARY:Wisconsin vs USC (Peacock)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nWomen’s college basketba
+ ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922062
+ /usc-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922062/
+ usc-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922074@sports-teams-calendar
+DTSTART:20270102T220000Z
+DTEND:20270103T001500Z
+SUMMARY:Wisconsin @ Washington (B1G+)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922074/wi
+ sconsin-washington
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922074/
+ wisconsin-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922080@sports-teams-calendar
+DTSTART:20270106T030000Z
+DTEND:20270106T051500Z
+SUMMARY:Wisconsin @ Oregon (B1G+)
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922080/wi
+ sconsin-oregon
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922080/
+ wisconsin-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922090@sports-teams-calendar
+DTSTART:20270110T200000Z
+DTEND:20270110T221500Z
+SUMMARY:Wisconsin vs Ohio State
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922090/ohio-state-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922090/
+ ohio-state-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922101@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:Wisconsin @ Purdue (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922101/wisconsin-purdue
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922101/
+ wisconsin-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922107@sports-teams-calendar
+DTSTART:20270117T200000Z
+DTEND:20270117T221500Z
+SUMMARY:Wisconsin vs Northwestern
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922107/northwestern-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922107/
+ northwestern-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922118@sports-teams-calendar
+DTSTART:20270122T013000Z
+DTEND:20270122T034500Z
+SUMMARY:Wisconsin @ Minnesota (Big Ten Network / Fox One)
+LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
+ , MN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922118/wisconsin-minnesota
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922118/
+ wisconsin-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922124@sports-teams-calendar
+DTSTART:20270124T200000Z
+DTEND:20270124T221500Z
+SUMMARY:Wisconsin vs Rutgers
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922124/rutgers-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922124/
+ rutgers-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922131@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Wisconsin vs Maryland (Big Ten Network / Fox One)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922131/maryland-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922131/
+ maryland-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922141@sports-teams-calendar
+DTSTART:20270131T200000Z
+DTEND:20270131T221500Z
+SUMMARY:Wisconsin @ Iowa
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922141/wisconsin-iowa
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922141/
+ wisconsin-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922148@sports-teams-calendar
+DTSTART:20270205T003000Z
+DTEND:20270205T024500Z
+SUMMARY:Wisconsin vs Minnesota
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922148/minnesota-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922148/
+ minnesota-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922164@sports-teams-calendar
+DTSTART:20270212T020000Z
+DTEND:20270212T041500Z
+SUMMARY:Wisconsin vs UCLA (FS1 / Fox One)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nWomen
+ ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
+ me/_/gameId/401922164/ucla-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922164/
+ ucla-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922173@sports-teams-calendar
+DTSTART:20270214T190000Z
+DTEND:20270214T211500Z
+SUMMARY:Wisconsin @ Indiana
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922173/wisconsin-indiana
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922173/
+ wisconsin-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922179@sports-teams-calendar
+DTSTART:20270218T010000Z
+DTEND:20270218T031500Z
+SUMMARY:Wisconsin @ Nebraska
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922179/wisconsin-nebraska
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922179/
+ wisconsin-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922183@sports-teams-calendar
+DTSTART:20270220T180000Z
+DTEND:20270220T201500Z
+SUMMARY:Wisconsin vs Michigan (Big Ten Network / Fox One)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922183/michigan-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922183/
+ michigan-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922200@sports-teams-calendar
+DTSTART:20270225T230000Z
+DTEND:20270226T011500Z
+SUMMARY:Wisconsin @ Michigan St
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922200/wisconsin-michigan-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922200/
+ wisconsin-michigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922209@sports-teams-calendar
+DTSTART:20270228T180000Z
+DTEND:20270228T201500Z
+SUMMARY:Wisconsin @ Penn State
+LOCATION:Rec Hall\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922209/wisconsin-penn-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922209/
+ wisconsin-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

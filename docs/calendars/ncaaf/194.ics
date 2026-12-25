@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ohio State Buckeyes football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858514@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Ohio State vs Oregon (CBS / Paramount+)
+LOCATION:Ohio Stadium\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 14/oregon-ohio-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858514/oregon-oh
+ io-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858522@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Ohio State vs Northwestern (Fox / Fox One)
+LOCATION:Ohio Stadium\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858522/
+ northwestern-ohio-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858522/northwest
+ ern-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858531@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Ohio State @ Nebraska (Fox / Fox One)
+LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858531/
+ ohio-state-nebraska
+URL:https://www.espn.com/college-football/game/_/gameId/401858531/ohio-stat
+ e-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858540@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Ohio State vs Michigan (Fox / Fox One)
+LOCATION:Ohio Stadium\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858540/
+ michigan-ohio-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858540/michigan-
+ ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

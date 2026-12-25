@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mexico
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-875506@sports-teams-calendar
+DTSTART:20270202T023000Z
+DTEND:20270202T053000Z
+SUMMARY:Mexico vs Dom. Rep.
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWinter Baseball 
+ · Caribbean Series\nhttps://www.milb.com/gameday/875506
+URL:https://www.milb.com/gameday/875506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-875510@sports-teams-calendar
+DTSTART:20270203T020000Z
+DTEND:20270203T050000Z
+SUMMARY:Mexico @ Puerto Rico
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWinter Baseball 
+ · Caribbean Series\nhttps://www.milb.com/gameday/875510
+URL:https://www.milb.com/gameday/875510
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-875514@sports-teams-calendar
+DTSTART:20270205T020000Z
+DTEND:20270205T050000Z
+SUMMARY:Mexico vs Venezuela
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWinter Baseball 
+ · Caribbean Series\nhttps://www.milb.com/gameday/875514
+URL:https://www.milb.com/gameday/875514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-875516@sports-teams-calendar
+DTSTART:20270206T020000Z
+DTEND:20270206T050000Z
+SUMMARY:Mexico @ Korea
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWinter Baseball 
+ · Caribbean Series\nhttps://www.milb.com/gameday/875516
+URL:https://www.milb.com/gameday/875516
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

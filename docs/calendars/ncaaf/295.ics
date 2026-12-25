@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Old Dominion Monarchs football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869945@sports-teams-calendar
+DTSTART:20261107T180000Z
+DTEND:20261107T213000Z
+SUMMARY:Old Dominion @ Coastal (ESPN+)
+LOCATION:Brooks Stadium (SC)\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869945/old-dominion-coastal
+URL:https://www.espn.com/college-football/game/_/gameId/401869945/old-domin
+ ion-coastal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401861968@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Old Dominion @ UConn (CBS Sports Network)
+LOCATION:Pratt & Whitney Stadium\, East Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401861968/old-domin
+ ion-uconn
+URL:https://www.espn.com/college-football/game/_/gameId/401861968/old-domin
+ ion-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871103@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T213000Z
+SUMMARY:Old Dominion vs Southern Miss (ESPN+)
+LOCATION:S.B. Ballard Stadium\, Norfolk\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871103/southern-miss-old-domi
+ nion
+URL:https://www.espn.com/college-football/game/_/gameId/401871103/southern-
+ miss-old-dominion
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

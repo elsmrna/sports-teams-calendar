@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SMU Mustangs football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858288@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T033000Z
+SUMMARY:SMU vs Virginia Tech (ESPN / ESPN app)
+LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185828
+ 8/virginia-tech-smu
+URL:https://www.espn.com/college-football/game/_/gameId/401858288/virginia-
+ tech-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858301@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:SMU vs Wake Forest (ESPN / ESPN app)
+LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858301/wake-forest-smu
+URL:https://www.espn.com/college-football/game/_/gameId/401858301/wake-fore
+ st-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858307@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:SMU @ Notre Dame (NBC / Peacock)
+LOCATION:Notre Dame Stadium\, Notre Dame\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858307/
+ smu-notre-dame
+URL:https://www.espn.com/college-football/game/_/gameId/401858307/smu-notre
+ -dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858316@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:SMU @ Stanford (ACC Network / ESPN app)
+LOCATION:Stanford Stadium\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858316/smu-stanford
+URL:https://www.espn.com/college-football/game/_/gameId/401858316/smu-stanf
+ ord
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874396@sports-teams-calendar
+DTSTART:20261231T190000Z
+DTEND:20261231T223000Z
+SUMMARY:SMU vs UCLA (CBS / Paramount+)
+LOCATION:Sun Bowl\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football · Postseason · Old El Paso Sun Bowl\nhttps://www.espn.com/
+ college-football/game/_/gameId/401874396/smu-ucla
+URL:https://www.espn.com/college-football/game/_/gameId/401874396/smu-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

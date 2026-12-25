@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fort Lauderdale United FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878615@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Fort Lauderdale @ Dallas
+LOCATION:Cotton Bowl\, Dallas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878615/fort-lauderdale-unit
+ ed-fc-dallas-trinity-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878615/fort-lauderdale-un
+ ited-fc-dallas-trinity-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878613@sports-teams-calendar
+DTSTART:20261107T003000Z
+DTEND:20261107T023000Z
+SUMMARY:Fort Lauderdale vs Tampa Bay
+LOCATION:Beyond Bancard Field\, Davie\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878613/tampa-bay-sun-fc-for
+ t-lauderdale-united-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878613/tampa-bay-sun-fc-f
+ ort-lauderdale-united-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878608@sports-teams-calendar
+DTSTART:20261114T003000Z
+DTEND:20261114T023000Z
+SUMMARY:Fort Lauderdale @ Lexington
+LOCATION:Lexington Stadium\, Lexington\, Kentucky
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878608/fort-lauderdale-unit
+ ed-fc-lexington-sc
+URL:https://www.espn.com/soccer/match/_/gameId/401878608/fort-lauderdale-un
+ ited-fc-lexington-sc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878601@sports-teams-calendar
+DTSTART:20261128T230000Z
+DTEND:20261129T010000Z
+SUMMARY:Fort Lauderdale vs DC Power
+LOCATION:Beyond Bancard Field\, Davie\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878601/dc-power-fc-fort-lau
+ derdale-united-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878601/dc-power-fc-fort-l
+ auderdale-united-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

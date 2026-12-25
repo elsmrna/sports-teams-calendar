@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UAB Blazers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862819@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:UAB vs Charlotte (ESPN+)
+LOCATION:Protective Stadium\, Birmingham\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862819/charlotte-uab
+URL:https://www.espn.com/college-football/game/_/gameId/401862819/charlotte
+ -uab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862829@sports-teams-calendar
+DTSTART:20261114T180000Z
+DTEND:20261114T213000Z
+SUMMARY:UAB @ Temple (ESPN+)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862829/uab-temple
+URL:https://www.espn.com/college-football/game/_/gameId/401862829/uab-templ
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862836@sports-teams-calendar
+DTSTART:20261122T010000Z
+DTEND:20261122T043000Z
+SUMMARY:UAB vs UTSA (ESPNU / ESPN app)
+LOCATION:Protective Stadium\, Birmingham\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 36/utsa-uab
+URL:https://www.espn.com/college-football/game/_/gameId/401862836/utsa-uab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862843@sports-teams-calendar
+DTSTART:20261128T210000Z
+DTEND:20261129T003000Z
+SUMMARY:UAB @ North Texas (ESPNU / ESPN app)
+LOCATION:DATCU Stadium\, Denton\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 43/uab-north-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401862843/uab-north
+ -texas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

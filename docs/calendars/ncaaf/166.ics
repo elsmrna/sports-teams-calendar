@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Mexico State Aggies football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870795@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T043000Z
+SUMMARY:New Mexico St vs Liberty (ESPNU / ESPN app)
+LOCATION:Aggie Memorial Stadium\, Las Cruces\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018707
+ 95/liberty-new-mexico-st
+URL:https://www.espn.com/college-football/game/_/gameId/401870795/liberty-n
+ ew-mexico-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870796@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T233000Z
+SUMMARY:New Mexico St @ Missouri St (ESPN+)
+LOCATION:Robert W. Plaster Stadium\, Springfield\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870796/new-mexico-st-missouri
+ -st
+URL:https://www.espn.com/college-football/game/_/gameId/401870796/new-mexic
+ o-st-missouri-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871077@sports-teams-calendar
+DTSTART:20261121T200000Z
+DTEND:20261121T233000Z
+SUMMARY:New Mexico St vs Delaware (ESPN+)
+LOCATION:Aggie Memorial Stadium\, Las Cruces\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871077/delaware-new-mexico-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871077/delaware-
+ new-mexico-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871083@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:New Mexico St @ MTSU (ESPN+)
+LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871083/new-mexico-st-mtsu
+URL:https://www.espn.com/college-football/game/_/gameId/401871083/new-mexic
+ o-st-mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

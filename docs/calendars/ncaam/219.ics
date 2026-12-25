@@ -1,0 +1,416 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pennsylvania Quakers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913526@sports-teams-calendar
+DTSTART:20261106T013000Z
+DTEND:20261106T034500Z
+SUMMARY:Penn @ Illinois (FS1 / Fox One)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401913526/penn-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913526/pe
+ nn-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921180@sports-teams-calendar
+DTSTART:20261109T233000Z
+DTEND:20261110T014500Z
+SUMMARY:Penn vs Howard (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921180/howar
+ d-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921180/ho
+ ward-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921181@sports-teams-calendar
+DTSTART:20261111T225800Z
+DTEND:20261112T011300Z
+SUMMARY:Penn @ Navy (CBS Sports Network)
+LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Veterans Classic\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401921181/penn-navy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921181/pe
+ nn-navy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920193@sports-teams-calendar
+DTSTART:20261114T233000Z
+DTEND:20261115T014500Z
+SUMMARY:Penn @ Saint Joseph's (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Big 5 Classic - Campus Game\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401920193/penn-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920193/pe
+ nn-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921182@sports-teams-calendar
+DTSTART:20261117T000000Z
+DTEND:20261117T021500Z
+SUMMARY:Penn vs DeSales (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921182/desal
+ es-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921182/de
+ sales-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921183@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261121T231500Z
+SUMMARY:Penn @ La Salle (ESPN+)
+LOCATION:John Glaser Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921183/penn-
+ la-salle
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921183/pe
+ nn-la-salle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921184@sports-teams-calendar
+DTSTART:20261125T010000Z
+DTEND:20261125T031500Z
+SUMMARY:Penn vs Drexel (NBC Sports Philadelphia / ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nPenn broadcast: NBC Sports Phi
+ ladelphia\n\nMen’s college basketball · Big 5 Classic - Campus Game\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401921184/drexel-
+ penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921184/dr
+ exel-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921185@sports-teams-calendar
+DTSTART:20261127T234000Z
+DTEND:20261128T015500Z
+SUMMARY:Penn vs Towson (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Cathedral Classic\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921185/towson-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921185/to
+ wson-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921186@sports-teams-calendar
+DTSTART:20261128T230000Z
+DTEND:20261129T011500Z
+SUMMARY:Penn vs Bucknell (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Cathedral Classic\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921186/bucknell-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921186/bu
+ cknell-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921187@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T021500Z
+SUMMARY:Penn vs Kutztown (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921187/kutzt
+ own-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921187/ku
+ tztown-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929279@sports-teams-calendar
+DTSTART:20261205T214500Z
+DTEND:20261206T000000Z
+SUMMARY:Penn vs Temple (NBC Sports Philadelphia)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nPenn broadcast: NBC Sports Philadelphia\n\nMen
+ ’s college basketball · Big 5 Classic - Third Place Game\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401929279/temple-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929279/te
+ mple-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921188@sports-teams-calendar
+DTSTART:20261208T000000Z
+DTEND:20261208T021500Z
+SUMMARY:Penn @ Lafayette (ESPN+)
+LOCATION:Kirby Sports Center\, Easton\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921188/penn-
+ lafayette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921188/pe
+ nn-lafayette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921189@sports-teams-calendar
+DTSTART:20261219T180000Z
+DTEND:20261219T201500Z
+SUMMARY:Penn vs Monmouth (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921189/monmo
+ uth-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921189/mo
+ nmouth-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401912219@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:Penn vs American (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401912219/ameri
+ can-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912219/am
+ erican-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921190@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Penn @ Michigan St (FS1 / Fox One)
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921190/penn-michigan-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921190/pe
+ nn-michigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911410@sports-teams-calendar
+DTSTART:20270104T230000Z
+DTEND:20270105T011500Z
+SUMMARY:Penn @ Princeton (ESPNU / ESPN app)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401911410/penn-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911410/pe
+ nn-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911320@sports-teams-calendar
+DTSTART:20270109T000000Z
+DTEND:20270109T021500Z
+SUMMARY:Penn @ Brown (ESPN+)
+LOCATION:Pizzitola Sports Center\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911320/penn-
+ brown
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911320/pe
+ nn-brown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911411@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Penn vs Harvard (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911411/harva
+ rd-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911411/ha
+ rvard-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911412@sports-teams-calendar
+DTSTART:20270118T190000Z
+DTEND:20270118T211500Z
+SUMMARY:Penn vs Dartmouth (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911412/dartm
+ outh-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911412/da
+ rtmouth-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911413@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Penn @ Yale (ESPN+)
+LOCATION:John J. Lee Amphitheater\, New Haven\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911413/penn-
+ yale
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911413/pe
+ nn-yale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911414@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T021500Z
+SUMMARY:Penn vs Cornell (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911414/corne
+ ll-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911414/co
+ rnell-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911415@sports-teams-calendar
+DTSTART:20270131T010000Z
+DTEND:20270131T031500Z
+SUMMARY:Penn vs Columbia (ESPNU / ESPN app)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401911415/columbia-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911415/co
+ lumbia-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911416@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:Penn vs Princeton
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11416/princeton-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911416/pr
+ inceton-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911417@sports-teams-calendar
+DTSTART:20270212T230000Z
+DTEND:20270213T011500Z
+SUMMARY:Penn @ Cornell (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911417/penn-
+ cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911417/pe
+ nn-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911418@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T011500Z
+SUMMARY:Penn @ Columbia
+LOCATION:Levien Gymnasium\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11418/penn-columbia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911418/pe
+ nn-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911419@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Penn vs Yale
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11419/yale-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911419/ya
+ le-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911420@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T021500Z
+SUMMARY:Penn @ Harvard
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11420/penn-harvard
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911420/pe
+ nn-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911421@sports-teams-calendar
+DTSTART:20270227T220000Z
+DTEND:20270228T001500Z
+SUMMARY:Penn @ Dartmouth
+LOCATION:Leede Arena\, Hanover\, NH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11421/penn-dartmouth
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911421/pe
+ nn-dartmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911332@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T021500Z
+SUMMARY:Penn vs Brown
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11332/brown-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911332/br
+ own-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

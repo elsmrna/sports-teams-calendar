@@ -1,0 +1,312 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UConn Huskies men’s hockey
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904824@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T023000Z
+SUMMARY:UConn @ Providence (ESPN+)
+LOCATION:Schneider Arena\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904825@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T003000Z
+SUMMARY:UConn vs Providence (ESPN+)
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401913577@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T023000Z
+SUMMARY:UConn vs Northeastern (ESPN+)
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401913578@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T223000Z
+SUMMARY:UConn vs Northeastern (ESPN+)
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401913587@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T023000Z
+SUMMARY:UConn vs New Hampshire (ESPN+)
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904805@sports-teams-calendar
+DTSTART:20261121T220000Z
+DTEND:20261122T003000Z
+SUMMARY:UConn @ New Hampshire (ESPN+)
+LOCATION:Whittemore Center\, Durham\, NH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401905162@sports-teams-calendar
+DTSTART:20261127T190000Z
+DTEND:20261127T213000Z
+SUMMARY:UConn vs Colgate
+LOCATION:SSE Arena (NIR)\, Belfast
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey · Friendship Four\nhttps://www.espn.com/mens-college-hockey/scorebo
+ ard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401915715@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T213000Z
+SUMMARY:UConn vs Providence
+LOCATION:SSE Arena (NIR)\, Belfast
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey · Friendship Four - Championship\nhttps://www.espn.com/mens-college
+ -hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401913608@sports-teams-calendar
+DTSTART:20261211T233000Z
+DTEND:20261212T020000Z
+SUMMARY:UConn @ Ohio State (B1G+)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college hockey\nhttps
+ ://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401913609@sports-teams-calendar
+DTSTART:20261212T220000Z
+DTEND:20261213T003000Z
+SUMMARY:UConn @ Ohio State (B1G+)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college hockey\nhttps
+ ://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401913610@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T223000Z
+SUMMARY:UConn vs Merrimack (ESPN+)
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904853@sports-teams-calendar
+DTSTART:20270108T000500Z
+DTEND:20270108T023500Z
+SUMMARY:UConn @ UMass Lowell (ESPN+)
+LOCATION:Tsongas Center\, Lowell\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey\nhttp
+ s://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904854@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T213000Z
+SUMMARY:UConn vs UMass Lowell
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904756@sports-teams-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T023000Z
+SUMMARY:UConn vs Maine
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904757@sports-teams-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T233000Z
+SUMMARY:UConn vs Maine
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401915723@sports-teams-calendar
+DTSTART:20270130T003000Z
+DTEND:20270130T030000Z
+SUMMARY:UConn vs Sacred Heart
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey · Connecticut Ice\nhttps://www.espn.com/mens-college-hockey/scorebo
+ ard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401913582@sports-teams-calendar
+DTSTART:20270206T000000Z
+DTEND:20270206T023000Z
+SUMMARY:UConn vs Northeastern
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401912389@sports-teams-calendar
+DTSTART:20270213T003000Z
+DTEND:20270213T030000Z
+SUMMARY:UConn @ Boston College (ESPNU / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401912390@sports-teams-calendar
+DTSTART:20270213T210000Z
+DTEND:20270213T233000Z
+SUMMARY:UConn vs Boston College
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401912383@sports-teams-calendar
+DTSTART:20270220T000000Z
+DTEND:20270220T023000Z
+SUMMARY:UConn @ Vermont
+LOCATION:Gutterson Fieldhouse\, Burlington\, VT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401912384@sports-teams-calendar
+DTSTART:20270221T000000Z
+DTEND:20270221T023000Z
+SUMMARY:UConn @ Vermont
+LOCATION:Gutterson Fieldhouse\, Burlington\, VT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904789@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T023000Z
+SUMMARY:UConn @ Massachusetts
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904790@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T213000Z
+SUMMARY:UConn vs Massachusetts
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904817@sports-teams-calendar
+DTSTART:20270305T000000Z
+DTEND:20270305T023000Z
+SUMMARY:UConn @ New Hampshire
+LOCATION:Whittemore Center\, Durham\, NH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaamh-401904838@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T213000Z
+SUMMARY:UConn vs Providence
+LOCATION:Toscano Family Ice Forum\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college h
+ ockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
+URL:https://www.espn.com/mens-college-hockey/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

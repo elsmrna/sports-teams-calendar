@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ball State Cardinals women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918703@sports-teams-calendar
+DTSTART:20261102T233000Z
+DTEND:20261103T014500Z
+SUMMARY:Ball State vs Arkansas St (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918703/a
+ rkansas-st-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918703/
+ arkansas-st-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920336@sports-teams-calendar
+DTSTART:20261107T180000Z
+DTEND:20261107T201500Z
+SUMMARY:Ball State vs High Point (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920336/h
+ igh-point-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920336/
+ high-point-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401906078@sports-teams-calendar
+DTSTART:20261113T010000Z
+DTEND:20261113T031500Z
+SUMMARY:Ball State vs Louisville (CBS Sports Network)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nWomen’s colle
+ ge basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameI
+ d/401906078/louisville-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906078/
+ louisville-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927063@sports-teams-calendar
+DTSTART:20261118T233000Z
+DTEND:20261119T014500Z
+SUMMARY:Ball State vs Illinois (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927063/i
+ llinois-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927063/
+ illinois-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929143@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:Ball State @ UIC (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929143/b
+ all-state-uic
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929143/
+ ball-state-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926055@sports-teams-calendar
+DTSTART:20261124T233000Z
+DTEND:20261125T014500Z
+SUMMARY:Ball State @ Temple (ESPN+)
+LOCATION:Liacouras Center\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926055/b
+ all-state-temple
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926055/
+ ball-state-temple
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929111@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T201500Z
+SUMMARY:Ball State vs Robert Morris (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929111/r
+ obert-morris-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929111/
+ robert-morris-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918921@sports-teams-calendar
+DTSTART:20261201T233000Z
+DTEND:20261202T014500Z
+SUMMARY:Ball State @ Maryland (B1G+)
+LOCATION:XFINITY Center\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918921/ba
+ ll-state-maryland
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918921/
+ ball-state-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401916191@sports-teams-calendar
+DTSTART:20261204T233000Z
+DTEND:20261205T014500Z
+SUMMARY:Ball State @ Cincinnati (ESPN+)
+LOCATION:Fifth Third Arena (OH)\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916191/b
+ all-state-cincinnati
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916191/
+ ball-state-cincinnati
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929144@sports-teams-calendar
+DTSTART:20261209T160000Z
+DTEND:20261209T181500Z
+SUMMARY:Ball State vs IU Indy (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929144/i
+ u-indy-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929144/
+ iu-indy-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917760@sports-teams-calendar
+DTSTART:20261219T053000Z
+DTEND:20261219T074500Z
+SUMMARY:Ball State vs San Francisco (YouTube)
+LOCATION:Seabury Hall\, Makawao\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
+ ll · Maui Classic\nhttps://www.espn.com/womens-college-basketball/game/_/
+ gameId/401917760/san-francisco-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917760/
+ san-francisco-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928315@sports-teams-calendar
+DTSTART:20261220T030000Z
+DTEND:20261220T051500Z
+SUMMARY:Ball State vs Oregon St (YouTube)
+LOCATION:Seabury Hall\, Makawao\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
+ ll · Maui Classic\nhttps://www.espn.com/womens-college-basketball/game/_/
+ gameId/401928315/oregon-st-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928315/
+ oregon-st-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928285@sports-teams-calendar
+DTSTART:20261230T233000Z
+DTEND:20261231T014500Z
+SUMMARY:Ball State vs Fresno St (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928285/f
+ resno-st-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928285/
+ fresno-st-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909350@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+SUMMARY:Ball State vs C Michigan (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909350/c
+ -michigan-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909350/
+ c-michigan-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909355@sports-teams-calendar
+DTSTART:20270106T230000Z
+DTEND:20270107T011500Z
+SUMMARY:Ball State @ Akron (ESPN+)
+LOCATION:James A. Rhodes Arena\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909355/b
+ all-state-akron
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909355/
+ ball-state-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909362@sports-teams-calendar
+DTSTART:20270109T160000Z
+DTEND:20270109T181500Z
+SUMMARY:Ball State vs Miami OH (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909362/m
+ iami-oh-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909362/
+ miami-oh-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909368@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Ball State @ Kent State (ESPN+)
+LOCATION:M.A.C. Center\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909368/b
+ all-state-kent-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909368/
+ ball-state-kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909374@sports-teams-calendar
+DTSTART:20270116T180000Z
+DTEND:20270116T201500Z
+SUMMARY:Ball State vs Bowling Green (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909374/b
+ owling-green-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909374/
+ bowling-green-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909380@sports-teams-calendar
+DTSTART:20270120T160000Z
+DTEND:20270120T181500Z
+SUMMARY:Ball State @ UMass (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909380/b
+ all-state-umass
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909380/
+ ball-state-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909386@sports-teams-calendar
+DTSTART:20270123T180000Z
+DTEND:20270123T201500Z
+SUMMARY:Ball State @ W Michigan (ESPN+)
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909386/b
+ all-state-w-michigan
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909386/
+ ball-state-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909392@sports-teams-calendar
+DTSTART:20270127T233000Z
+DTEND:20270128T014500Z
+SUMMARY:Ball State vs E Michigan (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401909392/e
+ -michigan-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909392/
+ e-michigan-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909398@sports-teams-calendar
+DTSTART:20270131T210000Z
+DTEND:20270131T231500Z
+SUMMARY:Ball State @ Miami OH
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909398/ball-state-miami-oh
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909398/
+ ball-state-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909404@sports-teams-calendar
+DTSTART:20270203T233000Z
+DTEND:20270204T014500Z
+SUMMARY:Ball State vs Toledo
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909404/toledo-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909404/
+ toledo-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909410@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Ball State @ Ohio
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909410/ball-state-ohio
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909410/
+ ball-state-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909416@sports-teams-calendar
+DTSTART:20270213T160000Z
+DTEND:20270213T181500Z
+SUMMARY:Ball State vs Buffalo
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909416/buffalo-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909416/
+ buffalo-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909421@sports-teams-calendar
+DTSTART:20270217T233000Z
+DTEND:20270218T014500Z
+SUMMARY:Ball State vs Akron
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909421/akron-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909421/
+ akron-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909572@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Ball State @ Bowling Green
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909572/ball-state-bowling-green
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909572/
+ ball-state-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909578@sports-teams-calendar
+DTSTART:20270224T233000Z
+DTEND:20270225T014500Z
+SUMMARY:Ball State @ C Michigan
+LOCATION:McGuirk Arena\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909578/ball-state-c-michigan
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909578/
+ ball-state-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909584@sports-teams-calendar
+DTSTART:20270227T160000Z
+DTEND:20270227T181500Z
+SUMMARY:Ball State vs UMass
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909584/umass-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909584/
+ umass-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909590@sports-teams-calendar
+DTSTART:20270303T233000Z
+DTEND:20270304T014500Z
+SUMMARY:Ball State vs Kent State
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909590/kent-state-ball-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909590/
+ kent-state-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401909596@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Ball State @ Toledo
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401909596/ball-state-toledo
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401909596/
+ ball-state-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

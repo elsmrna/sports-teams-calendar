@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:California Golden Bears men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918051@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:California vs Adams St (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918051/adams-st-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918051/ad
+ ams-st-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918052@sports-teams-calendar
+DTSTART:20261105T020000Z
+DTEND:20261105T041500Z
+SUMMARY:California vs Radford (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918052/radford-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918052/ra
+ dford-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918053@sports-teams-calendar
+DTSTART:20261109T013000Z
+DTEND:20261109T034500Z
+SUMMARY:California vs Houston (The CW)
+LOCATION:Tahoe Blue Event Center\, Stateline\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball 
+ · Lake Tahoe Classic\nhttps://www.espn.com/mens-college-basketball/game/_
+ /gameId/401918053/california-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918053/ca
+ lifornia-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918054@sports-teams-calendar
+DTSTART:20261112T040000Z
+DTEND:20261112T061500Z
+SUMMARY:California vs USC (ESPN2 / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918054/usc-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918054/us
+ c-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918055@sports-teams-calendar
+DTSTART:20261114T220000Z
+DTEND:20261115T001500Z
+SUMMARY:California vs Utah Tech (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918055/utah-tech-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918055/ut
+ ah-tech-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918056@sports-teams-calendar
+DTSTART:20261120T030000Z
+DTEND:20261120T051500Z
+SUMMARY:California vs East Texas A&M (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918056/east-texas-am-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918056/ea
+ st-texas-am-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918057@sports-teams-calendar
+DTSTART:20261124T030000Z
+DTEND:20261124T051500Z
+SUMMARY:California vs Alabama St (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918057/alabama-st-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918057/al
+ abama-st-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916308@sports-teams-calendar
+DTSTART:20261129T010000Z
+DTEND:20261129T031500Z
+SUMMARY:California vs Minnesota (Big Ten Network / Fox One)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401916308/california-minnesota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916308/ca
+ lifornia-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918058@sports-teams-calendar
+DTSTART:20261203T020000Z
+DTEND:20261203T041500Z
+SUMMARY:California @ Utah (Peacock)
+LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918058/cal
+ ifornia-utah
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918058/ca
+ lifornia-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918059@sports-teams-calendar
+DTSTART:20261207T010000Z
+DTEND:20261207T031500Z
+SUMMARY:California vs Vanderbilt (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918059/vanderbilt-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918059/va
+ nderbilt-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918060@sports-teams-calendar
+DTSTART:20261211T030000Z
+DTEND:20261211T051500Z
+SUMMARY:California vs SE Louisiana (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918060/se-louisiana-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918060/se
+ -louisiana-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918061@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T221500Z
+SUMMARY:California vs UC Riverside (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918061/uc-riverside-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918061/uc
+ -riverside-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918062@sports-teams-calendar
+DTSTART:20261220T200000Z
+DTEND:20261220T221500Z
+SUMMARY:California vs Southern (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918062/southern-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918062/so
+ uthern-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918063@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:California vs Northeastern (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918063/northeastern-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918063/no
+ rtheastern-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918096@sports-teams-calendar
+DTSTART:20261230T210000Z
+DTEND:20261230T231500Z
+SUMMARY:California @ North Carolina (ACC Network / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918096/california-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918096/ca
+ lifornia-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918100@sports-teams-calendar
+DTSTART:20270102T191500Z
+DTEND:20270102T213000Z
+SUMMARY:California @ Duke (The CW)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918100/cali
+ fornia-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918100/ca
+ lifornia-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918113@sports-teams-calendar
+DTSTART:20270107T020000Z
+DTEND:20270107T041500Z
+SUMMARY:California vs Florida St (ESPNU / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918113/florida-st-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918113/fl
+ orida-st-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918117@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:California vs Virginia (ESPNU / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918117/virginia-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918117/vi
+ rginia-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918130@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:California @ Louisville (ACC Network / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918130/california-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918130/ca
+ lifornia-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918134@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:California @ Notre Dame (ACC Network / ESPN app)
+LOCATION:Purcell Pavilion\, South Bend\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918134/california-notre-dame
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918134/ca
+ lifornia-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918149@sports-teams-calendar
+DTSTART:20270124T020000Z
+DTEND:20270124T041500Z
+SUMMARY:California vs Stanford (The CW)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918149/stan
+ ford-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918149/st
+ anford-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918163@sports-teams-calendar
+DTSTART:20270128T020000Z
+DTEND:20270128T041500Z
+SUMMARY:California vs NC State (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918163/nc-state-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918163/nc
+ -state-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918165@sports-teams-calendar
+DTSTART:20270130T223000Z
+DTEND:20270131T004500Z
+SUMMARY:California vs Syracuse (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918165/syracuse-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918165/sy
+ racuse-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918178@sports-teams-calendar
+DTSTART:20270204T010000Z
+DTEND:20270204T031500Z
+SUMMARY:California @ SMU (The CW)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918178/cali
+ fornia-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918178/ca
+ lifornia-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918182@sports-teams-calendar
+DTSTART:20270206T170000Z
+DTEND:20270206T191500Z
+SUMMARY:California @ Clemson (The CW)
+LOCATION:Littlejohn Coliseum\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918182/cali
+ fornia-clemson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918182/ca
+ lifornia-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918193@sports-teams-calendar
+DTSTART:20270211T020000Z
+DTEND:20270211T041500Z
+SUMMARY:California vs Virginia Tech (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918193/virginia-tech-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918193/vi
+ rginia-tech-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918197@sports-teams-calendar
+DTSTART:20270214T030000Z
+DTEND:20270214T051500Z
+SUMMARY:California vs Miami (ESPN2 / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918197/miami-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918197/mi
+ ami-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918210@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:California @ Pitt (ACC Network / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918210/california-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918210/ca
+ lifornia-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918213@sports-teams-calendar
+DTSTART:20270220T170000Z
+DTEND:20270220T191500Z
+SUMMARY:California @ NC State (The CW)
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918213/cali
+ fornia-nc-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918213/ca
+ lifornia-nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918226@sports-teams-calendar
+DTSTART:20270225T020000Z
+DTEND:20270225T041500Z
+SUMMARY:California vs Boston College (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918226/boston-college-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918226/bo
+ ston-college-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918230@sports-teams-calendar
+DTSTART:20270227T213000Z
+DTEND:20270227T234500Z
+SUMMARY:California vs Wake Forest (ACC Network / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918230/wake-forest-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918230/wa
+ ke-forest-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918254@sports-teams-calendar
+DTSTART:20270306T210000Z
+DTEND:20270306T231500Z
+SUMMARY:California @ Stanford (ACC Network / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918254/california-stanford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918254/ca
+ lifornia-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

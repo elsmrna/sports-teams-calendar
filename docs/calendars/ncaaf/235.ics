@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Memphis Tigers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862824@sports-teams-calendar
+DTSTART:20261113T010000Z
+DTEND:20261113T043000Z
+SUMMARY:Memphis @ South Florida (ESPN / ESPN app)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186282
+ 4/memphis-south-florida
+URL:https://www.espn.com/college-football/game/_/gameId/401862824/memphis-s
+ outh-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862834@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Memphis @ Navy (ESPN2 / ESPN app)
+LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 34/memphis-navy
+URL:https://www.espn.com/college-football/game/_/gameId/401862834/memphis-n
+ avy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862838@sports-teams-calendar
+DTSTART:20261127T203000Z
+DTEND:20261128T000000Z
+SUMMARY:Memphis vs Temple (ESPN / ESPN app)
+LOCATION:Simmons Bank Liberty Stadium\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186283
+ 8/temple-memphis
+URL:https://www.espn.com/college-football/game/_/gameId/401862838/temple-me
+ mphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874433@sports-teams-calendar
+DTSTART:20270102T203000Z
+DTEND:20270103T000000Z
+SUMMARY:Memphis vs Louisiana Tech (ABC / ESPN app)
+LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · SERVPRO First Responder Bowl\nhttps://www.esp
+ n.com/college-football/game/_/gameId/401874433/memphis-louisiana-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401874433/memphis-l
+ ouisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

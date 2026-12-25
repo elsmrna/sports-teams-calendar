@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toledo Rockets men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401910999@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Toledo @ Arkansas St (ESPN+)
+LOCATION:First National Bank Arena\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401910999/toledo-arkansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401910999/to
+ ledo-arkansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925754@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T031500Z
+SUMMARY:Toledo @ Michigan St (Peacock)
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401925754/tol
+ edo-michigan-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925754/to
+ ledo-michigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920856@sports-teams-calendar
+DTSTART:20261107T190000Z
+DTEND:20261107T211500Z
+SUMMARY:Toledo @ Marshall (ESPN+)
+LOCATION:Cam Henderson Center\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920856/toled
+ o-marshall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920856/to
+ ledo-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928828@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Toledo vs Wright St (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928828/wrigh
+ t-st-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928828/wr
+ ight-st-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928804@sports-teams-calendar
+DTSTART:20261114T210000Z
+DTEND:20261114T231500Z
+SUMMARY:Toledo @ Detroit Mercy (ESPN+)
+LOCATION:Calihan Hall\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928804/toled
+ o-detroit-mercy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928804/to
+ ledo-detroit-mercy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928826@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T021500Z
+SUMMARY:Toledo vs Robert Morris (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928826/rober
+ t-morris-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928826/ro
+ bert-morris-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928848@sports-teams-calendar
+DTSTART:20261128T200000Z
+DTEND:20261128T221500Z
+SUMMARY:Toledo @ Valparaiso (ESPN+)
+LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928848/toled
+ o-valparaiso
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928848/to
+ ledo-valparaiso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911038@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Toledo @ Ohio (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911038/toled
+ o-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911038/to
+ ledo-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911039@sports-teams-calendar
+DTSTART:20261205T230000Z
+DTEND:20261206T011500Z
+SUMMARY:Toledo vs Kent State (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911039/kent-
+ state-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911039/ke
+ nt-state-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911045@sports-teams-calendar
+DTSTART:20261210T000000Z
+DTEND:20261210T021500Z
+SUMMARY:Toledo vs E Michigan (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911045/e-mic
+ higan-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911045/e-
+ michigan-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911050@sports-teams-calendar
+DTSTART:20261212T190000Z
+DTEND:20261212T211500Z
+SUMMARY:Toledo @ W Michigan (ESPN+)
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911050/toled
+ o-w-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911050/to
+ ledo-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928816@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Toledo vs Oakland (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928816/oakla
+ nd-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928816/oa
+ kland-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925736@sports-teams-calendar
+DTSTART:20261230T170000Z
+DTEND:20261230T191500Z
+SUMMARY:Toledo @ Michigan (Big Ten Network / Fox One)
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401925736/toledo-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925736/to
+ ledo-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911074@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T221500Z
+SUMMARY:Toledo @ C Michigan (ESPN+)
+LOCATION:McGuirk Arena\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911074/toled
+ o-c-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911074/to
+ ledo-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911078@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Toledo vs Miami OH (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911078/miami
+ -oh-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911078/mi
+ ami-oh-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911085@sports-teams-calendar
+DTSTART:20270109T000000Z
+DTEND:20270109T021500Z
+SUMMARY:Toledo vs Buffalo
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11085/buffalo-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911085/bu
+ ffalo-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911087@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Toledo @ UMass (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911087/toled
+ o-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911087/to
+ ledo-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911095@sports-teams-calendar
+DTSTART:20270116T010000Z
+DTEND:20270116T031500Z
+SUMMARY:Toledo vs Akron
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11095/akron-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911095/ak
+ ron-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911102@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Toledo @ Ball State (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911102/toled
+ o-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911102/to
+ ledo-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911105@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Toledo @ Buffalo (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911105/toled
+ o-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911105/to
+ ledo-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911112@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T021500Z
+SUMMARY:Toledo vs C Michigan (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911112/c-mic
+ higan-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911112/c-
+ michigan-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911119@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:Toledo @ Bowling Green (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911119/toled
+ o-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911119/to
+ ledo-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911124@sports-teams-calendar
+DTSTART:20270202T233000Z
+DTEND:20270203T014500Z
+SUMMARY:Toledo @ E Michigan
+LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11124/toledo-e-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911124/to
+ ledo-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911131@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Toledo vs Ball State
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11131/ball-state-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911131/ba
+ ll-state-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911137@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Toledo vs W Michigan
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11137/w-michigan-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911137/w-
+ michigan-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911141@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Toledo @ Miami OH
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11141/toledo-miami-oh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911141/to
+ ledo-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911151@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Toledo vs Bowling Green
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11151/bowling-green-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911151/bo
+ wling-green-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911156@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Toledo @ Akron
+LOCATION:James A. Rhodes Arena\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11156/toledo-akron
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911156/to
+ ledo-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911163@sports-teams-calendar
+DTSTART:20270227T180000Z
+DTEND:20270227T201500Z
+SUMMARY:Toledo @ Kent State
+LOCATION:M.A.C. Center\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11163/toledo-kent-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911163/to
+ ledo-kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911167@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:Toledo vs UMass
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11167/umass-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911167/um
+ ass-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911174@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T021500Z
+SUMMARY:Toledo vs Ohio
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11174/ohio-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911174/oh
+ io-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

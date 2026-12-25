@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florida Gators football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856739@sports-teams-calendar
+DTSTART:20261108T004500Z
+DTEND:20261108T041500Z
+SUMMARY:Florida vs Oklahoma (SEC Network / ESPN app)
+LOCATION:Ben Hill Griffin Stadium\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856739/oklahoma-florida
+URL:https://www.espn.com/college-football/game/_/gameId/401856739/oklahoma-
+ florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856884@sports-teams-calendar
+DTSTART:20261114T231500Z
+DTEND:20261115T024500Z
+SUMMARY:Florida @ Kentucky (ESPN / ESPN app)
+LOCATION:Kroger Field\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185688
+ 4/florida-kentucky
+URL:https://www.espn.com/college-football/game/_/gameId/401856884/florida-k
+ entucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856748@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Florida vs Vanderbilt (SEC Network / ESPN app)
+LOCATION:Ben Hill Griffin Stadium\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856748/vanderbilt-florida
+URL:https://www.espn.com/college-football/game/_/gameId/401856748/vanderbil
+ t-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856759@sports-teams-calendar
+DTSTART:20261127T203000Z
+DTEND:20261128T000000Z
+SUMMARY:Florida @ Florida St (ABC / ESPN app)
+LOCATION:Doak Campbell Stadium\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856759
+ /florida-florida-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856759/florida-f
+ lorida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874429@sports-teams-calendar
+DTSTART:20261231T170000Z
+DTEND:20261231T203000Z
+SUMMARY:Florida vs Nebraska (ESPN / ESPN app)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · ReliaQuest Bowl\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401874429/florida-nebraska
+URL:https://www.espn.com/college-football/game/_/gameId/401874429/florida-n
+ ebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Athletic Club Boise
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-usl1-401931663@sports-teams-calendar
+DTSTART:20261102T010000Z
+DTEND:20261102T030000Z
+SUMMARY:Boise vs Knoxville (ESPN+)
+LOCATION:Athletic Club Boise Soccer Stadium\, Boise
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL League One · Playoffs\n
+ https://www.espn.com/soccer/match/_/gameId/401931663/one-knoxville-athleti
+ c-club-boise
+URL:https://www.espn.com/soccer/match/_/gameId/401931663/one-knoxville-athl
+ etic-club-boise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-usl1-401933018@sports-teams-calendar
+DTSTART:20261108T020000Z
+DTEND:20261108T040000Z
+SUMMARY:Boise vs Chattanooga (ESPN+)
+LOCATION:Athletic Club Boise Soccer Stadium\, Boise
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL League One · Playoffs\n
+ https://www.espn.com/soccer/match/_/gameId/401933018/chattanooga-red-wolve
+ s-athletic-club-boise
+URL:https://www.espn.com/soccer/match/_/gameId/401933018/chattanooga-red-wo
+ lves-athletic-club-boise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-usl1-401933763@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T023000Z
+SUMMARY:Boise @ Charlotte
+LOCATION:Mecklenburg County Sportsplex at Matthews\, Matthews\, North Carol
+ ina
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL League One ·
+  Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401933763/athletic-c
+ lub-boise-charlotte-independence
+URL:https://www.espn.com/soccer/match/_/gameId/401933763/athletic-club-bois
+ e-charlotte-independence
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charlotte 49ers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862819@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Charlotte @ UAB (ESPN+)
+LOCATION:Protective Stadium\, Birmingham\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862819/charlotte-uab
+URL:https://www.espn.com/college-football/game/_/gameId/401862819/charlotte
+ -uab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862825@sports-teams-calendar
+DTSTART:20261114T180000Z
+DTEND:20261114T213000Z
+SUMMARY:Charlotte vs East Carolina (ESPN+)
+LOCATION:Jerry Richardson Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862825/east-carolina-charlott
+ e
+URL:https://www.espn.com/college-football/game/_/gameId/401862825/east-caro
+ lina-charlotte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862832@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T223000Z
+SUMMARY:Charlotte @ Tulsa (ESPN+)
+LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862832/charlotte-tulsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862832/charlotte
+ -tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862842@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Charlotte vs Navy (ESPN+)
+LOCATION:Jerry Richardson Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862842/navy-charlotte
+URL:https://www.espn.com/college-football/game/_/gameId/401862842/navy-char
+ lotte
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

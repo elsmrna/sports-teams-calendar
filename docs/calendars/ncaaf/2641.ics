@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Texas Tech Red Raiders football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856856@sports-teams-calendar
+DTSTART:20261108T023000Z
+DTEND:20261108T060000Z
+SUMMARY:Texas Tech vs West Virginia (ESPN / ESPN app)
+LOCATION:Galaxy Stadium\, Lubbock\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185685
+ 6/west-virginia-texas-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401856856/west-virg
+ inia-texas-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856863@sports-teams-calendar
+DTSTART:20261115T023000Z
+DTEND:20261115T060000Z
+SUMMARY:Texas Tech @ Oklahoma St (ESPN / ESPN app)
+LOCATION:Boone Pickens Stadium\, Stillwater\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185686
+ 3/texas-tech-oklahoma-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856863/texas-tec
+ h-oklahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856871@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Texas Tech @ Baylor (Fox / Fox One)
+LOCATION:McLane Stadium\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856871/
+ texas-tech-baylor
+URL:https://www.espn.com/college-football/game/_/gameId/401856871/texas-tec
+ h-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856879@sports-teams-calendar
+DTSTART:20261127T010000Z
+DTEND:20261127T043000Z
+SUMMARY:Texas Tech vs TCU (ESPN / ESPN app)
+LOCATION:Galaxy Stadium\, Lubbock\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185687
+ 9/tcu-texas-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401856879/tcu-texas
+ -tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869533@sports-teams-calendar
+DTSTART:20261205T010000Z
+DTEND:20261205T043000Z
+SUMMARY:Texas Tech vs Utah (ABC / ESPN app)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Edward Jones Big 12 Championship\nhttps://www.espn.com/coll
+ ege-football/game/_/gameId/401869533/texas-tech-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401869533/texas-tec
+ h-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874298@sports-teams-calendar
+DTSTART:20261220T003000Z
+DTEND:20261220T040000Z
+SUMMARY:Texas Tech @ Miami (TNT)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football · Postseason
+  · College Football Playoff First Round Game\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401874298/texas-tech-miami
+URL:https://www.espn.com/college-football/game/_/gameId/401874298/texas-tec
+ h-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

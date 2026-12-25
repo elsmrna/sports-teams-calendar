@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arkansas Razorbacks football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856738@sports-teams-calendar
+DTSTART:20261107T174500Z
+DTEND:20261107T211500Z
+SUMMARY:Arkansas @ Auburn (SEC Network / ESPN app)
+LOCATION:Jordan-Hare Stadium\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856738/arkansas-auburn
+URL:https://www.espn.com/college-football/game/_/gameId/401856738/arkansas-
+ auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856882@sports-teams-calendar
+DTSTART:20261115T004500Z
+DTEND:20261115T041500Z
+SUMMARY:Arkansas vs South Carolina (SEC Network / ESPN app)
+LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856882/south-carolina-arkansas
+URL:https://www.espn.com/college-football/game/_/gameId/401856882/south-car
+ olina-arkansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856755@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Arkansas @ Texas (ESPN / ESPN app)
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401856755/arkansas-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401856755/arkansas-
+ texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856758@sports-teams-calendar
+DTSTART:20261128T174500Z
+DTEND:20261128T211500Z
+SUMMARY:Arkansas vs LSU (SEC Network / ESPN app)
+LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856758/lsu-arkansas
+URL:https://www.espn.com/college-football/game/_/gameId/401856758/lsu-arkan
+ sas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

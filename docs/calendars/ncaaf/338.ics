@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kennesaw State Owls football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871073@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T233000Z
+SUMMARY:Kennesaw St vs Delaware (ESPN+)
+LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871073/delaware-kennesaw-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871073/delaware-
+ kennesaw-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870769@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T223000Z
+SUMMARY:Kennesaw St @ Sam Houston (ESPN+)
+LOCATION:Elliott T. Bowers Stadium\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870769/kennesaw-st-sam-housto
+ n
+URL:https://www.espn.com/college-football/game/_/gameId/401870769/kennesaw-
+ st-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871078@sports-teams-calendar
+DTSTART:20261121T200000Z
+DTEND:20261121T233000Z
+SUMMARY:Kennesaw St vs FIU (ESPN+)
+LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871078/fiu-kennesaw-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871078/fiu-kenne
+ saw-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870804@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T213000Z
+SUMMARY:Kennesaw St @ Western KY (ESPN+)
+LOCATION:Houchens Industries-L.T. Smith Stadium\, Bowling Green\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870804/kennesaw-st-western-ky
+URL:https://www.espn.com/college-football/game/_/gameId/401870804/kennesaw-
+ st-western-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874403@sports-teams-calendar
+DTSTART:20261215T223000Z
+DTEND:20261216T020000Z
+SUMMARY:Kennesaw St vs Tulsa (ESPN / ESPN app)
+LOCATION:Cramton Bowl\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · IS4S Salute to Veterans Bowl\nhttps://www.es
+ pn.com/college-football/game/_/gameId/401874403/kennesaw-st-tulsa
+URL:https://www.espn.com/college-football/game/_/gameId/401874403/kennesaw-
+ st-tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

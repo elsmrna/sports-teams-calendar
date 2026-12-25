@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Phoenix Rising FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslc-401931657@sports-teams-calendar
+DTSTART:20261102T013200Z
+DTEND:20261102T033200Z
+SUMMARY:Phoenix @ New Mexico (CBS Sports Network)
+LOCATION:Isotopes Park\, Albuquerque\, New Mexico
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nUSL Championshi
+ p · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401931657/phoeni
+ x-rising-fc-new-mexico-united
+URL:https://www.espn.com/soccer/match/_/gameId/401931657/phoenix-rising-fc-
+ new-mexico-united
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

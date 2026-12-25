@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Western Kentucky Hilltoppers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871076@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Western KY @ MTSU (ESPN+)
+LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871076/western-ky-mtsu
+URL:https://www.espn.com/college-football/game/_/gameId/401871076/western-k
+ y-mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870752@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Western KY vs Jax State (ESPN+)
+LOCATION:Houchens Industries-L.T. Smith Stadium\, Bowling Green\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870752/jax-state-western-ky
+URL:https://www.espn.com/college-football/game/_/gameId/401870752/jax-state
+ -western-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871080@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T213000Z
+SUMMARY:Western KY @ Liberty (ESPN+)
+LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871080/western-ky-liberty
+URL:https://www.espn.com/college-football/game/_/gameId/401871080/western-k
+ y-liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870804@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T213000Z
+SUMMARY:Western KY vs Kennesaw St (ESPN+)
+LOCATION:Houchens Industries-L.T. Smith Stadium\, Bowling Green\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870804/kennesaw-st-western-ky
+URL:https://www.espn.com/college-football/game/_/gameId/401870804/kennesaw-
+ st-western-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

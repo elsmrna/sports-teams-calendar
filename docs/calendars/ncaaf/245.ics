@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Texas A&M Aggies football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856744@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T233000Z
+SUMMARY:Texas A&M @ South Carolina (ESPN / ESPN app)
+LOCATION:Williams-Brice Stadium\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185674
+ 4/texas-am-south-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401856744/texas-am-
+ south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856888@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T233000Z
+SUMMARY:Texas A&M vs Tennessee (ESPN / ESPN app)
+LOCATION:Kyle Field\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185688
+ 8/tennessee-texas-am
+URL:https://www.espn.com/college-football/game/_/gameId/401856888/tennessee
+ -texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856752@sports-teams-calendar
+DTSTART:20261121T204500Z
+DTEND:20261122T001500Z
+SUMMARY:Texas A&M @ Oklahoma (ESPN2 / ESPN app)
+LOCATION:Memorial Stadium (Norman\, OK)\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018567
+ 52/texas-am-oklahoma
+URL:https://www.espn.com/college-football/game/_/gameId/401856752/texas-am-
+ oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856756@sports-teams-calendar
+DTSTART:20261128T003000Z
+DTEND:20261128T040000Z
+SUMMARY:Texas A&M vs Texas (ABC / ESPN app)
+LOCATION:Kyle Field\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856756
+ /texas-texas-am
+URL:https://www.espn.com/college-football/game/_/gameId/401856756/texas-tex
+ as-am
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rhode Island Rams men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920061@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T021500Z
+SUMMARY:Rhode Island vs Holy Cross (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920061/holy-
+ cross-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920061/ho
+ ly-cross-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920062@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T231500Z
+SUMMARY:Rhode Island vs Monmouth (NESN)
+LOCATION:Mohegan Sun Arena\, Uncasville\, CT
+DESCRIPTION:WHERE TO WATCH\nRhode Island broadcast: NESN\n\nMen’s college
+  basketball · Basketball Hall of Fame Tip-Off\nhttps://www.espn.com/mens-
+ college-basketball/game/_/gameId/401920062/monmouth-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920062/mo
+ nmouth-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920063@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Rhode Island vs Maine (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920063/maine
+ -rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920063/ma
+ ine-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920064@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T021500Z
+SUMMARY:Rhode Island vs MD Eastern (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920064/md-ea
+ stern-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920064/md
+ -eastern-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920065@sports-teams-calendar
+DTSTART:20261115T190000Z
+DTEND:20261115T211500Z
+SUMMARY:Rhode Island vs Princeton (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920065/princ
+ eton-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920065/pr
+ inceton-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920066@sports-teams-calendar
+DTSTART:20261120T213000Z
+DTEND:20261120T234500Z
+SUMMARY:Rhode Island vs Liberty (CBS Sports Network)
+LOCATION:Colonial Hall\, White Sulphur Springs\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Greenbrier Tip-Off\nhttps://www.espn.com/mens-college-baske
+ tball/game/_/gameId/401920066/rhode-island-liberty
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920066/rh
+ ode-island-liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919020@sports-teams-calendar
+DTSTART:20261123T004000Z
+DTEND:20261123T025500Z
+SUMMARY:Rhode Island vs UAB
+LOCATION:Colonial Hall\, White Sulphur Springs\, WV
+DESCRIPTION:WHERE TO WATCH\nUAB broadcast: PTB Live\n\nMen’s college bask
+ etball · Greenbrier Tip-Off\nhttps://www.espn.com/mens-college-basketball
+ /game/_/gameId/401919020/rhode-island-uab
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919020/rh
+ ode-island-uab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920067@sports-teams-calendar
+DTSTART:20261125T180000Z
+DTEND:20261125T201500Z
+SUMMARY:Rhode Island vs American Int'l (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920067/ameri
+ can-intl-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920067/am
+ erican-intl-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911313@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T021500Z
+SUMMARY:Rhode Island vs Brown (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911313/brown
+ -rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911313/br
+ own-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909538@sports-teams-calendar
+DTSTART:20261205T170000Z
+DTEND:20261205T191500Z
+SUMMARY:Rhode Island vs Providence (CBS Sports Network)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1909538/providence-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909538/pr
+ ovidence-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919011@sports-teams-calendar
+DTSTART:20261212T190000Z
+DTEND:20261212T211500Z
+SUMMARY:Rhode Island @ Tulane (ESPN+)
+LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
+ A
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919011/rhode
+ -island-tulane
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919011/rh
+ ode-island-tulane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920068@sports-teams-calendar
+DTSTART:20261219T180000Z
+DTEND:20261219T201500Z
+SUMMARY:Rhode Island @ Northeastern
+LOCATION:Cabot Center\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNortheastern broadcast: FloSports\n\nMen’s co
+ llege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/game
+ Id/401920068/rhode-island-northeastern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920068/rh
+ ode-island-northeastern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911062@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:Rhode Island vs Buffalo (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911062/buffa
+ lo-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911062/bu
+ ffalo-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927337@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:Rhode Island @ Saint Joseph's (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927337/rhode
+ -island-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927337/rh
+ ode-island-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927219@sports-teams-calendar
+DTSTART:20270102T213000Z
+DTEND:20270102T234500Z
+SUMMARY:Rhode Island vs George Mason (USA Network)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401927219
+ /george-mason-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927219/ge
+ orge-mason-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927227@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:Rhode Island @ Duquesne (ESPN+)
+LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927227/rhode
+ -island-duquesne
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927227/rh
+ ode-island-duquesne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927233@sports-teams-calendar
+DTSTART:20270109T180000Z
+DTEND:20270109T201500Z
+SUMMARY:Rhode Island vs La Salle
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27233/la-salle-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927233/la
+ -salle-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927237@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Rhode Island vs G Washington (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927237/g-was
+ hington-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927237/g-
+ washington-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927246@sports-teams-calendar
+DTSTART:20270116T213000Z
+DTEND:20270116T234500Z
+SUMMARY:Rhode Island @ Richmond
+LOCATION:Robins Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27246/rhode-island-richmond
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927246/rh
+ ode-island-richmond
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927254@sports-teams-calendar
+DTSTART:20270123T180000Z
+DTEND:20270123T201500Z
+SUMMARY:Rhode Island vs Duquesne (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927254/duque
+ sne-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927254/du
+ quesne-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927259@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T021500Z
+SUMMARY:Rhode Island @ Saint Louis
+LOCATION:Chaifetz Arena\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27259/rhode-island-saint-louis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927259/rh
+ ode-island-saint-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927268@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Rhode Island @ La Salle
+LOCATION:John Glaser Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27268/rhode-island-la-salle
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927268/rh
+ ode-island-la-salle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927275@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Rhode Island vs Fordham
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27275/fordham-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927275/fo
+ rdham-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927283@sports-teams-calendar
+DTSTART:20270207T190000Z
+DTEND:20270207T211500Z
+SUMMARY:Rhode Island vs Davidson
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27283/davidson-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927283/da
+ vidson-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927288@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Rhode Island @ VCU
+LOCATION:Siegel Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27288/rhode-island-vcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927288/rh
+ ode-island-vcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927295@sports-teams-calendar
+DTSTART:20270213T210000Z
+DTEND:20270213T231500Z
+SUMMARY:Rhode Island @ Loyola Chicago
+LOCATION:Gentile Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27295/rhode-island-loyola-chicago
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927295/rh
+ ode-island-loyola-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927302@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Rhode Island vs Richmond
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27302/richmond-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927302/ri
+ chmond-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927307@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Rhode Island @ Fordham
+LOCATION:Rose Hill Gym\, Bronx\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27307/rhode-island-fordham
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927307/rh
+ ode-island-fordham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927316@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T011500Z
+SUMMARY:Rhode Island vs Dayton
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27316/dayton-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927316/da
+ yton-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927857@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T021500Z
+SUMMARY:Rhode Island @ George Mason
+LOCATION:EagleBank Arena\, Fairfax\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27857/rhode-island-george-mason
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927857/rh
+ ode-island-george-mason
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927333@sports-teams-calendar
+DTSTART:20270306T180000Z
+DTEND:20270306T201500Z
+SUMMARY:Rhode Island vs St Bonaventure
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27333/st-bonaventure-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927333/st
+ -bonaventure-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

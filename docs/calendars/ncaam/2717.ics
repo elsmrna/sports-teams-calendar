@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Western Carolina Catamounts men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913099@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:W Carolina @ North Carolina (ACC Network / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401913099/w-carolina-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913099/w-
+ carolina-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922291@sports-teams-calendar
+DTSTART:20261107T223000Z
+DTEND:20261108T004500Z
+SUMMARY:W Carolina @ UNC Asheville (ESPN+)
+LOCATION:Kimmel Arena\, Asheville\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922291/w-car
+ olina-unc-asheville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922291/w-
+ carolina-unc-asheville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926206@sports-teams-calendar
+DTSTART:20261111T230000Z
+DTEND:20261112T011500Z
+SUMMARY:W Carolina vs VA Lynchburg (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926206/va-ly
+ nchburg-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926206/va
+ -lynchburg-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920705@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T021500Z
+SUMMARY:W Carolina vs Lipscomb (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920705/lipsc
+ omb-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920705/li
+ pscomb-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902279@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:W Carolina @ Butler (ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401902279/w-car
+ olina-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902279/w-
+ carolina-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909730@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T211500Z
+SUMMARY:W Carolina @ Wake Forest (ACC Network Extra / ESPN app)
+LOCATION:LJVM Coliseum\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909730/w-carolina-wake-forest
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909730/w-
+ carolina-wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926207@sports-teams-calendar
+DTSTART:20261125T190000Z
+DTEND:20261125T211500Z
+SUMMARY:W Carolina vs Montreat (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926207/montr
+ eat-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926207/mo
+ ntreat-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925821@sports-teams-calendar
+DTSTART:20261129T200000Z
+DTEND:20261129T221500Z
+SUMMARY:W Carolina @ Charlotte (ESPN+)
+LOCATION:Halton Arena\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925821/w-car
+ olina-charlotte
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925821/w-
+ carolina-charlotte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926208@sports-teams-calendar
+DTSTART:20261202T230000Z
+DTEND:20261203T011500Z
+SUMMARY:W Carolina vs Piedmont (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926208/piedm
+ ont-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926208/pi
+ edmont-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911820@sports-teams-calendar
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+SUMMARY:W Carolina vs The Citadel (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911820/the-c
+ itadel-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911820/th
+ e-citadel-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926209@sports-teams-calendar
+DTSTART:20261207T160000Z
+DTEND:20261207T181500Z
+SUMMARY:W Carolina vs S Virginia (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926209/s-vir
+ ginia-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926209/s-
+ virginia-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920432@sports-teams-calendar
+DTSTART:20261213T170000Z
+DTEND:20261213T191500Z
+SUMMARY:W Carolina @ Virginia (The CW)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920432/w-ca
+ rolina-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920432/w-
+ carolina-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911827@sports-teams-calendar
+DTSTART:20261219T210000Z
+DTEND:20261219T231500Z
+SUMMARY:W Carolina @ Furman (ESPN+)
+LOCATION:Timmons Arena\, Greenville\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911827/w-car
+ olina-furman
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911827/w-
+ carolina-furman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911833@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:W Carolina @ Wofford (ESPN+)
+LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911833/w-car
+ olina-wofford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911833/w-
+ carolina-wofford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911837@sports-teams-calendar
+DTSTART:20261230T180000Z
+DTEND:20261230T201500Z
+SUMMARY:W Carolina vs Chattanooga (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911837/chatt
+ anooga-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911837/ch
+ attanooga-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911843@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+SUMMARY:W Carolina vs VMI (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911843/vmi-w
+ -carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911843/vm
+ i-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911846@sports-teams-calendar
+DTSTART:20270106T230000Z
+DTEND:20270107T011500Z
+SUMMARY:W Carolina @ Mercer (ESPN+)
+LOCATION:Hawkins Arena\, Macon\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911846/w-car
+ olina-mercer
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911846/w-
+ carolina-mercer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911850@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:W Carolina @ ETSU (ESPN+)
+LOCATION:Freedom Hall (TN)\, Johnson City\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911850/w-car
+ olina-etsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911850/w-
+ carolina-etsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911857@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:W Carolina @ UNC Greensboro (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911857/w-car
+ olina-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911857/w-
+ carolina-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911862@sports-teams-calendar
+DTSTART:20270116T180000Z
+DTEND:20270116T201500Z
+SUMMARY:W Carolina vs Samford (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911862/samfo
+ rd-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911862/sa
+ mford-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911866@sports-teams-calendar
+DTSTART:20270118T230000Z
+DTEND:20270119T011500Z
+SUMMARY:W Carolina vs Mercer (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911866/merce
+ r-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911866/me
+ rcer-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911873@sports-teams-calendar
+DTSTART:20270122T003000Z
+DTEND:20270122T024500Z
+SUMMARY:W Carolina @ Tennessee Tech (ESPN+)
+LOCATION:Hooper Eblen Center\, Cookeville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911873/w-car
+ olina-tennessee-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911873/w-
+ carolina-tennessee-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911878@sports-teams-calendar
+DTSTART:20270123T213000Z
+DTEND:20270123T234500Z
+SUMMARY:W Carolina @ Chattanooga
+LOCATION:McKenzie Arena\, Chattanooga\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11878/w-carolina-chattanooga
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911878/w-
+ carolina-chattanooga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911881@sports-teams-calendar
+DTSTART:20270127T230000Z
+DTEND:20270128T011500Z
+SUMMARY:W Carolina vs Wofford (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911881/woffo
+ rd-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911881/wo
+ fford-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911892@sports-teams-calendar
+DTSTART:20270203T230000Z
+DTEND:20270204T011500Z
+SUMMARY:W Carolina vs Tennessee Tech
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11892/tennessee-tech-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911892/te
+ nnessee-tech-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911897@sports-teams-calendar
+DTSTART:20270207T210000Z
+DTEND:20270207T231500Z
+SUMMARY:W Carolina @ Samford
+LOCATION:Pete Hanna Center\, Homewood\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11897/w-carolina-samford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911897/w-
+ carolina-samford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911899@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:W Carolina @ The Citadel
+LOCATION:McAlister Field House\, Charleston\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11899/w-carolina-the-citadel
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911899/w-
+ carolina-the-citadel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911906@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:W Carolina vs Furman
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11906/furman-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911906/fu
+ rman-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911909@sports-teams-calendar
+DTSTART:20270218T230000Z
+DTEND:20270219T011500Z
+SUMMARY:W Carolina vs ETSU
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11909/etsu-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911909/et
+ su-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911917@sports-teams-calendar
+DTSTART:20270220T203000Z
+DTEND:20270220T224500Z
+SUMMARY:W Carolina vs UNC Greensboro
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11917/unc-greensboro-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911917/un
+ c-greensboro-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911928@sports-teams-calendar
+DTSTART:20270227T180000Z
+DTEND:20270227T201500Z
+SUMMARY:W Carolina @ VMI
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11928/w-carolina-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911928/w-
+ carolina-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

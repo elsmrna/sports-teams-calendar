@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Penn State Nittany Lions football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858516@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Penn State @ Washington (FS1 / Fox One)
+LOCATION:Husky Stadium\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858516/
+ penn-state-washington
+URL:https://www.espn.com/college-football/game/_/gameId/401858516/penn-stat
+ e-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858524@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:Penn State vs Minnesota (FS1 / Fox One)
+LOCATION:Beaver Stadium\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858524/
+ minnesota-penn-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858524/minnesota
+ -penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858532@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Penn State vs Rutgers (FS1 / Fox One)
+LOCATION:Beaver Stadium\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858532/
+ rutgers-penn-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858532/rutgers-p
+ enn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858539@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Penn State @ Maryland (FS1 / Fox One)
+LOCATION:SECU Stadium\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858539/
+ penn-state-maryland
+URL:https://www.espn.com/college-football/game/_/gameId/401858539/penn-stat
+ e-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874428@sports-teams-calendar
+DTSTART:20261230T200000Z
+DTEND:20261230T233000Z
+SUMMARY:Penn State vs Kentucky (ESPN / ESPN app)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Liberty Mutual Music City Bowl\nhttps://www.
+ espn.com/college-football/game/_/gameId/401874428/penn-state-kentucky
+URL:https://www.espn.com/college-football/game/_/gameId/401874428/penn-stat
+ e-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

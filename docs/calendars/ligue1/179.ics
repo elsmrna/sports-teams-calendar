@@ -1,0 +1,359 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toulouse
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876417@sports-teams-calendar
+DTSTART:20261101T194500Z
+DTEND:20261101T214500Z
+SUMMARY:Toulouse @ Marseille (beIN Sports)
+LOCATION:Stade Vélodrome\, Marseille
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876417/toulouse-marseille
+URL:https://www.espn.com/soccer/match/_/gameId/401876417/toulouse-marseille
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876405@sports-teams-calendar
+DTSTART:20261106T194500Z
+DTEND:20261106T214500Z
+SUMMARY:Toulouse vs Strasbourg (beIN Sports)
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876405/strasbourg-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876405/strasbourg-toulous
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876403@sports-teams-calendar
+DTSTART:20261121T194500Z
+DTEND:20261121T214500Z
+SUMMARY:Toulouse @ Lens
+LOCATION:Stade Bollaert-Delelis\, Lens
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876403/toulouse-lens
+URL:https://www.espn.com/soccer/match/_/gameId/401876403/toulouse-lens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876386@sports-teams-calendar
+DTSTART:20261129T161500Z
+DTEND:20261129T181500Z
+SUMMARY:Toulouse vs Rennes (beIN Sports)
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876386/stade-rennais-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876386/stade-rennais-toul
+ ouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876378@sports-teams-calendar
+DTSTART:20261204T194500Z
+DTEND:20261204T214500Z
+SUMMARY:Toulouse vs PSG (beIN Sports)
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germai
+ n-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876375@sports-teams-calendar
+DTSTART:20261211T194500Z
+DTEND:20261211T214500Z
+SUMMARY:Toulouse @ Auxerre (beIN Sports)
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876375/toulouse-aj-auxerre
+URL:https://www.espn.com/soccer/match/_/gameId/401876375/toulouse-aj-auxerr
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401937565@sports-teams-calendar
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:Toulouse @ Nice
+LOCATION:Allianz Riviera\, Nice
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1 · Coupe 
+ de France\nhttps://www.espn.com/soccer/match/_/gameId/401937565/toulouse-n
+ ice
+URL:https://www.espn.com/soccer/match/_/gameId/401937565/toulouse-nice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876361@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Toulouse vs Angers
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876361/angers-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876361/angers-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876352@sports-teams-calendar
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
+SUMMARY:Toulouse @ Paris FC
+LOCATION:Stade Jean Bouin\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876352/toulouse-paris-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401876352/toulouse-paris-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876342@sports-teams-calendar
+DTSTART:20270123T194500Z
+DTEND:20270123T214500Z
+SUMMARY:Toulouse vs Nice
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876342/nice-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876342/nice-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876332@sports-teams-calendar
+DTSTART:20270130T194500Z
+DTEND:20270130T214500Z
+SUMMARY:Toulouse vs Lens
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876332/lens-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876332/lens-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876330@sports-teams-calendar
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Toulouse @ Le Havre AC
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876330/tou
+ louse-le-havre-ac
+URL:https://www.espn.com/soccer/match/_/gameId/401876330/toulouse-le-havre-
+ ac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876314@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Toulouse vs Monaco
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876314/as-
+ monaco-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876314/as-monaco-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876306@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Toulouse @ Rennes
+LOCATION:Roazhon Park\, Rennes
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876306/tou
+ louse-stade-rennais
+URL:https://www.espn.com/soccer/match/_/gameId/401876306/toulouse-stade-ren
+ nais
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876300@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Toulouse @ Lyon
+LOCATION:Groupama Stadium\, Lyon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876300/tou
+ louse-lyon
+URL:https://www.espn.com/soccer/match/_/gameId/401876300/toulouse-lyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876288@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Toulouse vs Le Mans
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876288/le-
+ mans-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876288/le-mans-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876280@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Toulouse @ Nice
+LOCATION:Allianz Riviera\, Nice
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876280/tou
+ louse-nice
+URL:https://www.espn.com/soccer/match/_/gameId/401876280/toulouse-nice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876271@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Toulouse vs Brest
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876271/bre
+ st-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876271/brest-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876260@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Toulouse @ Strasbourg
+LOCATION:Stade de la Meinau\, Strasbourg
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876260/tou
+ louse-strasbourg
+URL:https://www.espn.com/soccer/match/_/gameId/401876260/toulouse-strasbour
+ g
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876258@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Toulouse @ Lille
+LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, Lille
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876258/tou
+ louse-lille
+URL:https://www.espn.com/soccer/match/_/gameId/401876258/toulouse-lille
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876242@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Toulouse vs Paris FC
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876242/par
+ is-fc-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876242/paris-fc-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876233@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Toulouse @ Troyes
+LOCATION:Stade de l'Aube\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876233/tou
+ louse-troyes
+URL:https://www.espn.com/soccer/match/_/gameId/401876233/toulouse-troyes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876225@sports-teams-calendar
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Toulouse vs Marseille
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876225/mar
+ seille-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876225/marseille-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876223@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Toulouse @ Angers
+LOCATION:Stade Raymond Kopa\, Angers
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876223/tou
+ louse-angers
+URL:https://www.espn.com/soccer/match/_/gameId/401876223/toulouse-angers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876206@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Toulouse vs Lorient
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876206/lor
+ ient-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876206/lorient-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876198@sports-teams-calendar
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Toulouse vs Auxerre
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876198/aj-
+ auxerre-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876198/aj-auxerre-toulous
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876190@sports-teams-calendar
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Toulouse @ PSG
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876190/tou
+ louse-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876190/toulouse-paris-sai
+ nt-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

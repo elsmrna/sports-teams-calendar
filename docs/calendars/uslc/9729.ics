@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charleston Battery
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslc-401933010@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T023000Z
+SUMMARY:Charleston vs Hartford (ESPN+)
+LOCATION:Ralph Lundy Field at Patriots Point\, Mount Pleasant\, South Carol
+ ina
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL Championship · Playoffs
+  · Charleston Battery win 5-4 on penalties\nhttps://www.espn.com/soccer/m
+ atch/_/gameId/401933010/hartford-athletic-charleston-battery
+URL:https://www.espn.com/soccer/match/_/gameId/401933010/hartford-athletic-
+ charleston-battery
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslc-401933618@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T010000Z
+SUMMARY:Charleston vs Louisville (ESPN+)
+LOCATION:Ralph Lundy Field at Patriots Point\, Mount Pleasant\, South Carol
+ ina
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL Championship · Playoffs
+ \nhttps://www.espn.com/soccer/match/_/gameId/401933618/louisville-city-fc-
+ charleston-battery
+URL:https://www.espn.com/soccer/match/_/gameId/401933618/louisville-city-fc
+ -charleston-battery
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Georgetown Hoyas women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919066@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Georgetown vs Delaware St (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919066/d
+ elaware-st-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919066/
+ delaware-st-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919067@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Georgetown vs American (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919067/a
+ merican-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919067/
+ american-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919068@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:Georgetown vs Saint Peter's (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919068/s
+ aint-peters-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919068/
+ saint-peters-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913665@sports-teams-calendar
+DTSTART:20261111T230000Z
+DTEND:20261112T011500Z
+SUMMARY:Georgetown @ G Washington (ESPN+)
+LOCATION:Charles E. Smith Center\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913665/g
+ eorgetown-g-washington
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913665/
+ georgetown-g-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919069@sports-teams-calendar
+DTSTART:20261115T190000Z
+DTEND:20261115T211500Z
+SUMMARY:Georgetown vs Howard (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919069/h
+ oward-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919069/
+ howard-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913738@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T021500Z
+SUMMARY:Georgetown @ NC State (ACC Network Extra / ESPN app)
+LOCATION:Reynolds Coliseum\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401913738/georgetown-nc-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913738/
+ georgetown-nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919070@sports-teams-calendar
+DTSTART:20261122T190000Z
+DTEND:20261122T211500Z
+SUMMARY:Georgetown @ Temple (ESPN+)
+LOCATION:Liacouras Center\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919070/g
+ eorgetown-temple
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919070/
+ georgetown-temple
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915873@sports-teams-calendar
+DTSTART:20261127T193000Z
+DTEND:20261127T214500Z
+SUMMARY:Georgetown vs Clemson
+LOCATION:Ocean Center\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nClemson broadcast: BallerTV\n\nWomen’s colleg
+ e basketball · Daytona Beach Classic\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915873/georgetown-clemson
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915873/
+ georgetown-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915882@sports-teams-calendar
+DTSTART:20261128T224500Z
+DTEND:20261129T010000Z
+SUMMARY:Georgetown vs Rutgers
+LOCATION:Ocean Center\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nRutgers broadcast: BallerTV\n\nWomen’s colleg
+ e basketball · Daytona Beach Classic\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915882/georgetown-rutgers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915882/
+ georgetown-rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919071@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Georgetown vs Morgan St (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919071/m
+ organ-st-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919071/
+ morgan-st-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923116@sports-teams-calendar
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+SUMMARY:Georgetown vs DePaul (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923116/d
+ epaul-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923116/
+ depaul-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923117@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T021500Z
+SUMMARY:Georgetown @ St John's (truTV)
+LOCATION:Carnesecca Arena\, Queens\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923117/g
+ eorgetown-st-johns
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923117/
+ georgetown-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919072@sports-teams-calendar
+DTSTART:20261213T190000Z
+DTEND:20261213T211500Z
+SUMMARY:Georgetown vs Loyola MD (Patriot League TV / ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nGeorgetown broadcast: Patriot 
+ League TV\n\nWomen’s college basketball\nhttps://www.espn.com/womens-col
+ lege-basketball/game/_/gameId/401919072/loyola-md-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919072/
+ loyola-md-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919073@sports-teams-calendar
+DTSTART:20261218T000000Z
+DTEND:20261218T021500Z
+SUMMARY:Georgetown vs Davidson (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919073/d
+ avidson-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919073/
+ davidson-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923021@sports-teams-calendar
+DTSTART:20261220T190000Z
+DTEND:20261220T211500Z
+SUMMARY:Georgetown vs Xavier (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923021/x
+ avier-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923021/
+ xavier-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923023@sports-teams-calendar
+DTSTART:20261223T170000Z
+DTEND:20261223T191500Z
+SUMMARY:Georgetown vs Providence (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923023/p
+ rovidence-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923023/
+ providence-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923027@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:Georgetown @ Villanova (ESPN+)
+LOCATION:Finneran Pavilion\, Villanova\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923027/g
+ eorgetown-villanova
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923027/
+ georgetown-villanova
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923031@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Georgetown vs Creighton (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923031/c
+ reighton-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923031/
+ creighton-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923038@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:Georgetown @ UConn (TNT)
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401923038/geo
+ rgetown-uconn
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923038/
+ georgetown-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923049@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Georgetown vs Seton Hall (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923049/s
+ eton-hall-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923049/
+ seton-hall-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923054@sports-teams-calendar
+DTSTART:20270117T200000Z
+DTEND:20270117T221500Z
+SUMMARY:Georgetown @ Marquette (ESPN+)
+LOCATION:Al McGuire Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923054/g
+ eorgetown-marquette
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923054/
+ georgetown-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923058@sports-teams-calendar
+DTSTART:20270120T160000Z
+DTEND:20270120T181500Z
+SUMMARY:Georgetown vs Villanova (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923058/v
+ illanova-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923058/
+ villanova-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923060@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Georgetown @ DePaul (ESPN+)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923060/g
+ eorgetown-depaul
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923060/
+ georgetown-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923070@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Georgetown vs Butler (ESPN+)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923070/b
+ utler-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923070/
+ butler-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923075@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Georgetown @ Providence
+LOCATION:Alumni Hall (RI)\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401923075/georgetown-providence
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923075/
+ georgetown-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923080@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:Georgetown @ Creighton
+LOCATION:D.J. Sokol Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401923080/georgetown-creighton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923080/
+ georgetown-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923087@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Georgetown vs Marquette
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401923087/marquette-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923087/
+ marquette-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923094@sports-teams-calendar
+DTSTART:20270214T180000Z
+DTEND:20270214T201500Z
+SUMMARY:Georgetown @ Seton Hall
+LOCATION:Walsh Gymnasium\, South Orange\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401923094/georgetown-seton-hall
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923094/
+ georgetown-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923099@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T021500Z
+SUMMARY:Georgetown vs UConn (Peacock)
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nWomen’s college basketba
+ ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923099
+ /uconn-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923099/
+ uconn-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923102@sports-teams-calendar
+DTSTART:20270221T180000Z
+DTEND:20270221T201500Z
+SUMMARY:Georgetown @ Xavier
+LOCATION:Cintas Center\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401923102/georgetown-xavier
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923102/
+ georgetown-xavier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923107@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Georgetown @ Butler
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401923107/georgetown-butler
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923107/
+ georgetown-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923111@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Georgetown vs St John's
+LOCATION:McDonough Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401923111/st-johns-georgetown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923111/
+ st-johns-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

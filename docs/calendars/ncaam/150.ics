@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Duke Blue Devils men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909562@sports-teams-calendar
+DTSTART:20261102T233000Z
+DTEND:20261103T014500Z
+SUMMARY:Duke vs Army (Patriot League TV / ESPNU)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\nDuke 
+ broadcast: Patriot League TV\n\nMen’s college basketball\nhttps://www.es
+ pn.com/mens-college-basketball/game/_/gameId/401909562/army-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909562/ar
+ my-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909563@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T031500Z
+SUMMARY:Duke vs Coastal (ACC Network / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909563/coastal-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909563/co
+ astal-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909564@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Duke vs Michigan St (ESPN / ESPN app)
+LOCATION:United Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · State Farm Champions Classic\nhttps://www.espn.
+ com/mens-college-basketball/game/_/gameId/401909564/michigan-st-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909564/mi
+ chigan-st-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909565@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T031500Z
+SUMMARY:Duke vs SIUE (The CW)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401909565/siue
+ -duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909565/si
+ ue-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909566@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Duke vs Illinois (ESPN / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401909566/illinois-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909566/il
+ linois-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909567@sports-teams-calendar
+DTSTART:20261122T040000Z
+DTEND:20261122T061500Z
+SUMMARY:Duke vs Washington St (ESPN2 / ESPN app)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Acrisure Series\nhttps://www.espn.com/mens-coll
+ ege-basketball/game/_/gameId/401909567/washington-st-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909567/wa
+ shington-st-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909568@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T021500Z
+SUMMARY:Duke vs UConn (Prime Video)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401909568
+ /duke-uconn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909568/du
+ ke-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906775@sports-teams-calendar
+DTSTART:20261202T023000Z
+DTEND:20261202T044500Z
+SUMMARY:Duke @ Florida (ESPN / ESPN app)
+LOCATION:Tower Hill Arena\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401906775/duke-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906775/du
+ ke-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909569@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T021500Z
+SUMMARY:Duke vs Harvard (ESPN2 / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401909569/harvard-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909569/ha
+ rvard-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906786@sports-teams-calendar
+DTSTART:20261209T020000Z
+DTEND:20261209T041500Z
+SUMMARY:Duke vs Georgia (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Jimmy V Classic\nhttps://www.espn.com/mens-coll
+ ege-basketball/game/_/gameId/401906786/georgia-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906786/ge
+ orgia-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909570@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:Duke vs Campbell (ACC Network / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909570/campbell-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909570/ca
+ mpbell-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909691@sports-teams-calendar
+DTSTART:20261218T010000Z
+DTEND:20261218T031500Z
+SUMMARY:Duke vs Grambling (ACC Network / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909691/grambling-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909691/gr
+ ambling-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909692@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T021500Z
+SUMMARY:Duke vs Texas Tech (Prime Video)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401909692
+ /duke-texas-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909692/du
+ ke-texas-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918098@sports-teams-calendar
+DTSTART:20261231T003000Z
+DTEND:20261231T024500Z
+SUMMARY:Duke @ Georgia Tech (ESPN / ESPN app)
+LOCATION:McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918098/duke-georgia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918098/du
+ ke-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918100@sports-teams-calendar
+DTSTART:20270102T191500Z
+DTEND:20270102T213000Z
+SUMMARY:Duke vs California (The CW)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918100/cali
+ fornia-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918100/ca
+ lifornia-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918111@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Duke @ Syracuse
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18111/duke-syracuse
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918111/du
+ ke-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918120@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Duke vs Pitt
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18120/pitt-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918120/pi
+ tt-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918131@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T041500Z
+SUMMARY:Duke vs Stanford (ACC Network / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918131/stanford-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918131/st
+ anford-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918140@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:Duke @ Boston College (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918140/duke-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918140/du
+ ke-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918148@sports-teams-calendar
+DTSTART:20270121T020000Z
+DTEND:20270121T041500Z
+SUMMARY:Duke @ Wake Forest (ACC Network / ESPN app)
+LOCATION:LJVM Coliseum\, Winston-Salem\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918148/duke-wake-forest
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918148/du
+ ke-wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918156@sports-teams-calendar
+DTSTART:20270123T191500Z
+DTEND:20270123T213000Z
+SUMMARY:Duke vs Notre Dame (The CW)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918156/notr
+ e-dame-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918156/no
+ tre-dame-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918170@sports-teams-calendar
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Duke @ Clemson
+LOCATION:Littlejohn Coliseum\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918170/duke-clemson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918170/du
+ ke-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918173@sports-teams-calendar
+DTSTART:20270202T000000Z
+DTEND:20270202T021500Z
+SUMMARY:Duke vs Miami (ESPN / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918173/miami-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918173/mi
+ ami-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918187@sports-teams-calendar
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Duke @ Virginia (ESPN / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nStar
+ t time not set yet\n\nMen’s college basketball\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401918187/duke-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918187/du
+ ke-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918190@sports-teams-calendar
+DTSTART:20270210T020000Z
+DTEND:20270210T041500Z
+SUMMARY:Duke @ SMU (ESPN / ESPN app)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918190/duke-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918190/du
+ ke-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918203@sports-teams-calendar
+DTSTART:20270213T223000Z
+DTEND:20270214T004500Z
+SUMMARY:Duke vs North Carolina (ABC / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918203/north-carolina-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918203/no
+ rth-carolina-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918207@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Duke vs Florida St
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18207/florida-st-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918207/fl
+ orida-st-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909693@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T031500Z
+SUMMARY:Duke vs Gonzaga (Prime Video)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401909693
+ /gonzaga-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909693/go
+ nzaga-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918228@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Duke @ Louisville (ESPN / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918228/duke-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918228/du
+ ke-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918235@sports-teams-calendar
+DTSTART:20270227T170000Z
+DTEND:20270227T191500Z
+SUMMARY:Duke vs NC State (ESPN / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918235/nc-state-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918235/nc
+ -state-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918238@sports-teams-calendar
+DTSTART:20270302T000000Z
+DTEND:20270302T021500Z
+SUMMARY:Duke vs Virginia (ESPN / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918238/virginia-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918238/vi
+ rginia-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918251@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Duke @ North Carolina (ESPN / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nStar
+ t time not set yet\n\nMen’s college basketball\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401918251/duke-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918251/du
+ ke-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

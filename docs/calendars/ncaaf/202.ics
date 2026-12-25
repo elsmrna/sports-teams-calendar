@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tulsa Golden Hurricane football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862822@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Tulsa @ Tulane (ESPNU / ESPN app)
+LOCATION:Yulman Stadium\, New Orleans\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 22/tulsa-tulane
+URL:https://www.espn.com/college-football/game/_/gameId/401862822/tulsa-tul
+ ane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862826@sports-teams-calendar
+DTSTART:20261115T001500Z
+DTEND:20261115T034500Z
+SUMMARY:Tulsa vs FAU (ESPN+)
+LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862826/fau-tulsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862826/fau-tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862832@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T223000Z
+SUMMARY:Tulsa vs Charlotte (ESPN+)
+LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862832/charlotte-tulsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862832/charlotte
+ -tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862840@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:Tulsa @ UTSA (ESPN / ESPN app)
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186284
+ 0/tulsa-utsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862840/tulsa-uts
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874403@sports-teams-calendar
+DTSTART:20261215T223000Z
+DTEND:20261216T020000Z
+SUMMARY:Tulsa vs Kennesaw St (ESPN / ESPN app)
+LOCATION:Cramton Bowl\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · IS4S Salute to Veterans Bowl\nhttps://www.es
+ pn.com/college-football/game/_/gameId/401874403/kennesaw-st-tulsa
+URL:https://www.espn.com/college-football/game/_/gameId/401874403/kennesaw-
+ st-tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

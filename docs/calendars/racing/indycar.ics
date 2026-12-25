@@ -1,0 +1,207 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IndyCar Series
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703070104@sports-teams-calendar
+DTSTART:20270307T170000Z
+DTEND:20270307T200000Z
+SUMMARY:Grand Prix of St. Petersburg (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703130103@sports-teams-calendar
+DTSTART:20270314T020000Z
+DTEND:20270314T050000Z
+SUMMARY:Grand Prix of Phoenix (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703214263@sports-teams-calendar
+DTSTART:20270321T163000Z
+DTEND:20270321T193000Z
+SUMMARY:Grand Prix of Arlington (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704040752@sports-teams-calendar
+DTSTART:20270404T170000Z
+DTEND:20270404T200000Z
+SUMMARY:Grand Prix of Alabama (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704180502@sports-teams-calendar
+DTSTART:20270418T213000Z
+DTEND:20270419T003000Z
+SUMMARY:Grand Prix of Long Beach (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705080109@sports-teams-calendar
+DTSTART:20270508T190000Z
+DTEND:20270508T220000Z
+SUMMARY:Grand Prix of Kansas (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705154000@sports-teams-calendar
+DTSTART:20270515T180000Z
+DTEND:20270515T210000Z
+SUMMARY:Grand Prix of Indianapolis (Road Course) (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705300106@sports-teams-calendar
+DTSTART:20270530T160000Z
+DTEND:20270530T190000Z
+SUMMARY:Indianapolis 500 (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706060120@sports-teams-calendar
+DTSTART:20270606T163000Z
+DTEND:20270606T193000Z
+SUMMARY:Grand Prix of Detroit (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706130785@sports-teams-calendar
+DTSTART:20270614T000000Z
+DTEND:20270614T030000Z
+SUMMARY:Grand Prix of Illinois (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706270111@sports-teams-calendar
+DTSTART:20270627T180000Z
+DTEND:20270627T210000Z
+SUMMARY:Grand Prix of Road America (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706270119@sports-teams-calendar
+DTSTART:20270627T180000Z
+DTEND:20270627T210000Z
+SUMMARY:Grand Prix of Mid-Ohio (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707185826@sports-teams-calendar
+DTSTART:20270718T150000Z
+DTEND:20270718T180000Z
+SUMMARY:Grand Prix of Barcelona (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708010790@sports-teams-calendar
+DTSTART:20270801T160000Z
+DTEND:20270801T190000Z
+SUMMARY:Grand Prix of Portland (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708154264@sports-teams-calendar
+DTSTART:20270815T160000Z
+DTEND:20270815T190000Z
+SUMMARY:Grand Prix of Ontario (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708284252@sports-teams-calendar
+DTSTART:20270828T193000Z
+DTEND:20270828T223000Z
+SUMMARY:Grand Prix of Milwaukee Race 1 (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708294253@sports-teams-calendar
+DTSTART:20270829T170000Z
+DTEND:20270829T200000Z
+SUMMARY:Grand Prix of Milwaukee Race 2 (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709051784@sports-teams-calendar
+DTSTART:20270905T183000Z
+DTEND:20270905T213000Z
+SUMMARY:Grand Prix of Monterey (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nIndyCa
+ r Series\nhttps://www.espn.com/racing/schedule/_/series/indycar
+URL:https://www.espn.com/racing/schedule/_/series/indycar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

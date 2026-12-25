@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oklahoma Sooners football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856739@sports-teams-calendar
+DTSTART:20261108T004500Z
+DTEND:20261108T041500Z
+SUMMARY:Oklahoma @ Florida (SEC Network / ESPN app)
+LOCATION:Ben Hill Griffin Stadium\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856739/oklahoma-florida
+URL:https://www.espn.com/college-football/game/_/gameId/401856739/oklahoma-
+ florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856887@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:Oklahoma vs Ole Miss (SEC Network / ESPN app)
+LOCATION:Memorial Stadium (Norman\, OK)\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856887/ole-miss-oklahoma
+URL:https://www.espn.com/college-football/game/_/gameId/401856887/ole-miss-
+ oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856752@sports-teams-calendar
+DTSTART:20261121T204500Z
+DTEND:20261122T001500Z
+SUMMARY:Oklahoma vs Texas A&M (ESPN2 / ESPN app)
+LOCATION:Memorial Stadium (Norman\, OK)\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018567
+ 52/texas-am-oklahoma
+URL:https://www.espn.com/college-football/game/_/gameId/401856752/texas-am-
+ oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856763@sports-teams-calendar
+DTSTART:20261128T211500Z
+DTEND:20261129T004500Z
+SUMMARY:Oklahoma @ Missouri (SEC Network / ESPN app)
+LOCATION:Memorial Stadium\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856763/oklahoma-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401856763/oklahoma-
+ missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874432@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T203000Z
+SUMMARY:Oklahoma vs Wisconsin (ABC / ESPN app)
+LOCATION:Camping World Stadium\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · Ethos Citrus Bowl\nhttps://www.espn.com/colle
+ ge-football/game/_/gameId/401874432/oklahoma-wisconsin
+URL:https://www.espn.com/college-football/game/_/gameId/401874432/oklahoma-
+ wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Virginia Cavaliers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920422@sports-teams-calendar
+DTSTART:20261104T003000Z
+DTEND:20261104T024500Z
+SUMMARY:Virginia vs Drexel (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401920422/drexel-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920422/dr
+ exel-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920423@sports-teams-calendar
+DTSTART:20261106T220000Z
+DTEND:20261107T001500Z
+SUMMARY:Virginia vs Northeastern (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401920423/northeastern-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920423/no
+ rtheastern-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920424@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T201500Z
+SUMMARY:Virginia vs Arkansas (ESPN / ESPN app)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Skyscanner Capital Showcase\nhttps://www.espn.c
+ om/mens-college-basketball/game/_/gameId/401920424/arkansas-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920424/ar
+ kansas-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920425@sports-teams-calendar
+DTSTART:20261111T020000Z
+DTEND:20261111T041500Z
+SUMMARY:Virginia vs Bucknell (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401920425/bucknell-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920425/bu
+ cknell-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916297@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T031500Z
+SUMMARY:Virginia @ Maryland (Peacock)
+LOCATION:XFINITY Center\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401916297/vir
+ ginia-maryland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916297/vi
+ rginia-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920426@sports-teams-calendar
+DTSTART:20261118T020000Z
+DTEND:20261118T041500Z
+SUMMARY:Virginia vs Old Dominion (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401920426/old-dominion-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920426/ol
+ d-dominion-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920427@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Virginia vs Loyola MD (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401920427/loyola-md-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920427/lo
+ yola-md-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920428@sports-teams-calendar
+DTSTART:20261125T170000Z
+DTEND:20261125T191500Z
+SUMMARY:Virginia vs Marquette (ESPN2 / ESPN app)
+LOCATION:Imperial Arena\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Battle 4 Atlantis - Signature Series\nhttps://w
+ ww.espn.com/mens-college-basketball/game/_/gameId/401920428/virginia-marqu
+ ette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920428/vi
+ rginia-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920429@sports-teams-calendar
+DTSTART:20261127T160000Z
+DTEND:20261127T181500Z
+SUMMARY:Virginia vs Xavier (ESPN2 / ESPN app)
+LOCATION:Imperial Arena\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Battle 4 Atlantis - Signature Series\nhttps://w
+ ww.espn.com/mens-college-basketball/game/_/gameId/401920429/virginia-xavie
+ r
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920429/vi
+ rginia-xavier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920430@sports-teams-calendar
+DTSTART:20261203T001500Z
+DTEND:20261203T023000Z
+SUMMARY:Virginia vs Kentucky (ESPN / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401920430/kentucky-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920430/ke
+ ntucky-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920431@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:Virginia vs Bethune (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401920431/bethune-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920431/be
+ thune-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920432@sports-teams-calendar
+DTSTART:20261213T170000Z
+DTEND:20261213T191500Z
+SUMMARY:Virginia vs W Carolina (The CW)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920432/w-ca
+ rolina-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920432/w-
+ carolina-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920433@sports-teams-calendar
+DTSTART:20261220T200000Z
+DTEND:20261220T221500Z
+SUMMARY:Virginia vs UConn (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401920433/uconn-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920433/uc
+ onn-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918095@sports-teams-calendar
+DTSTART:20261229T170000Z
+DTEND:20261229T191500Z
+SUMMARY:Virginia @ Clemson (ESPN2 / ESPN app)
+LOCATION:Littlejohn Coliseum\, Clemson\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918095/virginia-clemson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918095/vi
+ rginia-clemson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918102@sports-teams-calendar
+DTSTART:20270102T230000Z
+DTEND:20270103T011500Z
+SUMMARY:Virginia vs SMU
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18102/smu-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918102/sm
+ u-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918114@sports-teams-calendar
+DTSTART:20270107T020000Z
+DTEND:20270107T041500Z
+SUMMARY:Virginia @ Stanford (ACC Network / ESPN app)
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918114/virginia-stanford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918114/vi
+ rginia-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918117@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:Virginia @ California (ESPNU / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918117/virginia-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918117/vi
+ rginia-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918133@sports-teams-calendar
+DTSTART:20270114T010000Z
+DTEND:20270114T031500Z
+SUMMARY:Virginia vs Boston College (The CW)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918133/bost
+ on-college-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918133/bo
+ ston-college-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918139@sports-teams-calendar
+DTSTART:20270116T230000Z
+DTEND:20270117T011500Z
+SUMMARY:Virginia @ Miami
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18139/virginia-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918139/vi
+ rginia-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918144@sports-teams-calendar
+DTSTART:20270120T020000Z
+DTEND:20270120T041500Z
+SUMMARY:Virginia @ North Carolina (ESPN / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918144/virginia-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918144/vi
+ rginia-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918162@sports-teams-calendar
+DTSTART:20270128T010000Z
+DTEND:20270128T031500Z
+SUMMARY:Virginia vs Georgia Tech (The CW)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918162/geor
+ gia-tech-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918162/ge
+ orgia-tech-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918172@sports-teams-calendar
+DTSTART:20270130T230000Z
+DTEND:20270131T011500Z
+SUMMARY:Virginia vs Virginia Tech (ESPNU / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918172/virginia-tech-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918172/vi
+ rginia-tech-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918181@sports-teams-calendar
+DTSTART:20270204T020000Z
+DTEND:20270204T041500Z
+SUMMARY:Virginia @ Syracuse (ESPN2 / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918181/virginia-syracuse
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918181/vi
+ rginia-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918187@sports-teams-calendar
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Virginia vs Duke (ESPN / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nStar
+ t time not set yet\n\nMen’s college basketball\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401918187/duke-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918187/du
+ ke-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918191@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Virginia @ Pitt (ACC Network / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918191/virginia-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918191/vi
+ rginia-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918204@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Virginia vs Notre Dame (ACC Network / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918204/notre-dame-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918204/no
+ tre-dame-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918205@sports-teams-calendar
+DTSTART:20270216T000000Z
+DTEND:20270216T021500Z
+SUMMARY:Virginia vs Louisville (ESPN / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918205/louisville-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918205/lo
+ uisville-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918225@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Virginia @ Virginia Tech
+LOCATION:Cassell Coliseum\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18225/virginia-virginia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918225/vi
+ rginia-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918234@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Virginia vs Florida St
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18234/florida-st-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918234/fl
+ orida-st-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918238@sports-teams-calendar
+DTSTART:20270302T000000Z
+DTEND:20270302T021500Z
+SUMMARY:Virginia @ Duke (ESPN / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918238/virginia-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918238/vi
+ rginia-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918250@sports-teams-calendar
+DTSTART:20270306T170000Z
+DTEND:20270306T191500Z
+SUMMARY:Virginia vs NC State (The CW)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918250/nc-s
+ tate-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918250/nc
+ -state-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

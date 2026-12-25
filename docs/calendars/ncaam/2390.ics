@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Miami Hurricanes men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906769@sports-teams-calendar
+DTSTART:20261102T230000Z
+DTEND:20261103T011500Z
+SUMMARY:Miami vs Florida (ESPNEWS)
+LOCATION:Benchmark International Arena\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNEWS\n\nMen’s college basketball
+  · Orion180 Tipoff Classic\nhttps://www.espn.com/mens-college-basketball/
+ game/_/gameId/401906769/miami-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906769/mi
+ ami-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921719@sports-teams-calendar
+DTSTART:20261107T020000Z
+DTEND:20261107T041500Z
+SUMMARY:Miami vs Wagner (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921719/wagner-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921719/wa
+ gner-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921720@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Miami vs North Florida (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921720/north-florida-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921720/no
+ rth-florida-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921721@sports-teams-calendar
+DTSTART:20261113T220000Z
+DTEND:20261114T001500Z
+SUMMARY:Miami vs North Alabama (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921721/north-alabama-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921721/no
+ rth-alabama-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921722@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Miami vs Rider (ACC Network Extra / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401921722/rider-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921722/ri
+ der-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921723@sports-teams-calendar
+DTSTART:20261120T220000Z
+DTEND:20261121T001500Z
+SUMMARY:Miami vs Manhattan (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921723/manhattan-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921723/ma
+ nhattan-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401915941@sports-teams-calendar
+DTSTART:20261124T200000Z
+DTEND:20261124T221500Z
+SUMMARY:Miami vs TCU (ESPNU / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401915941/miami-tcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401915941/mi
+ ami-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920537@sports-teams-calendar
+DTSTART:20261126T203000Z
+DTEND:20261126T224500Z
+SUMMARY:Miami vs Michigan (ESPN2 / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401920537/miami-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920537/mi
+ ami-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920543@sports-teams-calendar
+DTSTART:20261128T013000Z
+DTEND:20261128T034500Z
+SUMMARY:Miami vs Alabama (ESPNU / ESPN app)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16 - Fifth Place Game\nhttps://www.
+ espn.com/mens-college-basketball/game/_/gameId/401920543/miami-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920543/mi
+ ami-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906763@sports-teams-calendar
+DTSTART:20261203T021500Z
+DTEND:20261203T043000Z
+SUMMARY:Miami vs Alabama (ESPN / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401906763/alabama-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906763/al
+ abama-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921724@sports-teams-calendar
+DTSTART:20261205T220000Z
+DTEND:20261206T001500Z
+SUMMARY:Miami vs Stetson (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921724/stetson-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921724/st
+ etson-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906872@sports-teams-calendar
+DTSTART:20261212T225000Z
+DTEND:20261213T010500Z
+SUMMARY:Miami vs Texas (ESPN / ESPN app)
+LOCATION:Toyota Center (Houston)\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Houston Hoopfest\nhttps://www.espn.com/mens-col
+ lege-basketball/game/_/gameId/401906872/miami-texas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906872/mi
+ ami-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921725@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Miami vs Alcorn St (ACC Network Extra / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401921725/alcorn-st-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921725/al
+ corn-st-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921726@sports-teams-calendar
+DTSTART:20261221T180000Z
+DTEND:20261221T201500Z
+SUMMARY:Miami vs SC Upstate (ACC Network Extra / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401921726/sc-upstate-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921726/sc
+ -upstate-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918094@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Miami vs NC State (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918094/nc-state-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918094/nc
+ -state-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918103@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Miami @ Pitt
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18103/miami-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918103/mi
+ ami-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918109@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Miami @ Georgia Tech (ACC Network / ESPN app)
+LOCATION:McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918109/miami-georgia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918109/mi
+ ami-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918121@sports-teams-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T221500Z
+SUMMARY:Miami vs Syracuse (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918121/syracuse-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918121/sy
+ racuse-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918139@sports-teams-calendar
+DTSTART:20270116T230000Z
+DTEND:20270117T011500Z
+SUMMARY:Miami vs Virginia
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18139/virginia-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918139/vi
+ rginia-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918142@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Miami @ Louisville
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18142/miami-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918142/mi
+ ami-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918153@sports-teams-calendar
+DTSTART:20270123T230000Z
+DTEND:20270124T011500Z
+SUMMARY:Miami @ Virginia Tech
+LOCATION:Cassell Coliseum\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18153/miami-virginia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918153/mi
+ ami-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918164@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Miami vs Clemson
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18164/clemson-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918164/cl
+ emson-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918169@sports-teams-calendar
+DTSTART:20270130T170000Z
+DTEND:20270130T191500Z
+SUMMARY:Miami vs Wake Forest (The CW)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918169/wake
+ -forest-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918169/wa
+ ke-forest-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918173@sports-teams-calendar
+DTSTART:20270202T000000Z
+DTEND:20270202T021500Z
+SUMMARY:Miami @ Duke (ESPN / ESPN app)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918173/miami-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918173/mi
+ ami-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918184@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:Miami vs Florida St
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18184/florida-st-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918184/fl
+ orida-st-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918194@sports-teams-calendar
+DTSTART:20270211T020000Z
+DTEND:20270211T041500Z
+SUMMARY:Miami @ Stanford
+LOCATION:Maples Pavilion\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18194/miami-stanford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918194/mi
+ ami-stanford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918197@sports-teams-calendar
+DTSTART:20270214T030000Z
+DTEND:20270214T051500Z
+SUMMARY:Miami @ California (ESPN2 / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918197/miami-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918197/mi
+ ami-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918217@sports-teams-calendar
+DTSTART:20270220T213000Z
+DTEND:20270220T234500Z
+SUMMARY:Miami vs Notre Dame (ACC Network / ESPN app)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918217/notre-dame-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918217/no
+ tre-dame-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918221@sports-teams-calendar
+DTSTART:20270223T000000Z
+DTEND:20270223T021500Z
+SUMMARY:Miami @ North Carolina (ESPN / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918221/miami-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918221/mi
+ ami-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918233@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Miami vs Pitt
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918233/pitt-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918233/pi
+ tt-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918242@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:Miami vs SMU
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18242/smu-miami
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918242/sm
+ u-miami
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918252@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Miami @ Florida St
+LOCATION:Donald L. Tucker Center\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18252/miami-florida-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918252/mi
+ ami-florida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

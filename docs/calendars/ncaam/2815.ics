@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lindenwood Lions men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919047@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Lindenwood @ TCU (ESPN+)
+LOCATION:Schollmaier Arena\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919047/linde
+ nwood-tcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919047/li
+ ndenwood-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929038@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Lindenwood vs Central Bible (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929038/centr
+ al-bible-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929038/ce
+ ntral-bible-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929039@sports-teams-calendar
+DTSTART:20261107T213000Z
+DTEND:20261107T234500Z
+SUMMARY:Lindenwood vs East West (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929039/east-
+ west-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929039/ea
+ st-west-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926062@sports-teams-calendar
+DTSTART:20261112T020000Z
+DTEND:20261112T041500Z
+SUMMARY:Lindenwood @ Nebraska (FS1 / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401926062/lindenwood-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926062/li
+ ndenwood-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929040@sports-teams-calendar
+DTSTART:20261114T014500Z
+DTEND:20261114T040000Z
+SUMMARY:Lindenwood @ Omaha
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401929040/lindenwood-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929040/li
+ ndenwood-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927388@sports-teams-calendar
+DTSTART:20261118T010000Z
+DTEND:20261118T031500Z
+SUMMARY:Lindenwood @ Northern Iowa (ESPN+)
+LOCATION:McLeod Center\, Cedar Falls\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927388/linde
+ nwood-northern-iowa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927388/li
+ ndenwood-northern-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929035@sports-teams-calendar
+DTSTART:20261124T210000Z
+DTEND:20261124T231500Z
+SUMMARY:Lindenwood vs New Haven (FloSports)
+LOCATION:Stony Brook Arena\, Stony Brook\, NY
+DESCRIPTION:WHERE TO WATCH\nLindenwood broadcast: FloSports\n\nMen’s coll
+ ege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId
+ /401929035/new-haven-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929035/ne
+ w-haven-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926835@sports-teams-calendar
+DTSTART:20261125T180000Z
+DTEND:20261125T201500Z
+SUMMARY:Lindenwood @ Stony Brook
+LOCATION:Stony Brook Arena\, Stony Brook\, NY
+DESCRIPTION:WHERE TO WATCH\nStony Brook broadcast: FloSports\n\nMen’s col
+ lege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameI
+ d/401926835/lindenwood-stony-brook
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926835/li
+ ndenwood-stony-brook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928625@sports-teams-calendar
+DTSTART:20261201T010000Z
+DTEND:20261201T031500Z
+SUMMARY:Lindenwood @ Missouri St (ESPN+)
+LOCATION:Great Southern Bank Arena\, Springfield\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928625/linde
+ nwood-missouri-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928625/li
+ ndenwood-missouri-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929041@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Lindenwood vs Omaha (Summit League Network / ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nLindenwood broadcast: Summit L
+ eague Network\n\nMen’s college basketball\nhttps://www.espn.com/mens-col
+ lege-basketball/game/_/gameId/401929041/omaha-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929041/om
+ aha-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929042@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:Lindenwood vs Mission (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929042/missi
+ on-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929042/mi
+ ssion-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920918@sports-teams-calendar
+DTSTART:20261212T190000Z
+DTEND:20261212T211500Z
+SUMMARY:Lindenwood vs N Illinois (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920918/n-ill
+ inois-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920918/n-
+ illinois-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929043@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:Lindenwood vs Westminster MO (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401929043/westm
+ inster-mo-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929043/we
+ stminster-mo-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921015@sports-teams-calendar
+DTSTART:20261219T200000Z
+DTEND:20261219T221500Z
+SUMMARY:Lindenwood @ Kansas City
+LOCATION:Swinney Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nKansas City broadcast: Summit League Network\, 
+ Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens
+ -college-basketball/game/_/gameId/401921015/lindenwood-kansas-city
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921015/li
+ ndenwood-kansas-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909805@sports-teams-calendar
+DTSTART:20261222T010000Z
+DTEND:20261222T031500Z
+SUMMARY:Lindenwood @ Kansas St (ESPN+)
+LOCATION:Bramlage Coliseum\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909805/linde
+ nwood-kansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909805/li
+ ndenwood-kansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911563@sports-teams-calendar
+DTSTART:20261231T020000Z
+DTEND:20261231T041500Z
+SUMMARY:Lindenwood @ SIUE (ESPNU / ESPN app)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Holiday Hoops Classic\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401911563/lindenwood-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911563/li
+ ndenwood-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911564@sports-teams-calendar
+DTSTART:20270102T213000Z
+DTEND:20270102T234500Z
+SUMMARY:Lindenwood vs UT Martin (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911564/ut-ma
+ rtin-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911564/ut
+ -martin-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911565@sports-teams-calendar
+DTSTART:20270108T013000Z
+DTEND:20270108T034500Z
+SUMMARY:Lindenwood @ S Indiana
+LOCATION:Liberty Arena (IN)\, Evansville\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11565/lindenwood-s-indiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911565/li
+ ndenwood-s-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911566@sports-teams-calendar
+DTSTART:20270109T203000Z
+DTEND:20270109T224500Z
+SUMMARY:Lindenwood @ Morehead St (ESPN+)
+LOCATION:Ellis T. Johnson Arena\, Morehead\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911566/linde
+ nwood-morehead-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911566/li
+ ndenwood-morehead-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911567@sports-teams-calendar
+DTSTART:20270115T013000Z
+DTEND:20270115T034500Z
+SUMMARY:Lindenwood vs SE Missouri (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911567/se-mi
+ ssouri-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911567/se
+ -missouri-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911551@sports-teams-calendar
+DTSTART:20270116T213000Z
+DTEND:20270116T234500Z
+SUMMARY:Lindenwood @ E Illinois (ESPN+)
+LOCATION:Groniger Arena\, Charleston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911551/linde
+ nwood-e-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911551/li
+ ndenwood-e-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911568@sports-teams-calendar
+DTSTART:20270122T013000Z
+DTEND:20270122T034500Z
+SUMMARY:Lindenwood vs Tennessee St (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911568/tenne
+ ssee-st-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911568/te
+ nnessee-st-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911569@sports-teams-calendar
+DTSTART:20270129T013000Z
+DTEND:20270129T034500Z
+SUMMARY:Lindenwood vs Morehead St (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911569/moreh
+ ead-st-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911569/mo
+ rehead-st-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911554@sports-teams-calendar
+DTSTART:20270130T213000Z
+DTEND:20270130T234500Z
+SUMMARY:Lindenwood vs E Illinois (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911554/e-ill
+ inois-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911554/e-
+ illinois-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911570@sports-teams-calendar
+DTSTART:20270205T013000Z
+DTEND:20270205T034500Z
+SUMMARY:Lindenwood @ Tennessee St
+LOCATION:Gentry Center\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11570/lindenwood-tennessee-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911570/li
+ ndenwood-tennessee-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911571@sports-teams-calendar
+DTSTART:20270206T213000Z
+DTEND:20270206T234500Z
+SUMMARY:Lindenwood @ UT Martin
+LOCATION:Kathleen and Tom Elam Center\, Martin\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11571/lindenwood-ut-martin
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911571/li
+ ndenwood-ut-martin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911572@sports-teams-calendar
+DTSTART:20270212T013000Z
+DTEND:20270212T034500Z
+SUMMARY:Lindenwood @ W Illinois
+LOCATION:Western Hall\, Macomb\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11572/lindenwood-w-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911572/li
+ ndenwood-w-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911573@sports-teams-calendar
+DTSTART:20270213T213000Z
+DTEND:20270213T234500Z
+SUMMARY:Lindenwood vs S Indiana
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11573/s-indiana-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911573/s-
+ indiana-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911574@sports-teams-calendar
+DTSTART:20270218T003000Z
+DTEND:20270218T024500Z
+SUMMARY:Lindenwood @ SE Missouri
+LOCATION:Show Me Center\, Cape Girardeau\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11574/lindenwood-se-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911574/li
+ ndenwood-se-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911575@sports-teams-calendar
+DTSTART:20270220T213000Z
+DTEND:20270220T234500Z
+SUMMARY:Lindenwood vs SIUE
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11575/siue-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911575/si
+ ue-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911576@sports-teams-calendar
+DTSTART:20270227T213000Z
+DTEND:20270227T234500Z
+SUMMARY:Lindenwood vs W Illinois
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11576/w-illinois-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911576/w-
+ illinois-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

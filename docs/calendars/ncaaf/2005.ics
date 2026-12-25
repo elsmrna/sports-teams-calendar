@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Air Force Falcons football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862823@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Air Force @ Army (CBS / Paramount+)
+LOCATION:Michie Stadium\, West Point\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 23/air-force-army
+URL:https://www.espn.com/college-football/game/_/gameId/401862823/air-force
+ -army
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864538@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:Air Force vs San José St (CBS Sports Network)
+LOCATION:Falcon Stadium\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864538/san-jose-
+ st-air-force
+URL:https://www.espn.com/college-football/game/_/gameId/401864538/san-jose-
+ st-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864545@sports-teams-calendar
+DTSTART:20261121T010000Z
+DTEND:20261121T043000Z
+SUMMARY:Air Force vs UTEP (The CW)
+LOCATION:Falcon Stadium\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864545/utep-air-force
+URL:https://www.espn.com/college-football/game/_/gameId/401864545/utep-air-
+ force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864546@sports-teams-calendar
+DTSTART:20261127T213000Z
+DTEND:20261128T010000Z
+SUMMARY:Air Force @ New Mexico (The CW)
+LOCATION:University Stadium (NM)\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864546/air-force-new-mexico
+URL:https://www.espn.com/college-football/game/_/gameId/401864546/air-force
+ -new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874413@sports-teams-calendar
+DTSTART:20261223T223000Z
+DTEND:20261224T020000Z
+SUMMARY:Air Force vs UTSA (ESPN / ESPN app)
+LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Lockheed Martin Armed Forces Bowl\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401874413/utsa-air-force
+URL:https://www.espn.com/college-football/game/_/gameId/401874413/utsa-air-
+ force
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

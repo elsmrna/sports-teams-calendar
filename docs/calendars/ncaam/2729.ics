@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:William & Mary Tribe men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918312@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:William & Mary vs Bridgewater (FloSports)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401918312/bridgewater-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918312/br
+ idgewater-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925894@sports-teams-calendar
+DTSTART:20261108T230000Z
+DTEND:20261109T011500Z
+SUMMARY:William & Mary vs Norfolk St (FloSports)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401925894/norfolk-st-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925894/no
+ rfolk-st-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918452@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:William & Mary @ FAU (ESPN+)
+LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918452/willi
+ am-mary-fau
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918452/wi
+ lliam-mary-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918453@sports-teams-calendar
+DTSTART:20261115T190000Z
+DTEND:20261115T211500Z
+SUMMARY:William & Mary @ Michigan (B1G+)
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401918453/willia
+ m-mary-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918453/wi
+ lliam-mary-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911018@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:William & Mary vs Bowling Green (FloSports)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401911018/bowling-green-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911018/bo
+ wling-green-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918454@sports-teams-calendar
+DTSTART:20261120T160000Z
+DTEND:20261120T181500Z
+SUMMARY:William & Mary vs Averett (FloSports)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401918454/averett-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918454/av
+ erett-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918455@sports-teams-calendar
+DTSTART:20261122T190000Z
+DTEND:20261122T211500Z
+SUMMARY:William & Mary @ Youngstown St (ESPN+)
+LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918455/willi
+ am-mary-youngstown-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918455/wi
+ lliam-mary-youngstown-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921177@sports-teams-calendar
+DTSTART:20261123T203000Z
+DTEND:20261123T224500Z
+SUMMARY:William & Mary vs IU Indy (ESPN+)
+LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921177/willi
+ am-mary-iu-indy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921177/wi
+ lliam-mary-iu-indy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918456@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T231500Z
+SUMMARY:William & Mary @ James Madison (ESPN+)
+LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918456/willi
+ am-mary-james-madison
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918456/wi
+ lliam-mary-james-madison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918457@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T021500Z
+SUMMARY:William & Mary vs Winston-Salem (FloSports)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401918457/winston-salem-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918457/wi
+ nston-salem-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918458@sports-teams-calendar
+DTSTART:20261208T010000Z
+DTEND:20261208T031500Z
+SUMMARY:William & Mary @ Ole Miss (SEC Network+ / ESPN app)
+LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401918458/william-mary-ole-miss
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918458/wi
+ lliam-mary-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918459@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T021500Z
+SUMMARY:William & Mary @ Delaware (ESPN+)
+LOCATION:Bob Carpenter Center\, Newark\, DE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918459/willi
+ am-mary-delaware
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918459/wi
+ lliam-mary-delaware
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911246@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T021500Z
+SUMMARY:William & Mary @ Richmond (ESPN+)
+LOCATION:Robins Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911246/willi
+ am-mary-richmond
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911246/wi
+ lliam-mary-richmond
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918460@sports-teams-calendar
+DTSTART:20261222T170000Z
+DTEND:20261222T191500Z
+SUMMARY:William & Mary vs Coastal (FloSports)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401918460/coastal-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918460/co
+ astal-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905213@sports-teams-calendar
+DTSTART:20261231T190000Z
+DTEND:20261231T211500Z
+SUMMARY:William & Mary vs Drexel (CBS Sports Network)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1905213/drexel-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905213/dr
+ exel-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905221@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:William & Mary vs Elon (FloSports)
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nWilliam & Mary broadcast: FloSports\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401905221/elon-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905221/el
+ on-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905223@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:William & Mary @ Northeastern
+LOCATION:Cabot Center\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05223/william-mary-northeastern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905223/wi
+ lliam-mary-northeastern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905229@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:William & Mary @ Hofstra
+LOCATION:David S. Mack Sports and Exhibition Complex\, Hempstead\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05229/william-mary-hofstra
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905229/wi
+ lliam-mary-hofstra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905238@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:William & Mary vs Hampton
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05238/hampton-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905238/ha
+ mpton-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905244@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:William & Mary vs Campbell
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05244/campbell-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905244/ca
+ mpbell-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905250@sports-teams-calendar
+DTSTART:20270119T000000Z
+DTEND:20270119T021500Z
+SUMMARY:William & Mary @ UNC Wilmington
+LOCATION:Trask Coliseum\, Wilmington\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05250/william-mary-unc-wilmington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905250/wi
+ lliam-mary-unc-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905253@sports-teams-calendar
+DTSTART:20270121T233000Z
+DTEND:20270122T014500Z
+SUMMARY:William & Mary @ Stony Brook
+LOCATION:Stony Brook Arena\, Stony Brook\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05253/william-mary-stony-brook
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905253/wi
+ lliam-mary-stony-brook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905258@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:William & Mary @ Towson
+LOCATION:SECU Arena\, Towson\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05258/william-mary-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905258/wi
+ lliam-mary-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905269@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:William & Mary vs Northeastern
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05269/northeastern-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905269/no
+ rtheastern-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905279@sports-teams-calendar
+DTSTART:20270204T230000Z
+DTEND:20270205T011500Z
+SUMMARY:William & Mary vs UNC Wilmington
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05279/unc-wilmington-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905279/un
+ c-wilmington-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905286@sports-teams-calendar
+DTSTART:20270206T170000Z
+DTEND:20270206T191500Z
+SUMMARY:William & Mary vs Charleston
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05286/charleston-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905286/ch
+ arleston-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905296@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:William & Mary @ Campbell
+LOCATION:John W. Pope Jr. Convocation Center\, Buies Creek\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05296/william-mary-campbell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905296/wi
+ lliam-mary-campbell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905298@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T021500Z
+SUMMARY:William & Mary vs Monmouth
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05298/monmouth-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905298/mo
+ nmouth-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905306@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:William & Mary @ NC A&T
+LOCATION:Ellis Corbett Sports Center\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05306/william-mary-nc-at
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905306/wi
+ lliam-mary-nc-at
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905312@sports-teams-calendar
+DTSTART:20270225T233000Z
+DTEND:20270226T014500Z
+SUMMARY:William & Mary vs Towson
+LOCATION:Kaplan Arena\, Williamsburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05312/towson-william-mary
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905312/to
+ wson-william-mary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905319@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T021500Z
+SUMMARY:William & Mary @ Elon
+LOCATION:Schar Center\, Elon\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05319/william-mary-elon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905319/wi
+ lliam-mary-elon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905325@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:William & Mary @ Hampton
+LOCATION:Convocation Center (VA)\, Hampton\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05325/william-mary-hampton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905325/wi
+ lliam-mary-hampton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

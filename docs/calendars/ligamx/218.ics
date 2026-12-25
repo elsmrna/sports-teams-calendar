@@ -1,0 +1,379 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cruz Azul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876911@sports-teams-calendar
+DTSTART:20261102T011000Z
+DTEND:20261102T031000Z
+SUMMARY:Cruz Azul vs León
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876911/leon-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401876911/leon-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876906@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T030000Z
+SUMMARY:Cruz Azul @ Tigres
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876906/cruz-azul-tigres-uanl
+URL:https://www.espn.com/soccer/match/_/gameId/401876906/cruz-azul-tigres-u
+ anl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401877047@sports-teams-calendar
+DTSTART:20261122T230700Z
+DTEND:20261123T010700Z
+SUMMARY:Cruz Azul @ Guadalajara
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931995@sports-teams-calendar
+DTSTART:20261127T031000Z
+DTEND:20261127T051000Z
+SUMMARY:Cruz Azul @ León
+LOCATION:Estadio León\, León de los Aldamas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931995/cruz-azul-leon
+URL:https://www.espn.com/soccer/match/_/gameId/401931995/cruz-azul-leon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401932000@sports-teams-calendar
+DTSTART:20261130T030000Z
+DTEND:20261130T050000Z
+SUMMARY:Cruz Azul vs León
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Cruz Azul win 6-2 on aggregate\nhttps://www.espn.com/soccer/match/_/ga
+ meId/401932000/leon-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401932000/leon-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931984@sports-teams-calendar
+DTSTART:20261203T020000Z
+DTEND:20261203T040000Z
+SUMMARY:Cruz Azul @ Toluca
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931984/cruz-azul-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401931984/cruz-azul-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931985@sports-teams-calendar
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:Cruz Azul vs Toluca
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Cruz Azul advance 3-2 on aggregate\nhttps://www.espn.com/soccer/match/
+ _/gameId/401931985/toluca-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401931985/toluca-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401938871@sports-teams-calendar
+DTSTART:20261211T020000Z
+DTEND:20261211T040000Z
+SUMMARY:Cruz Azul vs Guadalajara
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401938871/guadalajara-cruz-a
+ zul
+URL:https://www.espn.com/soccer/match/_/gameId/401938871/guadalajara-cruz-a
+ zul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401938872@sports-teams-calendar
+DTSTART:20261214T020700Z
+DTEND:20261214T040700Z
+SUMMARY:Cruz Azul @ Guadalajara (Telemundo)
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nNational: Telemundo\n\nLiga MX · 2nd Leg - Tie
+ d on aggregate - CAZ win 5-4 on penalties\nhttps://www.espn.com/soccer/mat
+ ch/_/gameId/401938872/cruz-azul-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401938872/cruz-azul-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944065@sports-teams-calendar
+DTSTART:20270109T030000Z
+DTEND:20270109T050000Z
+SUMMARY:Cruz Azul @ Juárez
+LOCATION:Estadio Olímpico Benito Juárez\, Ciudad Juárez
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944065/cruz-azul-fc-juarez
+URL:https://www.espn.com/soccer/match/_/gameId/401944065/cruz-azul-fc-juare
+ z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944151@sports-teams-calendar
+DTSTART:20270117T030000Z
+DTEND:20270117T050000Z
+SUMMARY:Cruz Azul vs Pachuca
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944151/pachuca-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944151/pachuca-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944156@sports-teams-calendar
+DTSTART:20270123T030000Z
+DTEND:20270123T050000Z
+SUMMARY:Cruz Azul @ Atlante
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944156/cruz-azul-atlante
+URL:https://www.espn.com/soccer/match/_/gameId/401944156/cruz-azul-atlante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944343@sports-teams-calendar
+DTSTART:20270131T230000Z
+DTEND:20270201T010000Z
+SUMMARY:Cruz Azul vs Necaxa
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944343/necaxa-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944343/necaxa-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944327@sports-teams-calendar
+DTSTART:20270207T030000Z
+DTEND:20270207T050000Z
+SUMMARY:Cruz Azul vs Monterrey
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944327/monterrey-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944327/monterrey-cruz-azu
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944084@sports-teams-calendar
+DTSTART:20270214T010000Z
+DTEND:20270214T030000Z
+SUMMARY:Cruz Azul @ Santos
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944084/cruz-azul-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944084/cruz-azul-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944349@sports-teams-calendar
+DTSTART:20270221T030000Z
+DTEND:20270221T050000Z
+SUMMARY:Cruz Azul vs Tigres
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944349/tigres-uanl-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944349/tigres-uanl-cruz-a
+ zul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944352@sports-teams-calendar
+DTSTART:20270228T030000Z
+DTEND:20270228T050000Z
+SUMMARY:Cruz Azul @ América
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944352/cruz-azul-america
+URL:https://www.espn.com/soccer/match/_/gameId/401944352/cruz-azul-america
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944078@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T050000Z
+SUMMARY:Cruz Azul @ Toluca
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944078/cruz-azul-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944078/cruz-azul-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944323@sports-teams-calendar
+DTSTART:20270314T030000Z
+DTEND:20270314T050000Z
+SUMMARY:Cruz Azul vs Guadalajara
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944323/guadalajara-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944323/guadalajara-cruz-a
+ zul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944320@sports-teams-calendar
+DTSTART:20270320T030000Z
+DTEND:20270320T050000Z
+SUMMARY:Cruz Azul @ Puebla
+LOCATION:Estadio Cuauhtémoc\, Puebla
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944320/cruz-azul-puebla
+URL:https://www.espn.com/soccer/match/_/gameId/401944320/cruz-azul-puebla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944075@sports-teams-calendar
+DTSTART:20270404T030000Z
+DTEND:20270404T050000Z
+SUMMARY:Cruz Azul vs UNAM
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944075/pumas-unam-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944075/pumas-unam-cruz-az
+ ul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944336@sports-teams-calendar
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+SUMMARY:Cruz Azul @ León
+LOCATION:Estadio León\, León de los Aldamas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944336/cruz-azul-leon
+URL:https://www.espn.com/soccer/match/_/gameId/401944336/cruz-azul-leon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944136@sports-teams-calendar
+DTSTART:20270419T030000Z
+DTEND:20270419T050000Z
+SUMMARY:Cruz Azul vs Tijuana
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944136/tijuana-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944136/tijuana-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944104@sports-teams-calendar
+DTSTART:20270426T010000Z
+DTEND:20270426T030000Z
+SUMMARY:Cruz Azul @ Atlas
+LOCATION:Estadio Jalisco\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944104/cruz-azul-atlas
+URL:https://www.espn.com/soccer/match/_/gameId/401944104/cruz-azul-atlas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944150@sports-teams-calendar
+DTSTART:20270503T010000Z
+DTEND:20270503T030000Z
+SUMMARY:Cruz Azul vs Queretaro
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944150/queretaro-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944150/queretaro-cruz-azu
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944330@sports-teams-calendar
+DTSTART:20270510T030000Z
+DTEND:20270510T050000Z
+SUMMARY:Cruz Azul vs Atl. San Luis
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944330/atletico-de-san-luis-cruz-azu
+ l
+URL:https://www.espn.com/soccer/match/_/gameId/401944330/atletico-de-san-lu
+ is-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941609@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Cruz Azul vs Dallas
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941609/fc-dallas-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401941609/fc-dallas-cruz-azu
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941646@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Cruz Azul vs Houston
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941646/houston-dynamo-fc-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401941646/houston-dynamo-fc-
+ cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941632@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Cruz Azul vs Portland
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941632/portland-timbers-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401941632/portland-timbers-c
+ ruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

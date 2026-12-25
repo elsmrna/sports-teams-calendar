@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San José State Spartans football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864534@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:San José St vs N Illinois (MW+)
+LOCATION:CEFCU Stadium\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864534/n-illinois-san-jose-st
+URL:https://www.espn.com/college-football/game/_/gameId/401864534/n-illinoi
+ s-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864538@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:San José St @ Air Force (CBS Sports Network)
+LOCATION:Falcon Stadium\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864538/san-jose-
+ st-air-force
+URL:https://www.espn.com/college-football/game/_/gameId/401864538/san-jose-
+ st-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864544@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T033000Z
+SUMMARY:San José St vs UNLV (CBS Sports Network)
+LOCATION:CEFCU Stadium\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864544/unlv-san-
+ jose-st
+URL:https://www.espn.com/college-football/game/_/gameId/401864544/unlv-san-
+ jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864549@sports-teams-calendar
+DTSTART:20261127T203000Z
+DTEND:20261128T000000Z
+SUMMARY:San José St vs N Dakota St (CBS Sports Network)
+LOCATION:CEFCU Stadium\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864549/n-dakota-
+ st-san-jose-st
+URL:https://www.espn.com/college-football/game/_/gameId/401864549/n-dakota-
+ st-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

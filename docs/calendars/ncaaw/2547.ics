@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle U Redhawks women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917678@sports-teams-calendar
+DTSTART:20261102T180000Z
+DTEND:20261102T201500Z
+SUMMARY:Seattle U @ New Mexico (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
+ https://www.espn.com/womens-college-basketball/game/_/gameId/401917678/sea
+ ttle-u-new-mexico
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917678/
+ seattle-u-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917686@sports-teams-calendar
+DTSTART:20261107T020000Z
+DTEND:20261107T041500Z
+SUMMARY:Seattle U vs UC Riverside (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917686/u
+ c-riverside-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917686/
+ uc-riverside-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917692@sports-teams-calendar
+DTSTART:20261110T020000Z
+DTEND:20261110T041500Z
+SUMMARY:Seattle U @ Santa Barbara (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917692/s
+ eattle-u-santa-barbara
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917692/
+ seattle-u-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917697@sports-teams-calendar
+DTSTART:20261112T020000Z
+DTEND:20261112T041500Z
+SUMMARY:Seattle U @ Cal Poly (ESPN+)
+LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917697/s
+ eattle-u-cal-poly
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917697/
+ seattle-u-cal-poly
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917708@sports-teams-calendar
+DTSTART:20261118T190000Z
+DTEND:20261118T211500Z
+SUMMARY:Seattle U vs Pac Lutheran (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917708/p
+ ac-lutheran-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917708/
+ pac-lutheran-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917713@sports-teams-calendar
+DTSTART:20261122T021500Z
+DTEND:20261122T043000Z
+SUMMARY:Seattle U vs Chicago St
+LOCATION:Alaska Airlines Center\, Anchorage\, AK
+DESCRIPTION:WHERE TO WATCH\nChicago St broadcast: GNAC Network\n\nWomen’s
+  college basketball · Great Alaska Shootout\nhttps://www.espn.com/womens-
+ college-basketball/game/_/gameId/401917713/seattle-u-chicago-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917713/
+ seattle-u-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929635@sports-teams-calendar
+DTSTART:20261122T230000Z
+DTEND:20261123T011500Z
+SUMMARY:Seattle U vs Louisville
+LOCATION:Alaska Airlines Center\, Anchorage\, AK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · Great Alaska Shootout - Championship\nhttps://www.espn.com/
+ womens-college-basketball/game/_/gameId/401929635/louisville-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929635/
+ louisville-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917718@sports-teams-calendar
+DTSTART:20261125T200000Z
+DTEND:20261125T221500Z
+SUMMARY:Seattle U vs Weber St (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917718/w
+ eber-st-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917718/
+ weber-st-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917730@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T231500Z
+SUMMARY:Seattle U vs Montana (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917730/m
+ ontana-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917730/
+ montana-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917740@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261205T231500Z
+SUMMARY:Seattle U vs North Texas (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917740/n
+ orth-texas-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917740/
+ north-texas-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917749@sports-teams-calendar
+DTSTART:20261212T210000Z
+DTEND:20261212T231500Z
+SUMMARY:Seattle U vs Lewis & Clark (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917749/l
+ ewis-clark-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917749/
+ lewis-clark-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917758@sports-teams-calendar
+DTSTART:20261219T020000Z
+DTEND:20261219T041500Z
+SUMMARY:Seattle U vs Portland St (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917758/p
+ ortland-st-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917758/
+ portland-st-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917765@sports-teams-calendar
+DTSTART:20261221T220000Z
+DTEND:20261222T001500Z
+SUMMARY:Seattle U @ Idaho (ESPN+)
+LOCATION:ICCU Arena\, Moscow\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917765/s
+ eattle-u-idaho
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917765/
+ seattle-u-idaho
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917777@sports-teams-calendar
+DTSTART:20261231T220000Z
+DTEND:20270101T001500Z
+SUMMARY:Seattle U @ LMU (ESPN+)
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917777/s
+ eattle-u-lmu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917777/
+ seattle-u-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917781@sports-teams-calendar
+DTSTART:20270102T220000Z
+DTEND:20270103T001500Z
+SUMMARY:Seattle U @ Pepperdine (ESPN+)
+LOCATION:The Mountain at Mullin Park\, Malibu\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917781/s
+ eattle-u-pepperdine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917781/
+ seattle-u-pepperdine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917783@sports-teams-calendar
+DTSTART:20270108T020000Z
+DTEND:20270108T041500Z
+SUMMARY:Seattle U vs Denver (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917783/d
+ enver-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917783/
+ denver-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930166@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:Seattle U vs San Diego (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401930166/s
+ an-diego-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930166/
+ san-diego-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917795@sports-teams-calendar
+DTSTART:20270115T030000Z
+DTEND:20270115T051500Z
+SUMMARY:Seattle U @ Santa Clara (ESPN+)
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917795/s
+ eattle-u-santa-clara
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917795/
+ seattle-u-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917800@sports-teams-calendar
+DTSTART:20270116T220000Z
+DTEND:20270117T001500Z
+SUMMARY:Seattle U @ Saint Mary's (ESPN+)
+LOCATION:University Credit Union Pavilion\, Moraga\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917800/s
+ eattle-u-saint-marys
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917800/
+ seattle-u-saint-marys
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917803@sports-teams-calendar
+DTSTART:20270122T020000Z
+DTEND:20270122T041500Z
+SUMMARY:Seattle U vs San Francisco (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917803/s
+ an-francisco-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917803/
+ san-francisco-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917807@sports-teams-calendar
+DTSTART:20270123T210000Z
+DTEND:20270123T231500Z
+SUMMARY:Seattle U vs Pepperdine (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917807/p
+ epperdine-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917807/
+ pepperdine-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917813@sports-teams-calendar
+DTSTART:20270129T010000Z
+DTEND:20270129T031500Z
+SUMMARY:Seattle U @ Denver (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917813/s
+ eattle-u-denver
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917813/
+ seattle-u-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917817@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T231500Z
+SUMMARY:Seattle U vs Saint Mary's (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917817/s
+ aint-marys-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917817/
+ saint-marys-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917825@sports-teams-calendar
+DTSTART:20270205T020000Z
+DTEND:20270205T041500Z
+SUMMARY:Seattle U @ Portland
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401917825/seattle-u-portland
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917825/
+ seattle-u-portland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917830@sports-teams-calendar
+DTSTART:20270206T220000Z
+DTEND:20270207T001500Z
+SUMMARY:Seattle U @ Pacific
+LOCATION:Alex G. Spanos Center\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401917830/seattle-u-pacific
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917830/
+ seattle-u-pacific
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917832@sports-teams-calendar
+DTSTART:20270212T020000Z
+DTEND:20270212T041500Z
+SUMMARY:Seattle U vs Santa Clara
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401917832/santa-clara-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917832/
+ santa-clara-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917838@sports-teams-calendar
+DTSTART:20270213T210000Z
+DTEND:20270213T231500Z
+SUMMARY:Seattle U vs LMU
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401917838/lmu-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917838/
+ lmu-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929620@sports-teams-calendar
+DTSTART:20270219T020000Z
+DTEND:20270219T041500Z
+SUMMARY:Seattle U @ San Diego
+LOCATION:Jenny Craig Pavilion\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401929620/seattle-u-san-diego
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929620/
+ seattle-u-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917846@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Seattle U vs Portland
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401917846/portland-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917846/
+ portland-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917853@sports-teams-calendar
+DTSTART:20270226T020000Z
+DTEND:20270226T041500Z
+SUMMARY:Seattle U @ San Francisco
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401917853/seattle-u-san-francisco
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917853/
+ seattle-u-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917857@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T231500Z
+SUMMARY:Seattle U vs Pacific
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401917857/pacific-seattle-u
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917857/
+ pacific-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

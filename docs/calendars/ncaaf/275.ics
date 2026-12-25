@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wisconsin Badgers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858517@sports-teams-calendar
+DTSTART:20261107T211500Z
+DTEND:20261108T004500Z
+SUMMARY:Wisconsin vs Rutgers (Big Ten Network / Fox One)
+LOCATION:Camp Randall Stadium\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858517/rutgers-wisconsin
+URL:https://www.espn.com/college-football/game/_/gameId/401858517/rutgers-w
+ isconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858520@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Wisconsin @ Maryland (FS1 / Fox One)
+LOCATION:SECU Stadium\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858520/
+ wisconsin-maryland
+URL:https://www.espn.com/college-football/game/_/gameId/401858520/wisconsin
+ -maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858533@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Wisconsin @ Purdue (NBC / Peacock)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858533/
+ wisconsin-purdue
+URL:https://www.espn.com/college-football/game/_/gameId/401858533/wisconsin
+ -purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858544@sports-teams-calendar
+DTSTART:20261128T003000Z
+DTEND:20261128T040000Z
+SUMMARY:Wisconsin vs Minnesota (NBC / Peacock)
+LOCATION:Camp Randall Stadium\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858544/
+ minnesota-wisconsin
+URL:https://www.espn.com/college-football/game/_/gameId/401858544/minnesota
+ -wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874432@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T203000Z
+SUMMARY:Wisconsin vs Oklahoma (ABC / ESPN app)
+LOCATION:Camping World Stadium\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · Ethos Citrus Bowl\nhttps://www.espn.com/colle
+ ge-football/game/_/gameId/401874432/oklahoma-wisconsin
+URL:https://www.espn.com/college-football/game/_/gameId/401874432/oklahoma-
+ wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

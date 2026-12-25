@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Georgia State Panthers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869927@sports-teams-calendar
+DTSTART:20261107T193000Z
+DTEND:20261107T230000Z
+SUMMARY:Georgia St @ App State (ESPN+)
+LOCATION:Kidd Brewer Stadium\, Boone\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869927/georgia-st-app-state
+URL:https://www.espn.com/college-football/game/_/gameId/401869927/georgia-s
+ t-app-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869952@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Georgia St vs GA Southern (ESPN+)
+LOCATION:Center Parc Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869952/ga-southern-georgia-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869952/ga-southe
+ rn-georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869958@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261122T003000Z
+SUMMARY:Georgia St @ Marshall (ESPN+)
+LOCATION:Joan C. Edwards Stadium\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869958/georgia-st-marshall
+URL:https://www.espn.com/college-football/game/_/gameId/401869958/georgia-s
+ t-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869959@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Georgia St vs Louisiana (ESPN+)
+LOCATION:Center Parc Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869959/louisiana-georgia-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869959/louisiana
+ -georgia-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

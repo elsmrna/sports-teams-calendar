@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tampa Bay Sun FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878614@sports-teams-calendar
+DTSTART:20261101T220000Z
+DTEND:20261102T000000Z
+SUMMARY:Tampa Bay vs DC Power
+LOCATION:Suncoast Credit Union Field\, Tampa\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878614/dc-power-fc-tampa-ba
+ y-sun-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878614/dc-power-fc-tampa-
+ bay-sun-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878613@sports-teams-calendar
+DTSTART:20261107T003000Z
+DTEND:20261107T023000Z
+SUMMARY:Tampa Bay @ Fort Lauderdale
+LOCATION:Beyond Bancard Field\, Davie\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878613/tampa-bay-sun-fc-for
+ t-lauderdale-united-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878613/tampa-bay-sun-fc-f
+ ort-lauderdale-united-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878605@sports-teams-calendar
+DTSTART:20261121T230000Z
+DTEND:20261122T010000Z
+SUMMARY:Tampa Bay vs Brooklyn
+LOCATION:Suncoast Credit Union Field\, Tampa\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878605/brooklyn-fc-tampa-ba
+ y-sun-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878605/brooklyn-fc-tampa-
+ bay-sun-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878607@sports-teams-calendar
+DTSTART:20261124T230000Z
+DTEND:20261125T010000Z
+SUMMARY:Tampa Bay vs Dallas
+LOCATION:Suncoast Credit Union Field\, Tampa\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878607/dallas-trinity-fc-ta
+ mpa-bay-sun-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878607/dallas-trinity-fc-
+ tampa-bay-sun-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878600@sports-teams-calendar
+DTSTART:20261128T230000Z
+DTEND:20261129T010000Z
+SUMMARY:Tampa Bay vs Sporting Jax
+LOCATION:Suncoast Credit Union Field\, Tampa\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878600/sporting-jax-tampa-b
+ ay-sun-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878600/sporting-jax-tampa
+ -bay-sun-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

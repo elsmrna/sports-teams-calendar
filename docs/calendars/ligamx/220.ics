@@ -1,0 +1,382 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Monterrey
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876905@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T030000Z
+SUMMARY:Monterrey @ Toluca
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876905/monterrey-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401876905/monterrey-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876988@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T010000Z
+SUMMARY:Monterrey @ Queretaro
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876988/monterrey-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401876988/monterrey-queretar
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401877049@sports-teams-calendar
+DTSTART:20261122T010000Z
+DTEND:20261122T030000Z
+SUMMARY:Monterrey @ UNAM
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401877049/monterrey-pumas-unam
+URL:https://www.espn.com/soccer/match/_/gameId/401877049/monterrey-pumas-un
+ am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931998@sports-teams-calendar
+DTSTART:20261126T031000Z
+DTEND:20261126T051000Z
+SUMMARY:Monterrey vs América
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931998/america-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401931998/america-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931996@sports-teams-calendar
+DTSTART:20261129T031000Z
+DTEND:20261129T051000Z
+SUMMARY:Monterrey @ América
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Monterrey win 2-0 on aggregate\nhttps://www.espn.com/soccer/match/_/ga
+ meId/401931996/monterrey-america
+URL:https://www.espn.com/soccer/match/_/gameId/401931996/monterrey-america
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931999@sports-teams-calendar
+DTSTART:20261204T030000Z
+DTEND:20261204T050000Z
+SUMMARY:Monterrey vs Guadalajara
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931999/guadalajara-monter
+ rey
+URL:https://www.espn.com/soccer/match/_/gameId/401931999/guadalajara-monter
+ rey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931987@sports-teams-calendar
+DTSTART:20261207T020700Z
+DTEND:20261207T040700Z
+SUMMARY:Monterrey @ Guadalajara
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Tied on aggregate - MTY win on away goals\nhttps://www.espn.com/soccer
+ /match/_/gameId/401931987/monterrey-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401931987/monterrey-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944070@sports-teams-calendar
+DTSTART:20270111T020000Z
+DTEND:20270111T040000Z
+SUMMARY:Monterrey @ Pachuca
+LOCATION:Estadio Hidalgo\, Pachuca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944070/monterrey-pachuca
+URL:https://www.espn.com/soccer/match/_/gameId/401944070/monterrey-pachuca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944101@sports-teams-calendar
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+SUMMARY:Monterrey vs Atlas
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944101/atlas-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944101/atlas-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944154@sports-teams-calendar
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+SUMMARY:Monterrey @ Atl. San Luis
+LOCATION:Estadio Libertad Financiera\, San Luis Potosi
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944154/monterrey-atletico-de-san-lui
+ s
+URL:https://www.espn.com/soccer/match/_/gameId/401944154/monterrey-atletico
+ -de-san-luis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944079@sports-teams-calendar
+DTSTART:20270131T030000Z
+DTEND:20270131T050000Z
+SUMMARY:Monterrey vs Atlante
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944079/atlante-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944079/atlante-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401950276@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T020000Z
+SUMMARY:Monterrey @ Atl Ottawa
+LOCATION:TD Place Stadium\, Ottawa\, ON
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · Concac
+ af Champions Cup · 1st Leg\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1950276/monterrey-atletico-ottawa
+URL:https://www.espn.com/soccer/match/_/gameId/401950276/monterrey-atletico
+ -ottawa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944327@sports-teams-calendar
+DTSTART:20270207T030000Z
+DTEND:20270207T050000Z
+SUMMARY:Monterrey @ Cruz Azul
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944327/monterrey-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944327/monterrey-cruz-azu
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401950305@sports-teams-calendar
+DTSTART:20270211T030000Z
+DTEND:20270211T050000Z
+SUMMARY:Monterrey vs Atl Ottawa
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · Concac
+ af Champions Cup · 2nd Leg - Tied on aggregate\nhttps://www.espn.com/socc
+ er/match/_/gameId/401950305/atletico-ottawa-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401950305/atletico-ottawa-mo
+ nterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944095@sports-teams-calendar
+DTSTART:20270213T230000Z
+DTEND:20270214T010000Z
+SUMMARY:Monterrey vs Puebla
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944095/puebla-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944095/puebla-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944086@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:Monterrey vs León
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944086/leon-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944086/leon-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944146@sports-teams-calendar
+DTSTART:20270227T010000Z
+DTEND:20270227T030000Z
+SUMMARY:Monterrey @ Juárez
+LOCATION:Estadio Olímpico Benito Juárez\, Ciudad Juárez
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944146/monterrey-fc-juarez
+URL:https://www.espn.com/soccer/match/_/gameId/401944146/monterrey-fc-juare
+ z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944149@sports-teams-calendar
+DTSTART:20270308T030000Z
+DTEND:20270308T050000Z
+SUMMARY:Monterrey vs Queretaro
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944149/queretaro-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944149/queretaro-monterre
+ y
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944160@sports-teams-calendar
+DTSTART:20270315T030000Z
+DTEND:20270315T050000Z
+SUMMARY:Monterrey @ Tijuana
+LOCATION:Estadio Caliente\, Tijuana
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944160/monterrey-tijuana
+URL:https://www.espn.com/soccer/match/_/gameId/401944160/monterrey-tijuana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944161@sports-teams-calendar
+DTSTART:20270321T010000Z
+DTEND:20270321T030000Z
+SUMMARY:Monterrey vs Toluca
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944161/toluca-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944161/toluca-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944325@sports-teams-calendar
+DTSTART:20270405T000000Z
+DTEND:20270405T020000Z
+SUMMARY:Monterrey vs Necaxa
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944325/necaxa-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944325/necaxa-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944329@sports-teams-calendar
+DTSTART:20270411T010000Z
+DTEND:20270411T030000Z
+SUMMARY:Monterrey @ Santos
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944329/monterrey-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944329/monterrey-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944116@sports-teams-calendar
+DTSTART:20270418T030000Z
+DTEND:20270418T050000Z
+SUMMARY:Monterrey vs América
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944116/america-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944116/america-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944144@sports-teams-calendar
+DTSTART:20270425T010000Z
+DTEND:20270425T030000Z
+SUMMARY:Monterrey @ Tigres
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944144/monterrey-tigres-uanl
+URL:https://www.espn.com/soccer/match/_/gameId/401944144/monterrey-tigres-u
+ anl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944147@sports-teams-calendar
+DTSTART:20270502T230000Z
+DTEND:20270503T010000Z
+SUMMARY:Monterrey @ Guadalajara
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944147/monterrey-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944147/monterrey-guadalaj
+ ara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944158@sports-teams-calendar
+DTSTART:20270509T030000Z
+DTEND:20270509T050000Z
+SUMMARY:Monterrey vs UNAM
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944158/pumas-unam-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944158/pumas-unam-monterr
+ ey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941610@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Monterrey @ Portland
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941610/monterrey-portland-timbers
+URL:https://www.espn.com/soccer/match/_/gameId/401941610/monterrey-portland
+ -timbers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941648@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Monterrey @ Dallas
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941648/monterrey-fc-dallas
+URL:https://www.espn.com/soccer/match/_/gameId/401941648/monterrey-fc-dalla
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941599@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Monterrey @ Houston
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941599/monterrey-houston-dynamo-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401941599/monterrey-houston-
+ dynamo-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

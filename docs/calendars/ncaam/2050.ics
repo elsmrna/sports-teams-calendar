@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ball State Cardinals men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911004@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Ball State @ GA Southern (ESPN+)
+LOCATION:Jack and Ruth Ann Hill Convocation Center\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401911004/ball-state-ga-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911004/ba
+ ll-state-ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911005@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T021500Z
+SUMMARY:Ball State vs Indiana St (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911005/india
+ na-st-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911005/in
+ diana-st-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911008@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Ball State vs Brescia (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911008/bresc
+ ia-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911008/br
+ escia-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911014@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T041500Z
+SUMMARY:Ball State @ SMU (ACC Network / ESPN app)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401911014/ball-state-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911014/ba
+ ll-state-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909697@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Ball State @ Florida St (ACC Network Extra / ESPN app)
+LOCATION:Donald L. Tucker Center\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909697/ball-state-florida-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909697/ba
+ ll-state-florida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928838@sports-teams-calendar
+DTSTART:20261124T000000Z
+DTEND:20261124T021500Z
+SUMMARY:Ball State vs Spalding (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928838/spald
+ ing-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928838/sp
+ alding-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911031@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T211500Z
+SUMMARY:Ball State @ S Indiana (ESPN+)
+LOCATION:Liberty Arena (IN)\, Evansville\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911031/ball-
+ state-s-indiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911031/ba
+ ll-state-s-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911033@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Ball State @ Akron (ESPN+)
+LOCATION:James A. Rhodes Arena\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911033/ball-
+ state-akron
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911033/ba
+ ll-state-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911041@sports-teams-calendar
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+SUMMARY:Ball State vs E Michigan (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911041/e-mic
+ higan-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911041/e-
+ michigan-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927371@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:Ball State vs Evansville (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927371/evans
+ ville-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927371/ev
+ ansville-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911054@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Ball State vs Ohio (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911054/ohio-
+ ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911054/oh
+ io-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911058@sports-teams-calendar
+DTSTART:20261219T180000Z
+DTEND:20261219T201500Z
+SUMMARY:Ball State @ Miami OH (ESPN+)
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911058/ball-
+ state-miami-oh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911058/ba
+ ll-state-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911066@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021500Z
+SUMMARY:Ball State vs East West (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911066/east-
+ west-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911066/ea
+ st-west-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911069@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Ball State @ UMass (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911069/ball-
+ state-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911069/ba
+ ll-state-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911077@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Ball State vs Kent State (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911077/kent-
+ state-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911077/ke
+ nt-state-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911082@sports-teams-calendar
+DTSTART:20270109T183000Z
+DTEND:20270109T204500Z
+SUMMARY:Ball State vs C Michigan (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911082/c-mic
+ higan-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911082/c-
+ michigan-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911091@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Ball State @ Bowling Green (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911091/ball-
+ state-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911091/ba
+ ll-state-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911094@sports-teams-calendar
+DTSTART:20270116T193000Z
+DTEND:20270116T214500Z
+SUMMARY:Ball State @ W Michigan (ESPN+)
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911094/ball-
+ state-w-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911094/ba
+ ll-state-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911102@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Ball State vs Toledo (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911102/toled
+ o-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911102/to
+ ledo-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911108@sports-teams-calendar
+DTSTART:20270123T203000Z
+DTEND:20270123T224500Z
+SUMMARY:Ball State @ E Michigan (ESPN+)
+LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911108/ball-
+ state-e-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911108/ba
+ ll-state-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911113@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T021500Z
+SUMMARY:Ball State @ Kent State (ESPN+)
+LOCATION:M.A.C. Center\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911113/ball-
+ state-kent-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911113/ba
+ ll-state-kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911117@sports-teams-calendar
+DTSTART:20270130T180000Z
+DTEND:20270130T201500Z
+SUMMARY:Ball State vs Buffalo (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911117/buffa
+ lo-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911117/bu
+ ffalo-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911126@sports-teams-calendar
+DTSTART:20270203T000000Z
+DTEND:20270203T021500Z
+SUMMARY:Ball State vs Bowling Green
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11126/bowling-green-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911126/bo
+ wling-green-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911131@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Ball State @ Toledo
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11131/ball-state-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911131/ba
+ ll-state-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911135@sports-teams-calendar
+DTSTART:20270213T183000Z
+DTEND:20270213T204500Z
+SUMMARY:Ball State vs Miami OH
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11135/miami-oh-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911135/mi
+ ami-oh-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911145@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Ball State vs UMass
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11145/umass-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911145/um
+ ass-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911152@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Ball State @ Ohio
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11152/ball-state-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911152/ba
+ ll-state-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911157@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Ball State vs W Michigan
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11157/w-michigan-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911157/w-
+ michigan-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911159@sports-teams-calendar
+DTSTART:20270227T183000Z
+DTEND:20270227T204500Z
+SUMMARY:Ball State vs Akron
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11159/akron-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911159/ak
+ ron-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911169@sports-teams-calendar
+DTSTART:20270302T233000Z
+DTEND:20270303T014500Z
+SUMMARY:Ball State @ Buffalo
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11169/ball-state-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911169/ba
+ ll-state-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911176@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T021500Z
+SUMMARY:Ball State @ C Michigan
+LOCATION:McGuirk Arena\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11176/ball-state-c-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911176/ba
+ ll-state-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Utah State Aggies football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860913@sports-teams-calendar
+DTSTART:20261108T023000Z
+DTEND:20261108T060000Z
+SUMMARY:Utah State vs Fresno St (USA Network)
+LOCATION:Maverik Stadium\, Logan\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860913/fresno-st-utah-s
+ tate
+URL:https://www.espn.com/college-football/game/_/gameId/401860913/fresno-st
+ -utah-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860915@sports-teams-calendar
+DTSTART:20261115T023000Z
+DTEND:20261115T060000Z
+SUMMARY:Utah State @ San Diego St (USA Network)
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860915/utah-state-san-d
+ iego-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860915/utah-stat
+ e-san-diego-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860919@sports-teams-calendar
+DTSTART:20261122T033000Z
+DTEND:20261122T070000Z
+SUMMARY:Utah State @ Oregon St (CBS Sports Network)
+LOCATION:Reser Stadium\, Corvallis\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401860919/utah-stat
+ e-oregon-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860919/utah-stat
+ e-oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860928@sports-teams-calendar
+DTSTART:20261129T023000Z
+DTEND:20261129T060000Z
+SUMMARY:Utah State vs Texas St (USA Network)
+LOCATION:Maverik Stadium\, Logan\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860928/texas-st-utah-st
+ ate
+URL:https://www.espn.com/college-football/game/_/gameId/401860928/texas-st-
+ utah-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

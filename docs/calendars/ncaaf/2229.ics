@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florida International Panthers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871074@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:FIU vs Missouri St (ESPN+)
+LOCATION:Pitbull Stadium\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871074/missouri-st-fiu
+URL:https://www.espn.com/college-football/game/_/gameId/401871074/missouri-
+ st-fiu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871060@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T233000Z
+SUMMARY:FIU @ Delaware (ESPN+)
+LOCATION:Delaware Stadium\, Newark\, DE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871060/fiu-delaware
+URL:https://www.espn.com/college-football/game/_/gameId/401871060/fiu-delaw
+ are
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871078@sports-teams-calendar
+DTSTART:20261121T200000Z
+DTEND:20261121T233000Z
+SUMMARY:FIU @ Kennesaw St (ESPN+)
+LOCATION:Walens Family Field at Fifth Third Stadium\, Kennesaw\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871078/fiu-kennesaw-st
+URL:https://www.espn.com/college-football/game/_/gameId/401871078/fiu-kenne
+ saw-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871082@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:FIU vs Sam Houston (ESPN+)
+LOCATION:Pitbull Stadium\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871082/sam-houston-fiu
+URL:https://www.espn.com/college-football/game/_/gameId/401871082/sam-houst
+ on-fiu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

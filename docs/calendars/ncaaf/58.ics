@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Florida Bulls football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862818@sports-teams-calendar
+DTSTART:20261107T003000Z
+DTEND:20261107T040000Z
+SUMMARY:South Florida @ East Carolina (ESPN2 / ESPN app)
+LOCATION:Dowdy-Ficklen Stadium\, Greenville\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 18/south-florida-east-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401862818/south-flo
+ rida-east-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862824@sports-teams-calendar
+DTSTART:20261113T010000Z
+DTEND:20261113T043000Z
+SUMMARY:South Florida vs Memphis (ESPN / ESPN app)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186282
+ 4/memphis-south-florida
+URL:https://www.espn.com/college-football/game/_/gameId/401862824/memphis-s
+ outh-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862833@sports-teams-calendar
+DTSTART:20261121T193000Z
+DTEND:20261121T230000Z
+SUMMARY:South Florida @ FAU (ESPN+)
+LOCATION:Flagler Credit Union Stadium\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862833/south-florida-fau
+URL:https://www.espn.com/college-football/game/_/gameId/401862833/south-flo
+ rida-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862839@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:South Florida vs Tulane (ESPN+)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862839/tulane-south-florida
+URL:https://www.espn.com/college-football/game/_/gameId/401862839/tulane-so
+ uth-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

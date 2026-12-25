@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toledo Rockets football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866457@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T033000Z
+SUMMARY:Toledo @ Sacramento St (CBS Sports Network)
+LOCATION:Hornet Stadium\, Sacramento\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866457/toledo-sa
+ cramento-st
+URL:https://www.espn.com/college-football/game/_/gameId/401866457/toledo-sa
+ cramento-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866463@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T040000Z
+SUMMARY:Toledo vs UMass (CBS Sports Network)
+LOCATION:Glass Bowl\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866463/umass-tol
+ edo
+URL:https://www.espn.com/college-football/game/_/gameId/401866463/umass-tol
+ edo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866468@sports-teams-calendar
+DTSTART:20261121T003000Z
+DTEND:20261121T040000Z
+SUMMARY:Toledo vs Bowling Green (ESPN2 / ESPN app)
+LOCATION:Glass Bowl\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 68/bowling-green-toledo
+URL:https://www.espn.com/college-football/game/_/gameId/401866468/bowling-g
+ reen-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866473@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:Toledo @ Ohio (ESPNU / ESPN app)
+LOCATION:Peden Stadium\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 73/toledo-ohio
+URL:https://www.espn.com/college-football/game/_/gameId/401866473/toledo-oh
+ io
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869536@sports-teams-calendar
+DTSTART:20261205T170000Z
+DTEND:20261205T203000Z
+SUMMARY:Toledo vs Buffalo (ESPN / ESPN app)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · MAC Championship\nhttps://www.espn.com/college-football/ga
+ me/_/gameId/401869536/toledo-buffalo
+URL:https://www.espn.com/college-football/game/_/gameId/401869536/toledo-bu
+ ffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874410@sports-teams-calendar
+DTSTART:20261222T220000Z
+DTEND:20261223T013000Z
+SUMMARY:Toledo vs GA Southern (ESPN / ESPN app)
+LOCATION:Acrisure Bounce House\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · StaffDNA Cure Bowl\nhttps://www.espn.com/col
+ lege-football/game/_/gameId/401874410/toledo-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401874410/toledo-ga
+ -southern
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

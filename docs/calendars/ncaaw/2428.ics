@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Carolina Central Eagles women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401916015@sports-teams-calendar
+DTSTART:20261102T230000Z
+DTEND:20261103T011500Z
+SUMMARY:NC Central @ Virginia Tech (ACC Network Extra / ESPN app)
+LOCATION:Cassell Coliseum\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401916015/nc-central-virginia-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916015/
+ nc-central-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925620@sports-teams-calendar
+DTSTART:20261104T230000Z
+DTEND:20261105T011500Z
+SUMMARY:NC Central vs Johnson C Smth (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nWomen’s
+  college basketball\nhttps://www.espn.com/womens-college-basketball/game/_
+ /gameId/401925620/johnson-c-smth-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925620/
+ johnson-c-smth-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925621@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T191500Z
+SUMMARY:NC Central @ UNC Wilmington
+LOCATION:Trask Coliseum\, Wilmington\, NC
+DESCRIPTION:WHERE TO WATCH\nUNC Wilmington broadcast: FloSports\n\nWomen’
+ s college basketball\nhttps://www.espn.com/womens-college-basketball/game/
+ _/gameId/401925621/nc-central-unc-wilmington
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925621/
+ nc-central-unc-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925622@sports-teams-calendar
+DTSTART:20261109T230000Z
+DTEND:20261110T011500Z
+SUMMARY:NC Central vs Fay'ville St (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nWomen’s
+  college basketball\nhttps://www.espn.com/womens-college-basketball/game/_
+ /gameId/401925622/fayville-st-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925622/
+ fayville-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401906090@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:NC Central @ North Carolina (ACC Network Extra / ESPN app)
+LOCATION:Carmichael Arena\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401906090/nc-central-north-carolina
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906090/
+ nc-central-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921079@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T221500Z
+SUMMARY:NC Central @ George Mason (ESPN+)
+LOCATION:EagleBank Arena\, Fairfax\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921079/n
+ c-central-george-mason
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921079/
+ nc-central-george-mason
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915784@sports-teams-calendar
+DTSTART:20261116T230000Z
+DTEND:20261117T011500Z
+SUMMARY:NC Central @ VCU (ESPN+)
+LOCATION:Siegel Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915784/n
+ c-central-vcu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915784/
+ nc-central-vcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925623@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T021500Z
+SUMMARY:NC Central @ UNC Greensboro (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401925623/n
+ c-central-unc-greensboro
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925623/
+ nc-central-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925624@sports-teams-calendar
+DTSTART:20261123T220000Z
+DTEND:20261124T001500Z
+SUMMARY:NC Central vs Elon (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nWomen’s
+  college basketball\nhttps://www.espn.com/womens-college-basketball/game/_
+ /gameId/401925624/elon-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925624/
+ elon-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925625@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T191500Z
+SUMMARY:NC Central vs Alabama A&M
+LOCATION:Colonial Life Arena\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · PowHER Player Classic\nhttps://www.espn.com/womens-college-
+ basketball/game/_/gameId/401925625/alabama-am-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925625/
+ alabama-am-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930979@sports-teams-calendar
+DTSTART:20261129T170000Z
+DTEND:20261129T191500Z
+SUMMARY:NC Central vs Tennessee St
+LOCATION:Colonial Life Arena\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · PowHER Player Classic - Consolation\nhttps://www.espn.com/w
+ omens-college-basketball/game/_/gameId/401930979/nc-central-tennessee-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930979/
+ nc-central-tennessee-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925626@sports-teams-calendar
+DTSTART:20261201T220000Z
+DTEND:20261202T001500Z
+SUMMARY:NC Central vs Carolina U (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nWomen’s
+  college basketball\nhttps://www.espn.com/womens-college-basketball/game/_
+ /gameId/401925626/carolina-u-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925626/
+ carolina-u-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920341@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:NC Central @ High Point (ESPN+)
+LOCATION:Qubein Center\, High Point\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920341/n
+ c-central-high-point
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920341/
+ nc-central-high-point
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912960@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:NC Central @ Tennessee (SEC Network / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
+ tball/game/_/gameId/401912960/nc-central-tennessee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912960/
+ nc-central-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925627@sports-teams-calendar
+DTSTART:20261216T230000Z
+DTEND:20261217T011500Z
+SUMMARY:NC Central vs NC A&T (MEAC Network)
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNC Central broadcast: MEAC Network\n\nWomen’s
+  college basketball\nhttps://www.espn.com/womens-college-basketball/game/_
+ /gameId/401925627/nc-at-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925627/
+ nc-at-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925628@sports-teams-calendar
+DTSTART:20261218T183000Z
+DTEND:20261218T204500Z
+SUMMARY:NC Central vs Hampton (ESPN+)
+LOCATION:Ocean Bank Convocation Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+  · FIU Christmas Classic\nhttps://www.espn.com/womens-college-basketball/
+ game/_/gameId/401925628/hampton-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925628/
+ hampton-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925629@sports-teams-calendar
+DTSTART:20261219T160000Z
+DTEND:20261219T181500Z
+SUMMARY:NC Central @ FIU (ESPN+)
+LOCATION:Ocean Bank Convocation Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+  · FIU Christmas Classic\nhttps://www.espn.com/womens-college-basketball/
+ game/_/gameId/401925629/nc-central-fiu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925629/
+ nc-central-fiu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913894@sports-teams-calendar
+DTSTART:20261222T180000Z
+DTEND:20261222T201500Z
+SUMMARY:NC Central vs Queens
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913894/queens-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913894/
+ queens-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919654@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:NC Central @ Norfolk St
+LOCATION:Joseph G. Echols Hall\, Norfolk\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919654/nc-central-norfolk-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919654/
+ nc-central-norfolk-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919615@sports-teams-calendar
+DTSTART:20270107T233000Z
+DTEND:20270108T014500Z
+SUMMARY:NC Central vs Morgan St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919615/morgan-st-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919615/
+ morgan-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919600@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:NC Central vs Coppin St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919600/coppin-st-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919600/
+ coppin-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930222@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:NC Central @ Howard
+LOCATION:Burr Gymnasium\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401930222/nc-central-howard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930222/
+ nc-central-howard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919635@sports-teams-calendar
+DTSTART:20270121T230000Z
+DTEND:20270122T011500Z
+SUMMARY:NC Central @ MD Eastern
+LOCATION:Hytche Center\, Princess Anne\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919635/nc-central-md-eastern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919635/
+ nc-central-md-eastern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930573@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:NC Central @ Delaware St
+LOCATION:Memorial Hall (DE)\, Dover\, DE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401930573/nc-central-delaware-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930573/
+ nc-central-delaware-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925988@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:NC Central vs SC State
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401925988/sc-state-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925988/
+ sc-state-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919658@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:NC Central vs Norfolk St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919658/norfolk-st-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919658/
+ norfolk-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919621@sports-teams-calendar
+DTSTART:20270211T230000Z
+DTEND:20270212T011500Z
+SUMMARY:NC Central @ Morgan St
+LOCATION:Hill Field House\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919621/nc-central-morgan-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919621/
+ nc-central-morgan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919609@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:NC Central @ Coppin St
+LOCATION:Physical Education Complex\, Baltimore\, MD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919609/nc-central-coppin-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919609/
+ nc-central-coppin-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930224@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:NC Central vs Howard
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401930224/howard-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930224/
+ howard-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919640@sports-teams-calendar
+DTSTART:20270225T230000Z
+DTEND:20270226T011500Z
+SUMMARY:NC Central vs MD Eastern
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919640/md-eastern-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919640/
+ md-eastern-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401930574@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:NC Central vs Delaware St
+LOCATION:McDougald-McLendon Arena\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401930574/delaware-st-nc-central
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930574/
+ delaware-st-nc-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925992@sports-teams-calendar
+DTSTART:20270304T223000Z
+DTEND:20270305T004500Z
+SUMMARY:NC Central @ SC State
+LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401925992/nc-central-sc-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925992/
+ nc-central-sc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

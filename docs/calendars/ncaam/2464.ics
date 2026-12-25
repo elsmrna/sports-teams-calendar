@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northern Arizona Lumberjacks men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924911@sports-teams-calendar
+DTSTART:20261104T030000Z
+DTEND:20261104T051500Z
+SUMMARY:N Arizona @ UNLV (MW+)
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924911/n-arizo
+ na-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924911/n-
+ arizona-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924895@sports-teams-calendar
+DTSTART:20261107T230000Z
+DTEND:20261108T011500Z
+SUMMARY:N Arizona @ New Mexico (MW+)
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924895/n-arizo
+ na-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924895/n-
+ arizona-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909740@sports-teams-calendar
+DTSTART:20261111T020000Z
+DTEND:20261111T041500Z
+SUMMARY:N Arizona @ Arizona (ESPN+)
+LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909740/n-ari
+ zona-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909740/n-
+ arizona-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921803@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:N Arizona @ Kentucky (SEC Network+ / ESPN app)
+LOCATION:Rupp Arena\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921803/n-arizona-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921803/n-
+ arizona-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927867@sports-teams-calendar
+DTSTART:20261118T010000Z
+DTEND:20261118T031500Z
+SUMMARY:N Arizona vs Embry Rid (AZ) (ESPN+)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927867/embry
+ -rid-az-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927867/em
+ bry-rid-az-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920125@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T021500Z
+SUMMARY:N Arizona @ Cal Poly (ESPN+)
+LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920125/n-ari
+ zona-cal-poly
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920125/n-
+ arizona-cal-poly
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920139@sports-teams-calendar
+DTSTART:20261128T220000Z
+DTEND:20261129T001500Z
+SUMMARY:N Arizona @ Bakersfield (ESPN+)
+LOCATION:Icardo Center\, Bakersfield\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920139/n-ari
+ zona-bakersfield
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920139/n-
+ arizona-bakersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913419@sports-teams-calendar
+DTSTART:20261204T010000Z
+DTEND:20261204T031500Z
+SUMMARY:N Arizona vs Montana (ESPN+)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913419/monta
+ na-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913419/mo
+ ntana-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913424@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T031500Z
+SUMMARY:N Arizona vs Montana St (ESPN+)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913424/monta
+ na-st-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913424/mo
+ ntana-st-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927868@sports-teams-calendar
+DTSTART:20261211T010000Z
+DTEND:20261211T031500Z
+SUMMARY:N Arizona vs Nelson AIC (ESPN+)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927868/nelso
+ n-aic-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927868/ne
+ lson-aic-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927869@sports-teams-calendar
+DTSTART:20261214T170000Z
+DTEND:20261214T191500Z
+SUMMARY:N Arizona vs Justice (ESPN+)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927869/justi
+ ce-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927869/ju
+ stice-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921770@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:N Arizona @ West Virginia (ESPN+)
+LOCATION:Hope Coliseum\, Morgantown\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921770/n-ari
+ zona-west-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921770/n-
+ arizona-west-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909781@sports-teams-calendar
+DTSTART:20261221T230000Z
+DTEND:20261222T011500Z
+SUMMARY:N Arizona @ Iowa State (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909781/n-ari
+ zona-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909781/n-
+ arizona-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927870@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T031500Z
+SUMMARY:N Arizona vs B'tine Mesa (ESPN+)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927870/btine
+ -mesa-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927870/bt
+ ine-mesa-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913430@sports-teams-calendar
+DTSTART:20261231T210000Z
+DTEND:20261231T231500Z
+SUMMARY:N Arizona @ Weber St (ESPN+)
+LOCATION:Dee Events Center\, Ogden\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913430/n-ari
+ zona-weber-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913430/n-
+ arizona-weber-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913433@sports-teams-calendar
+DTSTART:20270102T230000Z
+DTEND:20270103T011500Z
+SUMMARY:N Arizona @ Idaho St (ESPN+)
+LOCATION:Reed Gym\, Pocatello\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913433/n-ari
+ zona-idaho-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913433/n-
+ arizona-idaho-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913436@sports-teams-calendar
+DTSTART:20270108T020000Z
+DTEND:20270108T041500Z
+SUMMARY:N Arizona @ E Washington (ESPN+)
+LOCATION:Reese Court\, Cheney\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913436/n-ari
+ zona-e-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913436/n-
+ arizona-e-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913441@sports-teams-calendar
+DTSTART:20270109T220000Z
+DTEND:20270110T001500Z
+SUMMARY:N Arizona @ Idaho (ESPN+)
+LOCATION:ICCU Arena\, Moscow\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913441/n-ari
+ zona-idaho
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913441/n-
+ arizona-idaho
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913448@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T031500Z
+SUMMARY:N Arizona vs Utah Tech (ESPN+)
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913448/utah-
+ tech-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913448/ut
+ ah-tech-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913459@sports-teams-calendar
+DTSTART:20270122T030000Z
+DTEND:20270122T051500Z
+SUMMARY:N Arizona @ Portland St (ESPN+)
+LOCATION:Viking Pavilion\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913459/n-ari
+ zona-portland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913459/n-
+ arizona-portland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913463@sports-teams-calendar
+DTSTART:20270124T010000Z
+DTEND:20270124T031500Z
+SUMMARY:N Arizona vs N Colorado
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13463/n-colorado-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913463/n-
+ colorado-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913472@sports-teams-calendar
+DTSTART:20270129T020000Z
+DTEND:20270129T041500Z
+SUMMARY:N Arizona @ Montana St (ESPN+)
+LOCATION:Worthington Arena\, Bozeman\, MT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913472/n-ari
+ zona-montana-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913472/n-
+ arizona-montana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913477@sports-teams-calendar
+DTSTART:20270130T230000Z
+DTEND:20270131T011500Z
+SUMMARY:N Arizona @ Montana (ESPN+)
+LOCATION:Dahlberg Arena\, Missoula\, MT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913477/n-ari
+ zona-montana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913477/n-
+ arizona-montana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913481@sports-teams-calendar
+DTSTART:20270205T010000Z
+DTEND:20270205T031500Z
+SUMMARY:N Arizona vs Idaho St
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13481/idaho-st-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913481/id
+ aho-st-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913488@sports-teams-calendar
+DTSTART:20270207T010000Z
+DTEND:20270207T031500Z
+SUMMARY:N Arizona vs Weber St
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13488/weber-st-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913488/we
+ ber-st-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913489@sports-teams-calendar
+DTSTART:20270209T010000Z
+DTEND:20270209T031500Z
+SUMMARY:N Arizona vs Southern Utah
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13489/southern-utah-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913489/so
+ uthern-utah-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913493@sports-teams-calendar
+DTSTART:20270212T020000Z
+DTEND:20270212T041500Z
+SUMMARY:N Arizona @ Utah Tech
+LOCATION:Burns Arena\, St. George\, UT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13493/n-arizona-utah-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913493/n-
+ arizona-utah-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913500@sports-teams-calendar
+DTSTART:20270219T010000Z
+DTEND:20270219T031500Z
+SUMMARY:N Arizona vs Idaho
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13500/idaho-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913500/id
+ aho-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913505@sports-teams-calendar
+DTSTART:20270221T010000Z
+DTEND:20270221T031500Z
+SUMMARY:N Arizona vs E Washington
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13505/e-washington-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913505/e-
+ washington-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913514@sports-teams-calendar
+DTSTART:20270223T010000Z
+DTEND:20270223T031500Z
+SUMMARY:N Arizona vs Portland St
+LOCATION:Rolle Activity Center\, Flagstaff\, AZ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13514/portland-st-n-arizona
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913514/po
+ rtland-st-n-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913518@sports-teams-calendar
+DTSTART:20270228T013000Z
+DTEND:20270228T034500Z
+SUMMARY:N Arizona @ Southern Utah
+LOCATION:America First Event Center\, Cedar City\, UT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13518/n-arizona-southern-utah
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913518/n-
+ arizona-southern-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913524@sports-teams-calendar
+DTSTART:20270302T010000Z
+DTEND:20270302T031500Z
+SUMMARY:N Arizona @ N Colorado
+LOCATION:Bank of Colorado Arena\, Greeley\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 13524/n-arizona-n-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913524/n-
+ arizona-n-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

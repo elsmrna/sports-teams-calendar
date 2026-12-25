@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UL Monroe Warhawks football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869936@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T233000Z
+SUMMARY:UL Monroe @ Arkansas St (ESPN+)
+LOCATION:Centennial Bank Stadium\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869936/ul-monroe-arkansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401869936/ul-monroe
+ -arkansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869969@sports-teams-calendar
+DTSTART:20261113T020000Z
+DTEND:20261113T053000Z
+SUMMARY:UL Monroe vs Louisiana (ESPN2 / ESPN app)
+LOCATION:Malone Stadium\, Monroe\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018699
+ 69/louisiana-ul-monroe
+URL:https://www.espn.com/college-football/game/_/gameId/401869969/louisiana
+ -ul-monroe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869929@sports-teams-calendar
+DTSTART:20261121T193000Z
+DTEND:20261121T230000Z
+SUMMARY:UL Monroe @ App State (ESPN+)
+LOCATION:Kidd Brewer Stadium\, Boone\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869929/ul-monroe-app-state
+URL:https://www.espn.com/college-football/game/_/gameId/401869929/ul-monroe
+ -app-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871102@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T213000Z
+SUMMARY:UL Monroe vs Marshall (ESPN+)
+LOCATION:Malone Stadium\, Monroe\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871102/marshall-ul-monroe
+URL:https://www.espn.com/college-football/game/_/gameId/401871102/marshall-
+ ul-monroe
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

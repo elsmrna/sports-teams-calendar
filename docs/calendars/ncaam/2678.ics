@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VMI Keydets men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926200@sports-teams-calendar
+DTSTART:20261102T230000Z
+DTEND:20261103T011500Z
+SUMMARY:VMI vs VA Lynchburg (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926200/va-ly
+ nchburg-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926200/va
+ -lynchburg-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918968@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T031500Z
+SUMMARY:VMI @ SMU (ACC Network Extra / ESPN app)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918968/vmi-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918968/vm
+ i-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926201@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T001500Z
+SUMMARY:VMI @ UTSA (ESPN+)
+LOCATION:UTSA Convocation Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926201/vmi-u
+ tsa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926201/vm
+ i-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926202@sports-teams-calendar
+DTSTART:20261111T230000Z
+DTEND:20261112T011500Z
+SUMMARY:VMI vs NC Central (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926202/nc-ce
+ ntral-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926202/nc
+ -central-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926203@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:VMI vs Mary Baldwin (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926203/mary-
+ baldwin-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926203/ma
+ ry-baldwin-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922047@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:VMI @ Longwood (ESPN+)
+LOCATION:Joan Perry Brock Center\, Farmville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922047/vmi-l
+ ongwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922047/vm
+ i-longwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911394@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T021500Z
+SUMMARY:VMI vs Gardner-Webb (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911394/gardn
+ er-webb-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911394/ga
+ rdner-webb-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401923395@sports-teams-calendar
+DTSTART:20261124T230000Z
+DTEND:20261125T011500Z
+SUMMARY:VMI vs S Indiana (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401923395/s-ind
+ iana-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401923395/s-
+ indiana-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911242@sports-teams-calendar
+DTSTART:20261128T230000Z
+DTEND:20261129T011500Z
+SUMMARY:VMI @ Richmond (ESPN+)
+LOCATION:Robins Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911242/vmi-r
+ ichmond
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911242/vm
+ i-richmond
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911819@sports-teams-calendar
+DTSTART:20261201T230000Z
+DTEND:20261202T011500Z
+SUMMARY:VMI vs UNC Greensboro (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911819/unc-g
+ reensboro-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911819/un
+ c-greensboro-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911821@sports-teams-calendar
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+SUMMARY:VMI vs ETSU (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911821/etsu-
+ vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911821/et
+ su-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926204@sports-teams-calendar
+DTSTART:20261207T230000Z
+DTEND:20261208T011500Z
+SUMMARY:VMI vs Christendom (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926204/chris
+ tendom-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926204/ch
+ ristendom-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926205@sports-teams-calendar
+DTSTART:20261210T230000Z
+DTEND:20261211T011500Z
+SUMMARY:VMI vs Bluefield (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926205/bluef
+ ield-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926205/bl
+ uefield-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920408@sports-teams-calendar
+DTSTART:20261221T230000Z
+DTEND:20261222T011500Z
+SUMMARY:VMI @ Virginia Tech (ACC Network Extra / ESPN app)
+LOCATION:Cassell Coliseum\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401920408/vmi-virginia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920408/vm
+ i-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911836@sports-teams-calendar
+DTSTART:20261230T230000Z
+DTEND:20261231T011500Z
+SUMMARY:VMI vs Furman (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911836/furma
+ n-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911836/fu
+ rman-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911843@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+SUMMARY:VMI @ W Carolina (ESPN+)
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911843/vmi-w
+ -carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911843/vm
+ i-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911848@sports-teams-calendar
+DTSTART:20270108T003000Z
+DTEND:20270108T024500Z
+SUMMARY:VMI @ Tennessee Tech (ESPN+)
+LOCATION:Hooper Eblen Center\, Cookeville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911848/vmi-t
+ ennessee-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911848/vm
+ i-tennessee-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911853@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:VMI @ Chattanooga (ESPN+)
+LOCATION:McKenzie Arena\, Chattanooga\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911853/vmi-c
+ hattanooga
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911853/vm
+ i-chattanooga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911858@sports-teams-calendar
+DTSTART:20270113T230000Z
+DTEND:20270114T011500Z
+SUMMARY:VMI vs Wofford
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11858/wofford-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911858/wo
+ fford-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911859@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T171500Z
+SUMMARY:VMI vs The Citadel
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11859/the-citadel-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911859/th
+ e-citadel-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911867@sports-teams-calendar
+DTSTART:20270119T003000Z
+DTEND:20270119T024500Z
+SUMMARY:VMI @ Samford (ESPN+)
+LOCATION:Pete Hanna Center\, Homewood\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911867/vmi-s
+ amford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911867/vm
+ i-samford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911869@sports-teams-calendar
+DTSTART:20270120T230000Z
+DTEND:20270121T011500Z
+SUMMARY:VMI @ Mercer (ESPN+)
+LOCATION:Hawkins Arena\, Macon\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911869/vmi-m
+ ercer
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911869/vm
+ i-mercer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911883@sports-teams-calendar
+DTSTART:20270128T230000Z
+DTEND:20270129T011500Z
+SUMMARY:VMI vs Chattanooga
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11883/chattanooga-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911883/ch
+ attanooga-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911888@sports-teams-calendar
+DTSTART:20270130T180000Z
+DTEND:20270130T201500Z
+SUMMARY:VMI vs Tennessee Tech
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11888/tennessee-tech-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911888/te
+ nnessee-tech-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911893@sports-teams-calendar
+DTSTART:20270203T230000Z
+DTEND:20270204T011500Z
+SUMMARY:VMI @ Wofford
+LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11893/vmi-wofford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911893/vm
+ i-wofford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911895@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:VMI @ ETSU
+LOCATION:Freedom Hall (TN)\, Johnson City\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11895/vmi-etsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911895/vm
+ i-etsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911902@sports-teams-calendar
+DTSTART:20270211T230000Z
+DTEND:20270212T011500Z
+SUMMARY:VMI vs Mercer
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11902/mercer-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911902/me
+ rcer-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911908@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:VMI vs Samford
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11908/samford-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911908/sa
+ mford-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911910@sports-teams-calendar
+DTSTART:20270218T233000Z
+DTEND:20270219T014500Z
+SUMMARY:VMI @ Furman
+LOCATION:Timmons Arena\, Greenville\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11910/vmi-furman
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911910/vm
+ i-furman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911914@sports-teams-calendar
+DTSTART:20270220T180000Z
+DTEND:20270220T201500Z
+SUMMARY:VMI @ The Citadel
+LOCATION:McAlister Field House\, Charleston\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11914/vmi-the-citadel
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911914/vm
+ i-the-citadel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911922@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:VMI @ UNC Greensboro
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11922/vmi-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911922/vm
+ i-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911928@sports-teams-calendar
+DTSTART:20270227T180000Z
+DTEND:20270227T201500Z
+SUMMARY:VMI vs W Carolina
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11928/w-carolina-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911928/w-
+ carolina-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

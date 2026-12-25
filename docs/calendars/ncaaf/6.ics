@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Alabama Jaguars football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869968@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T013000Z
+SUMMARY:South Alabama @ Louisiana (ESPN+)
+LOCATION:Our Lady of Lourdes Stadium\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869968/south-alabama-louisian
+ a
+URL:https://www.espn.com/college-football/game/_/gameId/401869968/south-ala
+ bama-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871100@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:South Alabama vs Troy (ESPN+)
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871100/troy-south-alabama
+URL:https://www.espn.com/college-football/game/_/gameId/401871100/troy-sout
+ h-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871101@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261122T003000Z
+SUMMARY:South Alabama @ Southern Miss (ESPN+)
+LOCATION:M. M. Roberts Stadium\, Hattiesburg\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871101/south-alabama-southern
+ -miss
+URL:https://www.espn.com/college-football/game/_/gameId/401871101/south-ala
+ bama-southern-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869930@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T233000Z
+SUMMARY:South Alabama vs App State (ESPN+)
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869930/app-state-south-alabam
+ a
+URL:https://www.espn.com/college-football/game/_/gameId/401869930/app-state
+ -south-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401932016@sports-teams-calendar
+DTSTART:20261217T003000Z
+DTEND:20261217T040000Z
+SUMMARY:South Alabama vs Fresno St (CBS Sports Network)
+LOCATION:Hiram Bithorn Stadium\, San Juan
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l · Postseason · TransPerfect San Juan Bowl\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401932016/south-alabama-fresno-st
+URL:https://www.espn.com/college-football/game/_/gameId/401932016/south-ala
+ bama-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

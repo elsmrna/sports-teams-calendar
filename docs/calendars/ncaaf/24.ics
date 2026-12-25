@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stanford Cardinal football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858299@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:Stanford @ Virginia Tech (ACC Network / ESPN app)
+LOCATION:Lane Stadium\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858299/stanford-virginia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401858299/stanford-
+ virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858308@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Stanford @ California (ACC Network / ESPN app)
+LOCATION:California Memorial Stadium\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858308/stanford-california
+URL:https://www.espn.com/college-football/game/_/gameId/401858308/stanford-
+ california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858316@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Stanford vs SMU (ACC Network / ESPN app)
+LOCATION:Stanford Stadium\, Stanford\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858316/smu-stanford
+URL:https://www.espn.com/college-football/game/_/gameId/401858316/smu-stanf
+ ord
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401915245@sports-teams-calendar
+DTSTART:20261224T003000Z
+DTEND:20261224T040000Z
+SUMMARY:Stanford vs Oregon St (The CW)
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football · Postsea
+ son · San Diego County Credit Union Poinsettia Bowl\nhttps://www.espn.com
+ /college-football/game/_/gameId/401915245/stanford-oregon-st
+URL:https://www.espn.com/college-football/game/_/gameId/401915245/stanford-
+ oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

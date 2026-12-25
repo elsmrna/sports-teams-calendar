@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kansas State Wildcats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856854@sports-teams-calendar
+DTSTART:20261107T180000Z
+DTEND:20261107T213000Z
+SUMMARY:Kansas St vs Oklahoma St (TNT)
+LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401856854/oklahoma-st-kansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856854/oklahoma-
+ st-kansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856862@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T223000Z
+SUMMARY:Kansas St @ TCU (ESPNU / ESPN app)
+LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 62/kansas-st-tcu
+URL:https://www.espn.com/college-football/game/_/gameId/401856862/kansas-st
+ -tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856865@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T033000Z
+SUMMARY:Kansas St vs Arizona (FS1 / Fox One)
+LOCATION:Bill Snyder Family Stadium\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856865/
+ arizona-kansas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856865/arizona-k
+ ansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856878@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Kansas St @ Iowa State (ESPN+)
+LOCATION:Jack Trice Stadium\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401856878/kansas-st-iowa-state
+URL:https://www.espn.com/college-football/game/_/gameId/401856878/kansas-st
+ -iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

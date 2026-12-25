@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago State Cougars men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906863@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T041500Z
+SUMMARY:Chicago St @ Texas (SEC Network / ESPN app)
+LOCATION:Moody Center\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906863/chicago-st-texas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906863/ch
+ icago-st-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919732@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Chicago St @ Incarnate Word (ESPN+)
+LOCATION:McDermott Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919732/chica
+ go-st-incarnate-word
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919732/ch
+ icago-st-incarnate-word
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919733@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Chicago St vs SC State
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19733/sc-state-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919733/sc
+ -state-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919734@sports-teams-calendar
+DTSTART:20261112T030000Z
+DTEND:20261112T051500Z
+SUMMARY:Chicago St @ CA Baptist (ESPN+)
+LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919734/chica
+ go-st-ca-baptist
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919734/ch
+ icago-st-ca-baptist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917526@sports-teams-calendar
+DTSTART:20261114T023000Z
+DTEND:20261114T044500Z
+SUMMARY:Chicago St @ San Diego (ESPN+)
+LOCATION:Jenny Craig Pavilion\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917526/chica
+ go-st-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917526/ch
+ icago-st-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917531@sports-teams-calendar
+DTSTART:20261115T210000Z
+DTEND:20261115T231500Z
+SUMMARY:Chicago St @ LMU (ESPN+)
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917531/chica
+ go-st-lmu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917531/ch
+ icago-st-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919735@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:Chicago St @ UIC (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919735/chica
+ go-st-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919735/ch
+ icago-st-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909527@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T201500Z
+SUMMARY:Chicago St @ Marquette (ESPN+)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909527/chica
+ go-st-marquette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909527/ch
+ icago-st-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919736@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T211500Z
+SUMMARY:Chicago St @ Bradley (ESPN+)
+LOCATION:Carver Arena\, Peoria\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919736/chica
+ go-st-bradley
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919736/ch
+ icago-st-bradley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919737@sports-teams-calendar
+DTSTART:20261201T010000Z
+DTEND:20261201T031500Z
+SUMMARY:Chicago St @ Evansville (ESPN+)
+LOCATION:Ford Center\, Evansville\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919737/chica
+ go-st-evansville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919737/ch
+ icago-st-evansville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919738@sports-teams-calendar
+DTSTART:20261203T010000Z
+DTEND:20261203T031500Z
+SUMMARY:Chicago St @ Murray St (ESPN+)
+LOCATION:CFSB Center\, Murray\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919738/chica
+ go-st-murray-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919738/ch
+ icago-st-murray-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919739@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Chicago St vs Illinois St (NEC Front Row)
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChicago St broadcast: NEC Front Row\n\nMen’s 
+ college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/ga
+ meId/401919739/illinois-st-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919739/il
+ linois-st-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919740@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T221500Z
+SUMMARY:Chicago St @ Valparaiso (ESPN+)
+LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919740/chica
+ go-st-valparaiso
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919740/ch
+ icago-st-valparaiso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919741@sports-teams-calendar
+DTSTART:20261219T170000Z
+DTEND:20261219T191500Z
+SUMMARY:Chicago St @ South Dakota
+LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
+DESCRIPTION:WHERE TO WATCH\nSouth Dakota broadcast: Summit League Network\,
+  Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401919741/chicago-st-south-dakota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919741/ch
+ icago-st-south-dakota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919742@sports-teams-calendar
+DTSTART:20261223T010000Z
+DTEND:20261223T031500Z
+SUMMARY:Chicago St @ Missouri (SEC Network / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401919742/chicago-st-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919742/ch
+ icago-st-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919743@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Chicago St @ Northwestern (NBCSN / Peacock)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401919743/chicago-st-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919743/ch
+ icago-st-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919596@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Chicago St vs C Connecticut
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19596/c-connecticut-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919596/c-
+ connecticut-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919744@sports-teams-calendar
+DTSTART:20270109T000000Z
+DTEND:20270109T021500Z
+SUMMARY:Chicago St @ FDU
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19744/chicago-st-fdu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919744/ch
+ icago-st-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919745@sports-teams-calendar
+DTSTART:20270110T180000Z
+DTEND:20270110T201500Z
+SUMMARY:Chicago St @ Wagner
+LOCATION:Spiro Sports Center\, Staten Island\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19745/chicago-st-wagner
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919745/ch
+ icago-st-wagner
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919746@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Chicago St vs Long Island
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19746/long-island-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919746/lo
+ ng-island-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919747@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Chicago St vs New Haven
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19747/new-haven-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919747/ne
+ w-haven-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919748@sports-teams-calendar
+DTSTART:20270120T170000Z
+DTEND:20270120T191500Z
+SUMMARY:Chicago St vs Wagner
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19748/wagner-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919748/wa
+ gner-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919749@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Chicago St vs Stonehill
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19749/stonehill-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919749/st
+ onehill-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919750@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Chicago St @ Le Moyne
+LOCATION:Ted Grant Court\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19750/chicago-st-le-moyne
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919750/ch
+ icago-st-le-moyne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919751@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Chicago St @ Mercyhurst
+LOCATION:Mercyhurst Athletic Center\, Erie\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19751/chicago-st-mercyhurst
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919751/ch
+ icago-st-mercyhurst
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919752@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:Chicago St vs FDU
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19752/fdu-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919752/fd
+ u-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919753@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:Chicago St @ Long Island
+LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19753/chicago-st-long-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919753/ch
+ icago-st-long-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919754@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:Chicago St @ New Haven
+LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19754/chicago-st-new-haven
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919754/ch
+ icago-st-new-haven
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919755@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Chicago St vs Mercyhurst
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19755/mercyhurst-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919755/me
+ rcyhurst-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919756@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Chicago St vs Le Moyne
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19756/le-moyne-chicago-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919756/le
+ -moyne-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919730@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Chicago St @ C Connecticut
+LOCATION:Detrick Gymnasium\, New Britain\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19730/chicago-st-c-connecticut
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919730/ch
+ icago-st-c-connecticut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919757@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Chicago St @ Stonehill
+LOCATION:Merkert Gymnasium\, South Easton\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19757/chicago-st-stonehill
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919757/ch
+ icago-st-stonehill
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

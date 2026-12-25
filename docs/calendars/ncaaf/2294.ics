@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iowa Hawkeyes football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858513@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Iowa @ Northwestern (Fox / Fox One)
+LOCATION:Ryan Field\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858513/
+ iowa-northwestern
+URL:https://www.espn.com/college-football/game/_/gameId/401858513/iowa-nort
+ hwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858519@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:Iowa vs Purdue (NBC / Peacock)
+LOCATION:Kinnick Stadium\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858519/
+ purdue-iowa
+URL:https://www.espn.com/college-football/game/_/gameId/401858519/purdue-io
+ wa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858527@sports-teams-calendar
+DTSTART:20261121T193000Z
+DTEND:20261121T230000Z
+SUMMARY:Iowa @ Illinois (Big Ten Network / Fox One)
+LOCATION:Gies Memorial Stadium\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858527/iowa-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401858527/iowa-illi
+ nois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858536@sports-teams-calendar
+DTSTART:20261127T170800Z
+DTEND:20261127T203800Z
+SUMMARY:Iowa vs Nebraska (CBS / Paramount+)
+LOCATION:Kinnick Stadium\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 36/nebraska-iowa
+URL:https://www.espn.com/college-football/game/_/gameId/401858536/nebraska-
+ iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874296@sports-teams-calendar
+DTSTART:20261219T170000Z
+DTEND:20261219T203000Z
+SUMMARY:Iowa @ Tennessee (ABC / ESPN app)
+LOCATION:Neyland Stadium\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN\nStreaming app: ESPN app\n
+ \nCollege football · Postseason · College Football Playoff First Round G
+ ame\nhttps://www.espn.com/college-football/game/_/gameId/401874296/iowa-te
+ nnessee
+URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
+ essee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874320@sports-teams-calendar
+DTSTART:20270101T170000Z
+DTEND:20270101T203000Z
+SUMMARY:Iowa vs Notre Dame (TNT)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football · Postseason
+  · College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Clas
+ sic\nhttps://www.espn.com/college-football/game/_/gameId/401874320/iowa-no
+ tre-dame
+URL:https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notr
+ e-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Tulsa
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslc-401931675@sports-teams-calendar
+DTSTART:20261102T020000Z
+DTEND:20261102T040000Z
+SUMMARY:Tulsa @ Sacramento (ESPN+)
+LOCATION:Heart Health Park\, Sacramento\, California
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nUSL Championship · Playoffs
+ \nhttps://www.espn.com/soccer/match/_/gameId/401931675/fc-tulsa-sacramento
+ -republic-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401931675/fc-tulsa-sacrament
+ o-republic-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

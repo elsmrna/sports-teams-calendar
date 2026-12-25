@@ -1,0 +1,480 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Derby County
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880182@sports-teams-calendar
+DTSTART:20261103T194500Z
+DTEND:20261103T214500Z
+SUMMARY:Derby vs Norwich City
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880182/norwich-city-derby-c
+ ounty
+URL:https://www.espn.com/soccer/match/_/gameId/401880182/norwich-city-derby
+ -county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880167@sports-teams-calendar
+DTSTART:20261106T200000Z
+DTEND:20261106T220000Z
+SUMMARY:Derby vs Bolton (Paramount+)
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880167/bolton-wanderers-derby-cou
+ nty
+URL:https://www.espn.com/soccer/match/_/gameId/401880167/bolton-wanderers-d
+ erby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880153@sports-teams-calendar
+DTSTART:20261121T123000Z
+DTEND:20261121T143000Z
+SUMMARY:Derby @ Southampton
+LOCATION:St. Mary's Stadium\, Southampton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880153/derby-county-southam
+ pton
+URL:https://www.espn.com/soccer/match/_/gameId/401880153/derby-county-south
+ ampton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880141@sports-teams-calendar
+DTSTART:20261124T200000Z
+DTEND:20261124T220000Z
+SUMMARY:Derby @ Wolves (Paramount+)
+LOCATION:Molineux Stadium\, Wolverhampton
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880141/derby-county-wolverhampton
+ -wanderers
+URL:https://www.espn.com/soccer/match/_/gameId/401880141/derby-county-wolve
+ rhampton-wanderers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880134@sports-teams-calendar
+DTSTART:20261128T150000Z
+DTEND:20261128T170000Z
+SUMMARY:Derby vs Watford
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880134/watford-derby-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880134/watford-derby-coun
+ ty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880119@sports-teams-calendar
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+SUMMARY:Derby @ Boro (Paramount+)
+LOCATION:Riverside Stadium\, Middlesbrough
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880119/derby-county-middlesbrough
+URL:https://www.espn.com/soccer/match/_/gameId/401880119/derby-county-middl
+ esbrough
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880104@sports-teams-calendar
+DTSTART:20261209T194500Z
+DTEND:20261209T214500Z
+SUMMARY:Derby vs Bristol City
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880104/bristol-city-derby-c
+ ounty
+URL:https://www.espn.com/soccer/match/_/gameId/401880104/bristol-city-derby
+ -county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880100@sports-teams-calendar
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Derby @ Blackburn
+LOCATION:Ewood Park\, Blackburn
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880100/derby-county-blackbu
+ rn-rovers
+URL:https://www.espn.com/soccer/match/_/gameId/401880100/derby-county-black
+ burn-rovers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880085@sports-teams-calendar
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Derby vs Lincoln City
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880085/lincoln-city-derby-c
+ ounty
+URL:https://www.espn.com/soccer/match/_/gameId/401880085/lincoln-city-derby
+ -county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880070@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Derby @ Preston
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880070/derby-county-preston
+ -north-end
+URL:https://www.espn.com/soccer/match/_/gameId/401880070/derby-county-prest
+ on-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879674@sports-teams-calendar
+DTSTART:20261229T194500Z
+DTEND:20261229T214500Z
+SUMMARY:Derby vs Sheffield Utd
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401879674/sheffield-united-der
+ by-county
+URL:https://www.espn.com/soccer/match/_/gameId/401879674/sheffield-united-d
+ erby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879662@sports-teams-calendar
+DTSTART:20270101T150000Z
+DTEND:20270101T170000Z
+SUMMARY:Derby vs Blackburn
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401879662/blackburn-rovers-der
+ by-county
+URL:https://www.espn.com/soccer/match/_/gameId/401879662/blackburn-rovers-d
+ erby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401939117@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Derby @ Norwich City (ESPN+)
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nEFL Championship · FA Cup\n
+ https://www.espn.com/soccer/match/_/gameId/401939117/derby-county-norwich-
+ city
+URL:https://www.espn.com/soccer/match/_/gameId/401939117/derby-county-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880574@sports-teams-calendar
+DTSTART:20270116T123000Z
+DTEND:20270116T143000Z
+SUMMARY:Derby @ Stoke
+LOCATION:bet365 Stadium\, Stoke-on-Trent
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880574/derby-county-stoke-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401880574/derby-county-stoke
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880582@sports-teams-calendar
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Derby vs Millwall
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880582/millwall-derby-count
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401880582/millwall-derby-cou
+ nty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880593@sports-teams-calendar
+DTSTART:20270126T200000Z
+DTEND:20270126T220000Z
+SUMMARY:Derby @ Norwich City
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880593/derby-county-norwich
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880593/derby-county-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880556@sports-teams-calendar
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:Derby @ Bolton
+LOCATION:Toughsheet Community Stadium\, Bolton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880556/derby-county-bolton-
+ wanderers
+URL:https://www.espn.com/soccer/match/_/gameId/401880556/derby-county-bolto
+ n-wanderers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880539@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Derby vs Southampton
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880539/southampton-derby-co
+ unty
+URL:https://www.espn.com/soccer/match/_/gameId/401880539/southampton-derby-
+ county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880532@sports-teams-calendar
+DTSTART:20270212T200000Z
+DTEND:20270212T220000Z
+SUMMARY:Derby @ Birmingham
+LOCATION:St. Andrew's Stadium\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880532/derby-county-birming
+ ham-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880532/derby-county-birmi
+ ngham-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880518@sports-teams-calendar
+DTSTART:20270216T194500Z
+DTEND:20270216T214500Z
+SUMMARY:Derby vs QPR
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880518/queens-park-rangers-
+ derby-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880518/queens-park-ranger
+ s-derby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880505@sports-teams-calendar
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Derby vs Burnley
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880505/burnley-derby-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880505/burnley-derby-coun
+ ty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880485@sports-teams-calendar
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Derby @ Wrexham
+LOCATION:STōK Cae Ras\, Wrexham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880485/derby-county-wrexham
+URL:https://www.espn.com/soccer/match/_/gameId/401880485/derby-county-wrexh
+ am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880481@sports-teams-calendar
+DTSTART:20270302T194500Z
+DTEND:20270302T214500Z
+SUMMARY:Derby @ Cardiff
+LOCATION:Cardiff City Stadium\, Cardiff
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880481/derby-county-cardiff
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880481/derby-county-cardi
+ ff-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880470@sports-teams-calendar
+DTSTART:20270306T150000Z
+DTEND:20270306T170000Z
+SUMMARY:Derby vs Charlton
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880470/charlton-athletic-de
+ rby-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880470/charlton-athletic-
+ derby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880450@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Derby @ Watford
+LOCATION:Vicarage Road\, Watford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880450/derby-county-watford
+URL:https://www.espn.com/soccer/match/_/gameId/401880450/derby-county-watfo
+ rd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880448@sports-teams-calendar
+DTSTART:20270316T194500Z
+DTEND:20270316T214500Z
+SUMMARY:Derby vs Boro
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880448/middlesbrough-derby-
+ county
+URL:https://www.espn.com/soccer/match/_/gameId/401880448/middlesbrough-derb
+ y-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880433@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Derby vs Preston
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880433/preston-north-end-de
+ rby-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880433/preston-north-end-
+ derby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880420@sports-teams-calendar
+DTSTART:20270403T140000Z
+DTEND:20270403T160000Z
+SUMMARY:Derby @ Lincoln City
+LOCATION:LNER Stadium\, Lincoln
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880420/derby-county-lincoln
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880420/derby-county-linco
+ ln-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880401@sports-teams-calendar
+DTSTART:20270407T184500Z
+DTEND:20270407T204500Z
+SUMMARY:Derby @ West Brom
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880401/derby-county-west-br
+ omwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880401/derby-county-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880395@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Derby vs West Ham
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880395/west-ham-united-derb
+ y-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880395/west-ham-united-de
+ rby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880379@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Derby @ Swansea
+LOCATION:Swansea.com Stadium\, Swansea
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880379/derby-county-swansea
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880379/derby-county-swans
+ ea-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880374@sports-teams-calendar
+DTSTART:20270420T184500Z
+DTEND:20270420T204500Z
+SUMMARY:Derby vs Portsmouth
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880374/portsmouth-derby-cou
+ nty
+URL:https://www.espn.com/soccer/match/_/gameId/401880374/portsmouth-derby-c
+ ounty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880363@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Derby @ Bristol City
+LOCATION:Ashton Gate\, Bristol
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880363/derby-county-bristol
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880363/derby-county-brist
+ ol-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880350@sports-teams-calendar
+DTSTART:20270501T113000Z
+DTEND:20270501T133000Z
+SUMMARY:Derby vs Wolves
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880350/wolverhampton-wander
+ ers-derby-county
+URL:https://www.espn.com/soccer/match/_/gameId/401880350/wolverhampton-wand
+ erers-derby-county
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

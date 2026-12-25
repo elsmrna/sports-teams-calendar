@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacramento State Hornets football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866457@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T033000Z
+SUMMARY:Sacramento St vs Toledo (CBS Sports Network)
+LOCATION:Hornet Stadium\, Sacramento\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866457/toledo-sa
+ cramento-st
+URL:https://www.espn.com/college-football/game/_/gameId/401866457/toledo-sa
+ cramento-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866462@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T040000Z
+SUMMARY:Sacramento St @ C Michigan (ESPNU / ESPN app)
+LOCATION:Kelly/Shorts Stadium\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 62/sacramento-st-c-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866462/sacrament
+ o-st-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864547@sports-teams-calendar
+DTSTART:20261129T040000Z
+DTEND:20261129T073000Z
+SUMMARY:Sacramento St @ Hawai'i (MW+)
+LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864547/sacramento-st-hawaii
+URL:https://www.espn.com/college-football/game/_/gameId/401864547/sacrament
+ o-st-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

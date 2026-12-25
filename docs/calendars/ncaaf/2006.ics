@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akron Zips football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866453@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T033000Z
+SUMMARY:Akron vs Ohio (ESPN2 / ESPN app)
+LOCATION:InfoCision Stadium\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 53/ohio-akron
+URL:https://www.espn.com/college-football/game/_/gameId/401866453/ohio-akro
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866458@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T033000Z
+SUMMARY:Akron vs W Michigan (CBS Sports Network)
+LOCATION:InfoCision Stadium\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866458/w-michiga
+ n-akron
+URL:https://www.espn.com/college-football/game/_/gameId/401866458/w-michiga
+ n-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866467@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T033000Z
+SUMMARY:Akron @ UMass (CBS Sports Network)
+LOCATION:Warren McGuirk Alumni Stadium\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866467/akron-uma
+ ss
+URL:https://www.espn.com/college-football/game/_/gameId/401866467/akron-uma
+ ss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866472@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:Akron vs Buffalo (CBS Sports Network)
+LOCATION:InfoCision Stadium\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866472/buffalo-a
+ kron
+URL:https://www.espn.com/college-football/game/_/gameId/401866472/buffalo-a
+ kron
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

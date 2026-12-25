@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Buffalo Bulls men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401910995@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Buffalo @ Marshall (ESPN+)
+LOCATION:Cam Henderson Center\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401910995/buffalo-marshall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401910995/bu
+ ffalo-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909706@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Buffalo @ Pitt (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909706/buffalo-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909706/bu
+ ffalo-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911009@sports-teams-calendar
+DTSTART:20261109T233000Z
+DTEND:20261110T014500Z
+SUMMARY:Buffalo vs PSU Schuylkill (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911009/psu-s
+ chuylkill-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911009/ps
+ u-schuylkill-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911017@sports-teams-calendar
+DTSTART:20261115T223000Z
+DTEND:20261116T004500Z
+SUMMARY:Buffalo vs Canisius (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911017/canis
+ ius-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911017/ca
+ nisius-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911021@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T021500Z
+SUMMARY:Buffalo @ St Bonaventure (ESPN+)
+LOCATION:Reilly Center\, Saint Bonaventure\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nSt Bonaventure broadcast: YES\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401911021/buffalo-st-bonaventure
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911021/bu
+ ffalo-st-bonaventure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911025@sports-teams-calendar
+DTSTART:20261123T233000Z
+DTEND:20261124T014500Z
+SUMMARY:Buffalo vs RIT (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911025/rit-b
+ uffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911025/ri
+ t-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911032@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261128T224500Z
+SUMMARY:Buffalo vs Towson (ESPN+)
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Cathedral Classic\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401911032/buffalo-towson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911032/bu
+ ffalo-towson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911036@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Buffalo @ W Michigan (ESPN+)
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911036/buffa
+ lo-w-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911036/bu
+ ffalo-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911042@sports-teams-calendar
+DTSTART:20261205T220000Z
+DTEND:20261206T001500Z
+SUMMARY:Buffalo vs Miami OH (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911042/miami
+ -oh-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911042/mi
+ ami-oh-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911048@sports-teams-calendar
+DTSTART:20261212T190000Z
+DTEND:20261212T211500Z
+SUMMARY:Buffalo vs Purdue FW (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911048/purdu
+ e-fw-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911048/pu
+ rdue-fw-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911053@sports-teams-calendar
+DTSTART:20261216T233000Z
+DTEND:20261217T014500Z
+SUMMARY:Buffalo vs Akron (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911053/akron
+ -buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911053/ak
+ ron-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911057@sports-teams-calendar
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+SUMMARY:Buffalo @ Ohio (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911057/buffa
+ lo-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911057/bu
+ ffalo-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911062@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:Buffalo @ Rhode Island (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911062/buffa
+ lo-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911062/bu
+ ffalo-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911070@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Buffalo @ Kent State (ESPN+)
+LOCATION:M.A.C. Center\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911070/buffa
+ lo-kent-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911070/bu
+ ffalo-kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911076@sports-teams-calendar
+DTSTART:20270105T233000Z
+DTEND:20270106T014500Z
+SUMMARY:Buffalo vs UMass (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911076/umass
+ -buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911076/um
+ ass-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911085@sports-teams-calendar
+DTSTART:20270109T000000Z
+DTEND:20270109T021500Z
+SUMMARY:Buffalo @ Toledo
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11085/buffalo-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911085/bu
+ ffalo-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911092@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Buffalo @ C Michigan (ESPN+)
+LOCATION:McGuirk Arena\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911092/buffa
+ lo-c-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911092/bu
+ ffalo-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911093@sports-teams-calendar
+DTSTART:20270116T193000Z
+DTEND:20270116T214500Z
+SUMMARY:Buffalo vs Bowling Green (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911093/bowli
+ ng-green-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911093/bo
+ wling-green-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911100@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Buffalo @ Miami OH (ESPN+)
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911100/buffa
+ lo-miami-oh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911100/bu
+ ffalo-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911105@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Buffalo vs Toledo (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911105/toled
+ o-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911105/to
+ ledo-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911116@sports-teams-calendar
+DTSTART:20270126T233000Z
+DTEND:20270127T014500Z
+SUMMARY:Buffalo vs E Michigan (ESPN+)
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911116/e-mic
+ higan-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911116/e-
+ michigan-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911117@sports-teams-calendar
+DTSTART:20270130T180000Z
+DTEND:20270130T201500Z
+SUMMARY:Buffalo @ Ball State (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911117/buffa
+ lo-ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911117/bu
+ ffalo-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911127@sports-teams-calendar
+DTSTART:20270202T233000Z
+DTEND:20270203T014500Z
+SUMMARY:Buffalo vs Ohio
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11127/ohio-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911127/oh
+ io-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911133@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Buffalo @ Akron
+LOCATION:James A. Rhodes Arena\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11133/buffalo-akron
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911133/bu
+ ffalo-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911136@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:Buffalo @ Bowling Green
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11136/buffalo-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911136/bu
+ ffalo-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911146@sports-teams-calendar
+DTSTART:20270216T233000Z
+DTEND:20270217T014500Z
+SUMMARY:Buffalo vs C Michigan
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11146/c-michigan-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911146/c-
+ michigan-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911148@sports-teams-calendar
+DTSTART:20270220T220000Z
+DTEND:20270221T001500Z
+SUMMARY:Buffalo vs Kent State
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11148/kent-state-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911148/ke
+ nt-state-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911154@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Buffalo @ UMass
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11154/buffalo-umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911154/bu
+ ffalo-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911161@sports-teams-calendar
+DTSTART:20270227T203000Z
+DTEND:20270227T224500Z
+SUMMARY:Buffalo @ E Michigan
+LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11161/buffalo-e-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911161/bu
+ ffalo-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911169@sports-teams-calendar
+DTSTART:20270302T233000Z
+DTEND:20270303T014500Z
+SUMMARY:Buffalo vs Ball State
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11169/ball-state-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911169/ba
+ ll-state-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911171@sports-teams-calendar
+DTSTART:20270305T233000Z
+DTEND:20270306T014500Z
+SUMMARY:Buffalo vs W Michigan
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11171/w-michigan-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911171/w-
+ michigan-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sam Houston Bearkats men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906757@sports-teams-calendar
+DTSTART:20261104T003000Z
+DTEND:20261104T024500Z
+SUMMARY:Sam Houston @ Alabama (SEC Network+ / ESPN app)
+LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906757/sam-houston-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906757/sa
+ m-houston-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928793@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261107T224500Z
+SUMMARY:Sam Houston vs Howard Payne (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928793/howar
+ d-payne-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928793/ho
+ ward-payne-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928794@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T024500Z
+SUMMARY:Sam Houston vs Pepperdine (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928794/peppe
+ rdine-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928794/pe
+ pperdine-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913528@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:Sam Houston @ Illinois (B1G+)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401913528/sam-ho
+ uston-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913528/sa
+ m-houston-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924922@sports-teams-calendar
+DTSTART:20261118T013000Z
+DTEND:20261118T034500Z
+SUMMARY:Sam Houston @ Wyoming (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924922/sam-hou
+ ston-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924922/sa
+ m-houston-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928795@sports-teams-calendar
+DTSTART:20261121T020000Z
+DTEND:20261121T041500Z
+SUMMARY:Sam Houston @ Boise St (YouTube)
+LOCATION:ExtraMile Arena\, Boise\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401928795/sam
+ -houston-boise-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928795/sa
+ m-houston-boise-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928796@sports-teams-calendar
+DTSTART:20261125T020000Z
+DTEND:20261125T041500Z
+SUMMARY:Sam Houston @ Washington St (YouTube)
+LOCATION:Beasley Coliseum\, Pullman\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401928796/sam
+ -houston-washington-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928796/sa
+ m-houston-washington-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928797@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261128T224500Z
+SUMMARY:Sam Houston vs Paul Quinn (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928797/paul-
+ quinn-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928797/pa
+ ul-quinn-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921099@sports-teams-calendar
+DTSTART:20261205T010000Z
+DTEND:20261205T031500Z
+SUMMARY:Sam Houston @ Rice (ESPN+)
+LOCATION:Tudor Fieldhouse\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921099/sam-h
+ ouston-rice
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921099/sa
+ m-houston-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926230@sports-teams-calendar
+DTSTART:20261209T210000Z
+DTEND:20261209T231500Z
+SUMMARY:Sam Houston vs Denver (YouTube)
+LOCATION:Swinney Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401926230/sam
+ -houston-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926230/sa
+ m-houston-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911462@sports-teams-calendar
+DTSTART:20261213T030000Z
+DTEND:20261213T051500Z
+SUMMARY:Sam Houston @ Nevada (MW+)
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911462/sam-hou
+ ston-nevada
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911462/sa
+ m-houston-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928798@sports-teams-calendar
+DTSTART:20261216T014500Z
+DTEND:20261216T040000Z
+SUMMARY:Sam Houston @ Omaha
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401928798/sam-houston-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928798/sa
+ m-houston-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921761@sports-teams-calendar
+DTSTART:20261220T000000Z
+DTEND:20261220T021500Z
+SUMMARY:Sam Houston @ Utah (ESPN+)
+LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921761/sam-h
+ ouston-utah
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921761/sa
+ m-houston-utah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928799@sports-teams-calendar
+DTSTART:20261227T203000Z
+DTEND:20261227T224500Z
+SUMMARY:Sam Houston vs Lady of Lake
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 28799/lady-of-lake-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928799/la
+ dy-of-lake-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905606@sports-teams-calendar
+DTSTART:20261231T203000Z
+DTEND:20261231T224500Z
+SUMMARY:Sam Houston vs Missouri St (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905606/misso
+ uri-st-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905606/mi
+ ssouri-st-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905608@sports-teams-calendar
+DTSTART:20270102T203000Z
+DTEND:20270102T224500Z
+SUMMARY:Sam Houston vs FIU (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905608/fiu-s
+ am-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905608/fi
+ u-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905614@sports-teams-calendar
+DTSTART:20270108T003000Z
+DTEND:20270108T024500Z
+SUMMARY:Sam Houston @ MTSU (ESPN+)
+LOCATION:Murphy Center\, Murfreesboro\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905614/sam-h
+ ouston-mtsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905614/sa
+ m-houston-mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905620@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:Sam Houston @ Western KY
+LOCATION:E.A. Diddle Arena\, Bowling Green\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05620/sam-houston-western-ky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905620/sa
+ m-houston-western-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905623@sports-teams-calendar
+DTSTART:20270115T003000Z
+DTEND:20270115T024500Z
+SUMMARY:Sam Houston vs Kennesaw St (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905623/kenne
+ saw-st-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905623/ke
+ nnesaw-st-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905627@sports-teams-calendar
+DTSTART:20270116T203000Z
+DTEND:20270116T224500Z
+SUMMARY:Sam Houston vs Jax State (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905627/jax-s
+ tate-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905627/ja
+ x-state-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905638@sports-teams-calendar
+DTSTART:20270123T210000Z
+DTEND:20270123T231500Z
+SUMMARY:Sam Houston @ New Mexico St
+LOCATION:Pan American Center\, Las Cruces\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05638/sam-houston-new-mexico-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905638/sa
+ m-houston-new-mexico-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905642@sports-teams-calendar
+DTSTART:20270129T013000Z
+DTEND:20270129T034500Z
+SUMMARY:Sam Houston @ Liberty
+LOCATION:Liberty Arena (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05642/sam-houston-liberty
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905642/sa
+ m-houston-liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905643@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Sam Houston @ Delaware
+LOCATION:Bob Carpenter Center\, Newark\, DE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05643/sam-houston-delaware
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905643/sa
+ m-houston-delaware
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905651@sports-teams-calendar
+DTSTART:20270205T010000Z
+DTEND:20270205T031500Z
+SUMMARY:Sam Houston vs Western KY
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05651/western-ky-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905651/we
+ stern-ky-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905655@sports-teams-calendar
+DTSTART:20270206T203000Z
+DTEND:20270206T224500Z
+SUMMARY:Sam Houston vs MTSU
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05655/mtsu-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905655/mt
+ su-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905658@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:Sam Houston @ Jax State
+LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05658/sam-houston-jax-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905658/sa
+ m-houston-jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905664@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Sam Houston @ Kennesaw St
+LOCATION:VyStar Arena\, Kennesaw\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05664/sam-houston-kennesaw-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905664/sa
+ m-houston-kennesaw-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905674@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Sam Houston vs New Mexico St
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05674/new-mexico-st-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905674/ne
+ w-mexico-st-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905675@sports-teams-calendar
+DTSTART:20270226T003000Z
+DTEND:20270226T024500Z
+SUMMARY:Sam Houston vs Delaware
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05675/delaware-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905675/de
+ laware-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905682@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T231500Z
+SUMMARY:Sam Houston vs Liberty
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05682/liberty-sam-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905682/li
+ berty-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905684@sports-teams-calendar
+DTSTART:20270305T000000Z
+DTEND:20270305T021500Z
+SUMMARY:Sam Houston @ FIU
+LOCATION:Ocean Bank Convocation Center\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05684/sam-houston-fiu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905684/sa
+ m-houston-fiu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905692@sports-teams-calendar
+DTSTART:20270306T180000Z
+DTEND:20270306T201500Z
+SUMMARY:Sam Houston @ Missouri St
+LOCATION:Great Southern Bank Arena\, Springfield\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05692/sam-houston-missouri-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905692/sa
+ m-houston-missouri-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Middle Tennessee Blue Raiders football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871076@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:MTSU vs Western KY (ESPN+)
+LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871076/western-ky-mtsu
+URL:https://www.espn.com/college-football/game/_/gameId/401871076/western-k
+ y-mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871061@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:MTSU @ Liberty (CBS Sports Network)
+LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401871061/mtsu-libe
+ rty
+URL:https://www.espn.com/college-football/game/_/gameId/401871061/mtsu-libe
+ rty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871081@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T223000Z
+SUMMARY:MTSU @ Sam Houston (ESPN+)
+LOCATION:Elliott T. Bowers Stadium\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871081/mtsu-sam-houston
+URL:https://www.espn.com/college-football/game/_/gameId/401871081/mtsu-sam-
+ houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871083@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:MTSU vs New Mexico St (ESPN+)
+LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871083/new-mexico-st-mtsu
+URL:https://www.espn.com/college-football/game/_/gameId/401871083/new-mexic
+ o-st-mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874407@sports-teams-calendar
+DTSTART:20261221T160000Z
+DTEND:20261221T193000Z
+SUMMARY:MTSU vs App State (ESPN / ESPN app)
+LOCATION:Brooks Stadium (SC)\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Myrtle Beach Bowl\nhttps://www.espn.com/coll
+ ege-football/game/_/gameId/401874407/app-state-mtsu
+URL:https://www.espn.com/college-football/game/_/gameId/401874407/app-state
+ -mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

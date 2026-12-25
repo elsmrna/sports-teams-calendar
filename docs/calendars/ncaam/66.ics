@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iowa State Cyclones men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909771@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Iowa State vs Memphis (FS1 / Fox One)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401909771/memphis-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909771/me
+ mphis-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909772@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:Iowa State vs Southern Miss (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909772/south
+ ern-miss-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909772/so
+ uthern-miss-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909773@sports-teams-calendar
+DTSTART:20261111T010000Z
+DTEND:20261111T031500Z
+SUMMARY:Iowa State vs Southern (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909773/south
+ ern-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909773/so
+ uthern-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909774@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:Iowa State vs Niagara (ESPN2 / ESPN app)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401909774/niagara-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909774/ni
+ agara-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909775@sports-teams-calendar
+DTSTART:20261124T223000Z
+DTEND:20261125T004500Z
+SUMMARY:Iowa State vs San Diego St (ESPNU / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401909775/san-diego-st-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909775/sa
+ n-diego-st-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920529@sports-teams-calendar
+DTSTART:20261126T203000Z
+DTEND:20261126T224500Z
+SUMMARY:Iowa State vs Tennessee (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401920529/tennessee-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920529/te
+ nnessee-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920533@sports-teams-calendar
+DTSTART:20261127T180000Z
+DTEND:20261127T201500Z
+SUMMARY:Iowa State vs St John's (ESPN2 / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16 - Third Place Game\nhttps://www.
+ espn.com/mens-college-basketball/game/_/gameId/401920533/iowa-state-st-joh
+ ns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920533/io
+ wa-state-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925689@sports-teams-calendar
+DTSTART:20261202T010000Z
+DTEND:20261202T031500Z
+SUMMARY:Iowa State vs Alcorn St (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401925689/alcor
+ n-st-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925689/al
+ corn-st-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909777@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T031500Z
+SUMMARY:Iowa State vs Purdue (ESPN / ESPN app)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401909777/purdue-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909777/pu
+ rdue-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909778@sports-teams-calendar
+DTSTART:20261211T000000Z
+DTEND:20261211T021500Z
+SUMMARY:Iowa State @ Iowa (FS1 / Fox One)
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401909778/iowa-state-iowa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909778/io
+ wa-state-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909779@sports-teams-calendar
+DTSTART:20261213T230000Z
+DTEND:20261214T011500Z
+SUMMARY:Iowa State vs NC Central (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909779/nc-ce
+ ntral-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909779/nc
+ -central-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909780@sports-teams-calendar
+DTSTART:20261219T023000Z
+DTEND:20261219T044500Z
+SUMMARY:Iowa State vs Missouri St (CBS Sports Network)
+LOCATION:T-Mobile Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · NABC Hall of Fame Classic\nhttps://www.espn.com/mens-colleg
+ e-basketball/game/_/gameId/401909780/missouri-st-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909780/mi
+ ssouri-st-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909781@sports-teams-calendar
+DTSTART:20261221T230000Z
+DTEND:20261222T011500Z
+SUMMARY:Iowa State vs N Arizona (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909781/n-ari
+ zona-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909781/n-
+ arizona-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909782@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Iowa State vs New Hampshire (CBS Sports Network)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
+ 1909782/new-hampshire-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909782/ne
+ w-hampshire-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922769@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T191500Z
+SUMMARY:Iowa State vs Arizona (ESPN / ESPN app)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401922769/arizona-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922769/ar
+ izona-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922779@sports-teams-calendar
+DTSTART:20270106T040000Z
+DTEND:20270106T061500Z
+SUMMARY:Iowa State @ Colorado (ESPN2 / ESPN app)
+LOCATION:CU Events Center\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401922779/iowa-state-colorado
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922779/io
+ wa-state-colorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922789@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Iowa State vs Oklahoma St (Fox / Fox One)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922789/oklahoma-st-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922789/ok
+ lahoma-st-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922800@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T041500Z
+SUMMARY:Iowa State @ Houston (Peacock)
+LOCATION:Fertitta Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401922800/iow
+ a-state-houston
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922800/io
+ wa-state-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922805@sports-teams-calendar
+DTSTART:20270117T010000Z
+DTEND:20270117T031500Z
+SUMMARY:Iowa State @ Texas Tech
+LOCATION:United Supermarkets Arena\, Lubbock\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22805/iowa-state-texas-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922805/io
+ wa-state-texas-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922814@sports-teams-calendar
+DTSTART:20270121T020000Z
+DTEND:20270121T041500Z
+SUMMARY:Iowa State vs BYU (FS1 / Fox One)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922814/byu-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922814/by
+ u-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922819@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Iowa State @ UCF
+LOCATION:Addition Financial Arena\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22819/iowa-state-ucf
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922819/io
+ wa-state-ucf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922698@sports-teams-calendar
+DTSTART:20270130T230000Z
+DTEND:20270131T011500Z
+SUMMARY:Iowa State vs Kansas St (FS1 / Fox One)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922698/kansas-st-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922698/ka
+ nsas-st-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922703@sports-teams-calendar
+DTSTART:20270203T023000Z
+DTEND:20270203T044500Z
+SUMMARY:Iowa State vs Utah (TNT)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401922703/utah-io
+ wa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922703/ut
+ ah-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922711@sports-teams-calendar
+DTSTART:20270206T174500Z
+DTEND:20270206T200000Z
+SUMMARY:Iowa State @ West Virginia (CBS / Paramount+)
+LOCATION:Hope Coliseum\, Morgantown\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401922711/iowa-state-west-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922711/io
+ wa-state-west-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922717@sports-teams-calendar
+DTSTART:20270211T020000Z
+DTEND:20270211T041500Z
+SUMMARY:Iowa State @ Oklahoma St
+LOCATION:Gallagher-Iba Arena\, Stillwater\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22717/iowa-state-oklahoma-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922717/io
+ wa-state-oklahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922722@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Iowa State vs Kansas
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22722/kansas-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922722/ka
+ nsas-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922730@sports-teams-calendar
+DTSTART:20270217T010000Z
+DTEND:20270217T031500Z
+SUMMARY:Iowa State vs Cincinnati (Peacock)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401922730/cin
+ cinnati-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922730/ci
+ ncinnati-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922734@sports-teams-calendar
+DTSTART:20270220T030000Z
+DTEND:20270220T051500Z
+SUMMARY:Iowa State @ Arizona St (FS1 / Fox One)
+LOCATION:Desert Financial Arena\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922734/iowa-state-arizona-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922734/io
+ wa-state-arizona-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922741@sports-teams-calendar
+DTSTART:20270224T020000Z
+DTEND:20270224T041500Z
+SUMMARY:Iowa State @ Baylor
+LOCATION:Foster Pavilion\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22741/iowa-state-baylor
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922741/io
+ wa-state-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922754@sports-teams-calendar
+DTSTART:20270227T223000Z
+DTEND:20270228T004500Z
+SUMMARY:Iowa State vs TCU (Fox / Fox One)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922754/tcu-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922754/tc
+ u-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920527@sports-teams-calendar
+DTSTART:20270302T020000Z
+DTEND:20270302T041500Z
+SUMMARY:Iowa State @ Kansas (ESPN / ESPN app)
+LOCATION:Allen Fieldhouse\, Lawrence\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401920527/iowa-state-kansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920527/io
+ wa-state-kansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922768@sports-teams-calendar
+DTSTART:20270306T200000Z
+DTEND:20270306T221500Z
+SUMMARY:Iowa State vs West Virginia (Fox / Fox One)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922768/west-virginia-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922768/we
+ st-virginia-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

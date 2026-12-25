@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Washington State Cougars football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860917@sports-teams-calendar
+DTSTART:20261115T034500Z
+DTEND:20261115T071500Z
+SUMMARY:Washington St vs Colorado St (CBS Sports Network)
+LOCATION:Martin Stadium\, Pullman\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401860917/colorado-
+ st-washington-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860917/colorado-
+ st-washington-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860920@sports-teams-calendar
+DTSTART:20261121T230000Z
+DTEND:20261122T023000Z
+SUMMARY:Washington St @ Texas St (USA Network)
+LOCATION:UFCU Stadium\, San Marcos\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860920/washington-st-te
+ xas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860920/washingto
+ n-st-texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860929@sports-teams-calendar
+DTSTART:20261128T233000Z
+DTEND:20261129T030000Z
+SUMMARY:Washington St vs San Diego St (The CW)
+LOCATION:Martin Stadium\, Pullman\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860929/san-diego-st-washingt
+ on-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860929/san-diego
+ -st-washington-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

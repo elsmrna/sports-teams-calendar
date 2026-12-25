@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louisville Cardinals football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858287@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Louisville @ Georgia Tech (ACC Network / ESPN app)
+LOCATION:Bobby Dodd Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858287/louisville-georgia-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401858287/louisvill
+ e-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858298@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:Louisville @ North Carolina (ESPN2 / ESPN app)
+LOCATION:Kenan Stadium\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018582
+ 98/louisville-north-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401858298/louisvill
+ e-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858306@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Louisville vs Pitt (ESPN2 / ESPN app)
+LOCATION:L&N Federal Credit Union Stadium\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018583
+ 06/pitt-louisville
+URL:https://www.espn.com/college-football/game/_/gameId/401858306/pitt-loui
+ sville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856761@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Louisville @ Kentucky (ESPN2 / ESPN app)
+LOCATION:Kroger Field\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018567
+ 61/louisville-kentucky
+URL:https://www.espn.com/college-football/game/_/gameId/401856761/louisvill
+ e-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874427@sports-teams-calendar
+DTSTART:20261230T163000Z
+DTEND:20261230T200000Z
+SUMMARY:Louisville vs Auburn (ESPN / ESPN app)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · TaxSlayer Gator Bowl\nhttps://www.espn.com/c
+ ollege-football/game/_/gameId/401874427/louisville-auburn
+URL:https://www.espn.com/college-football/game/_/gameId/401874427/louisvill
+ e-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

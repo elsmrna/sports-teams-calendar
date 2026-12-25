@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Carolina Tar Heels football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858292@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:North Carolina @ UConn (CBS Sports Network)
+LOCATION:Pratt & Whitney Stadium\, East Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401858292/north-car
+ olina-uconn
+URL:https://www.espn.com/college-football/game/_/gameId/401858292/north-car
+ olina-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858298@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:North Carolina vs Louisville (ESPN2 / ESPN app)
+LOCATION:Kenan Stadium\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018582
+ 98/louisville-north-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401858298/louisvill
+ e-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858305@sports-teams-calendar
+DTSTART:20261121T173000Z
+DTEND:20261121T210000Z
+SUMMARY:North Carolina @ Virginia (The CW)
+LOCATION:Scott Stadium\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401858305/north-carolina-virgin
+ ia
+URL:https://www.espn.com/college-football/game/_/gameId/401858305/north-car
+ olina-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858313@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:North Carolina vs NC State (ACC Network / ESPN app)
+LOCATION:Kenan Stadium\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858313/nc-state-north-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401858313/nc-state-
+ north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874419@sports-teams-calendar
+DTSTART:20261226T203000Z
+DTEND:20261227T000000Z
+SUMMARY:North Carolina vs Illinois (ABC / ESPN app)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · Duke's Mayo Bowl\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401874419/illinois-north-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401874419/illinois-
+ north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

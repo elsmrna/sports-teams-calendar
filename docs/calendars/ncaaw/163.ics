@@ -1,0 +1,415 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Princeton Tigers women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915322@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Princeton vs Belmont (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915322/b
+ elmont-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915322/
+ belmont-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913676@sports-teams-calendar
+DTSTART:20261106T230000Z
+DTEND:20261107T011500Z
+SUMMARY:Princeton @ Richmond (ESPN+)
+LOCATION:Robins Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913676/p
+ rinceton-richmond
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913676/
+ princeton-richmond
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915323@sports-teams-calendar
+DTSTART:20261108T170000Z
+DTEND:20261108T191500Z
+SUMMARY:Princeton vs Murray St (ESPN+)
+LOCATION:Robins Center\, Richmond\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915323/m
+ urray-st-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915323/
+ murray-st-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915324@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Princeton vs Villanova (NBC Sports Philadelphia / ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nPrinceton broadcast: NBC Sport
+ s Philadelphia\n\nWomen’s college basketball\nhttps://www.espn.com/women
+ s-college-basketball/game/_/gameId/401915324/villanova-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915324/
+ villanova-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915325@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T041500Z
+SUMMARY:Princeton @ Pepperdine (ESPN+)
+LOCATION:Firestone Fieldhouse\, Malibu\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915325/p
+ rinceton-pepperdine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915325/
+ princeton-pepperdine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915326@sports-teams-calendar
+DTSTART:20261115T230000Z
+DTEND:20261116T011500Z
+SUMMARY:Princeton @ UCLA (Big Ten Network / Fox One)
+LOCATION:Pauley Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401915326/princeton-ucla
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915326/
+ princeton-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915327@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:Princeton vs George Mason (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915327/g
+ eorge-mason-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915327/
+ george-mason-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913718@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T201500Z
+SUMMARY:Princeton vs Georgia Tech (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913718/g
+ eorgia-tech-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913718/
+ georgia-tech-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913010@sports-teams-calendar
+DTSTART:20261125T170000Z
+DTEND:20261125T191500Z
+SUMMARY:Princeton vs Rutgers (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913010/r
+ utgers-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913010/
+ rutgers-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913031@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Princeton @ Seton Hall (ESPN+)
+LOCATION:Walsh Gymnasium\, South Orange\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913031/p
+ rinceton-seton-hall
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913031/
+ princeton-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913838@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261205T231500Z
+SUMMARY:Princeton @ Rice (ESPNU / ESPN app)
+LOCATION:Tudor Fieldhouse\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nWom
+ en’s college basketball\nhttps://www.espn.com/womens-college-basketball/
+ game/_/gameId/401913838/princeton-rice
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913838/
+ princeton-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915328@sports-teams-calendar
+DTSTART:20261208T000000Z
+DTEND:20261208T021500Z
+SUMMARY:Princeton @ Hou Christian (ESPN+)
+LOCATION:Sharp Gymnasium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915328/p
+ rinceton-hou-christian
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915328/
+ princeton-hou-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915329@sports-teams-calendar
+DTSTART:20261210T160000Z
+DTEND:20261210T181500Z
+SUMMARY:Princeton vs Rhode Island (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915329/r
+ hode-island-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915329/
+ rhode-island-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915330@sports-teams-calendar
+DTSTART:20261213T180000Z
+DTEND:20261213T201500Z
+SUMMARY:Princeton vs Portland (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915330/p
+ ortland-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915330/
+ portland-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915331@sports-teams-calendar
+DTSTART:20270101T180000Z
+DTEND:20270101T201500Z
+SUMMARY:Princeton vs Oregon St (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915331/o
+ regon-st-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915331/
+ oregon-st-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913939@sports-teams-calendar
+DTSTART:20270105T230000Z
+DTEND:20270106T011500Z
+SUMMARY:Princeton vs Penn (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913939/p
+ enn-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913939/
+ penn-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915332@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Princeton vs Yale (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915332/y
+ ale-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915332/
+ yale-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913929@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Princeton @ Harvard (ESPN+)
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913929/p
+ rinceton-harvard
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913929/
+ princeton-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915333@sports-teams-calendar
+DTSTART:20270118T230000Z
+DTEND:20270119T011500Z
+SUMMARY:Princeton @ Dartmouth (ESPN+)
+LOCATION:Leede Arena\, Hanover\, NH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915333/p
+ rinceton-dartmouth
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915333/
+ princeton-dartmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911673@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Princeton vs Brown (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911673/b
+ rown-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911673/
+ brown-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915317@sports-teams-calendar
+DTSTART:20270129T230000Z
+DTEND:20270130T011500Z
+SUMMARY:Princeton @ Cornell (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915317/p
+ rinceton-cornell
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915317/
+ princeton-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915334@sports-teams-calendar
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Princeton @ Columbia
+LOCATION:Levien Gymnasium\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401915334/princeton-columbia
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915334/
+ princeton-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913944@sports-teams-calendar
+DTSTART:20270206T180000Z
+DTEND:20270206T201500Z
+SUMMARY:Princeton @ Penn
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913944/princeton-penn
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913944/
+ princeton-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915319@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T021500Z
+SUMMARY:Princeton vs Cornell
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401915319/cornell-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915319/
+ cornell-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915335@sports-teams-calendar
+DTSTART:20270213T220000Z
+DTEND:20270214T001500Z
+SUMMARY:Princeton vs Columbia
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401915335/columbia-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915335/
+ columbia-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911679@sports-teams-calendar
+DTSTART:20270220T180000Z
+DTEND:20270220T201500Z
+SUMMARY:Princeton @ Brown
+LOCATION:Pizzitola Sports Center\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401911679/princeton-brown
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911679/
+ princeton-brown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913936@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T021500Z
+SUMMARY:Princeton vs Harvard
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913936/harvard-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913936/
+ harvard-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915336@sports-teams-calendar
+DTSTART:20270227T220000Z
+DTEND:20270228T001500Z
+SUMMARY:Princeton vs Dartmouth
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401915336/dartmouth-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915336/
+ dartmouth-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915337@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Princeton vs Yale
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401915337/yale-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915337/
+ yale-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

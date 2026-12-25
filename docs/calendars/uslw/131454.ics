@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carolina Ascent FC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878612@sports-teams-calendar
+DTSTART:20261107T190000Z
+DTEND:20261107T210000Z
+SUMMARY:Carolina @ Brooklyn
+LOCATION:Maimonides Park\, Brooklyn
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878612/carolina-ascent-fc-b
+ rooklyn-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878612/carolina-ascent-fc
+ -brooklyn-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878606@sports-teams-calendar
+DTSTART:20261121T220000Z
+DTEND:20261122T000000Z
+SUMMARY:Carolina @ Sporting Jax
+LOCATION:Hodges Stadium\, Jacksonville
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878606/carolina-ascent-fc-s
+ porting-jax
+URL:https://www.espn.com/soccer/match/_/gameId/401878606/carolina-ascent-fc
+ -sporting-jax
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401878602@sports-teams-calendar
+DTSTART:20261128T230000Z
+DTEND:20261129T010000Z
+SUMMARY:Carolina vs Dallas
+LOCATION:American Legion Memorial Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League\
+ nhttps://www.espn.com/soccer/match/_/gameId/401878602/dallas-trinity-fc-ca
+ rolina-ascent-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401878602/dallas-trinity-fc-
+ carolina-ascent-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-uslw-401937457@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:Carolina vs Lexington
+LOCATION:American Legion Memorial Stadium\, Charlotte\, North Carolina
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nUSL Super League 
+ · Lexington SC advance 7-6 on penalties\nhttps://www.espn.com/soccer/matc
+ h/_/gameId/401937457/lexington-sc-carolina-ascent-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401937457/lexington-sc-carol
+ ina-ascent-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

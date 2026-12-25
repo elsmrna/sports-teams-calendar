@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NASCAR Truck Series
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202611060425@sports-teams-calendar
+DTSTART:20261107T003000Z
+DTEND:20261107T033000Z
+SUMMARY:NASCAR Truck Series at Miami (FS1 / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nNASCAR
+  Truck Series\nhttps://www.espn.com/racing/schedule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702190427@sports-teams-calendar
+DTSTART:20270220T003000Z
+DTEND:20270220T033000Z
+SUMMARY:NASCAR Truck Series at Daytona (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nNASCAR
+  Truck Series\nhttps://www.espn.com/racing/schedule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702270403@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NASCAR Truck Series at Atlanta (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703064265@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NASCAR Truck Series at St. Petersburg (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704023967@sports-teams-calendar
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:NASCAR Truck Series at Darlington (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704090417@sports-teams-calendar
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:NASCAR Truck Series at Bristol (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704300428@sports-teams-calendar
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:NASCAR Truck Series at Texas (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705080412@sports-teams-calendar
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:NASCAR Truck Series at Kansas (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705210765@sports-teams-calendar
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:NASCAR Truck Series at North Wilkesboro (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705280407@sports-teams-calendar
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:NASCAR Truck Series at Charlotte (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706044004@sports-teams-calendar
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:NASCAR Truck Series at Nashville (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706110750@sports-teams-calendar
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:NASCAR Truck Series at Pocono (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706190430@sports-teams-calendar
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:NASCAR Truck Series at Michigan (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707104260@sports-teams-calendar
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:NASCAR Truck Series at Lime Rock (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707175831@sports-teams-calendar
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:NASCAR Truck Series at Atlanta (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707234247@sports-teams-calendar
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:NASCAR Truck Series at Indianapolis (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708124009@sports-teams-calendar
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:NASCAR Truck Series at Bristol (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708205832@sports-teams-calendar
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:NASCAR Truck Series at Bowman Gray (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709054008@sports-teams-calendar
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:NASCAR Truck Series at Bowmanville (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709250419@sports-teams-calendar
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:NASCAR Truck Series at New Hampshire (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710013958@sports-teams-calendar
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:NASCAR Truck Series at Kansas (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/ra
+ cing/schedule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710154261@sports-teams-calendar
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:NASCAR Truck Series at Charlotte (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710220424@sports-teams-calendar
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:NASCAR Truck Series at Phoenix (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710290429@sports-teams-calendar
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:NASCAR Truck Series at Talladega (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202711050421@sports-teams-calendar
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:NASCAR Truck Series at Martinsville (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202711120425@sports-teams-calendar
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:NASCAR Truck Series at Miami (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nNASCAR Truck Series\nhttps://www.espn.com/racing/sched
+ ule/_/series/camping
+URL:https://www.espn.com/racing/schedule/_/series/camping
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

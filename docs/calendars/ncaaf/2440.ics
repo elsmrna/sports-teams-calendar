@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nevada Wolf Pack football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864533@sports-teams-calendar
+DTSTART:20261107T020000Z
+DTEND:20261107T053000Z
+SUMMARY:Nevada vs New Mexico (CBS Sports Network)
+LOCATION:Mackay Stadium\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864533/new-mexic
+ o-nevada
+URL:https://www.espn.com/college-football/game/_/gameId/401864533/new-mexic
+ o-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864536@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Nevada @ N Illinois (MW+)
+LOCATION:Huskie Stadium\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864536/nevada-n-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401864536/nevada-n-
+ illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864541@sports-teams-calendar
+DTSTART:20261122T033000Z
+DTEND:20261122T070000Z
+SUMMARY:Nevada vs Hawai'i (FS1 / Fox One)
+LOCATION:Mackay Stadium\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864541/
+ hawaii-nevada
+URL:https://www.espn.com/college-football/game/_/gameId/401864541/hawaii-ne
+ vada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864548@sports-teams-calendar
+DTSTART:20261129T020000Z
+DTEND:20261129T053000Z
+SUMMARY:Nevada @ UNLV (CBS Sports Network)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401864548/nevada-un
+ lv
+URL:https://www.espn.com/college-football/game/_/gameId/401864548/nevada-un
+ lv
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

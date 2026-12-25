@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Buffalo Bulls football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866454@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T043000Z
+SUMMARY:Buffalo @ Miami OH (ESPN / ESPN app)
+LOCATION:Yager Stadium\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186645
+ 4/buffalo-miami-oh
+URL:https://www.espn.com/college-football/game/_/gameId/401866454/buffalo-m
+ iami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866461@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T040000Z
+SUMMARY:Buffalo @ Ball State (ESPN2 / ESPN app)
+LOCATION:Scheumann Stadium\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 61/buffalo-ball-state
+URL:https://www.espn.com/college-football/game/_/gameId/401866461/buffalo-b
+ all-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866469@sports-teams-calendar
+DTSTART:20261119T003000Z
+DTEND:20261119T040000Z
+SUMMARY:Buffalo vs C Michigan (ESPNU / ESPN app)
+LOCATION:Broadview Stadium\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 69/c-michigan-buffalo
+URL:https://www.espn.com/college-football/game/_/gameId/401866469/c-michiga
+ n-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866472@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:Buffalo @ Akron (CBS Sports Network)
+LOCATION:InfoCision Stadium\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866472/buffalo-a
+ kron
+URL:https://www.espn.com/college-football/game/_/gameId/401866472/buffalo-a
+ kron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869536@sports-teams-calendar
+DTSTART:20261205T170000Z
+DTEND:20261205T203000Z
+SUMMARY:Buffalo vs Toledo (ESPN / ESPN app)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · MAC Championship\nhttps://www.espn.com/college-football/ga
+ me/_/gameId/401869536/toledo-buffalo
+URL:https://www.espn.com/college-football/game/_/gameId/401869536/toledo-bu
+ ffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874404@sports-teams-calendar
+DTSTART:20261216T020000Z
+DTEND:20261216T053000Z
+SUMMARY:Buffalo vs North Texas (ESPN / ESPN app)
+LOCATION:Ford Center At The Star\, Frisco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Frisco Football Classic\nhttps://www.espn.co
+ m/college-football/game/_/gameId/401874404/buffalo-north-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401874404/buffalo-n
+ orth-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

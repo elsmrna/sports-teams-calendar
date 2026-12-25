@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northwestern Wildcats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858513@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Northwestern vs Iowa (Fox / Fox One)
+LOCATION:Ryan Field\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858513/
+ iowa-northwestern
+URL:https://www.espn.com/college-football/game/_/gameId/401858513/iowa-nort
+ hwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858522@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Northwestern @ Ohio State (Fox / Fox One)
+LOCATION:Ohio Stadium\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858522/
+ northwestern-ohio-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858522/northwest
+ ern-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858530@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Northwestern @ Minnesota (FS1 / Fox One)
+LOCATION:Huntington Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858530/
+ northwestern-minnesota
+URL:https://www.espn.com/college-football/game/_/gameId/401858530/northwest
+ ern-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858537@sports-teams-calendar
+DTSTART:20261128T173000Z
+DTEND:20261128T210000Z
+SUMMARY:Northwestern vs Illinois (Big Ten Network / Fox One)
+LOCATION:Ryan Field\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858537/illinois-northwestern
+URL:https://www.espn.com/college-football/game/_/gameId/401858537/illinois-
+ northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874417@sports-teams-calendar
+DTSTART:20261226T170000Z
+DTEND:20261226T203000Z
+SUMMARY:Northwestern vs Virginia (ABC / ESPN app)
+LOCATION:Yankee Stadium\, Bronx\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · Bad Boy Mowers Pinstripe Bowl\nhttps://www.es
+ pn.com/college-football/game/_/gameId/401874417/virginia-northwestern
+URL:https://www.espn.com/college-football/game/_/gameId/401874417/virginia-
+ northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Michigan Wolverines football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858511@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Michigan vs Michigan St (Peacock)
+LOCATION:Michigan Stadium\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nCollege football\nhttps://
+ www.espn.com/college-football/game/_/gameId/401858511/michigan-st-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401858511/michigan-
+ st-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858523@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Michigan @ Oregon (FS1 / Fox One)
+LOCATION:Autzen Stadium\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858523/
+ michigan-oregon
+URL:https://www.espn.com/college-football/game/_/gameId/401858523/michigan-
+ oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858528@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Michigan vs UCLA (CBS / Paramount+)
+LOCATION:Michigan Stadium\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 28/ucla-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401858528/ucla-mich
+ igan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858540@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Michigan @ Ohio State (Fox / Fox One)
+LOCATION:Ohio Stadium\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858540/
+ michigan-ohio-state
+URL:https://www.espn.com/college-football/game/_/gameId/401858540/michigan-
+ ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

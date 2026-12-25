@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iowa State Cyclones football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856853@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Iowa State @ Baylor (FS1 / Fox One)
+LOCATION:McLane Stadium\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856853/
+ iowa-state-baylor
+URL:https://www.espn.com/college-football/game/_/gameId/401856853/iowa-stat
+ e-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856859@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Iowa State vs Cincinnati (TNT)
+LOCATION:Jack Trice Stadium\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401856859/cincinnati-iowa-state
+URL:https://www.espn.com/college-football/game/_/gameId/401856859/cincinnat
+ i-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856869@sports-teams-calendar
+DTSTART:20261120T230000Z
+DTEND:20261121T023000Z
+SUMMARY:Iowa State @ UCF (FS1 / Fox One)
+LOCATION:Acrisure Bounce House\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856869/
+ iowa-state-ucf
+URL:https://www.espn.com/college-football/game/_/gameId/401856869/iowa-stat
+ e-ucf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856878@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Iowa State vs Kansas St (ESPN+)
+LOCATION:Jack Trice Stadium\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401856878/kansas-st-iowa-state
+URL:https://www.espn.com/college-football/game/_/gameId/401856878/kansas-st
+ -iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874395@sports-teams-calendar
+DTSTART:20270103T003000Z
+DTEND:20270103T040000Z
+SUMMARY:Iowa State vs LSU (ABC / ESPN app)
+LOCATION:Simmons Bank Liberty Stadium\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · AutoZone Liberty Bowl\nhttps://www.espn.com/c
+ ollege-football/game/_/gameId/401874395/iowa-state-lsu
+URL:https://www.espn.com/college-football/game/_/gameId/401874395/iowa-stat
+ e-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

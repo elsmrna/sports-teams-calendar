@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toluca
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876905@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T030000Z
+SUMMARY:Toluca vs Monterrey
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876905/monterrey-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401876905/monterrey-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401877050@sports-teams-calendar
+DTSTART:20261121T225000Z
+DTEND:20261122T005000Z
+SUMMARY:Toluca @ Pachuca
+LOCATION:Estadio Hidalgo\, Pachuca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401877050/toluca-pachuca
+URL:https://www.espn.com/soccer/match/_/gameId/401877050/toluca-pachuca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931986@sports-teams-calendar
+DTSTART:20261126T010000Z
+DTEND:20261126T030000Z
+SUMMARY:Toluca vs Atlas
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931986/atlas-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401931986/atlas-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931997@sports-teams-calendar
+DTSTART:20261129T010000Z
+DTEND:20261129T030000Z
+SUMMARY:Toluca @ Atlas
+LOCATION:Estadio Jalisco\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Toluca win 4-2 on aggregate\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401931997/toluca-atlas
+URL:https://www.espn.com/soccer/match/_/gameId/401931997/toluca-atlas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931984@sports-teams-calendar
+DTSTART:20261203T020000Z
+DTEND:20261203T040000Z
+SUMMARY:Toluca vs Cruz Azul
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
+ g\nhttps://www.espn.com/soccer/match/_/gameId/401931984/cruz-azul-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401931984/cruz-azul-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401931985@sports-teams-calendar
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:Toluca @ Cruz Azul
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
+ g - Cruz Azul advance 3-2 on aggregate\nhttps://www.espn.com/soccer/match/
+ _/gameId/401931985/toluca-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401931985/toluca-cruz-azul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944098@sports-teams-calendar
+DTSTART:20270111T000000Z
+DTEND:20270111T020000Z
+SUMMARY:Toluca vs Puebla
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944098/puebla-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944098/puebla-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944082@sports-teams-calendar
+DTSTART:20270117T230000Z
+DTEND:20270118T010000Z
+SUMMARY:Toluca @ Santos
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944082/toluca-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944082/toluca-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944069@sports-teams-calendar
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+SUMMARY:Toluca @ Juárez
+LOCATION:Estadio Olímpico Benito Juárez\, Ciudad Juárez
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944069/toluca-fc-juarez
+URL:https://www.espn.com/soccer/match/_/gameId/401944069/toluca-fc-juarez
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944105@sports-teams-calendar
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:Toluca vs Queretaro
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944105/queretaro-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944105/queretaro-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944090@sports-teams-calendar
+DTSTART:20270207T230000Z
+DTEND:20270208T010000Z
+SUMMARY:Toluca @ Atl. San Luis
+LOCATION:Estadio Libertad Financiera\, San Luis Potosi
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944090/toluca-atletico-de-san-luis
+URL:https://www.espn.com/soccer/match/_/gameId/401944090/toluca-atletico-de
+ -san-luis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944113@sports-teams-calendar
+DTSTART:20270214T010000Z
+DTEND:20270214T030000Z
+SUMMARY:Toluca vs León
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944113/leon-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944113/leon-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944134@sports-teams-calendar
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+SUMMARY:Toluca @ Necaxa
+LOCATION:Estadio Victoria\, Aguascalientes
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944134/toluca-necaxa
+URL:https://www.espn.com/soccer/match/_/gameId/401944134/toluca-necaxa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944157@sports-teams-calendar
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+SUMMARY:Toluca @ Atlas
+LOCATION:Estadio Jalisco\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944157/toluca-atlas
+URL:https://www.espn.com/soccer/match/_/gameId/401944157/toluca-atlas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944078@sports-teams-calendar
+DTSTART:20270307T030000Z
+DTEND:20270307T050000Z
+SUMMARY:Toluca vs Cruz Azul
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944078/cruz-azul-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944078/cruz-azul-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944091@sports-teams-calendar
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+SUMMARY:Toluca vs América
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944091/america-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944091/america-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944161@sports-teams-calendar
+DTSTART:20270321T010000Z
+DTEND:20270321T030000Z
+SUMMARY:Toluca @ Monterrey
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944161/toluca-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944161/toluca-monterrey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944337@sports-teams-calendar
+DTSTART:20270404T010000Z
+DTEND:20270404T030000Z
+SUMMARY:Toluca vs Guadalajara
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944337/guadalajara-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944337/guadalajara-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944361@sports-teams-calendar
+DTSTART:20270410T030000Z
+DTEND:20270410T050000Z
+SUMMARY:Toluca @ Tijuana
+LOCATION:Estadio Caliente\, Tijuana
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944361/toluca-tijuana
+URL:https://www.espn.com/soccer/match/_/gameId/401944361/toluca-tijuana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944153@sports-teams-calendar
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+SUMMARY:Toluca vs Tigres
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944153/tigres-uanl-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944153/tigres-uanl-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944126@sports-teams-calendar
+DTSTART:20270424T010000Z
+DTEND:20270424T030000Z
+SUMMARY:Toluca vs Pachuca
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944126/pachuca-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944126/pachuca-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944135@sports-teams-calendar
+DTSTART:20270502T010000Z
+DTEND:20270502T030000Z
+SUMMARY:Toluca @ UNAM
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944135/toluca-pumas-unam
+URL:https://www.espn.com/soccer/match/_/gameId/401944135/toluca-pumas-unam
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944141@sports-teams-calendar
+DTSTART:20270508T030000Z
+DTEND:20270508T050000Z
+SUMMARY:Toluca vs Atlante
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944141/atlante-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944141/atlante-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941657@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Toluca vs Cincinnati
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941657/fc-cincinnati-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401941657/fc-cincinnati-tolu
+ ca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941649@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Toluca @ Miami
+LOCATION:Nu Stadium\, Miami\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941649/toluca-inter-miami-cf
+URL:https://www.espn.com/soccer/match/_/gameId/401941649/toluca-inter-miami
+ -cf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941598@sports-teams-calendar
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Toluca vs Philadelphia
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941598/philadelphia-union-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401941598/philadelphia-union
+ -toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

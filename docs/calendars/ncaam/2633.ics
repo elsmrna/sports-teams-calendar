@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tennessee Volunteers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906848@sports-teams-calendar
+DTSTART:20261103T230000Z
+DTEND:20261104T011500Z
+SUMMARY:Tennessee vs Wofford (SEC Network / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906848/wofford-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906848/wo
+ fford-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906849@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Tennessee vs Radford (SEC Network+ / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906849/radford-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906849/ra
+ dford-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906850@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:Tennessee vs Tennessee St (SEC Network+ / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906850/tennessee-st-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906850/te
+ nnessee-st-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906851@sports-teams-calendar
+DTSTART:20261118T020000Z
+DTEND:20261118T041500Z
+SUMMARY:Tennessee vs Michigan St (ESPN2 / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401906851/michigan-st-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906851/mi
+ chigan-st-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906852@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Tennessee vs Coastal (SEC Network+ / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906852/coastal-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906852/co
+ astal-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906853@sports-teams-calendar
+DTSTART:20261124T200000Z
+DTEND:20261124T221500Z
+SUMMARY:Tennessee vs Maryland (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401906853/tennessee-maryland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906853/te
+ nnessee-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920529@sports-teams-calendar
+DTSTART:20261126T203000Z
+DTEND:20261126T224500Z
+SUMMARY:Tennessee vs Iowa State (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401920529/tennessee-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920529/te
+ nnessee-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920534@sports-teams-calendar
+DTSTART:20261128T020000Z
+DTEND:20261128T041500Z
+SUMMARY:Tennessee vs Louisville (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16 - Bracket Final\nhttps://www.esp
+ n.com/mens-college-basketball/game/_/gameId/401920534/tennessee-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920534/te
+ nnessee-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906854@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T021500Z
+SUMMARY:Tennessee vs Florida St (ESPN2 / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401906854/florida-st-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906854/fl
+ orida-st-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906855@sports-teams-calendar
+DTSTART:20261207T000000Z
+DTEND:20261207T021500Z
+SUMMARY:Tennessee vs NC State (ESPN / ESPN app)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Bad Boy Mowers Series\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401906855/nc-state-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906855/nc
+ -state-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906856@sports-teams-calendar
+DTSTART:20261212T010000Z
+DTEND:20261212T031500Z
+SUMMARY:Tennessee @ Purdue (Fox / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401906856/tennessee-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906856/te
+ nnessee-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906857@sports-teams-calendar
+DTSTART:20261217T010000Z
+DTEND:20261217T031500Z
+SUMMARY:Tennessee vs Morehead St (SEC Network / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906857/morehead-st-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906857/mo
+ rehead-st-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906858@sports-teams-calendar
+DTSTART:20261220T210000Z
+DTEND:20261220T231500Z
+SUMMARY:Tennessee vs Marist (SEC Network / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906858/marist-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906858/ma
+ rist-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906859@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021500Z
+SUMMARY:Tennessee vs Norfolk St (SEC Network+ / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906859/norfolk-st-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906859/no
+ rfolk-st-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902309@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Tennessee vs Vanderbilt
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02309/vanderbilt-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902309/va
+ nderbilt-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902312@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:Tennessee @ Auburn
+LOCATION:Neville Arena\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02312/tennessee-auburn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902312/te
+ nnessee-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902321@sports-teams-calendar
+DTSTART:20270110T013000Z
+DTEND:20270110T034500Z
+SUMMARY:Tennessee @ LSU (SEC Network / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902321/tennessee-lsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902321/te
+ nnessee-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902329@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Tennessee vs Missouri
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02329/missouri-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902329/mi
+ ssouri-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902341@sports-teams-calendar
+DTSTART:20270116T170000Z
+DTEND:20270116T191500Z
+SUMMARY:Tennessee vs Arkansas
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02341/arkansas-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902341/ar
+ kansas-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902354@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Tennessee @ Kentucky
+LOCATION:Rupp Arena\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02354/tennessee-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902354/te
+ nnessee-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902359@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T021500Z
+SUMMARY:Tennessee @ Texas A&M
+LOCATION:Reed Arena\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02359/tennessee-texas-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902359/te
+ nnessee-texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902369@sports-teams-calendar
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Tennessee vs Florida
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401902369/florida-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902369/fl
+ orida-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902373@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Tennessee vs Georgia (ESPN2 / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902373/georgia-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902373/ge
+ orgia-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902380@sports-teams-calendar
+DTSTART:20270206T180000Z
+DTEND:20270206T201500Z
+SUMMARY:Tennessee @ Missouri (SEC Network / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902380/tennessee-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902380/te
+ nnessee-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902390@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Tennessee @ Oklahoma
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02390/tennessee-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902390/te
+ nnessee-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902398@sports-teams-calendar
+DTSTART:20270213T210000Z
+DTEND:20270213T231500Z
+SUMMARY:Tennessee vs Kentucky (ESPN / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902398/kentucky-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902398/ke
+ ntucky-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902405@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Tennessee @ Ole Miss
+LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02405/tennessee-ole-miss
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902405/te
+ nnessee-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902414@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:Tennessee vs Alabama
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02414/alabama-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902414/al
+ abama-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902416@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Tennessee vs South Carolina (SEC Network / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902416/south-carolina-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902416/so
+ uth-carolina-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902430@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Tennessee @ Texas
+LOCATION:Moody Center\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401902430/tennessee-texas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902430/te
+ nnessee-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902434@sports-teams-calendar
+DTSTART:20270302T230000Z
+DTEND:20270303T011500Z
+SUMMARY:Tennessee vs Mississippi St (SEC Network / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902434/mississippi-st-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902434/mi
+ ssissippi-st-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902446@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Tennessee @ Vanderbilt
+LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02446/tennessee-vanderbilt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902446/te
+ nnessee-vanderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

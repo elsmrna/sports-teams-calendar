@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sam Houston Bearkats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871075@sports-teams-calendar
+DTSTART:20261108T000000Z
+DTEND:20261108T033000Z
+SUMMARY:Sam Houston @ Jax State (CBS Sports Network)
+LOCATION:AmFirst Stadium\, Jacksonville\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401871075/sam-houst
+ on-jax-state
+URL:https://www.espn.com/college-football/game/_/gameId/401871075/sam-houst
+ on-jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401870769@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T223000Z
+SUMMARY:Sam Houston vs Kennesaw St (ESPN+)
+LOCATION:Elliott T. Bowers Stadium\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401870769/kennesaw-st-sam-housto
+ n
+URL:https://www.espn.com/college-football/game/_/gameId/401870769/kennesaw-
+ st-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871081@sports-teams-calendar
+DTSTART:20261121T190000Z
+DTEND:20261121T223000Z
+SUMMARY:Sam Houston vs MTSU (ESPN+)
+LOCATION:Elliott T. Bowers Stadium\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871081/mtsu-sam-houston
+URL:https://www.espn.com/college-football/game/_/gameId/401871081/mtsu-sam-
+ houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871082@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Sam Houston @ FIU (ESPN+)
+LOCATION:Pitbull Stadium\, Miami\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871082/sam-houston-fiu
+URL:https://www.espn.com/college-football/game/_/gameId/401871082/sam-houst
+ on-fiu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

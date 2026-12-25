@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ole Miss Rebels football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856741@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Ole Miss vs Georgia (ABC / ESPN app)
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856741
+ /georgia-ole-miss
+URL:https://www.espn.com/college-football/game/_/gameId/401856741/georgia-o
+ le-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856887@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:Ole Miss @ Oklahoma (SEC Network / ESPN app)
+LOCATION:Memorial Stadium (Norman\, OK)\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856887/ole-miss-oklahoma
+URL:https://www.espn.com/college-football/game/_/gameId/401856887/ole-miss-
+ oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856749@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Ole Miss vs Wofford (SEC Network+ / ESPN app)
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/
+ 401856749/wofford-ole-miss
+URL:https://www.espn.com/college-football/game/_/gameId/401856749/wofford-o
+ le-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856762@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:Ole Miss vs Mississippi St (ABC / ESPN app)
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856762
+ /mississippi-st-ole-miss
+URL:https://www.espn.com/college-football/game/_/gameId/401856762/mississip
+ pi-st-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874430@sports-teams-calendar
+DTSTART:20261231T204500Z
+DTEND:20270101T001500Z
+SUMMARY:Ole Miss vs USC (ESPN / ESPN app)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Las Vegas Bowl\nhttps://www.espn.com/college
+ -football/game/_/gameId/401874430/usc-ole-miss
+URL:https://www.espn.com/college-football/game/_/gameId/401874430/usc-ole-m
+ iss
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

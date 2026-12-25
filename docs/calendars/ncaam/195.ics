@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ohio Bobcats men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911003@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Ohio @ South Alabama (ESPN+)
+LOCATION:Mitchell Center\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401911003/ohio-south-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911003/oh
+ io-south-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921154@sports-teams-calendar
+DTSTART:20261107T180000Z
+DTEND:20261107T201500Z
+SUMMARY:Ohio vs NC A&T (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921154/nc-at
+ -ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921154/nc
+ -at-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926133@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:Ohio @ Purdue (B1G+)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401926133/ohio-p
+ urdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926133/oh
+ io-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920963@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T021500Z
+SUMMARY:Ohio vs Morehead St (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920963/moreh
+ ead-st-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920963/mo
+ rehead-st-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928791@sports-teams-calendar
+DTSTART:20261124T160000Z
+DTEND:20261124T181500Z
+SUMMARY:Ohio vs New Mexico St
+LOCATION:The Reef\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball · Jacksonville Classic\nhttps://www.espn.com/mens-college-baske
+ tball/game/_/gameId/401928791/ohio-new-mexico-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928791/oh
+ io-new-mexico-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928845@sports-teams-calendar
+DTSTART:20261125T160000Z
+DTEND:20261125T181500Z
+SUMMARY:Ohio vs Rice (Spiideo)
+LOCATION:The Reef\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nOhio broadcast: Spiideo\n\nMen’s college bask
+ etball · Jacksonville Classic\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401928845/rice-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928845/ri
+ ce-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911038@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Ohio vs Toledo (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911038/toled
+ o-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911038/to
+ ledo-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911043@sports-teams-calendar
+DTSTART:20261205T200000Z
+DTEND:20261205T221500Z
+SUMMARY:Ohio @ C Michigan (ESPN+)
+LOCATION:McGuirk Arena\, Mount Pleasant\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911043/ohio-
+ c-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911043/oh
+ io-c-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928846@sports-teams-calendar
+DTSTART:20261213T210000Z
+DTEND:20261213T231500Z
+SUMMARY:Ohio vs Kent St Tusc (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928846/kent-
+ st-tusc-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928846/ke
+ nt-st-tusc-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911054@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Ohio @ Ball State (ESPN+)
+LOCATION:Worthen Arena\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911054/ohio-
+ ball-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911054/oh
+ io-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911057@sports-teams-calendar
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+SUMMARY:Ohio vs Buffalo (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911057/buffa
+ lo-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911057/bu
+ ffalo-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928827@sports-teams-calendar
+DTSTART:20261223T190000Z
+DTEND:20261223T211500Z
+SUMMARY:Ohio @ Robert Morris (ESPN+)
+LOCATION:UPMC Events Center\, Moon Township\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928827/ohio-
+ robert-morris
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928827/oh
+ io-robert-morris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928847@sports-teams-calendar
+DTSTART:20261229T200000Z
+DTEND:20261229T221500Z
+SUMMARY:Ohio vs Bryant Str OH (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401928847/bryan
+ t-str-oh-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928847/br
+ yant-str-oh-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911073@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Ohio @ Bowling Green (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911073/ohio-
+ bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911073/oh
+ io-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911075@sports-teams-calendar
+DTSTART:20270106T000000Z
+DTEND:20270106T021500Z
+SUMMARY:Ohio vs Akron (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911075/akron
+ -ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911075/ak
+ ron-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911086@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Ohio vs UMass (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911086/umass
+ -ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911086/um
+ ass-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911089@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Ohio @ Kent State (ESPN+)
+LOCATION:M.A.C. Center\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911089/ohio-
+ kent-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911089/oh
+ io-kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911098@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Ohio vs E Michigan (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911098/e-mic
+ higan-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911098/e-
+ michigan-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911099@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Ohio vs W Michigan (ESPN+)
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911099/w-mic
+ higan-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911099/w-
+ michigan-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911109@sports-teams-calendar
+DTSTART:20270123T170000Z
+DTEND:20270123T191500Z
+SUMMARY:Ohio @ UMass (ESPN+)
+LOCATION:Mullins Center\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911109/ohio-
+ umass
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911109/oh
+ io-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911115@sports-teams-calendar
+DTSTART:20270127T000000Z
+DTEND:20270127T021500Z
+SUMMARY:Ohio @ Akron (ESPN+)
+LOCATION:James A. Rhodes Arena\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911115/ohio-
+ akron
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911115/oh
+ io-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911122@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T021500Z
+SUMMARY:Ohio vs Miami OH
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11122/miami-oh-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911122/mi
+ ami-oh-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911127@sports-teams-calendar
+DTSTART:20270202T233000Z
+DTEND:20270203T014500Z
+SUMMARY:Ohio @ Buffalo
+LOCATION:Broadview Arena\, Buffalo\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11127/ohio-buffalo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911127/oh
+ io-buffalo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911132@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Ohio @ W Michigan
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11132/ohio-w-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911132/oh
+ io-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911140@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Ohio vs C Michigan
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11140/c-michigan-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911140/c-
+ michigan-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911143@sports-teams-calendar
+DTSTART:20270216T233000Z
+DTEND:20270217T014500Z
+SUMMARY:Ohio @ E Michigan
+LOCATION:Gervin GameAbove Center\, Ypsilanti\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11143/ohio-e-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911143/oh
+ io-e-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911152@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Ohio vs Ball State
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11152/ball-state-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911152/ba
+ ll-state-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911153@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Ohio vs Kent State
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11153/kent-state-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911153/ke
+ nt-state-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911164@sports-teams-calendar
+DTSTART:20270227T203000Z
+DTEND:20270227T224500Z
+SUMMARY:Ohio @ Miami OH
+LOCATION:Millett Hall\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11164/ohio-miami-oh
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911164/oh
+ io-miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911165@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:Ohio vs Bowling Green
+LOCATION:Convocation Center (OH)\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11165/bowling-green-ohio
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911165/bo
+ wling-green-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911174@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T021500Z
+SUMMARY:Ohio @ Toledo
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11174/ohio-toledo
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911174/oh
+ io-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

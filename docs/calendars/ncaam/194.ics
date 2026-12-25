@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ohio State Buckeyes men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916313@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T041500Z
+SUMMARY:Ohio State vs BYU (FS1 / Fox One)
+LOCATION:Delta Center\, Salt Lake City\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Bad Boy Mowers Series\nhttps://www.espn.com/mens-c
+ ollege-basketball/game/_/gameId/401916313/ohio-state-byu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916313/oh
+ io-state-byu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916314@sports-teams-calendar
+DTSTART:20261106T233000Z
+DTEND:20261107T014500Z
+SUMMARY:Ohio State vs Youngstown St (B1G+)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401916314/youngs
+ town-st-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916314/yo
+ ungstown-st-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916315@sports-teams-calendar
+DTSTART:20261109T230000Z
+DTEND:20261110T011500Z
+SUMMARY:Ohio State vs Marshall (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401916315/marshall-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916315/ma
+ rshall-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916316@sports-teams-calendar
+DTSTART:20261114T003000Z
+DTEND:20261114T024500Z
+SUMMARY:Ohio State @ UConn (TNT)
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401916316/ohio-st
+ ate-uconn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916316/oh
+ io-state-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916317@sports-teams-calendar
+DTSTART:20261116T233000Z
+DTEND:20261117T014500Z
+SUMMARY:Ohio State vs Prairie View (B1G+)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401916317/prairi
+ e-view-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916317/pr
+ airie-view-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916318@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T021500Z
+SUMMARY:Ohio State vs UMBC (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401916318/umbc-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916318/um
+ bc-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916319@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T021500Z
+SUMMARY:Ohio State vs Vanderbilt (Peacock)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401916319/van
+ derbilt-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916319/va
+ nderbilt-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916320@sports-teams-calendar
+DTSTART:20261129T223000Z
+DTEND:20261130T004500Z
+SUMMARY:Ohio State vs Lipscomb (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401916320/lipscomb-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916320/li
+ pscomb-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921878@sports-teams-calendar
+DTSTART:20261203T013000Z
+DTEND:20261203T034500Z
+SUMMARY:Ohio State @ Nebraska (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921878/ohio-state-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921878/oh
+ io-state-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921881@sports-teams-calendar
+DTSTART:20261206T170000Z
+DTEND:20261206T191500Z
+SUMMARY:Ohio State vs Maryland (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921881/maryland-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921881/ma
+ ryland-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916321@sports-teams-calendar
+DTSTART:20261212T193000Z
+DTEND:20261212T214500Z
+SUMMARY:Ohio State @ Notre Dame (ACC Network / ESPN app)
+LOCATION:Purcell Pavilion\, South Bend\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401916321/ohio-state-notre-dame
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916321/oh
+ io-state-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916322@sports-teams-calendar
+DTSTART:20261215T230000Z
+DTEND:20261216T011500Z
+SUMMARY:Ohio State vs Stony Brook (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401916322/stony-brook-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916322/st
+ ony-brook-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909793@sports-teams-calendar
+DTSTART:20261219T170000Z
+DTEND:20261219T191500Z
+SUMMARY:Ohio State vs Kansas (CBS / Paramount+)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball · CBS Sports Classic\nhttps://www.espn.com/mens-c
+ ollege-basketball/game/_/gameId/401909793/kansas-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909793/ka
+ nsas-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916323@sports-teams-calendar
+DTSTART:20261222T210000Z
+DTEND:20261222T231500Z
+SUMMARY:Ohio State vs Miss Valley St (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401916323/miss-valley-st-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916323/mi
+ ss-valley-st-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921891@sports-teams-calendar
+DTSTART:20261230T210000Z
+DTEND:20261230T231500Z
+SUMMARY:Ohio State vs Oregon (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921891/oregon-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921891/or
+ egon-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921893@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T191500Z
+SUMMARY:Ohio State @ Iowa (NBCSN / Peacock)
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921893/ohio-state-iowa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921893/oh
+ io-state-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921906@sports-teams-calendar
+DTSTART:20270106T233000Z
+DTEND:20270107T014500Z
+SUMMARY:Ohio State vs Northwestern (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921906/northwestern-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921906/no
+ rthwestern-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921909@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:Ohio State @ Illinois (CBS / Paramount+)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921909/ohio-state-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921909/oh
+ io-state-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921915@sports-teams-calendar
+DTSTART:20270113T010000Z
+DTEND:20270113T031500Z
+SUMMARY:Ohio State @ Purdue (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921915/ohi
+ o-state-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921915/oh
+ io-state-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921926@sports-teams-calendar
+DTSTART:20270117T170000Z
+DTEND:20270117T191500Z
+SUMMARY:Ohio State vs Penn State (Big Ten Network / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921926/penn-state-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921926/pe
+ nn-state-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921934@sports-teams-calendar
+DTSTART:20270123T180000Z
+DTEND:20270123T201500Z
+SUMMARY:Ohio State vs Michigan St (CBS / Paramount+)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921934/michigan-st-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921934/mi
+ chigan-st-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921941@sports-teams-calendar
+DTSTART:20270126T230000Z
+DTEND:20270127T011500Z
+SUMMARY:Ohio State vs Iowa (FS1 / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921941/iowa-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921941/io
+ wa-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921947@sports-teams-calendar
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ohio State @ Michigan (Fox / Fox One)
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-
+ college-basketball/game/_/gameId/401921947/ohio-state-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921947/oh
+ io-state-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921957@sports-teams-calendar
+DTSTART:20270206T170000Z
+DTEND:20270206T191500Z
+SUMMARY:Ohio State @ Penn State (Big Ten Network / Fox One)
+LOCATION:Bryce Jordan Center\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921957/ohio-state-penn-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921957/oh
+ io-state-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921867@sports-teams-calendar
+DTSTART:20270210T013000Z
+DTEND:20270210T034500Z
+SUMMARY:Ohio State vs Wisconsin (FS1 / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921867/wisconsin-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921867/wi
+ sconsin-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921974@sports-teams-calendar
+DTSTART:20270214T180000Z
+DTEND:20270214T201500Z
+SUMMARY:Ohio State vs Washington (FS1 / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921974/washington-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921974/wa
+ shington-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921981@sports-teams-calendar
+DTSTART:20270218T040000Z
+DTEND:20270218T061500Z
+SUMMARY:Ohio State @ UCLA (Big Ten Network / Fox One)
+LOCATION:Pauley Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921981/ohio-state-ucla
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921981/oh
+ io-state-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921986@sports-teams-calendar
+DTSTART:20270220T200000Z
+DTEND:20270220T221500Z
+SUMMARY:Ohio State @ USC (NBC / Peacock)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921986/ohio-state-usc
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921986/oh
+ io-state-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921996@sports-teams-calendar
+DTSTART:20270225T233000Z
+DTEND:20270226T014500Z
+SUMMARY:Ohio State vs Rutgers (FS1 / Fox One)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921996/rutgers-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921996/ru
+ tgers-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921798@sports-teams-calendar
+DTSTART:20270228T204500Z
+DTEND:20270228T230000Z
+SUMMARY:Ohio State @ Indiana (CBS / Paramount+)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921798/ohio-state-indiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921798/oh
+ io-state-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922010@sports-teams-calendar
+DTSTART:20270305T013000Z
+DTEND:20270305T034500Z
+SUMMARY:Ohio State @ Minnesota (FS1 / Fox One)
+LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
+ , MN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401922010/ohio-state-minnesota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922010/oh
+ io-state-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922016@sports-teams-calendar
+DTSTART:20270307T191500Z
+DTEND:20270307T213000Z
+SUMMARY:Ohio State vs Michigan (CBS / Paramount+)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401922016/michigan-ohio-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922016/mi
+ chigan-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

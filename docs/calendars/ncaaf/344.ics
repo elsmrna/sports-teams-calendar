@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mississippi State Bulldogs football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856742@sports-teams-calendar
+DTSTART:20261107T211500Z
+DTEND:20261108T004500Z
+SUMMARY:Mississippi St vs Vanderbilt (SEC Network / ESPN app)
+LOCATION:Davis Wade Stadium\, Starkville\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856742/vanderbilt-mississippi-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856742/vanderbil
+ t-mississippi-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856886@sports-teams-calendar
+DTSTART:20261114T211500Z
+DTEND:20261115T004500Z
+SUMMARY:Mississippi St vs Auburn (SEC Network / ESPN app)
+LOCATION:Davis Wade Stadium\, Starkville\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856886/auburn-mississippi-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856886/auburn-mi
+ ssissippi-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856750@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T213000Z
+SUMMARY:Mississippi St vs Tennessee Tech (SEC Network+ / ESPN app)
+LOCATION:Davis Wade Stadium\, Starkville\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/
+ 401856750/tennessee-tech-mississippi-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856750/tennessee
+ -tech-mississippi-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856762@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:Mississippi St @ Ole Miss (ABC / ESPN app)
+LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856762
+ /mississippi-st-ole-miss
+URL:https://www.espn.com/college-football/game/_/gameId/401856762/mississip
+ pi-st-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

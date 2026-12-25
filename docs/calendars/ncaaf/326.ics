@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Texas State Bobcats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860912@sports-teams-calendar
+DTSTART:20261108T033000Z
+DTEND:20261108T070000Z
+SUMMARY:Texas St @ Oregon St (The CW)
+LOCATION:Reser Stadium\, Corvallis\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860912/texas-st-oregon-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860912/texas-st-
+ oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860916@sports-teams-calendar
+DTSTART:20261114T210000Z
+DTEND:20261115T003000Z
+SUMMARY:Texas St vs Fresno St (The CW)
+LOCATION:UFCU Stadium\, San Marcos\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860916/fresno-st-texas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860916/fresno-st
+ -texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860920@sports-teams-calendar
+DTSTART:20261121T230000Z
+DTEND:20261122T023000Z
+SUMMARY:Texas St vs Washington St (USA Network)
+LOCATION:UFCU Stadium\, San Marcos\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860920/washington-st-te
+ xas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860920/washingto
+ n-st-texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860928@sports-teams-calendar
+DTSTART:20261129T023000Z
+DTEND:20261129T060000Z
+SUMMARY:Texas St @ Utah State (USA Network)
+LOCATION:Maverik Stadium\, Logan\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860928/texas-st-utah-st
+ ate
+URL:https://www.espn.com/college-football/game/_/gameId/401860928/texas-st-
+ utah-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874408@sports-teams-calendar
+DTSTART:20261221T193000Z
+DTEND:20261221T230000Z
+SUMMARY:Texas St vs W Michigan (ESPN / ESPN app)
+LOCATION:Albertsons Stadium\, Boise\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Famous Idaho Potato Bowl\nhttps://www.espn.c
+ om/college-football/game/_/gameId/401874408/w-michigan-texas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401874408/w-michiga
+ n-texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Auburn Tigers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856738@sports-teams-calendar
+DTSTART:20261107T174500Z
+DTEND:20261107T211500Z
+SUMMARY:Auburn vs Arkansas (SEC Network / ESPN app)
+LOCATION:Jordan-Hare Stadium\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856738/arkansas-auburn
+URL:https://www.espn.com/college-football/game/_/gameId/401856738/arkansas-
+ auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856886@sports-teams-calendar
+DTSTART:20261114T211500Z
+DTEND:20261115T004500Z
+SUMMARY:Auburn @ Mississippi St (SEC Network / ESPN app)
+LOCATION:Davis Wade Stadium\, Starkville\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856886/auburn-mississippi-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856886/auburn-mi
+ ssissippi-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856747@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Auburn vs Samford (SEC Network / ESPN app)
+LOCATION:Jordan-Hare Stadium\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01856747/samford-auburn
+URL:https://www.espn.com/college-football/game/_/gameId/401856747/samford-a
+ uburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856757@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T040000Z
+SUMMARY:Auburn @ Alabama (ABC / ESPN app)
+LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, Disney+\nStreaming app: ESPN ap
+ p\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId
+ /401856757/auburn-alabama
+URL:https://www.espn.com/college-football/game/_/gameId/401856757/auburn-al
+ abama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874427@sports-teams-calendar
+DTSTART:20261230T163000Z
+DTEND:20261230T200000Z
+SUMMARY:Auburn vs Louisville (ESPN / ESPN app)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · TaxSlayer Gator Bowl\nhttps://www.espn.com/c
+ ollege-football/game/_/gameId/401874427/louisville-auburn
+URL:https://www.espn.com/college-football/game/_/gameId/401874427/louisvill
+ e-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

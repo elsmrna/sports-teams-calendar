@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Butler Bulldogs men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902275@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Butler vs Lafayette (Patriot League TV / ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nButler broadcast: Patriot Leag
+ ue TV\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401902275/lafayette-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902275/la
+ fayette-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902276@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T021500Z
+SUMMARY:Butler vs FDU (ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401902276/fdu-b
+ utler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902276/fd
+ u-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902277@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:Butler @ Boise St (USA Network)
+LOCATION:ExtraMile Arena\, Boise\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401902277
+ /butler-boise-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902277/bu
+ tler-boise-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902278@sports-teams-calendar
+DTSTART:20261113T233000Z
+DTEND:20261114T014500Z
+SUMMARY:Butler vs Pitt (Peacock)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401902278/pit
+ t-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902278/pi
+ tt-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902279@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Butler vs W Carolina (ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401902279/w-car
+ olina-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902279/w-
+ carolina-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902280@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T021500Z
+SUMMARY:Butler vs Northeastern (truTV)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401902280/north
+ eastern-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902280/no
+ rtheastern-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902281@sports-teams-calendar
+DTSTART:20261122T170000Z
+DTEND:20261122T191500Z
+SUMMARY:Butler vs Nebraska (FS1 / Fox One)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Bad Boy Mowers Series\nhttps://www.espn.com/mens-c
+ ollege-basketball/game/_/gameId/401902281/nebraska-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902281/ne
+ braska-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902282@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T221500Z
+SUMMARY:Butler vs Bellarmine (ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401902282/bella
+ rmine-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902282/be
+ llarmine-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902283@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Butler vs Presbyterian (ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401902283/presb
+ yterian-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902283/pr
+ esbyterian-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902284@sports-teams-calendar
+DTSTART:20261206T200000Z
+DTEND:20261206T221500Z
+SUMMARY:Butler @ North Carolina (ESPN2 / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902284/butler-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902284/bu
+ tler-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920465@sports-teams-calendar
+DTSTART:20261212T190000Z
+DTEND:20261212T211500Z
+SUMMARY:Butler @ Providence (Peacock)
+LOCATION:Amica Mutual Pavilion\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920465/but
+ ler-providence
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920465/bu
+ tler-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902285@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Butler vs SC Upstate (ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401902285/sc-up
+ state-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902285/sc
+ -upstate-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902286@sports-teams-calendar
+DTSTART:20261219T200000Z
+DTEND:20261219T221500Z
+SUMMARY:Butler vs Georgia Tech (FS1 / Fox One)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Indy Classic\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401902286/georgia-tech-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902286/ge
+ orgia-tech-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920576@sports-teams-calendar
+DTSTART:20261223T230000Z
+DTEND:20261224T011500Z
+SUMMARY:Butler vs Marquette (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920576/marquette-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920576/ma
+ rquette-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920583@sports-teams-calendar
+DTSTART:20270101T000000Z
+DTEND:20270101T021500Z
+SUMMARY:Butler vs UConn (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920583/uconn-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920583/uc
+ onn-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920587@sports-teams-calendar
+DTSTART:20270103T220000Z
+DTEND:20270104T001500Z
+SUMMARY:Butler vs St John's (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920587/st-johns-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920587/st
+ -johns-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920594@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:Butler @ DePaul (FS1 / Fox One)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920594/butler-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920594/bu
+ tler-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920599@sports-teams-calendar
+DTSTART:20270113T010000Z
+DTEND:20270113T031500Z
+SUMMARY:Butler @ Xavier (FS1 / Fox One)
+LOCATION:Cintas Center\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920599/butler-xavier
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920599/bu
+ tler-xavier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920605@sports-teams-calendar
+DTSTART:20270115T230000Z
+DTEND:20270116T011500Z
+SUMMARY:Butler vs Villanova (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920605/villanova-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920605/vi
+ llanova-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920609@sports-teams-calendar
+DTSTART:20270118T233000Z
+DTEND:20270119T014500Z
+SUMMARY:Butler vs Georgetown (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920609/georgetown-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920609/ge
+ orgetown-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920615@sports-teams-calendar
+DTSTART:20270123T170000Z
+DTEND:20270123T191500Z
+SUMMARY:Butler @ UConn (TNT)
+LOCATION:PeoplesBank Arena\, Hartford\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920615/butler-
+ uconn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920615/bu
+ tler-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920623@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Butler vs Providence (truTV)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920623/provi
+ dence-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920623/pr
+ ovidence-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920625@sports-teams-calendar
+DTSTART:20270130T183000Z
+DTEND:20270130T204500Z
+SUMMARY:Butler @ Marquette (TNT)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920625/butler-
+ marquette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920625/bu
+ tler-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920632@sports-teams-calendar
+DTSTART:20270203T233000Z
+DTEND:20270204T014500Z
+SUMMARY:Butler @ Seton Hall (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920632/butler-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920632/bu
+ tler-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920636@sports-teams-calendar
+DTSTART:20270206T203000Z
+DTEND:20270206T224500Z
+SUMMARY:Butler vs Xavier (TNT)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920636/xavier-
+ butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920636/xa
+ vier-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920644@sports-teams-calendar
+DTSTART:20270213T170000Z
+DTEND:20270213T191500Z
+SUMMARY:Butler @ Georgetown (Peacock)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920644/but
+ ler-georgetown
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920644/bu
+ tler-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920650@sports-teams-calendar
+DTSTART:20270218T013000Z
+DTEND:20270218T034500Z
+SUMMARY:Butler vs Creighton (truTV)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920650/creig
+ hton-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920650/cr
+ eighton-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920654@sports-teams-calendar
+DTSTART:20270220T170000Z
+DTEND:20270220T191500Z
+SUMMARY:Butler @ Villanova (FS1 / Fox One)
+LOCATION:Finneran Pavilion\, Villanova\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920654/butler-villanova
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920654/bu
+ tler-villanova
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920662@sports-teams-calendar
+DTSTART:20270224T010000Z
+DTEND:20270224T031500Z
+SUMMARY:Butler vs DePaul (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920662/depaul-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920662/de
+ paul-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920665@sports-teams-calendar
+DTSTART:20270227T180000Z
+DTEND:20270227T201500Z
+SUMMARY:Butler @ St John's (TNT)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920665/butler-
+ st-johns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920665/bu
+ tler-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920671@sports-teams-calendar
+DTSTART:20270303T023000Z
+DTEND:20270303T044500Z
+SUMMARY:Butler @ Creighton (TNT)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920671/butler-
+ creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920671/bu
+ tler-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920678@sports-teams-calendar
+DTSTART:20270306T183000Z
+DTEND:20270306T204500Z
+SUMMARY:Butler vs Seton Hall (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920678/seton-hall-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920678/se
+ ton-hall-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

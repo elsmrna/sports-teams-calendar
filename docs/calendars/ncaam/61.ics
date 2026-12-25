@@ -1,0 +1,459 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Georgia Bulldogs men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906779@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Georgia vs NC Central (SEC Network+ / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906779/nc-central-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906779/nc
+ -central-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906780@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T021500Z
+SUMMARY:Georgia vs Presbyterian (SEC Network+ / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906780/presbyterian-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906780/pr
+ esbyterian-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906781@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Georgia vs FGCU (SEC Network+ / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906781/fgcu-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906781/fg
+ cu-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906782@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:Georgia @ North Carolina (ESPN2 / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401906782/georgia-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906782/ge
+ orgia-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906783@sports-teams-calendar
+DTSTART:20261117T000000Z
+DTEND:20261117T021500Z
+SUMMARY:Georgia vs Jacksonville (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906783/jacksonville-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906783/ja
+ cksonville-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906784@sports-teams-calendar
+DTSTART:20261121T010000Z
+DTEND:20261121T031500Z
+SUMMARY:Georgia @ Georgia Tech (ESPNU / ESPN app)
+LOCATION:McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401906784/georgia-georgia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906784/ge
+ orgia-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929281@sports-teams-calendar
+DTSTART:20261126T160000Z
+DTEND:20261126T181500Z
+SUMMARY:Georgia vs Cincinnati (ESPN / ESPN app)
+LOCATION:State Farm Field House\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · ESPN Events Invitational - Magic Bracket\nhttps
+ ://www.espn.com/mens-college-basketball/game/_/gameId/401929281/georgia-ci
+ ncinnati
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929281/ge
+ orgia-cincinnati
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929284@sports-teams-calendar
+DTSTART:20261128T000000Z
+DTEND:20261128T021500Z
+SUMMARY:Georgia vs UCF (ESPN2 / ESPN app)
+LOCATION:State Farm Field House\, Kissimmee\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · ESPN Events Invitational - Magic Bracket\nhttps
+ ://www.espn.com/mens-college-basketball/game/_/gameId/401929284/ucf-georgi
+ a
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929284/uc
+ f-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906785@sports-teams-calendar
+DTSTART:20261201T220000Z
+DTEND:20261202T001500Z
+SUMMARY:Georgia vs Boston College (ESPN2 / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401906785/boston-college-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906785/bo
+ ston-college-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906786@sports-teams-calendar
+DTSTART:20261209T020000Z
+DTEND:20261209T041500Z
+SUMMARY:Georgia vs Duke (ESPN / ESPN app)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Jimmy V Classic\nhttps://www.espn.com/mens-coll
+ ege-basketball/game/_/gameId/401906786/georgia-duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906786/ge
+ orgia-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906787@sports-teams-calendar
+DTSTART:20261213T190000Z
+DTEND:20261213T211500Z
+SUMMARY:Georgia vs Alabama A&M (SEC Network+ / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906787/alabama-am-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906787/al
+ abama-am-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906788@sports-teams-calendar
+DTSTART:20261216T230000Z
+DTEND:20261217T011500Z
+SUMMARY:Georgia vs West Georgia (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906788/west-georgia-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906788/we
+ st-georgia-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906789@sports-teams-calendar
+DTSTART:20261220T190000Z
+DTEND:20261220T211500Z
+SUMMARY:Georgia vs Gardner-Webb (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906789/gardner-webb-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906789/ga
+ rdner-webb-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906790@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021500Z
+SUMMARY:Georgia vs North Florida (SEC Network+ / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906790/north-florida-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906790/no
+ rth-florida-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902308@sports-teams-calendar
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+SUMMARY:Georgia @ Ole Miss (SEC Network / ESPN app)
+LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902308/georgia-ole-miss
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902308/ge
+ orgia-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902317@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T041500Z
+SUMMARY:Georgia vs Texas
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02317/texas-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902317/te
+ xas-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902320@sports-teams-calendar
+DTSTART:20270109T180000Z
+DTEND:20270109T201500Z
+SUMMARY:Georgia @ Auburn (SEC Network / ESPN app)
+LOCATION:Neville Arena\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902320/georgia-auburn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902320/ge
+ orgia-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902328@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Georgia vs Oklahoma (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902328/oklahoma-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902328/ok
+ lahoma-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902339@sports-teams-calendar
+DTSTART:20270116T203000Z
+DTEND:20270116T224500Z
+SUMMARY:Georgia vs Mississippi St (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902339/mississippi-st-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902339/mi
+ ssissippi-st-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902345@sports-teams-calendar
+DTSTART:20270120T020000Z
+DTEND:20270120T041500Z
+SUMMARY:Georgia @ Arkansas (ESPNU / ESPN app)
+LOCATION:Bud Walton Arena\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902345/georgia-arkansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902345/ge
+ orgia-arkansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902353@sports-teams-calendar
+DTSTART:20270123T210000Z
+DTEND:20270123T231500Z
+SUMMARY:Georgia vs Florida
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02353/florida-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902353/fl
+ orida-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902368@sports-teams-calendar
+DTSTART:20270130T203000Z
+DTEND:20270130T224500Z
+SUMMARY:Georgia vs LSU (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902368/lsu-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902368/ls
+ u-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902373@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Georgia @ Tennessee (ESPN2 / ESPN app)
+LOCATION:Food City Center\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902373/georgia-tennessee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902373/ge
+ orgia-tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902384@sports-teams-calendar
+DTSTART:20270207T013000Z
+DTEND:20270207T034500Z
+SUMMARY:Georgia @ South Carolina (SEC Network / ESPN app)
+LOCATION:Colonial Life Arena\, Columbia\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902384/georgia-south-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902384/ge
+ orgia-south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902387@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Georgia vs Vanderbilt (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902387/vanderbilt-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902387/va
+ nderbilt-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902394@sports-teams-calendar
+DTSTART:20270213T203000Z
+DTEND:20270213T224500Z
+SUMMARY:Georgia @ Texas A&M (SEC Network / ESPN app)
+LOCATION:Reed Arena\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902394/georgia-texas-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902394/ge
+ orgia-texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902401@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Georgia vs Kentucky
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02401/kentucky-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902401/ke
+ ntucky-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902411@sports-teams-calendar
+DTSTART:20270221T013000Z
+DTEND:20270221T034500Z
+SUMMARY:Georgia @ Florida (SEC Network / ESPN app)
+LOCATION:Tower Hill Arena\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902411/georgia-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902411/ge
+ orgia-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902418@sports-teams-calendar
+DTSTART:20270225T020000Z
+DTEND:20270225T041500Z
+SUMMARY:Georgia @ Oklahoma (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902418/georgia-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902418/ge
+ orgia-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902426@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T011500Z
+SUMMARY:Georgia vs Missouri (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902426/missouri-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902426/mi
+ ssouri-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902436@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T021500Z
+SUMMARY:Georgia @ Alabama
+LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02436/georgia-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902436/ge
+ orgia-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902445@sports-teams-calendar
+DTSTART:20270306T170000Z
+DTEND:20270306T191500Z
+SUMMARY:Georgia vs South Carolina (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902445/south-carolina-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902445/so
+ uth-carolina-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

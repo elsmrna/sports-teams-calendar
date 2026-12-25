@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Texas Longhorns football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856743@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Texas @ Missouri (ESPN / ESPN app)
+LOCATION:Memorial Stadium\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401856743/texas-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401856743/texas-mis
+ souri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856885@sports-teams-calendar
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:Texas @ LSU (ABC / ESPN app)
+LOCATION:Tiger Stadium (LA)\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856885
+ /texas-lsu
+URL:https://www.espn.com/college-football/game/_/gameId/401856885/texas-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856755@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Texas vs Arkansas (ESPN / ESPN app)
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
+ pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401856755/arkansas-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401856755/arkansas-
+ texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856756@sports-teams-calendar
+DTSTART:20261128T003000Z
+DTEND:20261128T040000Z
+SUMMARY:Texas @ Texas A&M (ABC / ESPN app)
+LOCATION:Kyle Field\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856756
+ /texas-texas-am
+URL:https://www.espn.com/college-football/game/_/gameId/401856756/texas-tex
+ as-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869545@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261206T003000Z
+SUMMARY:Texas vs Georgia (ABC / ESPN app)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · SEC Championship\nhttps://www.espn.com/college-football/gam
+ e/_/gameId/401869545/texas-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401869545/texas-geo
+ rgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874297@sports-teams-calendar
+DTSTART:20261219T203000Z
+DTEND:20261220T000000Z
+SUMMARY:Texas vs Boise St (TNT)
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football · Postseason
+  · College Football Playoff First Round Game\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401874297/boise-st-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-
+ texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874321@sports-teams-calendar
+DTSTART:20270102T010000Z
+DTEND:20270102T043000Z
+SUMMARY:Texas vs Wake Forest (ESPN / ESPN app)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · College Football Playoff Quarterfinal at the
+  Rose Bowl Game Pres. by Prudential\nhttps://www.espn.com/college-football
+ /game/_/gameId/401874321/texas-wake-forest
+URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
+ e-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

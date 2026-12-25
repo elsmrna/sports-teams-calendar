@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UNC Greensboro Spartans men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926180@sports-teams-calendar
+DTSTART:20261104T000000Z
+DTEND:20261104T021500Z
+SUMMARY:UNC Greensboro vs Milligan (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926180/milli
+ gan-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926180/mi
+ lligan-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921140@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T021500Z
+SUMMARY:UNC Greensboro @ Elon
+LOCATION:Schar Center\, Elon\, NC
+DESCRIPTION:WHERE TO WATCH\nElon broadcast: FloSports\n\nMen’s college ba
+ sketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40192
+ 1140/unc-greensboro-elon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921140/un
+ c-greensboro-elon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926181@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:UNC Greensboro @ UIC (ESPN+)
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926181/unc-g
+ reensboro-uic
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926181/un
+ c-greensboro-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926182@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:UNC Greensboro vs Lees McRae (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926182/lees-
+ mcrae-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926182/le
+ es-mcrae-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924720@sports-teams-calendar
+DTSTART:20261114T160000Z
+DTEND:20261114T181500Z
+SUMMARY:Postponed: UNC Greensboro @ Cornell
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924720/unc-g
+ reensboro-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924720/un
+ c-greensboro-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911393@sports-teams-calendar
+DTSTART:20261119T010000Z
+DTEND:20261119T031500Z
+SUMMARY:UNC Greensboro @ Gardner-Webb (ESPN+)
+LOCATION:Paul Porter Arena\, Boiling Springs\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911393/unc-g
+ reensboro-gardner-webb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911393/un
+ c-greensboro-gardner-webb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922284@sports-teams-calendar
+DTSTART:20261121T160000Z
+DTEND:20261121T181500Z
+SUMMARY:UNC Greensboro vs SC Upstate (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922284/sc-up
+ state-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922284/sc
+ -upstate-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926183@sports-teams-calendar
+DTSTART:20261124T023000Z
+DTEND:20261124T044500Z
+SUMMARY:UNC Greensboro @ Pepperdine (ESPN+)
+LOCATION:Firestone Fieldhouse\, Malibu\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926183/unc-g
+ reensboro-pepperdine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926183/un
+ c-greensboro-pepperdine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926184@sports-teams-calendar
+DTSTART:20261125T020000Z
+DTEND:20261125T041500Z
+SUMMARY:UNC Greensboro @ Santa Barbara (ESPN+)
+LOCATION:The Thunderdome\, Santa Barbara\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926184/unc-g
+ reensboro-santa-barbara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926184/un
+ c-greensboro-santa-barbara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911819@sports-teams-calendar
+DTSTART:20261201T230000Z
+DTEND:20261202T011500Z
+SUMMARY:UNC Greensboro @ VMI (ESPN+)
+LOCATION:Cameron Hall\, Lexington\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911819/unc-g
+ reensboro-vmi
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911819/un
+ c-greensboro-vmi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911822@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:UNC Greensboro vs Furman (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911822/furma
+ n-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911822/fu
+ rman-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918963@sports-teams-calendar
+DTSTART:20261212T000000Z
+DTEND:20261212T021500Z
+SUMMARY:UNC Greensboro @ NC State (ACC Network / ESPN app)
+LOCATION:Reynolds Coliseum\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918963/unc-greensboro-nc-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918963/un
+ c-greensboro-nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920892@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:UNC Greensboro @ Seton Hall (ESPN+)
+LOCATION:Walsh Gymnasium\, South Orange\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920892/unc-g
+ reensboro-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920892/un
+ c-greensboro-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911826@sports-teams-calendar
+DTSTART:20261219T210000Z
+DTEND:20261219T231500Z
+SUMMARY:UNC Greensboro @ ETSU (ESPN+)
+LOCATION:Freedom Hall (TN)\, Johnson City\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911826/unc-g
+ reensboro-etsu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911826/un
+ c-greensboro-etsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926185@sports-teams-calendar
+DTSTART:20261221T170000Z
+DTEND:20261221T191500Z
+SUMMARY:UNC Greensboro vs Carolina U (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926185/carol
+ ina-u-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926185/ca
+ rolina-u-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911834@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:UNC Greensboro vs The Citadel (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911834/the-c
+ itadel-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911834/th
+ e-citadel-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911842@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:UNC Greensboro vs Wofford (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911842/woffo
+ rd-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911842/wo
+ fford-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911847@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:UNC Greensboro @ Chattanooga (ESPN+)
+LOCATION:McKenzie Arena\, Chattanooga\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911847/unc-g
+ reensboro-chattanooga
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911847/un
+ c-greensboro-chattanooga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911852@sports-teams-calendar
+DTSTART:20270110T003000Z
+DTEND:20270110T024500Z
+SUMMARY:UNC Greensboro @ Tennessee Tech (ESPN+)
+LOCATION:Hooper Eblen Center\, Cookeville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911852/unc-g
+ reensboro-tennessee-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911852/un
+ c-greensboro-tennessee-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911857@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:UNC Greensboro vs W Carolina (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911857/w-car
+ olina-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911857/w-
+ carolina-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911860@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:UNC Greensboro vs ETSU (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911860/etsu-
+ unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911860/et
+ su-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911872@sports-teams-calendar
+DTSTART:20270122T003000Z
+DTEND:20270122T024500Z
+SUMMARY:UNC Greensboro @ Samford (ESPN+)
+LOCATION:Pete Hanna Center\, Homewood\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911872/unc-g
+ reensboro-samford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911872/un
+ c-greensboro-samford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911877@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:UNC Greensboro @ Mercer (ESPN+)
+LOCATION:Hawkins Arena\, Macon\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911877/unc-g
+ reensboro-mercer
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911877/un
+ c-greensboro-mercer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911882@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:UNC Greensboro vs Tennessee Tech (ESPN+)
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911882/tenne
+ ssee-tech-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911882/te
+ nnessee-tech-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911886@sports-teams-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T231500Z
+SUMMARY:UNC Greensboro vs Chattanooga
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11886/chattanooga-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911886/ch
+ attanooga-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911889@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:UNC Greensboro @ The Citadel
+LOCATION:McAlister Field House\, Charleston\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11889/unc-greensboro-the-citadel
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911889/un
+ c-greensboro-the-citadel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911903@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:UNC Greensboro vs Samford
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11903/samford-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911903/sa
+ mford-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911907@sports-teams-calendar
+DTSTART:20270213T170000Z
+DTEND:20270213T191500Z
+SUMMARY:UNC Greensboro vs Mercer
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11907/mercer-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911907/me
+ rcer-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911912@sports-teams-calendar
+DTSTART:20270218T230000Z
+DTEND:20270219T011500Z
+SUMMARY:UNC Greensboro @ Wofford
+LOCATION:Jerry Richardson Indoor Stadium\, Spartanburg\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11912/unc-greensboro-wofford
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911912/un
+ c-greensboro-wofford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911917@sports-teams-calendar
+DTSTART:20270220T203000Z
+DTEND:20270220T224500Z
+SUMMARY:UNC Greensboro @ W Carolina
+LOCATION:Ramsey Center\, Cullowhee\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11917/unc-greensboro-w-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911917/un
+ c-greensboro-w-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911922@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:UNC Greensboro vs VMI
+LOCATION:Bodford Arena\, Greensboro\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11922/vmi-unc-greensboro
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911922/vm
+ i-unc-greensboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911926@sports-teams-calendar
+DTSTART:20270227T210000Z
+DTEND:20270227T231500Z
+SUMMARY:UNC Greensboro @ Furman
+LOCATION:Timmons Arena\, Greenville\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11926/unc-greensboro-furman
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911926/un
+ c-greensboro-furman
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

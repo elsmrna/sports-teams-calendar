@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belmont Bruins women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915322@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Belmont @ Princeton (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915322/b
+ elmont-princeton
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915322/
+ belmont-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913863@sports-teams-calendar
+DTSTART:20261107T013000Z
+DTEND:20261107T034500Z
+SUMMARY:Belmont vs South Florida (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913863/s
+ outh-florida-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913863/
+ south-florida-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919323@sports-teams-calendar
+DTSTART:20261108T203000Z
+DTEND:20261108T224500Z
+SUMMARY:Belmont vs Columbia (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919323/c
+ olumbia-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919323/
+ columbia-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919663@sports-teams-calendar
+DTSTART:20261113T170000Z
+DTEND:20261113T191500Z
+SUMMARY:Belmont vs Troy (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919663/t
+ roy-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919663/
+ troy-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912956@sports-teams-calendar
+DTSTART:20261118T003000Z
+DTEND:20261118T024500Z
+SUMMARY:Belmont vs Tennessee (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912956/t
+ ennessee-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912956/
+ tennessee-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919664@sports-teams-calendar
+DTSTART:20261121T003000Z
+DTEND:20261121T024500Z
+SUMMARY:Belmont vs Dayton (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919664/d
+ ayton-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919664/
+ dayton-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912970@sports-teams-calendar
+DTSTART:20261124T010000Z
+DTEND:20261124T031500Z
+SUMMARY:Belmont @ LSU (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401912970/belmont-lsu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912970/
+ belmont-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917933@sports-teams-calendar
+DTSTART:20261127T210000Z
+DTEND:20261127T231500Z
+SUMMARY:Belmont vs Iowa State (BDG Sports Live)
+LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nBelmont broadcast: BDG Sports Live\n\nWomen’s
+  college basketball · Baha Mar Nassau Championship\nhttps://www.espn.com/
+ womens-college-basketball/game/_/gameId/401917933/iowa-state-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917933/
+ iowa-state-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919079@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T231500Z
+SUMMARY:Belmont vs Marquette
+LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nMarquette broadcast: FloSports\, BDG Sports Liv
+ e\n\nWomen’s college basketball · Baha Mar Nassau Championship\nhttps:/
+ /www.espn.com/womens-college-basketball/game/_/gameId/401919079/belmont-ma
+ rquette
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919079/
+ belmont-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401916074@sports-teams-calendar
+DTSTART:20261203T170000Z
+DTEND:20261203T191500Z
+SUMMARY:Belmont @ Lipscomb (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916074/b
+ elmont-lipscomb
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916074/
+ belmont-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919665@sports-teams-calendar
+DTSTART:20261213T200000Z
+DTEND:20261213T221500Z
+SUMMARY:Belmont vs MTSU (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919665/m
+ tsu-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919665/
+ mtsu-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918837@sports-teams-calendar
+DTSTART:20261219T013000Z
+DTEND:20261219T034500Z
+SUMMARY:Belmont vs Vanderbilt (ESPNU / ESPN app)
+LOCATION:Bridgestone Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nWom
+ en’s college basketball · Bad Boy Mowers Series\nhttps://www.espn.com/w
+ omens-college-basketball/game/_/gameId/401918837/belmont-vanderbilt
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918837/
+ belmont-vanderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922358@sports-teams-calendar
+DTSTART:20261222T190000Z
+DTEND:20261222T211500Z
+SUMMARY:Belmont vs Bradley (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922358/b
+ radley-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922358/
+ bradley-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922361@sports-teams-calendar
+DTSTART:20261230T003000Z
+DTEND:20261230T024500Z
+SUMMARY:Belmont @ Illinois St (ESPN+)
+LOCATION:CEFCU Arena\, Normal\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922361/b
+ elmont-illinois-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922361/
+ belmont-illinois-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922386@sports-teams-calendar
+DTSTART:20270101T190000Z
+DTEND:20270101T211500Z
+SUMMARY:Belmont vs UIC (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922386/u
+ ic-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922386/
+ uic-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922391@sports-teams-calendar
+DTSTART:20270103T200000Z
+DTEND:20270103T221500Z
+SUMMARY:Belmont @ Evansville (ESPN+)
+LOCATION:Meeks Family Fieldhouse\, Evansville\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922391/b
+ elmont-evansville
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922391/
+ belmont-evansville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922399@sports-teams-calendar
+DTSTART:20270108T003000Z
+DTEND:20270108T024500Z
+SUMMARY:Belmont vs S Illinois (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922399/s
+ -illinois-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922399/
+ s-illinois-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922403@sports-teams-calendar
+DTSTART:20270109T220000Z
+DTEND:20270110T001500Z
+SUMMARY:Belmont vs Indiana St (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922403/i
+ ndiana-st-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922403/
+ indiana-st-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922408@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:Belmont @ Northern Iowa (ESPN+)
+LOCATION:McLeod Center\, Cedar Falls\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922408/b
+ elmont-northern-iowa
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922408/
+ belmont-northern-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922413@sports-teams-calendar
+DTSTART:20270116T200000Z
+DTEND:20270116T221500Z
+SUMMARY:Belmont @ Drake (ESPN+)
+LOCATION:Knapp Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922413/b
+ elmont-drake
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922413/
+ belmont-drake
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922420@sports-teams-calendar
+DTSTART:20270122T003000Z
+DTEND:20270122T024500Z
+SUMMARY:Belmont vs Evansville (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922420/e
+ vansville-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922420/
+ evansville-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922425@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Belmont @ S Illinois (ESPN+)
+LOCATION:Banterra Center\, Carbondale\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922425/b
+ elmont-s-illinois
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922425/
+ belmont-s-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922435@sports-teams-calendar
+DTSTART:20270129T003000Z
+DTEND:20270129T024500Z
+SUMMARY:Belmont vs Valparaiso (ESPN+)
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922435/v
+ alparaiso-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922435/
+ valparaiso-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922436@sports-teams-calendar
+DTSTART:20270131T010000Z
+DTEND:20270131T031500Z
+SUMMARY:Belmont @ Murray St (ESPN+)
+LOCATION:CFSB Center\, Murray\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922436/b
+ elmont-murray-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922436/
+ belmont-murray-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922441@sports-teams-calendar
+DTSTART:20270205T000000Z
+DTEND:20270205T021500Z
+SUMMARY:Belmont @ Indiana St
+LOCATION:Hulman Center\, Terre Haute\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922441/belmont-indiana-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922441/
+ belmont-indiana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922446@sports-teams-calendar
+DTSTART:20270207T200000Z
+DTEND:20270207T221500Z
+SUMMARY:Belmont @ Bradley
+LOCATION:Renaissance Coliseum\, Peoria\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922446/belmont-bradley
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922446/
+ belmont-bradley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922451@sports-teams-calendar
+DTSTART:20270212T003000Z
+DTEND:20270212T024500Z
+SUMMARY:Belmont vs Drake
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922451/drake-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922451/
+ drake-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922457@sports-teams-calendar
+DTSTART:20270213T220000Z
+DTEND:20270214T001500Z
+SUMMARY:Belmont vs Northern Iowa
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922457/northern-iowa-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922457/
+ northern-iowa-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922462@sports-teams-calendar
+DTSTART:20270219T003000Z
+DTEND:20270219T024500Z
+SUMMARY:Belmont vs Illinois St
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922462/illinois-st-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922462/
+ illinois-st-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922468@sports-teams-calendar
+DTSTART:20270221T200000Z
+DTEND:20270221T221500Z
+SUMMARY:Belmont vs Murray St
+LOCATION:Curb Event Center Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922468/murray-st-belmont
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922468/
+ murray-st-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922471@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T021500Z
+SUMMARY:Belmont @ Valparaiso
+LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922471/belmont-valparaiso
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922471/
+ belmont-valparaiso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922476@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T221500Z
+SUMMARY:Belmont @ UIC
+LOCATION:Credit Union 1 Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922476/belmont-uic
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922476/
+ belmont-uic
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

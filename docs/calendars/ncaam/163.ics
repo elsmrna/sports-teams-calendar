@@ -1,0 +1,415 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Princeton Tigers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924732@sports-teams-calendar
+DTSTART:20261102T210000Z
+DTEND:20261102T231500Z
+SUMMARY:Princeton vs Carn Mellon (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924732/carn-
+ mellon-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924732/ca
+ rn-mellon-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924733@sports-teams-calendar
+DTSTART:20261106T000000Z
+DTEND:20261106T021500Z
+SUMMARY:Princeton vs Hofstra (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924733/hofst
+ ra-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924733/ho
+ fstra-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924734@sports-teams-calendar
+DTSTART:20261108T180000Z
+DTEND:20261108T201500Z
+SUMMARY:Princeton @ Siena (ESPN+)
+LOCATION:MVP Arena\, Albany\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924734/princ
+ eton-siena
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924734/pr
+ inceton-siena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924735@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:Princeton vs Stony Brook (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924735/stony
+ -brook-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924735/st
+ ony-brook-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920065@sports-teams-calendar
+DTSTART:20261115T190000Z
+DTEND:20261115T211500Z
+SUMMARY:Princeton @ Rhode Island (ESPN+)
+LOCATION:Thomas M. Ryan Center\, Kingston\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920065/princ
+ eton-rhode-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920065/pr
+ inceton-rhode-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924736@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Princeton vs Monmouth (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924736/monmo
+ uth-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924736/mo
+ nmouth-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924737@sports-teams-calendar
+DTSTART:20261125T210000Z
+DTEND:20261125T231500Z
+SUMMARY:Princeton vs Liberty
+LOCATION:Trask Coliseum\, Wilmington\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball · Live Oak Bank Holiday Classic\nhttps://www.espn.com/mens-coll
+ ege-basketball/game/_/gameId/401924737/princeton-liberty
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924737/pr
+ inceton-liberty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924738@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T221500Z
+SUMMARY:Princeton @ UNC Wilmington
+LOCATION:Trask Coliseum\, Wilmington\, NC
+DESCRIPTION:WHERE TO WATCH\nUNC Wilmington broadcast: FloSports\n\nMen’s 
+ college basketball · Seahawk Classic\nhttps://www.espn.com/mens-college-b
+ asketball/game/_/gameId/401924738/princeton-unc-wilmington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924738/pr
+ inceton-unc-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920849@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T191500Z
+SUMMARY:Princeton vs St Thomas
+LOCATION:Trask Coliseum\, Wilmington\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball · Seahawk Classic\nhttps://www.espn.com/mens-college-basketball
+ /game/_/gameId/401920849/st-thomas-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920849/st
+ -thomas-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920696@sports-teams-calendar
+DTSTART:20261203T230000Z
+DTEND:20261204T011500Z
+SUMMARY:Princeton @ Vermont (ESPN+)
+LOCATION:Patrick Gymnasium\, Burlington\, VT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920696/princ
+ eton-vermont
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920696/pr
+ inceton-vermont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920749@sports-teams-calendar
+DTSTART:20261206T180000Z
+DTEND:20261206T201500Z
+SUMMARY:Princeton @ Northeastern
+LOCATION:Cabot Center\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNortheastern broadcast: FloSports\n\nMen’s co
+ llege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/game
+ Id/401920749/princeton-northeastern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920749/pr
+ inceton-northeastern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924739@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:Princeton vs Bryant Str-Alb (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924739/bryan
+ t-str-alb-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924739/br
+ yant-str-alb-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919813@sports-teams-calendar
+DTSTART:20261212T180000Z
+DTEND:20261212T201500Z
+SUMMARY:Princeton @ Long Island
+LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nLong Island broadcast: NEC Front Row\n\nMen’s
+  college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/g
+ ameId/401919813/princeton-long-island
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919813/pr
+ inceton-long-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924740@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T021500Z
+SUMMARY:Princeton vs Temple (NBC Sports Philadelphia / ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nPrinceton broadcast: NBC Sport
+ s Philadelphia\, SNY\n\nMen’s college basketball\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401924740/temple-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924740/te
+ mple-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917591@sports-teams-calendar
+DTSTART:20261230T030000Z
+DTEND:20261230T051500Z
+SUMMARY:Princeton @ Saint Mary's (ESPN+)
+LOCATION:University Credit Union Pavilion\, Moraga\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917591/princ
+ eton-saint-marys
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917591/pr
+ inceton-saint-marys
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911410@sports-teams-calendar
+DTSTART:20270104T230000Z
+DTEND:20270105T011500Z
+SUMMARY:Princeton vs Penn (ESPNU / ESPN app)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401911410/penn-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911410/pe
+ nn-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924741@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Princeton @ Yale (ESPN+)
+LOCATION:John J. Lee Amphitheater\, New Haven\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924741/princ
+ eton-yale
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924741/pr
+ inceton-yale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920246@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Princeton vs Dartmouth (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920246/dartm
+ outh-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920246/da
+ rtmouth-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920363@sports-teams-calendar
+DTSTART:20270118T190000Z
+DTEND:20270118T211500Z
+SUMMARY:Princeton vs Harvard (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920363/harva
+ rd-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920363/ha
+ rvard-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911323@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Princeton @ Brown (ESPN+)
+LOCATION:Pizzitola Sports Center\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911323/princ
+ eton-brown
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911323/pr
+ inceton-brown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924713@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T021500Z
+SUMMARY:Princeton vs Columbia
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24713/columbia-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924713/co
+ lumbia-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924729@sports-teams-calendar
+DTSTART:20270130T230000Z
+DTEND:20270131T011500Z
+SUMMARY:Princeton vs Cornell (ESPN+)
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924729/corne
+ ll-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924729/co
+ rnell-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911416@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:Princeton @ Penn
+LOCATION:The Palestra\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11416/princeton-penn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911416/pr
+ inceton-penn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924715@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T021500Z
+SUMMARY:Princeton @ Columbia
+LOCATION:Levien Gymnasium\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24715/princeton-columbia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924715/pr
+ inceton-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924730@sports-teams-calendar
+DTSTART:20270213T220000Z
+DTEND:20270214T001500Z
+SUMMARY:Princeton @ Cornell (ESPN+)
+LOCATION:Newman Arena\, Ithaca\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924730/princ
+ eton-cornell
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924730/pr
+ inceton-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911329@sports-teams-calendar
+DTSTART:20270220T000000Z
+DTEND:20270220T021500Z
+SUMMARY:Princeton vs Brown
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11329/brown-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911329/br
+ own-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920293@sports-teams-calendar
+DTSTART:20270227T000000Z
+DTEND:20270227T021500Z
+SUMMARY:Princeton @ Dartmouth
+LOCATION:Leede Arena\, Hanover\, NH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20293/princeton-dartmouth
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920293/pr
+ inceton-dartmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920368@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T011500Z
+SUMMARY:Princeton @ Harvard
+LOCATION:Lavietes Pavilion\, Cambridge\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20368/princeton-harvard
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920368/pr
+ inceton-harvard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924742@sports-teams-calendar
+DTSTART:20270306T190000Z
+DTEND:20270306T211500Z
+SUMMARY:Princeton vs Yale
+LOCATION:Jadwin Gymnasium\, Princeton\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24742/yale-princeton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924742/ya
+ le-princeton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

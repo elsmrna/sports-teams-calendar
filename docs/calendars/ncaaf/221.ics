@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pittsburgh Panthers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858293@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T033000Z
+SUMMARY:Pitt vs Florida St (ESPN / ESPN app)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185829
+ 3/florida-st-pitt
+URL:https://www.espn.com/college-football/game/_/gameId/401858293/florida-s
+ t-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858306@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Pitt @ Louisville (ESPN2 / ESPN app)
+LOCATION:L&N Federal Credit Union Stadium\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018583
+ 06/pitt-louisville
+URL:https://www.espn.com/college-football/game/_/gameId/401858306/pitt-loui
+ sville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858315@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T040000Z
+SUMMARY:Pitt @ California (ACC Network / ESPN app)
+LOCATION:California Memorial Stadium\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858315/pitt-california
+URL:https://www.espn.com/college-football/game/_/gameId/401858315/pitt-cali
+ fornia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874418@sports-teams-calendar
+DTSTART:20261226T190000Z
+DTEND:20261226T223000Z
+SUMMARY:Pitt vs James Madison (ESPN / ESPN app)
+LOCATION:Fenway Park\, Boston\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Wasabi Fenway Bowl\nhttps://www.espn.com/col
+ lege-football/game/_/gameId/401874418/james-madison-pitt
+URL:https://www.espn.com/college-football/game/_/gameId/401874418/james-mad
+ ison-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

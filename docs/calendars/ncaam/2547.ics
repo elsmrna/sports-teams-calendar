@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle U Redhawks men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917506@sports-teams-calendar
+DTSTART:20261103T045900Z
+DTEND:20261103T071400Z
+SUMMARY:Seattle U @ Hawai'i (MW+)
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401917506/seattle
+ -u-hawaii
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917506/se
+ attle-u-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917517@sports-teams-calendar
+DTSTART:20261108T030000Z
+DTEND:20261108T051500Z
+SUMMARY:Seattle U vs Portland St (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917517/portl
+ and-st-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917517/po
+ rtland-st-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917521@sports-teams-calendar
+DTSTART:20261112T030000Z
+DTEND:20261112T051500Z
+SUMMARY:Seattle U vs UTSA (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917521/utsa-
+ seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917521/ut
+ sa-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917528@sports-teams-calendar
+DTSTART:20261115T210000Z
+DTEND:20261115T231500Z
+SUMMARY:Seattle U vs Idaho St (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917528/idaho
+ -st-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917528/id
+ aho-st-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917533@sports-teams-calendar
+DTSTART:20261118T030000Z
+DTEND:20261118T051500Z
+SUMMARY:Seattle U @ CA Baptist (ESPN+)
+LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917533/seatt
+ le-u-ca-baptist
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917533/se
+ attle-u-ca-baptist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917542@sports-teams-calendar
+DTSTART:20261123T024500Z
+DTEND:20261123T050000Z
+SUMMARY:Seattle U vs UC San Diego (FloSports)
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nSeattle U broadcast: FloSports\n\nMen’s colle
+ ge basketball · Acrisure Series\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401917542/uc-san-diego-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917542/uc
+ -san-diego-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921663@sports-teams-calendar
+DTSTART:20261124T023000Z
+DTEND:20261124T044500Z
+SUMMARY:Seattle U vs Loyola Chicago
+LOCATION:Acrisure Arena\, Palm Springs\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball · Acrisure Series - Championship Game\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401921663/loyola-chicago-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921663/lo
+ yola-chicago-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917548@sports-teams-calendar
+DTSTART:20261128T220000Z
+DTEND:20261129T001500Z
+SUMMARY:Seattle U vs UC Irvine (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917548/uc-ir
+ vine-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917548/uc
+ -irvine-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917553@sports-teams-calendar
+DTSTART:20261202T030000Z
+DTEND:20261202T051500Z
+SUMMARY:Seattle U vs Norfolk St (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917553/norfo
+ lk-st-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917553/no
+ rfolk-st-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911474@sports-teams-calendar
+DTSTART:20261206T020000Z
+DTEND:20261206T041500Z
+SUMMARY:Seattle U @ San José St (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911474/seattle
+ -u-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911474/se
+ attle-u-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917567@sports-teams-calendar
+DTSTART:20261213T010000Z
+DTEND:20261213T031500Z
+SUMMARY:Seattle U vs Puget Sound (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917567/puget
+ -sound-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917567/pu
+ get-sound-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917574@sports-teams-calendar
+DTSTART:20261216T030000Z
+DTEND:20261216T051500Z
+SUMMARY:Seattle U vs Austin Peay (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917574/austi
+ n-peay-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917574/au
+ stin-peay-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917579@sports-teams-calendar
+DTSTART:20261220T003000Z
+DTEND:20261220T024500Z
+SUMMARY:Seattle U vs Washington St (ESPN+)
+LOCATION:Climate Pledge Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917579/washi
+ ngton-st-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917579/wa
+ shington-st-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911529@sports-teams-calendar
+DTSTART:20261223T030000Z
+DTEND:20261223T051500Z
+SUMMARY:Seattle U vs UC Davis (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911529/uc-da
+ vis-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911529/uc
+ -davis-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913534@sports-teams-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021500Z
+SUMMARY:Seattle U @ Illinois (B1G+)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401913534/seattl
+ e-u-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913534/se
+ attle-u-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917596@sports-teams-calendar
+DTSTART:20270103T030000Z
+DTEND:20270103T051500Z
+SUMMARY:Seattle U vs LMU (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917596/lmu-s
+ eattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917596/lm
+ u-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917600@sports-teams-calendar
+DTSTART:20270107T030000Z
+DTEND:20270107T051500Z
+SUMMARY:Seattle U vs Pepperdine (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917600/peppe
+ rdine-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917600/pe
+ pperdine-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917606@sports-teams-calendar
+DTSTART:20270110T000000Z
+DTEND:20270110T021500Z
+SUMMARY:Seattle U @ Denver (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917606/seatt
+ le-u-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917606/se
+ attle-u-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917608@sports-teams-calendar
+DTSTART:20270114T030000Z
+DTEND:20270114T051500Z
+SUMMARY:Seattle U vs San Francisco (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917608/san-f
+ rancisco-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917608/sa
+ n-francisco-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917614@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:Seattle U @ Pacific (ESPN+)
+LOCATION:Alex G. Spanos Center\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917614/seatt
+ le-u-pacific
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917614/se
+ attle-u-pacific
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917673@sports-teams-calendar
+DTSTART:20270121T030000Z
+DTEND:20270121T051500Z
+SUMMARY:Seattle U vs San Diego (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917673/san-d
+ iego-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917673/sa
+ n-diego-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917622@sports-teams-calendar
+DTSTART:20270124T030000Z
+DTEND:20270124T051500Z
+SUMMARY:Seattle U vs Portland (ESPN+)
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917622/portl
+ and-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917622/po
+ rtland-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917628@sports-teams-calendar
+DTSTART:20270128T030000Z
+DTEND:20270128T051500Z
+SUMMARY:Seattle U @ LMU (ESPN+)
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917628/seatt
+ le-u-lmu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917628/se
+ attle-u-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917638@sports-teams-calendar
+DTSTART:20270204T030000Z
+DTEND:20270204T051500Z
+SUMMARY:Seattle U @ Santa Clara
+LOCATION:Leavey Center\, Santa Clara\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17638/seattle-u-santa-clara
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917638/se
+ attle-u-santa-clara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917639@sports-teams-calendar
+DTSTART:20270207T043000Z
+DTEND:20270207T064500Z
+SUMMARY:Seattle U vs Saint Mary's
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17639/saint-marys-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917639/sa
+ int-marys-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917644@sports-teams-calendar
+DTSTART:20270211T023000Z
+DTEND:20270211T044500Z
+SUMMARY:Seattle U @ Pepperdine
+LOCATION:The Mountain at Mullin Park\, Malibu\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17644/seattle-u-pepperdine
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917644/se
+ attle-u-pepperdine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917674@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Seattle U @ San Diego
+LOCATION:Jenny Craig Pavilion\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401917674/seattle-u-san-diego
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917674/se
+ attle-u-san-diego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917653@sports-teams-calendar
+DTSTART:20270217T040000Z
+DTEND:20270217T061500Z
+SUMMARY:Seattle U vs Santa Clara
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17653/santa-clara-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917653/sa
+ nta-clara-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917658@sports-teams-calendar
+DTSTART:20270221T030000Z
+DTEND:20270221T051500Z
+SUMMARY:Seattle U vs Denver
+LOCATION:Redhawk Center\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17658/denver-seattle-u
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917658/de
+ nver-seattle-u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917664@sports-teams-calendar
+DTSTART:20270225T030000Z
+DTEND:20270225T051500Z
+SUMMARY:Seattle U @ Saint Mary's
+LOCATION:University Credit Union Pavilion\, Moraga\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17664/seattle-u-saint-marys
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917664/se
+ attle-u-saint-marys
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917668@sports-teams-calendar
+DTSTART:20270228T010000Z
+DTEND:20270228T031500Z
+SUMMARY:Seattle U @ San Francisco
+LOCATION:The Sobrato Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 17668/seattle-u-san-francisco
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917668/se
+ attle-u-san-francisco
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

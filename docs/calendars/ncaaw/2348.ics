@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louisiana Tech Lady Techsters women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928002@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Louisiana Tech @ Toledo (ESPN+)
+LOCATION:Savage Arena\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+  · MAC-SBC Challenge\nhttps://www.espn.com/womens-college-basketball/game
+ /_/gameId/401928002/louisiana-tech-toledo
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928002/
+ louisiana-tech-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928003@sports-teams-calendar
+DTSTART:20261105T170000Z
+DTEND:20261105T191500Z
+SUMMARY:Louisiana Tech vs TAMU-Texarkana (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928003/t
+ amu-texarkana-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928003/
+ tamu-texarkana-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920167@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:Louisiana Tech @ McNeese (ESPN+)
+LOCATION:Townsley Law Arena\, Lake Charles\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920167/l
+ ouisiana-tech-mcneese
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920167/
+ louisiana-tech-mcneese
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922830@sports-teams-calendar
+DTSTART:20261113T003000Z
+DTEND:20261113T024500Z
+SUMMARY:Louisiana Tech vs N'Western St (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922830/n
+ western-st-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922830/
+ nwestern-st-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401924632@sports-teams-calendar
+DTSTART:20261115T200000Z
+DTEND:20261115T221500Z
+SUMMARY:Louisiana Tech @ Ole Miss (SEC Network+ / ESPN app)
+LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401924632/louisiana-tech-ole-miss
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401924632/
+ louisiana-tech-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928004@sports-teams-calendar
+DTSTART:20261119T003000Z
+DTEND:20261119T024500Z
+SUMMARY:Louisiana Tech vs AR-Pine Bluff (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928004/a
+ r-pine-bluff-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928004/
+ ar-pine-bluff-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912982@sports-teams-calendar
+DTSTART:20261122T180000Z
+DTEND:20261122T201500Z
+SUMMARY:Louisiana Tech @ Georgia (SEC Network+ / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401912982/louisiana-tech-georgia
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912982/
+ louisiana-tech-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401923417@sports-teams-calendar
+DTSTART:20261125T180000Z
+DTEND:20261125T201500Z
+SUMMARY:Louisiana Tech vs Miss Valley St (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923417/m
+ iss-valley-st-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923417/
+ miss-valley-st-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928005@sports-teams-calendar
+DTSTART:20261129T200000Z
+DTEND:20261129T221500Z
+SUMMARY:Louisiana Tech @ Arkansas (SEC Network+ / ESPN app)
+LOCATION:Bud Walton Arena\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401928005/louisiana-tech-arkansas
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928005/
+ louisiana-tech-arkansas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401926045@sports-teams-calendar
+DTSTART:20261208T003000Z
+DTEND:20261208T024500Z
+SUMMARY:Louisiana Tech vs Memphis (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926045/m
+ emphis-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926045/
+ memphis-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401925731@sports-teams-calendar
+DTSTART:20261211T003000Z
+DTEND:20261211T024500Z
+SUMMARY:Louisiana Tech @ SF Austin (ESPN+)
+LOCATION:William R. Johnson Coliseum\, Nacogdoches\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401925731/l
+ ouisiana-tech-sf-austin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401925731/
+ louisiana-tech-sf-austin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928006@sports-teams-calendar
+DTSTART:20261213T200000Z
+DTEND:20261213T221500Z
+SUMMARY:Louisiana Tech vs East Texas A&M (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928006/e
+ ast-texas-am-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928006/
+ east-texas-am-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912070@sports-teams-calendar
+DTSTART:20261217T003000Z
+DTEND:20261217T024500Z
+SUMMARY:Louisiana Tech vs Louisiana (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912070/l
+ ouisiana-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912070/
+ louisiana-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912078@sports-teams-calendar
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+SUMMARY:Louisiana Tech @ App State (ESPN+)
+LOCATION:Holmes Convocation Center\, Boone\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912078/l
+ ouisiana-tech-app-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912078/
+ louisiana-tech-app-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928007@sports-teams-calendar
+DTSTART:20261222T003000Z
+DTEND:20261222T024500Z
+SUMMARY:Louisiana Tech vs Cent Baptist (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928007/c
+ ent-baptist-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928007/
+ cent-baptist-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912085@sports-teams-calendar
+DTSTART:20270101T003000Z
+DTEND:20270101T024500Z
+SUMMARY:Louisiana Tech vs Coastal (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912085/c
+ oastal-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912085/
+ coastal-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912095@sports-teams-calendar
+DTSTART:20270102T210000Z
+DTEND:20270102T231500Z
+SUMMARY:Louisiana Tech vs Old Dominion (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912095/o
+ ld-dominion-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912095/
+ old-dominion-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912101@sports-teams-calendar
+DTSTART:20270107T230000Z
+DTEND:20270108T011500Z
+SUMMARY:Louisiana Tech @ Marshall (ESPN+)
+LOCATION:Cam Henderson Center\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912101/l
+ ouisiana-tech-marshall
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912101/
+ louisiana-tech-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912108@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Louisiana Tech @ James Madison (ESPN+)
+LOCATION:Atlantic Union Bank Center\, Harrisonburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912108/l
+ ouisiana-tech-james-madison
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912108/
+ louisiana-tech-james-madison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912116@sports-teams-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T231500Z
+SUMMARY:Louisiana Tech vs GA Southern (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912116/g
+ a-southern-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912116/
+ ga-southern-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912128@sports-teams-calendar
+DTSTART:20270121T230000Z
+DTEND:20270122T011500Z
+SUMMARY:Louisiana Tech @ Louisiana (ESPN+)
+LOCATION:Cajundome\, Lafayette\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912128/l
+ ouisiana-tech-louisiana
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912128/
+ louisiana-tech-louisiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912133@sports-teams-calendar
+DTSTART:20270123T180000Z
+DTEND:20270123T201500Z
+SUMMARY:Louisiana Tech @ UL Monroe (ESPN+)
+LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912133/l
+ ouisiana-tech-ul-monroe
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912133/
+ louisiana-tech-ul-monroe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912140@sports-teams-calendar
+DTSTART:20270128T230000Z
+DTEND:20270129T011500Z
+SUMMARY:Louisiana Tech vs Southern Miss (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912140/s
+ outhern-miss-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912140/
+ southern-miss-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912148@sports-teams-calendar
+DTSTART:20270130T233000Z
+DTEND:20270131T014500Z
+SUMMARY:Louisiana Tech vs Troy (ESPN+)
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912148/t
+ roy-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912148/
+ troy-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912154@sports-teams-calendar
+DTSTART:20270204T003000Z
+DTEND:20270204T024500Z
+SUMMARY:Louisiana Tech vs UL Monroe
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401912154/ul-monroe-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912154/
+ ul-monroe-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912160@sports-teams-calendar
+DTSTART:20270212T003000Z
+DTEND:20270212T024500Z
+SUMMARY:Louisiana Tech @ South Alabama
+LOCATION:Mitchell Center\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401912160/louisiana-tech-south-alabama
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912160/
+ louisiana-tech-south-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912166@sports-teams-calendar
+DTSTART:20270213T200000Z
+DTEND:20270213T221500Z
+SUMMARY:Louisiana Tech @ Southern Miss
+LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401912166/louisiana-tech-southern-miss
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912166/
+ louisiana-tech-southern-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912170@sports-teams-calendar
+DTSTART:20270218T003000Z
+DTEND:20270218T024500Z
+SUMMARY:Louisiana Tech vs Arkansas St
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401912170/arkansas-st-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912170/
+ arkansas-st-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912180@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Louisiana Tech vs South Alabama
+LOCATION:Thomas Assembly Center\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401912180/south-alabama-louisiana-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912180/
+ south-alabama-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912184@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:Louisiana Tech @ Troy
+LOCATION:Trojan Arena\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401912184/louisiana-tech-troy
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912184/
+ louisiana-tech-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912192@sports-teams-calendar
+DTSTART:20270227T010000Z
+DTEND:20270227T031500Z
+SUMMARY:Louisiana Tech @ Arkansas St
+LOCATION:First National Bank Arena\, Jonesboro\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401912192/louisiana-tech-arkansas-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912192/
+ louisiana-tech-arkansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wichita State Shockers women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401906979@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Wichita St @ Kansas St (ESPN+)
+LOCATION:Bramlage Coliseum\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401906979/w
+ ichita-st-kansas-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906979/
+ wichita-st-kansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913873@sports-teams-calendar
+DTSTART:20261106T233000Z
+DTEND:20261107T014500Z
+SUMMARY:Wichita St @ Kansas City
+LOCATION:Swinney Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nKansas City broadcast: Summit League Network\, 
+ Midco Sports Plus\n\nWomen’s college basketball\nhttps://www.espn.com/wo
+ mens-college-basketball/game/_/gameId/401913873/wichita-st-kansas-city
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913873/
+ wichita-st-kansas-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913874@sports-teams-calendar
+DTSTART:20261110T170000Z
+DTEND:20261110T191500Z
+SUMMARY:Wichita St vs Missouri St (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913874/m
+ issouri-st-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913874/
+ missouri-st-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913875@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T221500Z
+SUMMARY:Wichita St vs UC Riverside (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913875/u
+ c-riverside-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913875/
+ uc-riverside-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913876@sports-teams-calendar
+DTSTART:20261118T010000Z
+DTEND:20261118T031500Z
+SUMMARY:Wichita St @ Oral Roberts
+LOCATION:Mabee Center\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nOral Roberts broadcast: Midco Sports Plus\n\nWo
+ men’s college basketball\nhttps://www.espn.com/womens-college-basketball
+ /game/_/gameId/401913876/wichita-st-oral-roberts
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913876/
+ wichita-st-oral-roberts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401907053@sports-teams-calendar
+DTSTART:20261122T220000Z
+DTEND:20261123T001500Z
+SUMMARY:Wichita St vs Oklahoma St
+LOCATION:T-Mobile Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · 28.5 Hoops Women's Invitational\nhttps://www.espn.com/women
+ s-college-basketball/game/_/gameId/401907053/wichita-st-oklahoma-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401907053/
+ wichita-st-oklahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913877@sports-teams-calendar
+DTSTART:20261128T193000Z
+DTEND:20261128T214500Z
+SUMMARY:Wichita St @ South Alabama (ESPN+)
+LOCATION:Mitchell Center\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+  · Jaguar Classic\nhttps://www.espn.com/womens-college-basketball/game/_/
+ gameId/401913877/wichita-st-south-alabama
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913877/
+ wichita-st-south-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913878@sports-teams-calendar
+DTSTART:20261129T170000Z
+DTEND:20261129T191500Z
+SUMMARY:Wichita St vs Charleston So
+LOCATION:Mitchell Center\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · Jaguar Classic\nhttps://www.espn.com/womens-college-basketb
+ all/game/_/gameId/401913878/charleston-so-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913878/
+ charleston-so-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913879@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Wichita St vs Haskell (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913879/h
+ askell-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913879/
+ haskell-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913880@sports-teams-calendar
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+SUMMARY:Wichita St @ MTSU (ESPN+)
+LOCATION:Murphy Center\, Murfreesboro\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913880/w
+ ichita-st-mtsu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913880/
+ wichita-st-mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913881@sports-teams-calendar
+DTSTART:20261212T200000Z
+DTEND:20261212T221500Z
+SUMMARY:Wichita St vs Omaha (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913881/o
+ maha-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913881/
+ omaha-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913882@sports-teams-calendar
+DTSTART:20261216T000000Z
+DTEND:20261216T021500Z
+SUMMARY:Wichita St vs Jax State (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913882/j
+ ax-state-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913882/
+ jax-state-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913883@sports-teams-calendar
+DTSTART:20261220T180000Z
+DTEND:20261220T201500Z
+SUMMARY:Wichita St @ Sam Houston (ESPN+)
+LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913883/w
+ ichita-st-sam-houston
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913883/
+ wichita-st-sam-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927632@sports-teams-calendar
+DTSTART:20261231T003000Z
+DTEND:20261231T024500Z
+SUMMARY:Wichita St @ Tulane (ESPN+)
+LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
+ A
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927632/w
+ ichita-st-tulane
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927632/
+ wichita-st-tulane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927520@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T221500Z
+SUMMARY:Wichita St vs UAB (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927520/u
+ ab-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927520/
+ uab-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927526@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:Wichita St vs East Carolina (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927526/e
+ ast-carolina-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927526/
+ east-carolina-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927537@sports-teams-calendar
+DTSTART:20270110T200000Z
+DTEND:20270110T221500Z
+SUMMARY:Wichita St @ UTSA (ESPN+)
+LOCATION:UTSA Convocation Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927537/w
+ ichita-st-utsa
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927537/
+ wichita-st-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927541@sports-teams-calendar
+DTSTART:20270114T003000Z
+DTEND:20270114T024500Z
+SUMMARY:Wichita St @ North Texas (ESPN+)
+LOCATION:The Super Pit\, Denton\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927541/w
+ ichita-st-north-texas
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927541/
+ wichita-st-north-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927548@sports-teams-calendar
+DTSTART:20270117T180000Z
+DTEND:20270117T201500Z
+SUMMARY:Wichita St vs Charlotte (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927548/c
+ harlotte-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927548/
+ charlotte-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927557@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Wichita St vs Temple (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927557/t
+ emple-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927557/
+ temple-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927565@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Wichita St vs South Florida (ESPN+)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927565/s
+ outh-florida-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927565/
+ south-florida-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927568@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:Wichita St @ FAU (ESPN+)
+LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927568/w
+ ichita-st-fau
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927568/
+ wichita-st-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927576@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Wichita St vs Memphis
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927576/memphis-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927576/
+ memphis-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927583@sports-teams-calendar
+DTSTART:20270206T200000Z
+DTEND:20270206T221500Z
+SUMMARY:Wichita St @ Tulsa
+LOCATION:Reynolds Center\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927583/wichita-st-tulsa
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927583/
+ wichita-st-tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927635@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Wichita St vs Rice
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927635/rice-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927635/
+ rice-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927591@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Wichita St @ Temple
+LOCATION:Liacouras Center\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927591/wichita-st-temple
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927591/
+ wichita-st-temple
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927593@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Wichita St @ Charlotte
+LOCATION:Halton Arena\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927593/wichita-st-charlotte
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927593/
+ wichita-st-charlotte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927604@sports-teams-calendar
+DTSTART:20270221T210000Z
+DTEND:20270221T231500Z
+SUMMARY:Wichita St vs Tulane
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927604/tulane-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927604/
+ tulane-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927608@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Wichita St @ Memphis
+LOCATION:Elma Roane Fieldhouse\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927608/wichita-st-memphis
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927608/
+ wichita-st-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927611@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T221500Z
+SUMMARY:Wichita St @ UAB
+LOCATION:Bartow Arena\, Birmingham\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927611/wichita-st-uab
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927611/
+ wichita-st-uab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927621@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T021500Z
+SUMMARY:Wichita St vs Tulsa
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401927621/tulsa-wichita-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927621/
+ tulsa-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hawai'i Rainbow Warriors football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864532@sports-teams-calendar
+DTSTART:20261108T023000Z
+DTEND:20261108T060000Z
+SUMMARY:Hawai'i @ UTEP (FS1 / Fox One)
+LOCATION:Sun Bowl\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864532/
+ hawaii-utep
+URL:https://www.espn.com/college-football/game/_/gameId/401864532/hawaii-ut
+ ep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864537@sports-teams-calendar
+DTSTART:20261115T040000Z
+DTEND:20261115T073000Z
+SUMMARY:Hawai'i vs N Dakota St (The CW)
+LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864537/n-dakota-st-hawaii
+URL:https://www.espn.com/college-football/game/_/gameId/401864537/n-dakota-
+ st-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864541@sports-teams-calendar
+DTSTART:20261122T033000Z
+DTEND:20261122T070000Z
+SUMMARY:Hawai'i @ Nevada (FS1 / Fox One)
+LOCATION:Mackay Stadium\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864541/
+ hawaii-nevada
+URL:https://www.espn.com/college-football/game/_/gameId/401864541/hawaii-ne
+ vada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864547@sports-teams-calendar
+DTSTART:20261129T040000Z
+DTEND:20261129T073000Z
+SUMMARY:Hawai'i vs Sacramento St (MW+)
+LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864547/sacramento-st-hawaii
+URL:https://www.espn.com/college-football/game/_/gameId/401864547/sacrament
+ o-st-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

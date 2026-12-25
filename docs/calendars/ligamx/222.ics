@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Querétaro
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876903@sports-teams-calendar
+DTSTART:20261109T000000Z
+DTEND:20261109T020000Z
+SUMMARY:Queretaro vs Puebla
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876903/puebla-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401876903/puebla-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876988@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T010000Z
+SUMMARY:Queretaro vs Monterrey
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876988/monterrey-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401876988/monterrey-queretar
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401877046@sports-teams-calendar
+DTSTART:20261123T011000Z
+DTEND:20261123T031000Z
+SUMMARY:Queretaro vs Necaxa
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401877046/necaxa-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401877046/necaxa-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944096@sports-teams-calendar
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+SUMMARY:Queretaro @ Atlante
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944096/queretaro-atlante
+URL:https://www.espn.com/soccer/match/_/gameId/401944096/queretaro-atlante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944073@sports-teams-calendar
+DTSTART:20270116T030000Z
+DTEND:20270116T050000Z
+SUMMARY:Queretaro @ Puebla
+LOCATION:Estadio Cuauhtémoc\, Puebla
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944073/queretaro-puebla
+URL:https://www.espn.com/soccer/match/_/gameId/401944073/queretaro-puebla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944074@sports-teams-calendar
+DTSTART:20270125T010000Z
+DTEND:20270125T030000Z
+SUMMARY:Queretaro vs UNAM
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944074/pumas-unam-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944074/pumas-unam-quereta
+ ro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944105@sports-teams-calendar
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:Queretaro @ Toluca
+LOCATION:Estadio Nemesio Díez Riega\, Toluca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944105/queretaro-toluca
+URL:https://www.espn.com/soccer/match/_/gameId/401944105/queretaro-toluca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401943975@sports-teams-calendar
+DTSTART:20270208T010000Z
+DTEND:20270208T030000Z
+SUMMARY:Queretaro vs Juárez
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401943975/fc-juarez-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401943975/fc-juarez-queretar
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944355@sports-teams-calendar
+DTSTART:20270214T030000Z
+DTEND:20270214T050000Z
+SUMMARY:Queretaro @ América
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944355/queretaro-america
+URL:https://www.espn.com/soccer/match/_/gameId/401944355/queretaro-america
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944322@sports-teams-calendar
+DTSTART:20270220T230000Z
+DTEND:20270221T010000Z
+SUMMARY:Queretaro vs Tijuana
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944322/tijuana-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944322/tijuana-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944317@sports-teams-calendar
+DTSTART:20270227T230000Z
+DTEND:20270228T010000Z
+SUMMARY:Queretaro vs Guadalajara
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944317/guadalajara-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944317/guadalajara-queret
+ aro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944149@sports-teams-calendar
+DTSTART:20270308T030000Z
+DTEND:20270308T050000Z
+SUMMARY:Queretaro @ Monterrey
+LOCATION:Estadio BBVA\, Guadalupe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944149/queretaro-monterrey
+URL:https://www.espn.com/soccer/match/_/gameId/401944149/queretaro-monterre
+ y
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944334@sports-teams-calendar
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+SUMMARY:Queretaro vs Atl. San Luis
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944334/atletico-de-san-luis-queretar
+ o
+URL:https://www.espn.com/soccer/match/_/gameId/401944334/atletico-de-san-lu
+ is-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944122@sports-teams-calendar
+DTSTART:20270320T010000Z
+DTEND:20270320T030000Z
+SUMMARY:Queretaro @ Tigres
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944122/queretaro-tigres-uanl
+URL:https://www.espn.com/soccer/match/_/gameId/401944122/queretaro-tigres-u
+ anl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944345@sports-teams-calendar
+DTSTART:20270404T220000Z
+DTEND:20270405T000000Z
+SUMMARY:Queretaro vs Pachuca
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944345/pachuca-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944345/pachuca-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944108@sports-teams-calendar
+DTSTART:20270411T230000Z
+DTEND:20270412T010000Z
+SUMMARY:Queretaro @ Necaxa
+LOCATION:Estadio Victoria\, Aguascalientes
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944108/queretaro-necaxa
+URL:https://www.espn.com/soccer/match/_/gameId/401944108/queretaro-necaxa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944142@sports-teams-calendar
+DTSTART:20270419T010000Z
+DTEND:20270419T030000Z
+SUMMARY:Queretaro vs Atlas
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944142/atlas-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944142/atlas-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944358@sports-teams-calendar
+DTSTART:20270424T230000Z
+DTEND:20270425T010000Z
+SUMMARY:Queretaro @ León
+LOCATION:Estadio León\, León de los Aldamas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944358/queretaro-leon
+URL:https://www.espn.com/soccer/match/_/gameId/401944358/queretaro-leon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944150@sports-teams-calendar
+DTSTART:20270503T010000Z
+DTEND:20270503T030000Z
+SUMMARY:Queretaro @ Cruz Azul
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944150/queretaro-cruz-azul
+URL:https://www.espn.com/soccer/match/_/gameId/401944150/queretaro-cruz-azu
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944155@sports-teams-calendar
+DTSTART:20270508T230000Z
+DTEND:20270509T010000Z
+SUMMARY:Queretaro vs Santos
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944155/santos-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944155/santos-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941663@sports-teams-calendar
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Queretaro @ Chicago
+LOCATION:SeatGeek Stadium\, Bridgeview\, Illinois
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941663/queretaro-chicago-fire-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401941663/queretaro-chicago-
+ fire-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941639@sports-teams-calendar
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Queretaro @ New England
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941639/queretaro-new-england-revolution
+URL:https://www.espn.com/soccer/match/_/gameId/401941639/queretaro-new-engl
+ and-revolution
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941602@sports-teams-calendar
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Queretaro @ Orlando
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941602/queretaro-orlando-city-sc
+URL:https://www.espn.com/soccer/match/_/gameId/401941602/queretaro-orlando-
+ city-sc
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

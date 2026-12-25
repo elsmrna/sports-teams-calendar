@@ -1,0 +1,484 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NASCAR Cup Series
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202611010020@sports-teams-calendar
+DTSTART:20261101T190000Z
+DTEND:20261101T220000Z
+SUMMARY:NASCAR Cup Series at Martinsville (NBC / Peacock)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, HBO Max\nStreaming app: Peacock
+ \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202611080042@sports-teams-calendar
+DTSTART:20261108T200000Z
+DTEND:20261108T230000Z
+SUMMARY:NASCAR Cup Series at Miami (NBC / Peacock)
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, HBO Max\nStreaming app: Peacock
+ \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702130043@sports-teams-calendar
+DTSTART:20270214T010000Z
+DTEND:20270214T040000Z
+SUMMARY:Wheatley Vodka Clash (FS1 / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, HBO Max\nStreaming app: Fox One
+ \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702180044@sports-teams-calendar
+DTSTART:20270219T000000Z
+DTEND:20270219T030000Z
+SUMMARY:Duel #1 (FS1 / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, HBO Max\nStreaming app: Fox One
+ \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702180045@sports-teams-calendar
+DTSTART:20270219T010000Z
+DTEND:20270219T040000Z
+SUMMARY:Duel #2 (FS1 / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, HBO Max\nStreaming app: Fox One
+ \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702210001@sports-teams-calendar
+DTSTART:20270221T193000Z
+DTEND:20270221T223000Z
+SUMMARY:Daytona 500 (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202702280025@sports-teams-calendar
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:NASCAR Cup Series at Atlanta (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703073998@sports-teams-calendar
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:NASCAR Cup Series at Circuit of the Americas (FS1 / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703140023@sports-teams-calendar
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:NASCAR Cup Series at Phoenix (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202703210028@sports-teams-calendar
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:NASCAR Cup Series at Las Vegas (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704040030@sports-teams-calendar
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:NASCAR Cup Series at Darlington (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704110031@sports-teams-calendar
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:NASCAR Cup Series at Bristol (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704180015@sports-teams-calendar
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:NASCAR Cup Series at Martinsville (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202704250022@sports-teams-calendar
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:NASCAR Cup Series at Talladega (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705020054@sports-teams-calendar
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:NASCAR Cup Series at Texas (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705090757@sports-teams-calendar
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:NASCAR Cup Series at Kansas (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705160004@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:NASCAR Cup Series at Dover (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705230027@sports-teams-calendar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:NASCAR Cup Series All Star Race (Fox / Fox One)
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\, HBO Max\nStreaming app: Fox One
+ \n\nStart time not set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/raci
+ ng/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202705300003@sports-teams-calendar
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:NASCAR Cup Series at Charlotte (Prime Video / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706064001@sports-teams-calendar
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:NASCAR Cup Series at Nashville (Prime Video / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706130011@sports-teams-calendar
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:NASCAR Cup Series at Pocono (Prime Video / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706200014@sports-teams-calendar
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:NASCAR Cup Series at Michigan (Prime Video / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202706270038@sports-teams-calendar
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:NASCAR Cup Series at Chicago (Prime Video / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707040746@sports-teams-calendar
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:NASCAR Cup Series at Iowa (TNT / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, HBO Max\n\nStart time not set y
+ et\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707110008@sports-teams-calendar
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:NASCAR Cup Series at Sonoma (TNT / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, HBO Max\n\nStart time not set y
+ et\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707180029@sports-teams-calendar
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:NASCAR Cup Series at Atlanta (TNT / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, HBO Max\n\nStart time not set y
+ et\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202707250012@sports-teams-calendar
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:NASCAR Cup Series at Indianapolis (TNT / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, HBO Max\n\nStart time not set y
+ et\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708014266@sports-teams-calendar
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:NASCAR Cup Series at San Diego (TNT / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\, HBO Max\n\nStart time not set y
+ et\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708140016@sports-teams-calendar
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:NASCAR Cup Series at Bristol (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708224249@sports-teams-calendar
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:NASCAR Cup Series at World Wide Technology Raceway (USA Network / H
+ BO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202708280009@sports-teams-calendar
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:NASCAR Cup Series at Daytona (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709053891@sports-teams-calendar
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:NASCAR Cup Series at Darlington (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709110018@sports-teams-calendar
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:NASCAR Cup Series at Richmond (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709190013@sports-teams-calendar
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:NASCAR Cup Series at Watkins Glen (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202709260010@sports-teams-calendar
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:NASCAR Cup Series at New Hampshire (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710030039@sports-teams-calendar
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:NASCAR Cup Series at Kansas (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710100787@sports-teams-calendar
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:NASCAR Cup Series at Las Vegas (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710170021@sports-teams-calendar
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:NASCAR Cup Series at Charlotte (USA Network)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nStart time not set yet
+ \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710240053@sports-teams-calendar
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:NASCAR Cup Series at Phoenix (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202710310041@sports-teams-calendar
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:NASCAR Cup Series at Talladega (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202711070020@sports-teams-calendar
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:NASCAR Cup Series at Martinsville (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-racing-202711140042@sports-teams-calendar
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:NASCAR Cup Series at Miami (USA Network / HBO Max)
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, HBO Max\n\nStart time n
+ ot set yet\n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
+URL:https://www.espn.com/racing/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

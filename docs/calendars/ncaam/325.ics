@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cleveland State Vikings men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921165@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:Cleveland St @ Missouri (SEC Network+ / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921165/cleveland-st-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921165/cl
+ eveland-st-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921166@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T021500Z
+SUMMARY:Cleveland St vs UM Dearborn (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921166/um-de
+ arborn-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921166/um
+ -dearborn-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911010@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Cleveland St @ Bowling Green (ESPN+)
+LOCATION:Stroh Center\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911010/cleve
+ land-st-bowling-green
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911010/cl
+ eveland-st-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921167@sports-teams-calendar
+DTSTART:20261113T200000Z
+DTEND:20261113T221500Z
+SUMMARY:Cleveland St vs West Florida (SWAC TV)
+LOCATION:Event Center\, Huntsville\, AL
+DESCRIPTION:WHERE TO WATCH\nCleveland St broadcast: SWAC TV\n\nMen’s coll
+ ege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId
+ /401921167/west-florida-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921167/we
+ st-florida-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921168@sports-teams-calendar
+DTSTART:20261115T200000Z
+DTEND:20261115T221500Z
+SUMMARY:Cleveland St @ Alabama A&M
+LOCATION:Event Center\, Huntsville\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama A&M broadcast: SWAC TV\n\nMen’s colle
+ ge basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/
+ 401921168/cleveland-st-alabama-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921168/cl
+ eveland-st-alabama-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909544@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Cleveland St @ Xavier (ESPN+)
+LOCATION:Cintas Center\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909544/cleve
+ land-st-xavier
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909544/cl
+ eveland-st-xavier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921169@sports-teams-calendar
+DTSTART:20261121T180000Z
+DTEND:20261121T201500Z
+SUMMARY:Cleveland St vs Kent State (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921169/kent-
+ state-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921169/ke
+ nt-state-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921170@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T021500Z
+SUMMARY:Cleveland St vs Case Western (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921170/case-
+ western-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921170/ca
+ se-western-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919204@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:Cleveland St vs Youngstown St (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919204/young
+ stown-st-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919204/yo
+ ungstown-st-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919212@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Cleveland St @ Purdue FW (ESPN+)
+LOCATION:Memorial Coliseum (IN)\, Fort Wayne\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919212/cleve
+ land-st-purdue-fw
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919212/cl
+ eveland-st-purdue-fw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921171@sports-teams-calendar
+DTSTART:20261213T190000Z
+DTEND:20261213T211500Z
+SUMMARY:Cleveland St vs PSU Altoona (ESPN+)
+LOCATION:Woodling Gymnasium\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921171/psu-a
+ ltoona-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921171/ps
+ u-altoona-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921172@sports-teams-calendar
+DTSTART:20261218T023000Z
+DTEND:20261218T044500Z
+SUMMARY:Cleveland St @ Oregon St (YouTube)
+LOCATION:Gill Coliseum\, Corvallis\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921172/cle
+ veland-st-oregon-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921172/cl
+ eveland-st-oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909715@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T021500Z
+SUMMARY:Cleveland St @ Pitt (ACC Network Extra / ESPN app)
+LOCATION:Petersen Events Center\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401909715/cleveland-st-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909715/cl
+ eveland-st-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919218@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:Cleveland St vs Wright St (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919218/wrigh
+ t-st-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919218/wr
+ ight-st-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919224@sports-teams-calendar
+DTSTART:20270103T190000Z
+DTEND:20270103T211500Z
+SUMMARY:Cleveland St @ N Kentucky (ESPN+)
+LOCATION:Truist Arena\, Highland Heights\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919224/cleve
+ land-st-n-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919224/cl
+ eveland-st-n-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919231@sports-teams-calendar
+DTSTART:20270108T020000Z
+DTEND:20270108T041500Z
+SUMMARY:Cleveland St @ N Illinois (ESPN+)
+LOCATION:NIU Convocation Center\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919231/cleve
+ land-st-n-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919231/cl
+ eveland-st-n-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919237@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Cleveland St @ IU Indy (ESPN+)
+LOCATION:James T. Morris Arena\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919237/cleve
+ land-st-iu-indy
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919237/cl
+ eveland-st-iu-indy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919238@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:Cleveland St vs Milwaukee (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919238/milwa
+ ukee-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919238/mi
+ lwaukee-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919247@sports-teams-calendar
+DTSTART:20270117T190000Z
+DTEND:20270117T211500Z
+SUMMARY:Cleveland St vs Robert Morris (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919247/rober
+ t-morris-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919247/ro
+ bert-morris-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919250@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T021500Z
+SUMMARY:Cleveland St vs Green Bay (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919250/green
+ -bay-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919250/gr
+ een-bay-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919261@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Cleveland St @ Oakland (ESPN+)
+LOCATION:OU Credit Union O'rena\, Rochester\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919261/cleve
+ land-st-oakland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919261/cl
+ eveland-st-oakland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919266@sports-teams-calendar
+DTSTART:20270129T003000Z
+DTEND:20270129T024500Z
+SUMMARY:Cleveland St @ Wright St (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919266/cleve
+ land-st-wright-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919266/cl
+ eveland-st-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919272@sports-teams-calendar
+DTSTART:20270131T203000Z
+DTEND:20270131T224500Z
+SUMMARY:Cleveland St vs N Kentucky (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919272/n-ken
+ tucky-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919272/n-
+ kentucky-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919278@sports-teams-calendar
+DTSTART:20270205T000000Z
+DTEND:20270205T021500Z
+SUMMARY:Cleveland St @ Robert Morris
+LOCATION:UPMC Events Center\, Moon Township\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19278/cleveland-st-robert-morris
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919278/cl
+ eveland-st-robert-morris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919284@sports-teams-calendar
+DTSTART:20270207T190000Z
+DTEND:20270207T211500Z
+SUMMARY:Cleveland St vs Oakland
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19284/oakland-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919284/oa
+ kland-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919286@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Cleveland St vs Purdue FW
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19286/purdue-fw-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919286/pu
+ rdue-fw-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919296@sports-teams-calendar
+DTSTART:20270213T213000Z
+DTEND:20270213T234500Z
+SUMMARY:Cleveland St @ Youngstown St
+LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19296/cleveland-st-youngstown-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919296/cl
+ eveland-st-youngstown-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919303@sports-teams-calendar
+DTSTART:20270220T003000Z
+DTEND:20270220T024500Z
+SUMMARY:Cleveland St @ Green Bay
+LOCATION:Kress Center\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19303/cleveland-st-green-bay
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919303/cl
+ eveland-st-green-bay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919308@sports-teams-calendar
+DTSTART:20270221T200000Z
+DTEND:20270221T221500Z
+SUMMARY:Cleveland St @ Milwaukee
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19308/cleveland-st-milwaukee
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919308/cl
+ eveland-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919312@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Cleveland St vs N Illinois
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19312/n-illinois-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919312/n-
+ illinois-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919320@sports-teams-calendar
+DTSTART:20270227T203000Z
+DTEND:20270227T224500Z
+SUMMARY:Cleveland St vs Detroit Mercy
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 19320/detroit-mercy-cleveland-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919320/de
+ troit-mercy-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

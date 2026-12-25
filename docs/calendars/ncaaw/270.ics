@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Milwaukee Panthers women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921442@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:Milwaukee @ Northwestern (B1G+)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921442/mi
+ lwaukee-northwestern
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921442/
+ milwaukee-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921233@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T031500Z
+SUMMARY:Milwaukee @ Saint Louis (ESPN+)
+LOCATION:Chaifetz Arena\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921233/m
+ ilwaukee-saint-louis
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921233/
+ milwaukee-saint-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401928013@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:Milwaukee @ SIUE (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928013/m
+ ilwaukee-siue
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928013/
+ milwaukee-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918807@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T021500Z
+SUMMARY:Milwaukee vs North Dakota (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918807/n
+ orth-dakota-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918807/
+ north-dakota-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911756@sports-teams-calendar
+DTSTART:20261114T190000Z
+DTEND:20261114T211500Z
+SUMMARY:Milwaukee @ Loyola Chicago (ESPN+)
+LOCATION:Gentile Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911756/m
+ ilwaukee-loyola-chicago
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911756/
+ milwaukee-loyola-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918927@sports-teams-calendar
+DTSTART:20261115T190000Z
+DTEND:20261115T211500Z
+SUMMARY:Milwaukee @ Indiana (B1G+)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918927/mi
+ lwaukee-indiana
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918927/
+ milwaukee-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929027@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Milwaukee @ W Michigan (ESPN+)
+LOCATION:University Arena (MI)\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929027/m
+ ilwaukee-w-michigan
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929027/
+ milwaukee-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919077@sports-teams-calendar
+DTSTART:20261124T000000Z
+DTEND:20261124T021500Z
+SUMMARY:Milwaukee vs Marquette (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919077/m
+ arquette-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919077/
+ marquette-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929028@sports-teams-calendar
+DTSTART:20261129T200000Z
+DTEND:20261129T221500Z
+SUMMARY:Milwaukee vs Toledo (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929028/t
+ oledo-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929028/
+ toledo-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919083@sports-teams-calendar
+DTSTART:20261203T233000Z
+DTEND:20261204T014500Z
+SUMMARY:Milwaukee @ Youngstown St (ESPN+)
+LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919083/m
+ ilwaukee-youngstown-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919083/
+ milwaukee-youngstown-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919089@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261205T231500Z
+SUMMARY:Milwaukee @ Robert Morris (ESPN+)
+LOCATION:UPMC Events Center\, Moon Township\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919089/m
+ ilwaukee-robert-morris
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919089/
+ milwaukee-robert-morris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927079@sports-teams-calendar
+DTSTART:20261209T233000Z
+DTEND:20261210T014500Z
+SUMMARY:Milwaukee @ Michigan St (B1G+)
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927079/mi
+ lwaukee-michigan-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927079/
+ milwaukee-michigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918515@sports-teams-calendar
+DTSTART:20261213T200000Z
+DTEND:20261213T221500Z
+SUMMARY:Milwaukee vs E Kentucky (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918515/e
+ -kentucky-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918515/
+ e-kentucky-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929029@sports-teams-calendar
+DTSTART:20261220T200000Z
+DTEND:20261220T221500Z
+SUMMARY:Milwaukee vs Viterbo (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929029/v
+ iterbo-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929029/
+ viterbo-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919095@sports-teams-calendar
+DTSTART:20261231T180000Z
+DTEND:20261231T201500Z
+SUMMARY:Milwaukee vs Purdue FW (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919095/p
+ urdue-fw-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919095/
+ purdue-fw-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919101@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T221500Z
+SUMMARY:Milwaukee vs Cleveland St (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919101/c
+ leveland-st-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919101/
+ cleveland-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919107@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:Milwaukee @ Detroit Mercy (ESPN+)
+LOCATION:Calihan Hall\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919107/m
+ ilwaukee-detroit-mercy
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919107/
+ milwaukee-detroit-mercy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919112@sports-teams-calendar
+DTSTART:20270109T180000Z
+DTEND:20270109T201500Z
+SUMMARY:Milwaukee @ Oakland (ESPN+)
+LOCATION:OU Credit Union O'rena\, Rochester\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919112/m
+ ilwaukee-oakland
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919112/
+ milwaukee-oakland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919119@sports-teams-calendar
+DTSTART:20270113T233000Z
+DTEND:20270114T014500Z
+SUMMARY:Milwaukee @ IU Indy (ESPN+)
+LOCATION:James T. Morris Arena\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919119/m
+ ilwaukee-iu-indy
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919119/
+ milwaukee-iu-indy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919124@sports-teams-calendar
+DTSTART:20270116T200000Z
+DTEND:20270116T221500Z
+SUMMARY:Milwaukee vs Green Bay (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919124/g
+ reen-bay-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919124/
+ green-bay-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919130@sports-teams-calendar
+DTSTART:20270121T170000Z
+DTEND:20270121T191500Z
+SUMMARY:Milwaukee vs N Illinois (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919130/n
+ -illinois-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919130/
+ n-illinois-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919136@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Milwaukee vs Wright St (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919136/w
+ right-st-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919136/
+ wright-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919144@sports-teams-calendar
+DTSTART:20270128T160000Z
+DTEND:20270128T181500Z
+SUMMARY:Milwaukee @ Cleveland St (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919144/m
+ ilwaukee-cleveland-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919144/
+ milwaukee-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919153@sports-teams-calendar
+DTSTART:20270131T180000Z
+DTEND:20270131T201500Z
+SUMMARY:Milwaukee vs Robert Morris (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919153/r
+ obert-morris-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919153/
+ robert-morris-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919155@sports-teams-calendar
+DTSTART:20270203T230000Z
+DTEND:20270204T011500Z
+SUMMARY:Milwaukee @ N Kentucky
+LOCATION:Truist Arena\, Highland Heights\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919155/milwaukee-n-kentucky
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919155/
+ milwaukee-n-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919160@sports-teams-calendar
+DTSTART:20270206T170000Z
+DTEND:20270206T191500Z
+SUMMARY:Milwaukee @ Wright St
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919160/milwaukee-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919160/
+ milwaukee-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919169@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Milwaukee vs Oakland
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919169/oakland-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919169/
+ oakland-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919172@sports-teams-calendar
+DTSTART:20270213T190000Z
+DTEND:20270213T211500Z
+SUMMARY:Milwaukee @ Green Bay
+LOCATION:Kress Center\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919172/milwaukee-green-bay
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919172/
+ milwaukee-green-bay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919178@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Milwaukee vs Youngstown St
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919178/youngstown-st-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919178/
+ youngstown-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919185@sports-teams-calendar
+DTSTART:20270220T200000Z
+DTEND:20270220T221500Z
+SUMMARY:Milwaukee vs IU Indy
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919185/iu-indy-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919185/
+ iu-indy-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919191@sports-teams-calendar
+DTSTART:20270226T000000Z
+DTEND:20270226T021500Z
+SUMMARY:Milwaukee vs N Kentucky
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919191/n-kentucky-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919191/
+ n-kentucky-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919195@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T221500Z
+SUMMARY:Milwaukee @ N Illinois
+LOCATION:NIU Convocation Center\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919195/milwaukee-n-illinois
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919195/
+ milwaukee-n-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

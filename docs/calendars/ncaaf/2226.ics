@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florida Atlantic Owls football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862817@sports-teams-calendar
+DTSTART:20261106T003000Z
+DTEND:20261106T040000Z
+SUMMARY:FAU vs UTSA (ESPN / ESPN app)
+LOCATION:Flagler Credit Union Stadium\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186281
+ 7/utsa-fau
+URL:https://www.espn.com/college-football/game/_/gameId/401862817/utsa-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862826@sports-teams-calendar
+DTSTART:20261115T001500Z
+DTEND:20261115T034500Z
+SUMMARY:FAU @ Tulsa (ESPN+)
+LOCATION:H. A. Chapman Stadium\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862826/fau-tulsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862826/fau-tulsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862833@sports-teams-calendar
+DTSTART:20261121T193000Z
+DTEND:20261121T230000Z
+SUMMARY:FAU vs South Florida (ESPN+)
+LOCATION:Flagler Credit Union Stadium\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862833/south-florida-fau
+URL:https://www.espn.com/college-football/game/_/gameId/401862833/south-flo
+ rida-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862837@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T213000Z
+SUMMARY:FAU @ East Carolina (ESPN+)
+LOCATION:Dowdy-Ficklen Stadium\, Greenville\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862837/fau-east-carolina
+URL:https://www.espn.com/college-football/game/_/gameId/401862837/fau-east-
+ carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874405@sports-teams-calendar
+DTSTART:20261218T160000Z
+DTEND:20261218T193000Z
+SUMMARY:FAU vs UConn (ESPNU / ESPN app)
+LOCATION:Flagler Credit Union Stadium\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football · Postseason · CURE Auto Insurance Boca Raton Bowl\nhttps:
+ //www.espn.com/college-football/game/_/gameId/401874405/uconn-fau
+URL:https://www.espn.com/college-football/game/_/gameId/401874405/uconn-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

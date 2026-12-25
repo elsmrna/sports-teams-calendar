@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baylor Bears football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856853@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:Baylor vs Iowa State (FS1 / Fox One)
+LOCATION:McLane Stadium\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856853/
+ iowa-state-baylor
+URL:https://www.espn.com/college-football/game/_/gameId/401856853/iowa-stat
+ e-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856858@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T033000Z
+SUMMARY:Baylor @ BYU (Fox / Fox One)
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856858/
+ baylor-byu
+URL:https://www.espn.com/college-football/game/_/gameId/401856858/baylor-by
+ u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856871@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Baylor vs Texas Tech (Fox / Fox One)
+LOCATION:McLane Stadium\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856871/
+ texas-tech-baylor
+URL:https://www.espn.com/college-football/game/_/gameId/401856871/texas-tec
+ h-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856874@sports-teams-calendar
+DTSTART:20261129T023000Z
+DTEND:20261129T060000Z
+SUMMARY:Baylor @ Houston (ESPN2 / ESPN app)
+LOCATION:TDECU Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 74/baylor-houston
+URL:https://www.espn.com/college-football/game/_/gameId/401856874/baylor-ho
+ uston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874431@sports-teams-calendar
+DTSTART:20270101T003000Z
+DTEND:20270101T040000Z
+SUMMARY:Baylor vs Missouri (ESPN / ESPN app)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Kinder's Texas Bowl\nhttps://www.espn.com/co
+ llege-football/game/_/gameId/401874431/baylor-missouri
+URL:https://www.espn.com/college-football/game/_/gameId/401874431/baylor-mi
+ ssouri
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

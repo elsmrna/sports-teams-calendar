@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:App State Mountaineers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869927@sports-teams-calendar
+DTSTART:20261107T193000Z
+DTEND:20261107T230000Z
+SUMMARY:App State vs Georgia St (ESPN+)
+LOCATION:Kidd Brewer Stadium\, Boone\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869927/georgia-st-app-state
+URL:https://www.espn.com/college-football/game/_/gameId/401869927/georgia-s
+ t-app-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869928@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T023000Z
+SUMMARY:App State @ Marshall (ESPN+)
+LOCATION:Joan C. Edwards Stadium\, Huntington\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869928/app-state-marshall
+URL:https://www.espn.com/college-football/game/_/gameId/401869928/app-state
+ -marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869929@sports-teams-calendar
+DTSTART:20261121T193000Z
+DTEND:20261121T230000Z
+SUMMARY:App State vs UL Monroe (ESPN+)
+LOCATION:Kidd Brewer Stadium\, Boone\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869929/ul-monroe-app-state
+URL:https://www.espn.com/college-football/game/_/gameId/401869929/ul-monroe
+ -app-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869930@sports-teams-calendar
+DTSTART:20261127T200000Z
+DTEND:20261127T233000Z
+SUMMARY:App State @ South Alabama (ESPN+)
+LOCATION:Hancock Whitney Stadium\, Mobile\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869930/app-state-south-alabam
+ a
+URL:https://www.espn.com/college-football/game/_/gameId/401869930/app-state
+ -south-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874407@sports-teams-calendar
+DTSTART:20261221T160000Z
+DTEND:20261221T193000Z
+SUMMARY:App State vs MTSU (ESPN / ESPN app)
+LOCATION:Brooks Stadium (SC)\, Conway\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Myrtle Beach Bowl\nhttps://www.espn.com/coll
+ ege-football/game/_/gameId/401874407/app-state-mtsu
+URL:https://www.espn.com/college-football/game/_/gameId/401874407/app-state
+ -mtsu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

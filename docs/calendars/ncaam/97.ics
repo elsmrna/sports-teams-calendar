@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louisville Cardinals men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918947@sports-teams-calendar
+DTSTART:20261103T020000Z
+DTEND:20261103T041500Z
+SUMMARY:Louisville vs Chattanooga (ACC Network / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918947/chattanooga-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918947/ch
+ attanooga-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918948@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T191500Z
+SUMMARY:Louisville vs Morehead St (ACC Network Extra / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918948/morehead-st-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918948/mo
+ rehead-st-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918949@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:Louisville @ Memphis (ESPN / ESPN app)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918949/louisville-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918949/lo
+ uisville-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918950@sports-teams-calendar
+DTSTART:20261120T010000Z
+DTEND:20261120T031500Z
+SUMMARY:Louisville vs Stetson (ACC Network / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918950/stetson-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918950/st
+ etson-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401915942@sports-teams-calendar
+DTSTART:20261125T013700Z
+DTEND:20261125T035200Z
+SUMMARY:Louisville vs Texas Tech (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401915942/texas-tech-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401915942/te
+ xas-tech-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920530@sports-teams-calendar
+DTSTART:20261127T020000Z
+DTEND:20261127T041500Z
+SUMMARY:Louisville vs St John's (ESPN2 / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401920530/louisville-st-johns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920530/lo
+ uisville-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920534@sports-teams-calendar
+DTSTART:20261128T020000Z
+DTEND:20261128T041500Z
+SUMMARY:Louisville vs Tennessee (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16 - Bracket Final\nhttps://www.esp
+ n.com/mens-college-basketball/game/_/gameId/401920534/tennessee-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920534/te
+ nnessee-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920536@sports-teams-calendar
+DTSTART:20261129T033000Z
+DTEND:20261129T054500Z
+SUMMARY:Louisville vs Creighton (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Players Era 16 - Championship\nhttps://www.espn
+ .com/mens-college-basketball/game/_/gameId/401920536/louisville-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920536/lo
+ uisville-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906870@sports-teams-calendar
+DTSTART:20261202T020000Z
+DTEND:20261202T041500Z
+SUMMARY:Louisville vs Texas (ESPN2 / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401906870/texas-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906870/te
+ xas-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918951@sports-teams-calendar
+DTSTART:20261205T170000Z
+DTEND:20261205T191500Z
+SUMMARY:Louisville vs Michigan (Peacock)
+LOCATION:Little Caesars Arena\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918951/lou
+ isville-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918951/lo
+ uisville-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918952@sports-teams-calendar
+DTSTART:20261212T210000Z
+DTEND:20261212T231500Z
+SUMMARY:Louisville @ Kentucky (ABC / ESPN app)
+LOCATION:Rupp Arena\, Lexington\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918952/louisville-kentucky
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918952/lo
+ uisville-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918953@sports-teams-calendar
+DTSTART:20261217T020000Z
+DTEND:20261217T041500Z
+SUMMARY:Louisville vs Long Island (ACC Network / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918953/long-island-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918953/lo
+ ng-island-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918954@sports-teams-calendar
+DTSTART:20261219T183000Z
+DTEND:20261219T204500Z
+SUMMARY:Louisville vs E Michigan (The CW)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918954/e-mi
+ chigan-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918954/e-
+ michigan-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918099@sports-teams-calendar
+DTSTART:20261231T010000Z
+DTEND:20261231T031500Z
+SUMMARY:Louisville @ Virginia Tech (The CW)
+LOCATION:Cassell Coliseum\, Blacksburg\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918099/loui
+ sville-virginia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918099/lo
+ uisville-virginia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918101@sports-teams-calendar
+DTSTART:20270102T230000Z
+DTEND:20270103T011500Z
+SUMMARY:Louisville vs Stanford (ACC Network / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918101/stanford-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918101/st
+ anford-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918112@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T041500Z
+SUMMARY:Louisville vs North Carolina
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18112/north-carolina-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918112/no
+ rth-carolina-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918119@sports-teams-calendar
+DTSTART:20270109T191500Z
+DTEND:20270109T213000Z
+SUMMARY:Louisville @ SMU (The CW)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401918119/loui
+ sville-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918119/lo
+ uisville-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918130@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Louisville vs California (ACC Network / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918130/california-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918130/ca
+ lifornia-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918141@sports-teams-calendar
+DTSTART:20270116T160000Z
+DTEND:20270116T181500Z
+SUMMARY:Louisville @ Syracuse (ESPN / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918141/louisville-syracuse
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918141/lo
+ uisville-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918142@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Louisville vs Miami
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18142/miami-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918142/mi
+ ami-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924645@sports-teams-calendar
+DTSTART:20270123T210000Z
+DTEND:20270123T231500Z
+SUMMARY:Louisville vs Baylor
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24645/louisville-baylor
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924645/lo
+ uisville-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918161@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Louisville @ Boston College (ACC Network / ESPN app)
+LOCATION:Conte Forum\, Chestnut Hill\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918161/louisville-boston-college
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918161/lo
+ uisville-boston-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918171@sports-teams-calendar
+DTSTART:20270130T170000Z
+DTEND:20270130T191500Z
+SUMMARY:Louisville @ Georgia Tech
+LOCATION:McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18171/louisville-georgia-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918171/lo
+ uisville-georgia-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918174@sports-teams-calendar
+DTSTART:20270203T020000Z
+DTEND:20270203T041500Z
+SUMMARY:Louisville vs Pitt
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18174/pitt-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918174/pi
+ tt-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918186@sports-teams-calendar
+DTSTART:20270206T200000Z
+DTEND:20270206T221500Z
+SUMMARY:Louisville vs Wake Forest (ACC Network / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401918186/wake-forest-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918186/wa
+ ke-forest-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918189@sports-teams-calendar
+DTSTART:20270208T230000Z
+DTEND:20270209T011500Z
+SUMMARY:Louisville @ North Carolina (ESPN / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918189/louisville-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918189/lo
+ uisville-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918199@sports-teams-calendar
+DTSTART:20270213T170000Z
+DTEND:20270213T191500Z
+SUMMARY:Louisville vs SMU
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18199/smu-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918199/sm
+ u-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918205@sports-teams-calendar
+DTSTART:20270216T000000Z
+DTEND:20270216T021500Z
+SUMMARY:Louisville @ Virginia (ESPN / ESPN app)
+LOCATION:John Paul Jones Arena\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918205/louisville-virginia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918205/lo
+ uisville-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918220@sports-teams-calendar
+DTSTART:20270221T210000Z
+DTEND:20270221T231500Z
+SUMMARY:Louisville @ Florida St
+LOCATION:Donald L. Tucker Center\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18220/louisville-florida-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918220/lo
+ uisville-florida-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918228@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Louisville vs Duke (ESPN / ESPN app)
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918228/duke-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918228/du
+ ke-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918240@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T021500Z
+SUMMARY:Louisville @ NC State
+LOCATION:Lenovo Center\, Raleigh\, NC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18240/louisville-nc-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918240/lo
+ uisville-nc-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918248@sports-teams-calendar
+DTSTART:20270306T170000Z
+DTEND:20270306T191500Z
+SUMMARY:Louisville vs Clemson
+LOCATION:KFC Yum! Center\, Louisville\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18248/clemson-louisville
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918248/cl
+ emson-louisville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

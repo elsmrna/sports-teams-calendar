@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Omaha Mavericks men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929394@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Omaha vs Mid Amr Chrstn (Midco Sports Plus)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Midco Sports Plus\n\nMen’s c
+ ollege basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gam
+ eId/401929394/mid-amr-chrstn-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929394/mi
+ d-amr-chrstn-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921739@sports-teams-calendar
+DTSTART:20261107T020000Z
+DTEND:20261107T041500Z
+SUMMARY:Omaha @ BYU (ESPN+)
+LOCATION:Marriott Center\, Provo\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921739/omaha
+ -byu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921739/om
+ aha-byu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929293@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T231500Z
+SUMMARY:Omaha @ Utah State (YouTube)
+LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401929293/oma
+ ha-utah-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929293/om
+ aha-utah-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929395@sports-teams-calendar
+DTSTART:20261111T010000Z
+DTEND:20261111T031500Z
+SUMMARY:Omaha vs York (NE) (Summit League Network / Midco Sports Plus)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401929395/york-ne-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929395/yo
+ rk-ne-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929040@sports-teams-calendar
+DTSTART:20261114T014500Z
+DTEND:20261114T040000Z
+SUMMARY:Omaha vs Lindenwood (Summit League Network / Midco Sports Plus)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401929040/lindenwood-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929040/li
+ ndenwood-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925012@sports-teams-calendar
+DTSTART:20261118T010000Z
+DTEND:20261118T031500Z
+SUMMARY:Omaha vs Lamar (Summit League Network / Midco Sports Plus)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401925012/lamar-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925012/la
+ mar-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911522@sports-teams-calendar
+DTSTART:20261126T010000Z
+DTEND:20261126T031500Z
+SUMMARY:Omaha vs UC Davis
+LOCATION:Resorts World Event Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nUC Davis broadcast: FloSports\n\nMen’s colleg
+ e basketball · Resorts World Classic\nhttps://www.espn.com/mens-college-b
+ asketball/game/_/gameId/401911522/omaha-uc-davis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911522/om
+ aha-uc-davis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917546@sports-teams-calendar
+DTSTART:20261127T033000Z
+DTEND:20261127T054500Z
+SUMMARY:Omaha vs Pacific (FloSports)
+LOCATION:Resorts World Event Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: FloSports\n\nMen’s college b
+ asketball · Resorts World Classic\nhttps://www.espn.com/mens-college-bask
+ etball/game/_/gameId/401917546/pacific-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917546/pa
+ cific-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926783@sports-teams-calendar
+DTSTART:20261128T033000Z
+DTEND:20261128T054500Z
+SUMMARY:Omaha vs Jax State
+LOCATION:Resorts World Event Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nJax State broadcast: FloSports\n\nMen’s colle
+ ge basketball · Resorts World Classic\nhttps://www.espn.com/mens-college-
+ basketball/game/_/gameId/401926783/omaha-jax-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926783/om
+ aha-jax-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929396@sports-teams-calendar
+DTSTART:20261202T010000Z
+DTEND:20261202T031500Z
+SUMMARY:Omaha vs Mount Marty (Summit League Network / Midco Sports Plus)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401929396/mount-marty-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929396/mo
+ unt-marty-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929041@sports-teams-calendar
+DTSTART:20261205T190000Z
+DTEND:20261205T211500Z
+SUMMARY:Omaha @ Lindenwood (ESPN+)
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nLindenwood broadcast: Summit L
+ eague Network\n\nMen’s college basketball\nhttps://www.espn.com/mens-col
+ lege-basketball/game/_/gameId/401929041/omaha-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929041/om
+ aha-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921135@sports-teams-calendar
+DTSTART:20261209T003000Z
+DTEND:20261209T024500Z
+SUMMARY:Omaha @ Texas Tech (ESPN+)
+LOCATION:United Supermarkets Arena\, Lubbock\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401921135/omaha
+ -texas-tech
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921135/om
+ aha-texas-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928798@sports-teams-calendar
+DTSTART:20261216T014500Z
+DTEND:20261216T040000Z
+SUMMARY:Omaha vs Sam Houston (Summit League Network / Midco Sports Plus)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401928798/sam-houston-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928798/sa
+ m-houston-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929397@sports-teams-calendar
+DTSTART:20261221T000000Z
+DTEND:20261221T021500Z
+SUMMARY:Omaha vs Kent State (YouTube)
+LOCATION:Don Haskins Center\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+  · Sun Bowl Invitational\nhttps://www.espn.com/mens-college-basketball/ga
+ me/_/gameId/401929397/kent-state-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929397/ke
+ nt-state-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401932058@sports-teams-calendar
+DTSTART:20261222T000000Z
+DTEND:20261222T021500Z
+SUMMARY:Omaha vs Howard (YouTube)
+LOCATION:Don Haskins Center\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+  · Sun Bowl Invitational - Consolation\nhttps://www.espn.com/mens-college
+ -basketball/game/_/gameId/401932058/omaha-howard
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401932058/om
+ aha-howard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909806@sports-teams-calendar
+DTSTART:20261230T010000Z
+DTEND:20261230T031500Z
+SUMMARY:Omaha @ Kansas St (ESPN+)
+LOCATION:Bramlage Coliseum\, Manhattan\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909806/omaha
+ -kansas-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909806/om
+ aha-kansas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929398@sports-teams-calendar
+DTSTART:20261231T190000Z
+DTEND:20261231T211500Z
+SUMMARY:Omaha vs Park U Gilbert (Summit League Network / Midco Sports Plus)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nOmaha broadcast: Summit League Network\, Midco 
+ Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401929398/park-u-gilbert-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929398/pa
+ rk-u-gilbert-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905697@sports-teams-calendar
+DTSTART:20270108T010000Z
+DTEND:20270108T031500Z
+SUMMARY:Omaha vs North Dakota
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05697/north-dakota-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905697/no
+ rth-dakota-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905701@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:Omaha vs N Dakota St
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05701/n-dakota-st-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905701/n-
+ dakota-st-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905710@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:Omaha @ St Thomas
+LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05710/omaha-st-thomas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905710/om
+ aha-st-thomas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905714@sports-teams-calendar
+DTSTART:20270122T010000Z
+DTEND:20270122T031500Z
+SUMMARY:Omaha @ Kansas City
+LOCATION:Swinney Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05714/omaha-kansas-city
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905714/om
+ aha-kansas-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905718@sports-teams-calendar
+DTSTART:20270124T010000Z
+DTEND:20270124T031500Z
+SUMMARY:Omaha @ Oral Roberts
+LOCATION:Mabee Center\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05718/omaha-oral-roberts
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905718/om
+ aha-oral-roberts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905719@sports-teams-calendar
+DTSTART:20270129T010000Z
+DTEND:20270129T031500Z
+SUMMARY:Omaha vs South Dakota
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05719/south-dakota-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905719/so
+ uth-dakota-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905724@sports-teams-calendar
+DTSTART:20270131T190000Z
+DTEND:20270131T211500Z
+SUMMARY:Omaha vs S Dakota St
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05724/s-dakota-st-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905724/s-
+ dakota-st-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905726@sports-teams-calendar
+DTSTART:20270205T010000Z
+DTEND:20270205T031500Z
+SUMMARY:Omaha @ N Dakota St
+LOCATION:Scheels Center\, Fargo\, ND
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05726/omaha-n-dakota-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905726/om
+ aha-n-dakota-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905729@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:Omaha @ North Dakota
+LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05729/omaha-north-dakota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905729/om
+ aha-north-dakota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905738@sports-teams-calendar
+DTSTART:20270214T010000Z
+DTEND:20270214T031500Z
+SUMMARY:Omaha vs St Thomas
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05738/st-thomas-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905738/st
+ -thomas-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905742@sports-teams-calendar
+DTSTART:20270219T010000Z
+DTEND:20270219T031500Z
+SUMMARY:Omaha vs Oral Roberts
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05742/oral-roberts-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905742/or
+ al-roberts-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905746@sports-teams-calendar
+DTSTART:20270221T190000Z
+DTEND:20270221T211500Z
+SUMMARY:Omaha vs Kansas City
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05746/kansas-city-omaha
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905746/ka
+ nsas-city-omaha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905748@sports-teams-calendar
+DTSTART:20270226T010000Z
+DTEND:20270226T031500Z
+SUMMARY:Omaha @ S Dakota St
+LOCATION:First Bank & Trust Arena\, Brookings\, SD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05748/omaha-s-dakota-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905748/om
+ aha-s-dakota-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401905750@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Omaha @ South Dakota
+LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 05750/omaha-south-dakota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905750/om
+ aha-south-dakota
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

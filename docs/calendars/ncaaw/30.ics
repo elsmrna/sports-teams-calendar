@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USC Trojans women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920491@sports-teams-calendar
+DTSTART:20261102T210000Z
+DTEND:20261102T231500Z
+SUMMARY:USC vs UNLV (CBS Sports Network)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nWomen’s colle
+ ge basketball · Hall of Fame Series - Las Vegas\nhttps://www.espn.com/wom
+ ens-college-basketball/game/_/gameId/401920491/usc-unlv
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920491/
+ usc-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927106@sports-teams-calendar
+DTSTART:20261109T010000Z
+DTEND:20261109T031500Z
+SUMMARY:USC vs Utah State (Big Ten Network / Fox One)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401927106/utah-state-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927106/
+ utah-state-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927107@sports-teams-calendar
+DTSTART:20261111T033000Z
+DTEND:20261111T054500Z
+SUMMARY:USC vs Charleston (Big Ten Network / Fox One)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401927107/charleston-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927107/
+ charleston-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918850@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:USC vs South Carolina (ABC / ESPN app)
+LOCATION:Bon Secours Wellness Arena\, Greenville\, SC
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nWomen
+ ’s college basketball · The Real SC\nhttps://www.espn.com/womens-colleg
+ e-basketball/game/_/gameId/401918850/usc-south-carolina
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918850/
+ usc-south-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918467@sports-teams-calendar
+DTSTART:20261121T040000Z
+DTEND:20261121T061500Z
+SUMMARY:USC vs Baylor (Big Ten Network / Fox One)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball · Bad Boy Mowers Series\nhttps://www.e
+ spn.com/womens-college-basketball/game/_/gameId/401918467/baylor-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918467/
+ baylor-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927108@sports-teams-calendar
+DTSTART:20261124T030000Z
+DTEND:20261124T051500Z
+SUMMARY:USC vs N Arizona (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927108/n-
+ arizona-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927108/
+ n-arizona-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921243@sports-teams-calendar
+DTSTART:20261127T183000Z
+DTEND:20261127T204500Z
+SUMMARY:USC vs Saint Joseph's (BDG Sports Live)
+LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nUSC broadcast: BDG Sports Live\n\nWomen’s col
+ lege basketball · Baha Mar Nassau Championship\nhttps://www.espn.com/wome
+ ns-college-basketball/game/_/gameId/401921243/saint-josephs-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921243/
+ saint-josephs-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401917934@sports-teams-calendar
+DTSTART:20261129T183000Z
+DTEND:20261129T204500Z
+SUMMARY:USC vs Iowa State (BDG Sports Live)
+LOCATION:Baha Mar Convention Center\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nUSC broadcast: BDG Sports Live\n\nWomen’s col
+ lege basketball · Baha Mar Nassau Championship\nhttps://www.espn.com/wome
+ ns-college-basketball/game/_/gameId/401917934/iowa-state-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917934/
+ iowa-state-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401921850@sports-teams-calendar
+DTSTART:20261205T230000Z
+DTEND:20261206T011500Z
+SUMMARY:USC @ Washington (NBCSN / Peacock)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nWome
+ n’s college basketball\nhttps://www.espn.com/womens-college-basketball/g
+ ame/_/gameId/401921850/usc-washington
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921850/
+ usc-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927109@sports-teams-calendar
+DTSTART:20261209T030000Z
+DTEND:20261209T051500Z
+SUMMARY:USC vs Grambling (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927109/gr
+ ambling-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927109/
+ grambling-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927110@sports-teams-calendar
+DTSTART:20261213T220000Z
+DTEND:20261214T001500Z
+SUMMARY:USC vs Youngstown St (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927110/yo
+ ungstown-st-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927110/
+ youngstown-st-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913732@sports-teams-calendar
+DTSTART:20261217T024500Z
+DTEND:20261217T050000Z
+SUMMARY:USC vs Miami (ION)
+LOCATION:Mortgage Matchup Center\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nWomen’s college basketball 
+ · Scripps Women's Basketball Showcase\nhttps://www.espn.com/womens-colleg
+ e-basketball/game/_/gameId/401913732/miami-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913732/
+ miami-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915937@sports-teams-calendar
+DTSTART:20261220T041200Z
+DTEND:20261220T062700Z
+SUMMARY:USC vs Notre Dame (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nWome
+ n’s college basketball · Players Era Showcase\nhttps://www.espn.com/wom
+ ens-college-basketball/game/_/gameId/401915937/usc-notre-dame
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915937/
+ usc-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915940@sports-teams-calendar
+DTSTART:20261221T030000Z
+DTEND:20261221T051500Z
+SUMMARY:USC vs Duke (ESPN / ESPN app)
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nWome
+ n’s college basketball · Players Era Showcase\nhttps://www.espn.com/wom
+ ens-college-basketball/game/_/gameId/401915940/duke-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915940/
+ duke-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922062@sports-teams-calendar
+DTSTART:20261229T200000Z
+DTEND:20261229T221500Z
+SUMMARY:USC @ Wisconsin (Peacock)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nWomen’s college basketba
+ ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922062
+ /usc-wisconsin
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922062/
+ usc-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922073@sports-teams-calendar
+DTSTART:20270102T220000Z
+DTEND:20270103T001500Z
+SUMMARY:USC vs Northwestern (B1G+)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401922073/no
+ rthwestern-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922073/
+ northwestern-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922076@sports-teams-calendar
+DTSTART:20270106T030000Z
+DTEND:20270106T051500Z
+SUMMARY:USC vs Nebraska (Big Ten Network / Fox One)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922076/nebraska-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922076/
+ nebraska-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922086@sports-teams-calendar
+DTSTART:20270109T010000Z
+DTEND:20270109T031500Z
+SUMMARY:USC @ Maryland (Peacock / NBCSN)
+LOCATION:XFINITY Center\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, NBCSN\n\nWomen’s college 
+ basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/4
+ 01922086/usc-maryland
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922086/
+ usc-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922093@sports-teams-calendar
+DTSTART:20270112T000000Z
+DTEND:20270112T021500Z
+SUMMARY:USC @ Rutgers (Big Ten Network / Fox One)
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922093/usc-rutgers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922093/
+ usc-rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922102@sports-teams-calendar
+DTSTART:20270116T030000Z
+DTEND:20270116T051500Z
+SUMMARY:USC vs Minnesota
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922102/minnesota-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922102/
+ minnesota-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922111@sports-teams-calendar
+DTSTART:20270118T210000Z
+DTEND:20270118T231500Z
+SUMMARY:USC vs Penn State (Big Ten Network / Fox One)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922111/penn-state-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922111/
+ penn-state-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922126@sports-teams-calendar
+DTSTART:20270124T170000Z
+DTEND:20270124T191500Z
+SUMMARY:USC @ Purdue
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401922126/usc-purdue
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922126/
+ usc-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922130@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:USC @ Indiana (Peacock / NBCSN)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, NBCSN\n\nWomen’s college 
+ basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/4
+ 01922130/usc-indiana
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922130/
+ usc-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922136@sports-teams-calendar
+DTSTART:20270130T223000Z
+DTEND:20270131T004500Z
+SUMMARY:USC vs Michigan (Fox / Fox One)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nWomen
+ ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
+ me/_/gameId/401922136/michigan-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922136/
+ michigan-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922143@sports-teams-calendar
+DTSTART:20270203T030000Z
+DTEND:20270203T051500Z
+SUMMARY:USC vs Illinois (Peacock / NBCSN)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, NBCSN\n\nWomen’s college 
+ basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/4
+ 01922143/illinois-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922143/
+ illinois-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922158@sports-teams-calendar
+DTSTART:20270208T010000Z
+DTEND:20270208T031500Z
+SUMMARY:USC @ UCLA (Fox / Fox One)
+LOCATION:Pauley Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nWomen
+ ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
+ me/_/gameId/401922158/usc-ucla
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922158/
+ usc-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922165@sports-teams-calendar
+DTSTART:20270212T000000Z
+DTEND:20270212T021500Z
+SUMMARY:USC @ Iowa (FS1 / Fox One)
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nWomen
+ ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
+ me/_/gameId/401922165/usc-iowa
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922165/
+ usc-iowa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922181@sports-teams-calendar
+DTSTART:20270219T030000Z
+DTEND:20270219T051500Z
+SUMMARY:USC vs Michigan St (Peacock / NBCSN)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, NBCSN\n\nWomen’s college 
+ basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/4
+ 01922181/michigan-st-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922181/
+ michigan-st-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922189@sports-teams-calendar
+DTSTART:20270221T210000Z
+DTEND:20270221T231500Z
+SUMMARY:USC vs Ohio State (NBC / Peacock)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nWomen
+ ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
+ me/_/gameId/401922189/ohio-state-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922189/
+ ohio-state-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922199@sports-teams-calendar
+DTSTART:20270226T023000Z
+DTEND:20270226T044500Z
+SUMMARY:USC vs UCLA (Peacock / NBCSN)
+LOCATION:Galen Center\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, NBCSN\n\nWomen’s college 
+ basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/4
+ 01922199/ucla-usc
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922199/
+ ucla-usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401922208@sports-teams-calendar
+DTSTART:20270228T210000Z
+DTEND:20270228T231500Z
+SUMMARY:USC @ Oregon (Big Ten Network / Fox One)
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401922208/usc-oregon
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922208/
+ usc-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

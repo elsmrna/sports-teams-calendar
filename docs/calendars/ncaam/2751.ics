@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wyoming Cowboys men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924920@sports-teams-calendar
+DTSTART:20261104T013000Z
+DTEND:20261104T034500Z
+SUMMARY:Wyoming vs Regis U (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924920/regis-u
+ -wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924920/re
+ gis-u-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922021@sports-teams-calendar
+DTSTART:20261107T013000Z
+DTEND:20261107T034500Z
+SUMMARY:Wyoming vs Idaho St (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401922021/idaho-s
+ t-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922021/id
+ aho-st-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401913101@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T021500Z
+SUMMARY:Wyoming @ North Carolina (ACC Network / ESPN app)
+LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401913101/wyoming-north-carolina
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913101/wy
+ oming-north-carolina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924921@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T221500Z
+SUMMARY:Wyoming @ Denver (ESPN+)
+LOCATION:Hamilton Gymnasium\, Denver\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401924921/wyomi
+ ng-denver
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924921/wy
+ oming-denver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924922@sports-teams-calendar
+DTSTART:20261118T013000Z
+DTEND:20261118T034500Z
+SUMMARY:Wyoming vs Sam Houston (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924922/sam-hou
+ ston-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924922/sa
+ m-houston-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921706@sports-teams-calendar
+DTSTART:20261122T190000Z
+DTEND:20261122T211500Z
+SUMMARY:Wyoming vs Duquesne
+LOCATION:Ocean Center\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nDuquesne broadcast: FloSports\n\nMen’s colleg
+ e basketball · Sunshine Slam\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401921706/wyoming-duquesne
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921706/wy
+ oming-duquesne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921707@sports-teams-calendar
+DTSTART:20261124T223000Z
+DTEND:20261125T004500Z
+SUMMARY:Wyoming vs Kent State (FloSports)
+LOCATION:Ocean Center\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nWyoming broadcast: FloSports\n\nMen’s college
+  basketball · Sunshine Slam\nhttps://www.espn.com/mens-college-basketball
+ /game/_/gameId/401921707/kent-state-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921707/ke
+ nt-state-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920722@sports-teams-calendar
+DTSTART:20261129T200000Z
+DTEND:20261129T221500Z
+SUMMARY:Wyoming vs E Washington (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920722/e-washi
+ ngton-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920722/e-
+ washington-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917955@sports-teams-calendar
+DTSTART:20261203T020000Z
+DTEND:20261203T041500Z
+SUMMARY:Wyoming vs Austin Peay (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401917955/austin-
+ peay-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917955/au
+ stin-peay-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917560@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261205T231500Z
+SUMMARY:Wyoming vs San Diego (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401917560/san-die
+ go-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917560/sa
+ n-diego-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924923@sports-teams-calendar
+DTSTART:20261212T010000Z
+DTEND:20261212T031500Z
+SUMMARY:Wyoming @ Colorado St (The CW)
+LOCATION:Moby Arena\, Fort Collins\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401924923/wyom
+ ing-colorado-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924923/wy
+ oming-colorado-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924924@sports-teams-calendar
+DTSTART:20261215T013000Z
+DTEND:20261215T034500Z
+SUMMARY:Wyoming vs Winthrop (MW+)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401924924/winthro
+ p-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924924/wi
+ nthrop-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917580@sports-teams-calendar
+DTSTART:20261220T010000Z
+DTEND:20261220T031500Z
+SUMMARY:Wyoming @ Portland (ESPN+)
+LOCATION:Chiles Center\, Portland\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917580/wyomi
+ ng-portland
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917580/wy
+ oming-portland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917588@sports-teams-calendar
+DTSTART:20261222T230000Z
+DTEND:20261223T011500Z
+SUMMARY:Wyoming @ LMU (ESPN+)
+LOCATION:Gersten Pavilion\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917588/wyomi
+ ng-lmu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917588/wy
+ oming-lmu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911438@sports-teams-calendar
+DTSTART:20270103T011500Z
+DTEND:20270103T033000Z
+SUMMARY:Wyoming vs Nevada (The CW)
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401911438/neva
+ da-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911438/ne
+ vada-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911538@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T041500Z
+SUMMARY:Wyoming @ UTEP (MW+)
+LOCATION:Don Haskins Center\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911538/wyoming
+ -utep
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911538/wy
+ oming-utep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911358@sports-teams-calendar
+DTSTART:20270109T213000Z
+DTEND:20270109T234500Z
+SUMMARY:Wyoming @ Grand Canyon (The CW)
+LOCATION:Global Credit Union Arena\, Phoenix\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401911358/wyom
+ ing-grand-canyon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911358/wy
+ oming-grand-canyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924907@sports-teams-calendar
+DTSTART:20270113T013000Z
+DTEND:20270113T034500Z
+SUMMARY:Wyoming vs UC Davis
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24907/uc-davis-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924907/uc
+ -davis-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911426@sports-teams-calendar
+DTSTART:20270117T045900Z
+DTEND:20270117T071400Z
+SUMMARY:Wyoming @ Hawai'i
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11426/wyoming-hawaii
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911426/wy
+ oming-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911541@sports-teams-calendar
+DTSTART:20270120T013000Z
+DTEND:20270120T034500Z
+SUMMARY:Wyoming vs UTEP
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11541/utep-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911541/ut
+ ep-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924887@sports-teams-calendar
+DTSTART:20270123T040000Z
+DTEND:20270123T061500Z
+SUMMARY:Wyoming @ Air Force
+LOCATION:Clune Arena\, Colorado Springs\, CO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24887/wyoming-air-force
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924887/wy
+ oming-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924918@sports-teams-calendar
+DTSTART:20270127T020000Z
+DTEND:20270127T041500Z
+SUMMARY:Wyoming vs UNLV
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24918/unlv-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924918/un
+ lv-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911406@sports-teams-calendar
+DTSTART:20270131T030000Z
+DTEND:20270131T051500Z
+SUMMARY:Wyoming vs Grand Canyon
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11406/grand-canyon-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911406/gr
+ and-canyon-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911446@sports-teams-calendar
+DTSTART:20270206T213000Z
+DTEND:20270206T234500Z
+SUMMARY:Wyoming @ Nevada
+LOCATION:Lawlor Events Center\, Reno\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11446/wyoming-nevada
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911446/wy
+ oming-nevada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924919@sports-teams-calendar
+DTSTART:20270211T040000Z
+DTEND:20270211T061500Z
+SUMMARY:Wyoming @ UNLV
+LOCATION:Thomas & Mack Center\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24919/wyoming-unlv
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924919/wy
+ oming-unlv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911432@sports-teams-calendar
+DTSTART:20270213T223000Z
+DTEND:20270214T004500Z
+SUMMARY:Wyoming vs Hawai'i
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11432/hawaii-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911432/ha
+ waii-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924904@sports-teams-calendar
+DTSTART:20270217T040000Z
+DTEND:20270217T061500Z
+SUMMARY:Wyoming vs New Mexico
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24904/new-mexico-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924904/ne
+ w-mexico-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911489@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Wyoming @ San José St
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401911489/wyoming-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911489/wy
+ oming-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924909@sports-teams-calendar
+DTSTART:20270224T020000Z
+DTEND:20270224T041500Z
+SUMMARY:Wyoming @ UC Davis
+LOCATION:University Credit Union Center\, Davis\, CA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24909/wyoming-uc-davis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924909/wy
+ oming-uc-davis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924893@sports-teams-calendar
+DTSTART:20270227T200000Z
+DTEND:20270227T221500Z
+SUMMARY:Wyoming vs Air Force
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24893/air-force-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924893/ai
+ r-force-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401924906@sports-teams-calendar
+DTSTART:20270303T030000Z
+DTEND:20270303T051500Z
+SUMMARY:Wyoming @ New Mexico
+LOCATION:The Pit\, Albuquerque\, NM
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 24906/wyoming-new-mexico
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924906/wy
+ oming-new-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911491@sports-teams-calendar
+DTSTART:20270306T040000Z
+DTEND:20270306T061500Z
+SUMMARY:Wyoming vs San José St
+LOCATION:Arena-Auditorium\, Laramie\, WY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11491/san-jose-st-wyoming
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911491/sa
+ n-jose-st-wyoming
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UCLA Bruins football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858512@sports-teams-calendar
+DTSTART:20261107T170000Z
+DTEND:20261107T203000Z
+SUMMARY:UCLA @ Minnesota (Fox / Fox One)
+LOCATION:Huntington Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858512/
+ ucla-minnesota
+URL:https://www.espn.com/college-football/game/_/gameId/401858512/ucla-minn
+ esota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858526@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T053000Z
+SUMMARY:UCLA vs Illinois (Fox / Fox One)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858526/
+ illinois-ucla
+URL:https://www.espn.com/college-football/game/_/gameId/401858526/illinois-
+ ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858528@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:UCLA @ Michigan (CBS / Paramount+)
+LOCATION:Michigan Stadium\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 28/ucla-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401858528/ucla-mich
+ igan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858543@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:UCLA vs USC (CBS / Paramount+)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 43/usc-ucla
+URL:https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869534@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T043000Z
+SUMMARY:UCLA vs Indiana (Fox / Fox One)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football · Big Ten Championship\nhttps://www.espn.com/college-football/
+ game/_/gameId/401869534/ucla-indiana
+URL:https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indi
+ ana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874396@sports-teams-calendar
+DTSTART:20261231T190000Z
+DTEND:20261231T223000Z
+SUMMARY:UCLA vs SMU (CBS / Paramount+)
+LOCATION:Sun Bowl\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football · Postseason · Old El Paso Sun Bowl\nhttps://www.espn.com/
+ college-football/game/_/gameId/401874396/smu-ucla
+URL:https://www.espn.com/college-football/game/_/gameId/401874396/smu-ucla
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

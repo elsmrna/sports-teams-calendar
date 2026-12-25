@@ -1,0 +1,471 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alabama State Hornets men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920806@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:Alabama St @ Texas A&M (SEC Network+ / ESPN app)
+LOCATION:Reed Arena\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401920806/alabama-st-texas-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920806/al
+ abama-st-texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925662@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:Alabama St vs GA Gwinnett
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25662/ga-gwinnett-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925662/ga
+ -gwinnett-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925663@sports-teams-calendar
+DTSTART:20261112T000000Z
+DTEND:20261112T021500Z
+SUMMARY:Alabama St vs OK Panhandle (SWAC TV)
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama St broadcast: SWAC TV\n\nMen’s colleg
+ e basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4
+ 01925663/ok-panhandle-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925663/ok
+ -panhandle-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911472@sports-teams-calendar
+DTSTART:20261116T020000Z
+DTEND:20261116T041500Z
+SUMMARY:Alabama St @ San José St (MW+)
+LOCATION:Provident Credit Union Event Center\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911472/alabama
+ -st-san-jose-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911472/al
+ abama-st-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911521@sports-teams-calendar
+DTSTART:20261118T020000Z
+DTEND:20261118T041500Z
+SUMMARY:Alabama St @ UC Davis (MW+)
+LOCATION:University Credit Union Center\, Davis\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911521/alabama
+ -st-uc-davis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911521/al
+ abama-st-uc-davis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925664@sports-teams-calendar
+DTSTART:20261121T030000Z
+DTEND:20261121T051500Z
+SUMMARY:Alabama St @ Fresno St (YouTube)
+LOCATION:Save Mart Center\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401925664/ala
+ bama-st-fresno-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925664/al
+ abama-st-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918057@sports-teams-calendar
+DTSTART:20261124T030000Z
+DTEND:20261124T051500Z
+SUMMARY:Alabama St @ California (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918057/alabama-st-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918057/al
+ abama-st-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925665@sports-teams-calendar
+DTSTART:20261129T220000Z
+DTEND:20261130T001500Z
+SUMMARY:Alabama St vs UA Monticello (SWAC TV / Hornets Sports Network)
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama St broadcast: SWAC TV\, Hornets Sports 
+ Network\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-b
+ asketball/game/_/gameId/401925665/ua-monticello-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925665/ua
+ -monticello-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906810@sports-teams-calendar
+DTSTART:20261208T020000Z
+DTEND:20261208T041500Z
+SUMMARY:Alabama St @ Oklahoma (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906810/alabama-st-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906810/al
+ abama-st-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919052@sports-teams-calendar
+DTSTART:20261209T010000Z
+DTEND:20261209T031500Z
+SUMMARY:Alabama St @ TCU (ESPN+)
+LOCATION:Schollmaier Arena\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919052/alaba
+ ma-st-tcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919052/al
+ abama-st-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920801@sports-teams-calendar
+DTSTART:20261213T210000Z
+DTEND:20261213T231500Z
+SUMMARY:Alabama St @ Auburn (SEC Network+ / ESPN app)
+LOCATION:Neville Arena\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401920801/alabama-st-auburn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920801/al
+ abama-st-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922256@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Alabama St @ West Florida (ESPN+)
+LOCATION:UWF Field House\, Pensacola\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922256/alaba
+ ma-st-west-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922256/al
+ abama-st-west-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911342@sports-teams-calendar
+DTSTART:20261219T013000Z
+DTEND:20261219T034500Z
+SUMMARY:Alabama St @ Air Force (MW+)
+LOCATION:Clune Arena\, Colorado Springs\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401911342/alabama
+ -st-air-force
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911342/al
+ abama-st-air-force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925666@sports-teams-calendar
+DTSTART:20261223T045900Z
+DTEND:20261223T071400Z
+SUMMARY:Alabama St @ Hawai'i (MW+)
+LOCATION:Stan Sheriff Center\, Honolulu\, HI
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401925666/alabama
+ -st-hawaii
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925666/al
+ abama-st-hawaii
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925667@sports-teams-calendar
+DTSTART:20261230T230000Z
+DTEND:20261231T011500Z
+SUMMARY:Alabama St vs Talladega (SWAC TV)
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama St broadcast: SWAC TV\n\nMen’s colleg
+ e basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4
+ 01925667/talladega-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925667/ta
+ lladega-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925668@sports-teams-calendar
+DTSTART:20270102T200000Z
+DTEND:20270102T221500Z
+SUMMARY:Alabama St vs Miss Valley St (Hornets Sports Network)
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama St broadcast: Hornets Sports Network\n\
+ nMen’s college basketball\nhttps://www.espn.com/mens-college-basketball/
+ game/_/gameId/401925668/miss-valley-st-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925668/mi
+ ss-valley-st-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925669@sports-teams-calendar
+DTSTART:20270105T000000Z
+DTEND:20270105T021500Z
+SUMMARY:Alabama St vs AR-Pine Bluff (Hornets Sports Network)
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nAlabama St broadcast: Hornets Sports Network\n\
+ nMen’s college basketball\nhttps://www.espn.com/mens-college-basketball/
+ game/_/gameId/401925669/ar-pine-bluff-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925669/ar
+ -pine-bluff-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925670@sports-teams-calendar
+DTSTART:20270109T203000Z
+DTEND:20270109T224500Z
+SUMMARY:Alabama St @ Jackson St
+LOCATION:Lee E. Williams Athletics and Assembly Center\, Jackson\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25670/alabama-st-jackson-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925670/al
+ abama-st-jackson-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401930157@sports-teams-calendar
+DTSTART:20270112T000000Z
+DTEND:20270112T021500Z
+SUMMARY:Alabama St @ Alcorn St
+LOCATION:Davey L. Whitney Complex\, Lorman\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 30157/alabama-st-alcorn-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401930157/al
+ abama-st-alcorn-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925647@sports-teams-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T231500Z
+SUMMARY:Alabama St @ Alabama A&M
+LOCATION:Event Center\, Huntsville\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25647/alabama-st-alabama-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925647/al
+ abama-st-alabama-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925671@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Alabama St vs Prairie View
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25671/prairie-view-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925671/pr
+ airie-view-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925672@sports-teams-calendar
+DTSTART:20270125T233000Z
+DTEND:20270126T014500Z
+SUMMARY:Alabama St vs Texas Southern
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25672/texas-southern-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925672/te
+ xas-southern-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925673@sports-teams-calendar
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Alabama St @ Bethune
+LOCATION:Moore Gymnasium (FL)\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925673/alabama-st-bethune
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925673/al
+ abama-st-bethune
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925674@sports-teams-calendar
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Alabama St @ Florida A&M
+LOCATION:Al Lawson Center\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925674/alabama-st-florida-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925674/al
+ abama-st-florida-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925675@sports-teams-calendar
+DTSTART:20270206T200000Z
+DTEND:20270206T221500Z
+SUMMARY:Alabama St vs Grambling
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25675/grambling-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925675/gr
+ ambling-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925676@sports-teams-calendar
+DTSTART:20270208T230000Z
+DTEND:20270209T011500Z
+SUMMARY:Alabama St vs Southern
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25676/southern-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925676/so
+ uthern-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925677@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Alabama St @ AR-Pine Bluff
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925677/alabama-st-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925677/al
+ abama-st-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925678@sports-teams-calendar
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Alabama St @ Miss Valley St
+LOCATION:R.W. Harrison HPER Complex\, Itta Bena\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925678/alabama-st-miss-valley-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925678/al
+ abama-st-miss-valley-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925656@sports-teams-calendar
+DTSTART:20270219T010000Z
+DTEND:20270219T031500Z
+SUMMARY:Alabama St vs Bethune
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25656/bethune-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925656/be
+ thune-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925657@sports-teams-calendar
+DTSTART:20270220T210000Z
+DTEND:20270220T231500Z
+SUMMARY:Alabama St vs Florida A&M
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25657/florida-am-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925657/fl
+ orida-am-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925658@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Alabama St vs Alabama A&M
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925658/alabama-am-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925658/al
+ abama-am-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925679@sports-teams-calendar
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Alabama St @ Southern
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925679/alabama-st-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925679/al
+ abama-st-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925680@sports-teams-calendar
+DTSTART:20270304T223000Z
+DTEND:20270305T004500Z
+SUMMARY:Alabama St @ Grambling
+LOCATION:Fredrick C. Hobdy Assembly Center\, Grambling\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25680/alabama-st-grambling
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925680/al
+ abama-st-grambling
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

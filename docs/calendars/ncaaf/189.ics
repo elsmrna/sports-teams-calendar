@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bowling Green Falcons football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866459@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T033000Z
+SUMMARY:Bowling Green vs Kent State (ESPNU / ESPN app)
+LOCATION:Doyt L. Perry Stadium\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 59/kent-state-bowling-green
+URL:https://www.espn.com/college-football/game/_/gameId/401866459/kent-stat
+ e-bowling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866468@sports-teams-calendar
+DTSTART:20261121T003000Z
+DTEND:20261121T040000Z
+SUMMARY:Bowling Green @ Toledo (ESPN2 / ESPN app)
+LOCATION:Glass Bowl\, Toledo\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 68/bowling-green-toledo
+URL:https://www.espn.com/college-football/game/_/gameId/401866468/bowling-g
+ reen-toledo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866475@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Bowling Green vs UMass (ESPN+)
+LOCATION:Doyt L. Perry Stadium\, Bowling Green\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401866475/umass-bowling-green
+URL:https://www.espn.com/college-football/game/_/gameId/401866475/umass-bow
+ ling-green
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

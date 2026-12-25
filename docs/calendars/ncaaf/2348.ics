@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louisiana Tech Bulldogs football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871098@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:Louisiana Tech @ Troy (ESPN+)
+LOCATION:Veterans Memorial Stadium (AL)\, Troy\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871098/louisiana-tech-troy
+URL:https://www.espn.com/college-football/game/_/gameId/401871098/louisiana
+ -tech-troy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871099@sports-teams-calendar
+DTSTART:20261114T220000Z
+DTEND:20261115T013000Z
+SUMMARY:Louisiana Tech vs Southern Miss (ESPN+)
+LOCATION:Joe Aillet Stadium\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871099/southern-miss-louisian
+ a-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401871099/southern-
+ miss-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869938@sports-teams-calendar
+DTSTART:20261122T000000Z
+DTEND:20261122T033000Z
+SUMMARY:Louisiana Tech vs Arkansas St (ESPN+)
+LOCATION:Joe Aillet Stadium\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401869938/arkansas-st-louisiana-
+ tech
+URL:https://www.espn.com/college-football/game/_/gameId/401869938/arkansas-
+ st-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869954@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Louisiana Tech @ GA Southern (ESPNU / ESPN app)
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018699
+ 54/louisiana-tech-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401869954/louisiana
+ -tech-ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869546@sports-teams-calendar
+DTSTART:20261205T000000Z
+DTEND:20261205T033000Z
+SUMMARY:Louisiana Tech @ GA Southern (ESPN / ESPN app)
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Sun Belt Championship\nhttps://www.espn.com/college-footba
+ ll/game/_/gameId/401869546/louisiana-tech-ga-southern
+URL:https://www.espn.com/college-football/game/_/gameId/401869546/louisiana
+ -tech-ga-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874433@sports-teams-calendar
+DTSTART:20270102T203000Z
+DTEND:20270103T000000Z
+SUMMARY:Louisiana Tech vs Memphis (ABC / ESPN app)
+LOCATION:Gerald J. Ford Stadium\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · Postseason · SERVPRO First Responder Bowl\nhttps://www.esp
+ n.com/college-football/game/_/gameId/401874433/memphis-louisiana-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401874433/memphis-l
+ ouisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

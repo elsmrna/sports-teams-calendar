@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Purdue Boilermakers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921704@sports-teams-calendar
+DTSTART:20261103T003000Z
+DTEND:20261103T024500Z
+SUMMARY:Purdue vs Gonzaga (TNT)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball · 
+ Hall of Fame Series - Las Vegas\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401921704/purdue-gonzaga
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921704/pu
+ rdue-gonzaga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926131@sports-teams-calendar
+DTSTART:20261106T233000Z
+DTEND:20261107T014500Z
+SUMMARY:Purdue vs Valparaiso (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926131/valparaiso-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926131/va
+ lparaiso-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926132@sports-teams-calendar
+DTSTART:20261110T013000Z
+DTEND:20261110T034500Z
+SUMMARY:Purdue vs Illinois St (FS1 / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401926132/illinois-st-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926132/il
+ linois-st-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926133@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:Purdue vs Ohio (B1G+)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401926133/ohio-p
+ urdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926133/oh
+ io-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920706@sports-teams-calendar
+DTSTART:20261117T233000Z
+DTEND:20261118T014500Z
+SUMMARY:Purdue vs Lipscomb (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401920706/lipscomb-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920706/li
+ pscomb-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926134@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Purdue vs Oakland (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926134/oakland-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926134/oa
+ kland-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909505@sports-teams-calendar
+DTSTART:20261124T230000Z
+DTEND:20261125T011500Z
+SUMMARY:Purdue vs DePaul (FS1 / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401909505/depaul-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909505/de
+ paul-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906807@sports-teams-calendar
+DTSTART:20261126T170000Z
+DTEND:20261126T191500Z
+SUMMARY:Purdue vs Oklahoma (Fox / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401906807/oklahoma-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906807/ok
+ lahoma-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921874@sports-teams-calendar
+DTSTART:20261202T000000Z
+DTEND:20261202T021500Z
+SUMMARY:Purdue vs Iowa (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921874/iow
+ a-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921874/io
+ wa-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909777@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T031500Z
+SUMMARY:Purdue @ Iowa State (ESPN / ESPN app)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401909777/purdue-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909777/pu
+ rdue-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921885@sports-teams-calendar
+DTSTART:20261209T020000Z
+DTEND:20261209T041500Z
+SUMMARY:Purdue @ Wisconsin (Peacock)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921885/pur
+ due-wisconsin
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921885/pu
+ rdue-wisconsin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906856@sports-teams-calendar
+DTSTART:20261212T010000Z
+DTEND:20261212T031500Z
+SUMMARY:Purdue vs Tennessee (Fox / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401906856/tennessee-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906856/te
+ nnessee-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909768@sports-teams-calendar
+DTSTART:20261219T223000Z
+DTEND:20261220T004500Z
+SUMMARY:Purdue vs Colorado (FS1 / Fox One)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Indy Classic\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401909768/colorado-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909768/co
+ lorado-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920347@sports-teams-calendar
+DTSTART:20261221T230000Z
+DTEND:20261222T011500Z
+SUMMARY:Purdue vs CA Baptist (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401920347/ca-baptist-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920347/ca
+ -baptist-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921892@sports-teams-calendar
+DTSTART:20261230T230000Z
+DTEND:20261231T011500Z
+SUMMARY:Purdue vs USC (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921892/usc-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921892/us
+ c-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921898@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T191500Z
+SUMMARY:Purdue vs Rutgers (Big Ten Network / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921898/rutgers-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921898/ru
+ tgers-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921900@sports-teams-calendar
+DTSTART:20270106T020000Z
+DTEND:20270106T041500Z
+SUMMARY:Purdue @ Illinois (Peacock)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921900/pur
+ due-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921900/pu
+ rdue-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921907@sports-teams-calendar
+DTSTART:20270109T010000Z
+DTEND:20270109T031500Z
+SUMMARY:Purdue @ Michigan (Fox / Fox One)
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921907/purdue-michigan
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921907/pu
+ rdue-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921915@sports-teams-calendar
+DTSTART:20270113T010000Z
+DTEND:20270113T031500Z
+SUMMARY:Purdue vs Ohio State (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921915/ohi
+ o-state-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921915/oh
+ io-state-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921925@sports-teams-calendar
+DTSTART:20270117T190000Z
+DTEND:20270117T211500Z
+SUMMARY:Purdue @ Minnesota (Big Ten Network / Fox One)
+LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
+ , MN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921925/purdue-minnesota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921925/pu
+ rdue-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921930@sports-teams-calendar
+DTSTART:20270120T233000Z
+DTEND:20270121T014500Z
+SUMMARY:Purdue @ Penn State (Big Ten Network / Fox One)
+LOCATION:Bryce Jordan Center\, University Park\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921930/purdue-penn-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921930/pu
+ rdue-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921936@sports-teams-calendar
+DTSTART:20270123T170000Z
+DTEND:20270123T191500Z
+SUMMARY:Purdue vs Maryland (FS1 / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921936/maryland-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921936/ma
+ ryland-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921942@sports-teams-calendar
+DTSTART:20270126T230000Z
+DTEND:20270127T011500Z
+SUMMARY:Purdue vs Nebraska (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921942/neb
+ raska-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921942/ne
+ braska-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921948@sports-teams-calendar
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Purdue @ Michigan St (Fox / Fox One)
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nStart 
+ time not set yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-
+ college-basketball/game/_/gameId/401921948/purdue-michigan-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921948/pu
+ rdue-michigan-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921954@sports-teams-calendar
+DTSTART:20270203T233000Z
+DTEND:20270204T014500Z
+SUMMARY:Purdue @ Rutgers (Big Ten Network / Fox One)
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921954/purdue-rutgers
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921954/pu
+ rdue-rutgers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921958@sports-teams-calendar
+DTSTART:20270206T170000Z
+DTEND:20270206T191500Z
+SUMMARY:Purdue vs Northwestern (FS1 / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921958/northwestern-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921958/no
+ rthwestern-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921969@sports-teams-calendar
+DTSTART:20270213T010000Z
+DTEND:20270213T031500Z
+SUMMARY:Purdue vs Illinois (Fox / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921969/illinois-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921969/il
+ linois-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921795@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Purdue @ Indiana (Peacock)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401921795/pur
+ due-indiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921795/pu
+ rdue-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921989@sports-teams-calendar
+DTSTART:20270221T180000Z
+DTEND:20270221T201500Z
+SUMMARY:Purdue vs UCLA (CBS / Paramount+)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401921989/ucla-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921989/uc
+ la-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921995@sports-teams-calendar
+DTSTART:20270225T033000Z
+DTEND:20270225T054500Z
+SUMMARY:Purdue @ Oregon (Big Ten Network / Fox One)
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401921995/purdue-oregon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921995/pu
+ rdue-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401922002@sports-teams-calendar
+DTSTART:20270228T013000Z
+DTEND:20270228T034500Z
+SUMMARY:Purdue @ Washington (Big Ten Network / Fox One)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401922002/purdue-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922002/pu
+ rdue-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921799@sports-teams-calendar
+DTSTART:20270306T010000Z
+DTEND:20270306T031500Z
+SUMMARY:Purdue vs Indiana (Fox / Fox One)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401921799/indiana-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921799/in
+ diana-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

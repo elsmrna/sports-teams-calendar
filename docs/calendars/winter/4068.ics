@@ -1,0 +1,483 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Perth Heat
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851255@sports-teams-calendar
+DTSTART:20261119T110000Z
+DTEND:20261119T140000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851255
+URL:https://www.milb.com/gameday/851255
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851253@sports-teams-calendar
+DTSTART:20261122T020000Z
+DTEND:20261122T050000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851253
+URL:https://www.milb.com/gameday/851253
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851271@sports-teams-calendar
+DTSTART:20261126T083000Z
+DTEND:20261126T113000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851271
+URL:https://www.milb.com/gameday/851271
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851272@sports-teams-calendar
+DTSTART:20261127T080000Z
+DTEND:20261127T110000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851272
+URL:https://www.milb.com/gameday/851272
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851270@sports-teams-calendar
+DTSTART:20261128T043000Z
+DTEND:20261128T073000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/
+ 851270
+URL:https://www.milb.com/gameday/851270
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851274@sports-teams-calendar
+DTSTART:20261128T080000Z
+DTEND:20261128T110000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League · Doubleheader\, game 2\nhttps://www.milb.com/gameday/
+ 851274
+URL:https://www.milb.com/gameday/851274
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851229@sports-teams-calendar
+DTSTART:20261203T080000Z
+DTEND:20261203T110000Z
+SUMMARY:Heat @ Blue Sox (MLB.TV)
+LOCATION:Blacktown International Sportspark\, Sydney
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851229
+URL:https://www.milb.com/gameday/851229
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851232@sports-teams-calendar
+DTSTART:20261204T080000Z
+DTEND:20261204T110000Z
+SUMMARY:Heat @ Blue Sox (MLB.TV)
+LOCATION:Blacktown International Sportspark\, Sydney
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851232
+URL:https://www.milb.com/gameday/851232
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851231@sports-teams-calendar
+DTSTART:20261205T070000Z
+DTEND:20261205T100000Z
+SUMMARY:Heat @ Blue Sox (MLB.TV)
+LOCATION:Blacktown International Sportspark\, Sydney
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851231
+URL:https://www.milb.com/gameday/851231
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851230@sports-teams-calendar
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Heat @ Blue Sox (MLB.TV)
+LOCATION:Blacktown International Sportspark\, Sydney
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851230
+URL:https://www.milb.com/gameday/851230
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851287@sports-teams-calendar
+DTSTART:20261210T083000Z
+DTEND:20261210T113000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851287
+URL:https://www.milb.com/gameday/851287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851286@sports-teams-calendar
+DTSTART:20261211T083000Z
+DTEND:20261211T113000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851286
+URL:https://www.milb.com/gameday/851286
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851285@sports-teams-calendar
+DTSTART:20261212T083000Z
+DTEND:20261212T113000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851285
+URL:https://www.milb.com/gameday/851285
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851284@sports-teams-calendar
+DTSTART:20261213T033000Z
+DTEND:20261213T063000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851284
+URL:https://www.milb.com/gameday/851284
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851252@sports-teams-calendar
+DTSTART:20261217T110000Z
+DTEND:20261217T140000Z
+SUMMARY:Heat vs Bandits (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851252
+URL:https://www.milb.com/gameday/851252
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851251@sports-teams-calendar
+DTSTART:20261218T110000Z
+DTEND:20261218T140000Z
+SUMMARY:Heat vs Bandits (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851251
+URL:https://www.milb.com/gameday/851251
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851249@sports-teams-calendar
+DTSTART:20261219T100000Z
+DTEND:20261219T130000Z
+SUMMARY:Heat vs Bandits (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851249
+URL:https://www.milb.com/gameday/851249
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851245@sports-teams-calendar
+DTSTART:20261220T040000Z
+DTEND:20261220T070000Z
+SUMMARY:Heat vs Bandits (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851245
+URL:https://www.milb.com/gameday/851245
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851248@sports-teams-calendar
+DTSTART:20261226T100000Z
+DTEND:20261226T130000Z
+SUMMARY:Heat vs Giants (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851248
+URL:https://www.milb.com/gameday/851248
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851247@sports-teams-calendar
+DTSTART:20261227T100000Z
+DTEND:20261227T130000Z
+SUMMARY:Heat vs Giants (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851247
+URL:https://www.milb.com/gameday/851247
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851246@sports-teams-calendar
+DTSTART:20261228T030000Z
+DTEND:20261228T060000Z
+SUMMARY:Heat vs Giants (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851246
+URL:https://www.milb.com/gameday/851246
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851279@sports-teams-calendar
+DTSTART:20261231T083000Z
+DTEND:20261231T113000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851279
+URL:https://www.milb.com/gameday/851279
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851280@sports-teams-calendar
+DTSTART:20270101T083000Z
+DTEND:20270101T113000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851280
+URL:https://www.milb.com/gameday/851280
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851278@sports-teams-calendar
+DTSTART:20270102T083000Z
+DTEND:20270102T113000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851278
+URL:https://www.milb.com/gameday/851278
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851281@sports-teams-calendar
+DTSTART:20270103T033000Z
+DTEND:20270103T063000Z
+SUMMARY:Heat @ Giants (MLB.TV)
+LOCATION:Dicolor Australia Stadium\, Adelaide
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851281
+URL:https://www.milb.com/gameday/851281
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851254@sports-teams-calendar
+DTSTART:20270106T110000Z
+DTEND:20270106T140000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851254
+URL:https://www.milb.com/gameday/851254
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851236@sports-teams-calendar
+DTSTART:20270107T110000Z
+DTEND:20270107T140000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851236
+URL:https://www.milb.com/gameday/851236
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851244@sports-teams-calendar
+DTSTART:20270108T110000Z
+DTEND:20270108T140000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851244
+URL:https://www.milb.com/gameday/851244
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851250@sports-teams-calendar
+DTSTART:20270109T080000Z
+DTEND:20270109T110000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/
+ 851250
+URL:https://www.milb.com/gameday/851250
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851243@sports-teams-calendar
+DTSTART:20270109T110000Z
+DTEND:20270109T140000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League · Doubleheader\, game 2\nhttps://www.milb.com/gameday/
+ 851243
+URL:https://www.milb.com/gameday/851243
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851242@sports-teams-calendar
+DTSTART:20270110T020000Z
+DTEND:20270110T050000Z
+SUMMARY:Heat vs Blue Sox (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851242
+URL:https://www.milb.com/gameday/851242
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851241@sports-teams-calendar
+DTSTART:20270114T110000Z
+DTEND:20270114T140000Z
+SUMMARY:Heat vs Giants (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851241
+URL:https://www.milb.com/gameday/851241
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851240@sports-teams-calendar
+DTSTART:20270115T110000Z
+DTEND:20270115T140000Z
+SUMMARY:Heat vs Giants (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851240
+URL:https://www.milb.com/gameday/851240
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851239@sports-teams-calendar
+DTSTART:20270116T100000Z
+DTEND:20270116T130000Z
+SUMMARY:Heat vs Giants (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851239
+URL:https://www.milb.com/gameday/851239
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851238@sports-teams-calendar
+DTSTART:20270117T030000Z
+DTEND:20270117T060000Z
+SUMMARY:Heat vs Giants (MLB.TV)
+LOCATION:NSR Hire Ballpark\, Perth
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851238
+URL:https://www.milb.com/gameday/851238
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851260@sports-teams-calendar
+DTSTART:20270121T083000Z
+DTEND:20270121T113000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851260
+URL:https://www.milb.com/gameday/851260
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851259@sports-teams-calendar
+DTSTART:20270122T080000Z
+DTEND:20270122T110000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League\nhttps://www.milb.com/gameday/851259
+URL:https://www.milb.com/gameday/851259
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851258@sports-teams-calendar
+DTSTART:20270123T043000Z
+DTEND:20270123T073000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/
+ 851258
+URL:https://www.milb.com/gameday/851258
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-851256@sports-teams-calendar
+DTSTART:20270123T080000Z
+DTEND:20270123T110000Z
+SUMMARY:Heat @ Bandits (MLB.TV)
+LOCATION:Viticon Stadium\, Newmarket
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Australi
+ an Baseball League · Doubleheader\, game 2\nhttps://www.milb.com/gameday/
+ 851256
+URL:https://www.milb.com/gameday/851256
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

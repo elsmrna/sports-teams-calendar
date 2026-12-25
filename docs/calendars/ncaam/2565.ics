@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SIU Edwardsville Cougars men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926141@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:SIUE vs Eureka (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926141/eurek
+ a-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926141/eu
+ reka-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926142@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T021500Z
+SUMMARY:SIUE vs Concordia Chi (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926142/conco
+ rdia-chi-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926142/co
+ ncordia-chi-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920703@sports-teams-calendar
+DTSTART:20261107T220000Z
+DTEND:20261108T001500Z
+SUMMARY:SIUE @ Lipscomb (ESPN+)
+LOCATION:Allen Arena\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920703/siue-
+ lipscomb
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920703/si
+ ue-lipscomb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921815@sports-teams-calendar
+DTSTART:20261110T010000Z
+DTEND:20261110T031500Z
+SUMMARY:SIUE @ Missouri (SEC Network+ / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921815/siue-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921815/si
+ ue-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909565@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T031500Z
+SUMMARY:SIUE @ Duke (The CW)
+LOCATION:Cameron Indoor Stadium\, Durham\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401909565/siue
+ -duke
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909565/si
+ ue-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926143@sports-teams-calendar
+DTSTART:20261118T010000Z
+DTEND:20261118T031500Z
+SUMMARY:SIUE @ North Dakota
+LOCATION:Betty Engelstad Sioux Center\, Grand Forks\, ND
+DESCRIPTION:WHERE TO WATCH\nNorth Dakota broadcast: Summit League Network\,
+  Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401926143/siue-north-dakota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926143/si
+ ue-north-dakota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926144@sports-teams-calendar
+DTSTART:20261120T000000Z
+DTEND:20261120T021500Z
+SUMMARY:SIUE vs North Park (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926144/north
+ -park-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926144/no
+ rth-park-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920916@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T021500Z
+SUMMARY:SIUE vs N Illinois (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920916/n-ill
+ inois-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920916/n-
+ illinois-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926145@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T231500Z
+SUMMARY:SIUE vs UTSA (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926145/utsa-
+ siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926145/ut
+ sa-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926146@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T021500Z
+SUMMARY:SIUE @ Indiana St (ESPN+)
+LOCATION:Hulman Center\, Terre Haute\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926146/siue-
+ indiana-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926146/si
+ ue-indiana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926147@sports-teams-calendar
+DTSTART:20261205T210000Z
+DTEND:20261205T231500Z
+SUMMARY:SIUE vs Denver (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926147/denve
+ r-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926147/de
+ nver-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926148@sports-teams-calendar
+DTSTART:20261210T000000Z
+DTEND:20261210T021500Z
+SUMMARY:SIUE vs North Dakota (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926148/north
+ -dakota-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926148/no
+ rth-dakota-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926149@sports-teams-calendar
+DTSTART:20261213T210000Z
+DTEND:20261213T231500Z
+SUMMARY:SIUE vs Missouri Bapt (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926149/misso
+ uri-bapt-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926149/mi
+ ssouri-bapt-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926150@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T021500Z
+SUMMARY:SIUE @ Valparaiso (ESPN+)
+LOCATION:Athletics-Recreation Center\, Valparaiso\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401926150/siue-
+ valparaiso
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926150/si
+ ue-valparaiso
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921016@sports-teams-calendar
+DTSTART:20261221T200000Z
+DTEND:20261221T221500Z
+SUMMARY:SIUE @ Kansas City
+LOCATION:Swinney Center\, Kansas City\, MO
+DESCRIPTION:WHERE TO WATCH\nKansas City broadcast: Summit League Network\, 
+ Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens
+ -college-basketball/game/_/gameId/401921016/siue-kansas-city
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921016/si
+ ue-kansas-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911563@sports-teams-calendar
+DTSTART:20261231T020000Z
+DTEND:20261231T041500Z
+SUMMARY:SIUE vs Lindenwood (ESPNU / ESPN app)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Holiday Hoops Classic\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401911563/lindenwood-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911563/li
+ ndenwood-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911689@sports-teams-calendar
+DTSTART:20270102T213000Z
+DTEND:20270102T234500Z
+SUMMARY:SIUE @ W Illinois (ESPN+)
+LOCATION:Western Hall\, Macomb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911689/siue-
+ w-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911689/si
+ ue-w-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911690@sports-teams-calendar
+DTSTART:20270109T213000Z
+DTEND:20270109T234500Z
+SUMMARY:SIUE @ Tennessee St (ESPN+)
+LOCATION:Gentry Center\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911690/siue-
+ tennessee-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911690/si
+ ue-tennessee-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911691@sports-teams-calendar
+DTSTART:20270115T013000Z
+DTEND:20270115T034500Z
+SUMMARY:SIUE vs UT Martin (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911691/ut-ma
+ rtin-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911691/ut
+ -martin-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911692@sports-teams-calendar
+DTSTART:20270116T213000Z
+DTEND:20270116T234500Z
+SUMMARY:SIUE vs SE Missouri (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911692/se-mi
+ ssouri-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911692/se
+ -missouri-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911693@sports-teams-calendar
+DTSTART:20270122T013000Z
+DTEND:20270122T034500Z
+SUMMARY:SIUE @ S Indiana
+LOCATION:Liberty Arena (IN)\, Evansville\, IN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11693/siue-s-indiana
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911693/si
+ ue-s-indiana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911581@sports-teams-calendar
+DTSTART:20270123T203000Z
+DTEND:20270123T224500Z
+SUMMARY:SIUE @ Morehead St (ESPN+)
+LOCATION:Ellis T. Johnson Arena\, Morehead\, KY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911581/siue-
+ morehead-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911581/si
+ ue-morehead-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911694@sports-teams-calendar
+DTSTART:20270129T020000Z
+DTEND:20270129T041500Z
+SUMMARY:SIUE @ UT Martin (ESPN+)
+LOCATION:Kathleen and Tom Elam Center\, Martin\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911694/siue-
+ ut-martin
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911694/si
+ ue-ut-martin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911695@sports-teams-calendar
+DTSTART:20270130T213000Z
+DTEND:20270130T234500Z
+SUMMARY:SIUE vs W Illinois (ESPN+)
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911695/w-ill
+ inois-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911695/w-
+ illinois-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911556@sports-teams-calendar
+DTSTART:20270206T213000Z
+DTEND:20270206T234500Z
+SUMMARY:SIUE @ E Illinois
+LOCATION:Groniger Arena\, Charleston\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11556/siue-e-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911556/si
+ ue-e-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911585@sports-teams-calendar
+DTSTART:20270212T013000Z
+DTEND:20270212T034500Z
+SUMMARY:SIUE vs Morehead St
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11585/morehead-st-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911585/mo
+ rehead-st-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911696@sports-teams-calendar
+DTSTART:20270213T213000Z
+DTEND:20270213T234500Z
+SUMMARY:SIUE @ SE Missouri
+LOCATION:Show Me Center\, Cape Girardeau\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11696/siue-se-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911696/si
+ ue-se-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911697@sports-teams-calendar
+DTSTART:20270218T013000Z
+DTEND:20270218T034500Z
+SUMMARY:SIUE vs Tennessee St
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11697/tennessee-st-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911697/te
+ nnessee-st-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911575@sports-teams-calendar
+DTSTART:20270220T213000Z
+DTEND:20270220T234500Z
+SUMMARY:SIUE @ Lindenwood
+LOCATION:Hyland Arena\, Saint Charles\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11575/siue-lindenwood
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911575/si
+ ue-lindenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911561@sports-teams-calendar
+DTSTART:20270226T013000Z
+DTEND:20270226T034500Z
+SUMMARY:SIUE vs E Illinois
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11561/e-illinois-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911561/e-
+ illinois-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911698@sports-teams-calendar
+DTSTART:20270227T213000Z
+DTEND:20270227T234500Z
+SUMMARY:SIUE vs S Indiana
+LOCATION:First Community Arena\, Edwardsville\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 11698/s-indiana-siue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911698/s-
+ indiana-siue
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Southern Miss Golden Eagles football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869964@sports-teams-calendar
+DTSTART:20261106T010000Z
+DTEND:20261106T043000Z
+SUMMARY:Southern Miss vs James Madison (ESPN2 / ESPN app)
+LOCATION:M. M. Roberts Stadium\, Hattiesburg\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018699
+ 64/james-madison-southern-miss
+URL:https://www.espn.com/college-football/game/_/gameId/401869964/james-mad
+ ison-southern-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871099@sports-teams-calendar
+DTSTART:20261114T220000Z
+DTEND:20261115T013000Z
+SUMMARY:Southern Miss @ Louisiana Tech (ESPN+)
+LOCATION:Joe Aillet Stadium\, Ruston\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871099/southern-miss-louisian
+ a-tech
+URL:https://www.espn.com/college-football/game/_/gameId/401871099/southern-
+ miss-louisiana-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871101@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261122T003000Z
+SUMMARY:Southern Miss vs South Alabama (ESPN+)
+LOCATION:M. M. Roberts Stadium\, Hattiesburg\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871101/south-alabama-southern
+ -miss
+URL:https://www.espn.com/college-football/game/_/gameId/401871101/south-ala
+ bama-southern-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401871103@sports-teams-calendar
+DTSTART:20261128T180000Z
+DTEND:20261128T213000Z
+SUMMARY:Southern Miss @ Old Dominion (ESPN+)
+LOCATION:S.B. Ballard Stadium\, Norfolk\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401871103/southern-miss-old-domi
+ nion
+URL:https://www.espn.com/college-football/game/_/gameId/401871103/southern-
+ miss-old-dominion
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

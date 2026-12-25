@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colorado Buffaloes football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856852@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Colorado @ Arizona St (ESPN2 / ESPN app)
+LOCATION:Mountain America Stadium\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 52/colorado-arizona-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856852/colorado-
+ arizona-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856860@sports-teams-calendar
+DTSTART:20261114T031500Z
+DTEND:20261114T064500Z
+SUMMARY:Colorado vs Houston (ESPN / ESPN app)
+LOCATION:Folsom Field\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185686
+ 0/houston-colorado
+URL:https://www.espn.com/college-football/game/_/gameId/401856860/houston-c
+ olorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856867@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Colorado @ Cincinnati (ESPN+)
+LOCATION:Nippert Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401856867/colorado-cincinnati
+URL:https://www.espn.com/college-football/game/_/gameId/401856867/colorado-
+ cincinnati
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856875@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Colorado vs UCF (TNT)
+LOCATION:Folsom Field\, Boulder\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401856875/ucf-colorado
+URL:https://www.espn.com/college-football/game/_/gameId/401856875/ucf-color
+ ado
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

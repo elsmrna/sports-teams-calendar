@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oklahoma Sooners men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906801@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Oklahoma vs East Texas A&M (SEC Network+ / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906801/east-texas-am-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906801/ea
+ st-texas-am-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906802@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:Oklahoma vs Miss Valley St (SEC Network+ / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906802/miss-valley-st-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906802/mi
+ ss-valley-st-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906803@sports-teams-calendar
+DTSTART:20261110T010000Z
+DTEND:20261110T031500Z
+SUMMARY:Oklahoma vs North Alabama (SEC Network+ / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906803/north-alabama-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906803/no
+ rth-alabama-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906804@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T031500Z
+SUMMARY:Oklahoma vs FDU (SEC Network+ / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906804/fdu-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906804/fd
+ u-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906805@sports-teams-calendar
+DTSTART:20261119T010000Z
+DTEND:20261119T031500Z
+SUMMARY:Oklahoma vs Campbell (SEC Network+ / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906805/campbell-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906805/ca
+ mpbell-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906806@sports-teams-calendar
+DTSTART:20261124T183000Z
+DTEND:20261124T204500Z
+SUMMARY:Oklahoma vs Pitt (FS2 / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: FS2\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401906806/oklahoma-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906806/ok
+ lahoma-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906807@sports-teams-calendar
+DTSTART:20261126T170000Z
+DTEND:20261126T191500Z
+SUMMARY:Oklahoma vs Purdue (Fox / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401906807/oklahoma-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906807/ok
+ lahoma-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906808@sports-teams-calendar
+DTSTART:20261202T020000Z
+DTEND:20261202T041500Z
+SUMMARY:Oklahoma vs Syracuse (ESPNU / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · SEC/ACC Men's Challenge\nhttps://www.espn.com/m
+ ens-college-basketball/game/_/gameId/401906808/syracuse-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906808/sy
+ racuse-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906809@sports-teams-calendar
+DTSTART:20261205T170000Z
+DTEND:20261205T191500Z
+SUMMARY:Oklahoma vs Arizona St (ESPNU / ESPN app)
+LOCATION:BOK Center\, Tulsa\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401906809/arizona-st-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906809/ar
+ izona-st-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906810@sports-teams-calendar
+DTSTART:20261208T020000Z
+DTEND:20261208T041500Z
+SUMMARY:Oklahoma vs Alabama St (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906810/alabama-st-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906810/al
+ abama-st-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906811@sports-teams-calendar
+DTSTART:20261212T193000Z
+DTEND:20261212T214500Z
+SUMMARY:Oklahoma vs Oklahoma St (ESPN2 / ESPN app)
+LOCATION:Paycom Center\, Oklahoma City\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401906811/oklahoma-st-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906811/ok
+ lahoma-st-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906812@sports-teams-calendar
+DTSTART:20261218T020000Z
+DTEND:20261218T041500Z
+SUMMARY:Oklahoma vs Jackson St (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401906812/jackson-st-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906812/ja
+ ckson-st-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906813@sports-teams-calendar
+DTSTART:20261223T013000Z
+DTEND:20261223T034500Z
+SUMMARY:Oklahoma @ SMU (ESPNU / ESPN app)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401906813/oklahoma-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906813/ok
+ lahoma-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906814@sports-teams-calendar
+DTSTART:20261229T010000Z
+DTEND:20261229T031500Z
+SUMMARY:Oklahoma vs UL Monroe (SEC Network+ / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401906814/ul-monroe-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906814/ul
+ -monroe-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902306@sports-teams-calendar
+DTSTART:20270102T170000Z
+DTEND:20270102T191500Z
+SUMMARY:Oklahoma vs Kentucky
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02306/kentucky-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902306/ke
+ ntucky-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902313@sports-teams-calendar
+DTSTART:20270107T020000Z
+DTEND:20270107T041500Z
+SUMMARY:Oklahoma @ Florida (ESPN2 / ESPN app)
+LOCATION:Tower Hill Arena\, Gainesville\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902313/oklahoma-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902313/ok
+ lahoma-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902323@sports-teams-calendar
+DTSTART:20270109T230000Z
+DTEND:20270110T011500Z
+SUMMARY:Oklahoma vs Mississippi St (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902323/mississippi-st-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902323/mi
+ ssissippi-st-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902328@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:Oklahoma @ Georgia (SEC Network / ESPN app)
+LOCATION:Stegeman Coliseum\, Athens\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902328/oklahoma-georgia
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902328/ok
+ lahoma-georgia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902342@sports-teams-calendar
+DTSTART:20270116T170000Z
+DTEND:20270116T191500Z
+SUMMARY:Oklahoma @ Texas
+LOCATION:Moody Center\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02342/oklahoma-texas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902342/ok
+ lahoma-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902347@sports-teams-calendar
+DTSTART:20270120T000000Z
+DTEND:20270120T021500Z
+SUMMARY:Oklahoma vs Missouri
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02347/missouri-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902347/mi
+ ssouri-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902350@sports-teams-calendar
+DTSTART:20270124T013000Z
+DTEND:20270124T034500Z
+SUMMARY:Oklahoma @ Alabama (SEC Network / ESPN app)
+LOCATION:Coleman Coliseum\, Tuscaloosa\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902350/oklahoma-alabama
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902350/ok
+ lahoma-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902367@sports-teams-calendar
+DTSTART:20270130T180000Z
+DTEND:20270130T201500Z
+SUMMARY:Oklahoma vs South Carolina (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902367/south-carolina-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902367/so
+ uth-carolina-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902376@sports-teams-calendar
+DTSTART:20270203T020000Z
+DTEND:20270203T041500Z
+SUMMARY:Oklahoma @ Texas A&M (SEC Network / ESPN app)
+LOCATION:Reed Arena\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902376/oklahoma-texas-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902376/ok
+ lahoma-texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902379@sports-teams-calendar
+DTSTART:20270206T203000Z
+DTEND:20270206T224500Z
+SUMMARY:Oklahoma @ Auburn (SEC Network / ESPN app)
+LOCATION:Neville Arena\, Auburn\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902379/oklahoma-auburn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902379/ok
+ lahoma-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902390@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Oklahoma vs Tennessee
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02390/tennessee-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902390/te
+ nnessee-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902393@sports-teams-calendar
+DTSTART:20270213T180000Z
+DTEND:20270213T201500Z
+SUMMARY:Oklahoma vs LSU (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902393/lsu-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902393/ls
+ u-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902404@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Oklahoma @ Missouri (SEC Network / ESPN app)
+LOCATION:Mizzou Arena\, Columbia\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902404/oklahoma-missouri
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902404/ok
+ lahoma-missouri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902409@sports-teams-calendar
+DTSTART:20270221T013000Z
+DTEND:20270221T034500Z
+SUMMARY:Oklahoma vs Texas (ESPN / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401902409/texas-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902409/te
+ xas-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902418@sports-teams-calendar
+DTSTART:20270225T020000Z
+DTEND:20270225T041500Z
+SUMMARY:Oklahoma vs Georgia (SEC Network / ESPN app)
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902418/georgia-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902418/ge
+ orgia-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902428@sports-teams-calendar
+DTSTART:20270227T203000Z
+DTEND:20270227T224500Z
+SUMMARY:Oklahoma @ Ole Miss (SEC Network / ESPN app)
+LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401902428/oklahoma-ole-miss
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902428/ok
+ lahoma-ole-miss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902432@sports-teams-calendar
+DTSTART:20270304T020000Z
+DTEND:20270304T041500Z
+SUMMARY:Oklahoma vs Vanderbilt
+LOCATION:Lloyd Noble Center\, Norman\, OK
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02432/vanderbilt-oklahoma
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902432/va
+ nderbilt-oklahoma
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401902439@sports-teams-calendar
+DTSTART:20270306T170000Z
+DTEND:20270306T191500Z
+SUMMARY:Oklahoma @ Arkansas
+LOCATION:Bud Walton Arena\, Fayetteville\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 02439/oklahoma-arkansas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401902439/ok
+ lahoma-arkansas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

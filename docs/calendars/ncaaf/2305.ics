@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kansas Jayhawks football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856850@sports-teams-calendar
+DTSTART:20261107T204500Z
+DTEND:20261108T001500Z
+SUMMARY:Kansas vs UCF (ESPN2 / ESPN app)
+LOCATION:David Booth Kansas Memorial Stadium\, Lawrence\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 50/ucf-kansas
+URL:https://www.espn.com/college-football/game/_/gameId/401856850/ucf-kansa
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856861@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Kansas @ West Virginia (ESPN2 / ESPN app)
+LOCATION:Milan Puskar Stadium\, Morgantown\, WV
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 61/kansas-west-virginia
+URL:https://www.espn.com/college-football/game/_/gameId/401856861/kansas-we
+ st-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856866@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Kansas vs BYU (ABC / ESPN app)
+LOCATION:David Booth Kansas Memorial Stadium\, Lawrence\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856866
+ /byu-kansas
+URL:https://www.espn.com/college-football/game/_/gameId/401856866/byu-kansa
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856877@sports-teams-calendar
+DTSTART:20261128T231500Z
+DTEND:20261129T024500Z
+SUMMARY:Kansas @ Oklahoma St (ESPN2 / ESPN app)
+LOCATION:Boone Pickens Stadium\, Stillwater\, OK
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 77/kansas-oklahoma-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856877/kansas-ok
+ lahoma-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

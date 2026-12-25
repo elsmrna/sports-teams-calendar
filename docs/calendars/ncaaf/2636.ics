@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UTSA Roadrunners football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862817@sports-teams-calendar
+DTSTART:20261106T003000Z
+DTEND:20261106T040000Z
+SUMMARY:UTSA @ FAU (ESPN / ESPN app)
+LOCATION:Flagler Credit Union Stadium\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186281
+ 7/utsa-fau
+URL:https://www.espn.com/college-football/game/_/gameId/401862817/utsa-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862827@sports-teams-calendar
+DTSTART:20261115T020000Z
+DTEND:20261115T053000Z
+SUMMARY:UTSA vs North Texas (ESPNU / ESPN app)
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 27/north-texas-utsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862827/north-tex
+ as-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862836@sports-teams-calendar
+DTSTART:20261122T010000Z
+DTEND:20261122T043000Z
+SUMMARY:UTSA @ UAB (ESPNU / ESPN app)
+LOCATION:Protective Stadium\, Birmingham\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 36/utsa-uab
+URL:https://www.espn.com/college-football/game/_/gameId/401862836/utsa-uab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862840@sports-teams-calendar
+DTSTART:20261127T170000Z
+DTEND:20261127T203000Z
+SUMMARY:UTSA vs Tulsa (ESPN / ESPN app)
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186284
+ 0/tulsa-utsa
+URL:https://www.espn.com/college-football/game/_/gameId/401862840/tulsa-uts
+ a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869532@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T043000Z
+SUMMARY:UTSA vs North Texas (ABC / ESPN app)
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football · American Championship\nhttps://www.espn.com/college-footbal
+ l/game/_/gameId/401869532/north-texas-utsa
+URL:https://www.espn.com/college-football/game/_/gameId/401869532/north-tex
+ as-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874413@sports-teams-calendar
+DTSTART:20261223T223000Z
+DTEND:20261224T020000Z
+SUMMARY:UTSA vs Air Force (ESPN / ESPN app)
+LOCATION:Amon G. Carter Stadium\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Lockheed Martin Armed Forces Bowl\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401874413/utsa-air-force
+URL:https://www.espn.com/college-football/game/_/gameId/401874413/utsa-air-
+ force
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

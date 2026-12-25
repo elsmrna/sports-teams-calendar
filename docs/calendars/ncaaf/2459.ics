@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northern Illinois Huskies football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864534@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:N Illinois @ San José St (MW+)
+LOCATION:CEFCU Stadium\, San Jose\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864534/n-illinois-san-jose-st
+URL:https://www.espn.com/college-football/game/_/gameId/401864534/n-illinoi
+ s-san-jose-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864536@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:N Illinois vs Nevada (MW+)
+LOCATION:Huskie Stadium\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864536/nevada-n-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401864536/nevada-n-
+ illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864543@sports-teams-calendar
+DTSTART:20261121T210000Z
+DTEND:20261122T003000Z
+SUMMARY:N Illinois @ N Dakota St (The CW)
+LOCATION:Fargodome\, Fargo\, ND
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864543/n-illinois-n-dakota-s
+ t
+URL:https://www.espn.com/college-football/game/_/gameId/401864543/n-illinoi
+ s-n-dakota-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864550@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:N Illinois vs UTEP (MW+)
+LOCATION:Huskie Stadium\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864550/utep-n-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401864550/utep-n-il
+ linois
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Southern Jaguars men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918967@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:Southern @ SMU (ACC Network Extra / ESPN app)
+LOCATION:Moody Coliseum (Dallas)\, Dallas\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918967/southern-smu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918967/so
+ uthern-smu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401919048@sports-teams-calendar
+DTSTART:20261107T010000Z
+DTEND:20261107T031500Z
+SUMMARY:Southern @ TCU (ESPN+)
+LOCATION:Schollmaier Arena\, Fort Worth\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401919048/south
+ ern-tcu
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919048/so
+ uthern-tcu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927362@sports-teams-calendar
+DTSTART:20261108T200000Z
+DTEND:20261108T221500Z
+SUMMARY:Southern @ Drake (ESPN+)
+LOCATION:Knapp Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927362/south
+ ern-drake
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927362/so
+ uthern-drake
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909773@sports-teams-calendar
+DTSTART:20261111T010000Z
+DTEND:20261111T031500Z
+SUMMARY:Southern @ Iowa State (ESPN+)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909773/south
+ ern-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909773/so
+ uthern-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401916306@sports-teams-calendar
+DTSTART:20261113T010000Z
+DTEND:20261113T031500Z
+SUMMARY:Southern @ Minnesota (B1G+)
+LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
+ , MN
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401916306/southe
+ rn-minnesota
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916306/so
+ uthern-minnesota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928360@sports-teams-calendar
+DTSTART:20261117T170000Z
+DTEND:20261117T191500Z
+SUMMARY:Southern vs LA Christian
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 28360/la-christian-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928360/la
+ -christian-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926065@sports-teams-calendar
+DTSTART:20261125T220000Z
+DTEND:20261126T001500Z
+SUMMARY:Southern @ Nebraska (Big Ten Network / Fox One)
+LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926065/southern-nebraska
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926065/so
+ uthern-nebraska
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921827@sports-teams-calendar
+DTSTART:20261127T190000Z
+DTEND:20261127T211500Z
+SUMMARY:Southern @ Vanderbilt (SEC Network+ / ESPN app)
+LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401921827/southern-vanderbilt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921827/so
+ uthern-vanderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928361@sports-teams-calendar
+DTSTART:20261201T170000Z
+DTEND:20261201T191500Z
+SUMMARY:Southern vs Champ Chrstn
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 28361/champ-chrstn-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928361/ch
+ amp-chrstn-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928362@sports-teams-calendar
+DTSTART:20261205T193500Z
+DTEND:20261205T215000Z
+SUMMARY:Southern @ Fresno St (USA Network)
+LOCATION:Save Mart Center\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401928362
+ /southern-fresno-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928362/so
+ uthern-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926075@sports-teams-calendar
+DTSTART:20261217T033000Z
+DTEND:20261217T054500Z
+SUMMARY:Southern @ Oregon (Big Ten Network / Fox One)
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401926075/southern-oregon
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926075/so
+ uthern-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917578@sports-teams-calendar
+DTSTART:20261219T040000Z
+DTEND:20261219T061500Z
+SUMMARY:Southern @ Pacific (ESPN+)
+LOCATION:Alex G. Spanos Center\, Stockton\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917578/south
+ ern-pacific
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917578/so
+ uthern-pacific
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918062@sports-teams-calendar
+DTSTART:20261220T200000Z
+DTEND:20261220T221500Z
+SUMMARY:Southern @ California (ACC Network Extra / ESPN app)
+LOCATION:Haas Pavilion\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
+ N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401918062/southern-california
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918062/so
+ uthern-california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928363@sports-teams-calendar
+DTSTART:20261228T200000Z
+DTEND:20261228T221500Z
+SUMMARY:Southern vs Southern NO (SWAC TV)
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nSouthern broadcast: SWAC TV\n\nMen’s college 
+ basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401
+ 928363/southern-no-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928363/so
+ uthern-no-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928364@sports-teams-calendar
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Southern @ Texas Southern
+LOCATION:H&PE Arena\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928364/southern-texas-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928364/so
+ uthern-texas-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926123@sports-teams-calendar
+DTSTART:20270105T010000Z
+DTEND:20270105T031500Z
+SUMMARY:Southern @ Prairie View (ESPNU / ESPN app)
+LOCATION:William J. Nicks Building\, Prairie View\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401926123/southern-prairie-view
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926123/so
+ uthern-prairie-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928365@sports-teams-calendar
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Southern vs Florida A&M
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928365/florida-am-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928365/fl
+ orida-am-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925721@sports-teams-calendar
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Southern vs Bethune
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925721/bethune-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925721/be
+ thune-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928366@sports-teams-calendar
+DTSTART:20270116T233000Z
+DTEND:20270117T014500Z
+SUMMARY:Southern vs Grambling
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 28366/grambling-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928366/gr
+ ambling-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928367@sports-teams-calendar
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Southern @ AR-Pine Bluff
+LOCATION:H.O. Clemmons Arena\, Pine Bluff\, AR
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928367/southern-ar-pine-bluff
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928367/so
+ uthern-ar-pine-bluff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925745@sports-teams-calendar
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Southern @ Miss Valley St
+LOCATION:R.W. Harrison HPER Complex\, Itta Bena\, MS
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925745/southern-miss-valley-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925745/so
+ uthern-miss-valley-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925694@sports-teams-calendar
+DTSTART:20270130T200000Z
+DTEND:20270130T221500Z
+SUMMARY:Southern vs Alcorn St
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25694/alcorn-st-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925694/al
+ corn-st-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401921050@sports-teams-calendar
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Southern vs Jackson St
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401921050/jackson-st-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921050/ja
+ ckson-st-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925652@sports-teams-calendar
+DTSTART:20270206T210000Z
+DTEND:20270206T231500Z
+SUMMARY:Southern @ Alabama A&M
+LOCATION:Event Center\, Huntsville\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25652/southern-alabama-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925652/so
+ uthern-alabama-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925676@sports-teams-calendar
+DTSTART:20270208T230000Z
+DTEND:20270209T011500Z
+SUMMARY:Southern @ Alabama St
+LOCATION:Dunn-Oliver Acadome\, Montgomery\, AL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 25676/southern-alabama-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925676/so
+ uthern-alabama-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401926127@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Southern vs Prairie View
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401926127/prairie-view-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926127/pr
+ airie-view-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928368@sports-teams-calendar
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Southern vs Texas Southern
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928368/texas-southern-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928368/te
+ xas-southern-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928369@sports-teams-calendar
+DTSTART:20270220T223000Z
+DTEND:20270221T004500Z
+SUMMARY:Southern @ Grambling
+LOCATION:Fredrick C. Hobdy Assembly Center\, Grambling\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 28369/southern-grambling
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928369/so
+ uthern-grambling
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401928370@sports-teams-calendar
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Southern @ Florida A&M
+LOCATION:Al Lawson Center\, Tallahassee\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401928370/southern-florida-am
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928370/so
+ uthern-florida-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925727@sports-teams-calendar
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Southern @ Bethune
+LOCATION:Moore Gymnasium (FL)\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925727/southern-bethune
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925727/so
+ uthern-bethune
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925679@sports-teams-calendar
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Southern vs Alabama St
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925679/alabama-st-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925679/al
+ abama-st-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401925660@sports-teams-calendar
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Southern vs Alabama A&M
+LOCATION:F.G. Clark Activity Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
+ ketball/game/_/gameId/401925660/alabama-am-southern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925660/al
+ abama-am-southern
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

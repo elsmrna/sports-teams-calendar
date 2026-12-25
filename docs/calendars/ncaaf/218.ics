@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Temple Owls football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862820@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Temple @ Navy (CBS Sports Network)
+LOCATION:Navy-Marine Corps Memorial Stadium\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401862820/temple-na
+ vy
+URL:https://www.espn.com/college-football/game/_/gameId/401862820/temple-na
+ vy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862829@sports-teams-calendar
+DTSTART:20261114T180000Z
+DTEND:20261114T213000Z
+SUMMARY:Temple vs UAB (ESPN+)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862829/uab-temple
+URL:https://www.espn.com/college-football/game/_/gameId/401862829/uab-templ
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862830@sports-teams-calendar
+DTSTART:20261120T003000Z
+DTEND:20261120T040000Z
+SUMMARY:Temple vs Rice (ESPN / ESPN app)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186283
+ 0/rice-temple
+URL:https://www.espn.com/college-football/game/_/gameId/401862830/rice-temp
+ le
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862838@sports-teams-calendar
+DTSTART:20261127T203000Z
+DTEND:20261128T000000Z
+SUMMARY:Temple @ Memphis (ESPN / ESPN app)
+LOCATION:Simmons Bank Liberty Stadium\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186283
+ 8/temple-memphis
+URL:https://www.espn.com/college-football/game/_/gameId/401862838/temple-me
+ mphis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

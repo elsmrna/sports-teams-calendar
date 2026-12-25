@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Indiana Hoosiers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858518@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Indiana vs USC (CBS / Paramount+)
+LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
+ 18/usc-indiana
+URL:https://www.espn.com/college-football/game/_/gameId/401858518/usc-india
+ na
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858535@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Indiana @ Washington (Peacock)
+LOCATION:Husky Stadium\, Seattle\, WA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nCollege football\nhttps://
+ www.espn.com/college-football/game/_/gameId/401858535/indiana-washington
+URL:https://www.espn.com/college-football/game/_/gameId/401858535/indiana-w
+ ashington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858538@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T033000Z
+SUMMARY:Indiana vs Purdue (FS1 / Fox One)
+LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858538/
+ purdue-indiana
+URL:https://www.espn.com/college-football/game/_/gameId/401858538/purdue-in
+ diana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401869534@sports-teams-calendar
+DTSTART:20261206T010000Z
+DTEND:20261206T043000Z
+SUMMARY:Indiana vs UCLA (Fox / Fox One)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football · Big Ten Championship\nhttps://www.espn.com/college-football/
+ game/_/gameId/401869534/ucla-indiana
+URL:https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indi
+ ana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874295@sports-teams-calendar
+DTSTART:20261219T010000Z
+DTEND:20261219T043000Z
+SUMMARY:Indiana @ BYU (ESPN / ESPN app)
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · College Football Playoff First Round Game\nh
+ ttps://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu
+URL:https://www.espn.com/college-football/game/_/gameId/401874295/indiana-b
+ yu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

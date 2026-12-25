@@ -1,0 +1,460 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Memphis Tigers men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909771@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:Memphis vs Iowa State (FS1 / Fox One)
+LOCATION:Sanford Pentagon\, Sioux Falls\, SD
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401909771/memphis-iowa-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909771/me
+ mphis-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918986@sports-teams-calendar
+DTSTART:20261107T200000Z
+DTEND:20261107T221500Z
+SUMMARY:Memphis vs VCU (ESPN+)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918986/vcu-m
+ emphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918986/vc
+ u-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918987@sports-teams-calendar
+DTSTART:20261111T001500Z
+DTEND:20261111T023000Z
+SUMMARY:Memphis @ Vanderbilt (SEC Network+ / ESPN app)
+LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401918987/memphis-vanderbilt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918987/me
+ mphis-vanderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918949@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:Memphis vs Louisville (ESPN / ESPN app)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401918949/louisville-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918949/lo
+ uisville-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918988@sports-teams-calendar
+DTSTART:20261122T190000Z
+DTEND:20261122T211500Z
+SUMMARY:Memphis vs Evansville (ESPN+)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918988/evans
+ ville-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918988/ev
+ ansville-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917182@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T021500Z
+SUMMARY:Memphis vs Penn State (ESPN2 / ESPN app)
+LOCATION:Imperial Arena\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · Battle 4 Atlantis - Championship Bracket\nhttps
+ ://www.espn.com/mens-college-basketball/game/_/gameId/401917182/memphis-pe
+ nn-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917182/me
+ mphis-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929288@sports-teams-calendar
+DTSTART:20261127T183000Z
+DTEND:20261127T204500Z
+SUMMARY:Memphis vs Wake Forest (ACC Network / ESPN app)
+LOCATION:Imperial Arena\, Nassau\, Bahamas
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nMen’s college basketball · Battle 4 Atlantis - Championship Bracket\
+ nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401929288/memp
+ his-wake-forest
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929288/me
+ mphis-wake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911189@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T201500Z
+SUMMARY:Memphis vs Dayton (ESPN / ESPN app)
+LOCATION:Nationwide Arena\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball · A10/American Showcase\nhttps://www.espn.com/men
+ s-college-basketball/game/_/gameId/401911189/memphis-dayton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911189/me
+ mphis-dayton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918989@sports-teams-calendar
+DTSTART:20261202T170000Z
+DTEND:20261202T191500Z
+SUMMARY:Memphis vs Jackson St (ESPN+)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918989/jacks
+ on-st-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918989/ja
+ ckson-st-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909754@sports-teams-calendar
+DTSTART:20261205T170000Z
+DTEND:20261205T191500Z
+SUMMARY:Memphis @ Baylor (ESPN2 / ESPN app)
+LOCATION:Foster Pavilion\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401909754/memphis-baylor
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909754/me
+ mphis-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401911402@sports-teams-calendar
+DTSTART:20261212T010000Z
+DTEND:20261212T031500Z
+SUMMARY:Memphis vs Grand Canyon (ESPN+)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911402/grand
+ -canyon-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911402/gr
+ and-canyon-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401906873@sports-teams-calendar
+DTSTART:20261217T021000Z
+DTEND:20261217T042500Z
+SUMMARY:Memphis @ Texas (ESPN2 / ESPN app)
+LOCATION:Moody Center\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401906873/memphis-texas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906873/me
+ mphis-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918990@sports-teams-calendar
+DTSTART:20261223T010000Z
+DTEND:20261223T031500Z
+SUMMARY:Memphis vs Little Rock (ESPN+)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401918990/littl
+ e-rock-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918990/li
+ ttle-rock-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927749@sports-teams-calendar
+DTSTART:20261231T023000Z
+DTEND:20261231T044500Z
+SUMMARY:Memphis vs East Carolina (ESPN / ESPN app)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927749/east-carolina-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927749/ea
+ st-carolina-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927641@sports-teams-calendar
+DTSTART:20270103T180000Z
+DTEND:20270103T201500Z
+SUMMARY:Memphis @ South Florida (ESPN2 / ESPN app)
+LOCATION:Yuengling Center\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927641/memphis-south-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927641/me
+ mphis-south-florida
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927645@sports-teams-calendar
+DTSTART:20270107T010000Z
+DTEND:20270107T031500Z
+SUMMARY:Memphis vs Rice (ESPN+)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927645/rice-
+ memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927645/ri
+ ce-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927652@sports-teams-calendar
+DTSTART:20270110T180000Z
+DTEND:20270110T201500Z
+SUMMARY:Memphis @ FAU (ESPN2 / ESPN app)
+LOCATION:Abessinio Court at Eleanor R. Baldwin Arena\, Boca Raton\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927652/memphis-fau
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927652/me
+ mphis-fau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927658@sports-teams-calendar
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
+SUMMARY:Memphis vs Wichita St (ESPN2 / ESPN app)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927658/wichita-st-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927658/wi
+ chita-st-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927662@sports-teams-calendar
+DTSTART:20270117T220000Z
+DTEND:20270118T001500Z
+SUMMARY:Memphis @ UAB (ESPN2 / ESPN app)
+LOCATION:Bartow Arena\, Birmingham\, AL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927662/memphis-uab
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927662/me
+ mphis-uab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927667@sports-teams-calendar
+DTSTART:20270121T020000Z
+DTEND:20270121T041500Z
+SUMMARY:Memphis @ Charlotte (ESPNU / ESPN app)
+LOCATION:Halton Arena\, Charlotte\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927667/memphis-charlotte
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927667/me
+ mphis-charlotte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927675@sports-teams-calendar
+DTSTART:20270123T200000Z
+DTEND:20270123T221500Z
+SUMMARY:Memphis vs North Texas (ESPN+)
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927675/north
+ -texas-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927675/no
+ rth-texas-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927681@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:Memphis @ Wichita St (ESPN2 / ESPN app)
+LOCATION:Charles Koch Arena\, Wichita\, KS
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927681/memphis-wichita-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927681/me
+ mphis-wichita-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927690@sports-teams-calendar
+DTSTART:20270203T000000Z
+DTEND:20270203T021500Z
+SUMMARY:Memphis @ Tulane
+LOCATION:Avron B. Fogelman Arena in the Devlin Fieldhouse\, New Orleans\, L
+ A
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27690/memphis-tulane
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927690/me
+ mphis-tulane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927697@sports-teams-calendar
+DTSTART:20270207T200000Z
+DTEND:20270207T221500Z
+SUMMARY:Memphis vs UAB
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27697/uab-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927697/ua
+ b-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927705@sports-teams-calendar
+DTSTART:20270212T010000Z
+DTEND:20270212T031500Z
+SUMMARY:Memphis vs Charlotte
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27705/charlotte-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927705/ch
+ arlotte-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927711@sports-teams-calendar
+DTSTART:20270214T190000Z
+DTEND:20270214T211500Z
+SUMMARY:Memphis @ UTSA
+LOCATION:UTSA Convocation Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27711/memphis-utsa
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927711/me
+ mphis-utsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927716@sports-teams-calendar
+DTSTART:20270218T010000Z
+DTEND:20270218T031500Z
+SUMMARY:Memphis @ North Texas
+LOCATION:The Super Pit\, Denton\, TX
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27716/memphis-north-texas
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927716/me
+ mphis-north-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918991@sports-teams-calendar
+DTSTART:20270220T170000Z
+DTEND:20270220T191500Z
+SUMMARY:Memphis vs Utah State
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 18991/utah-state-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918991/ut
+ ah-state-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927729@sports-teams-calendar
+DTSTART:20270225T230000Z
+DTEND:20270226T011500Z
+SUMMARY:Memphis vs Tulsa
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27729/tulsa-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927729/tu
+ lsa-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927735@sports-teams-calendar
+DTSTART:20270228T170000Z
+DTEND:20270228T191500Z
+SUMMARY:Memphis vs South Florida
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27735/south-florida-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927735/so
+ uth-florida-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927741@sports-teams-calendar
+DTSTART:20270305T000000Z
+DTEND:20270305T021500Z
+SUMMARY:Memphis @ Temple
+LOCATION:Liacouras Center\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27741/memphis-temple
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927741/me
+ mphis-temple
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927745@sports-teams-calendar
+DTSTART:20270307T200000Z
+DTEND:20270307T221500Z
+SUMMARY:Memphis vs Tulane
+LOCATION:FedExForum\, Memphis\, TN
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27745/tulane-memphis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927745/tu
+ lane-memphis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

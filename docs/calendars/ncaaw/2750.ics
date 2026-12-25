@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wright State Raiders women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401911753@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T031500Z
+SUMMARY:Wright St @ Loyola Chicago (ESPN+)
+LOCATION:Gentile Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911753/w
+ right-st-loyola-chicago
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911753/
+ wright-st-loyola-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929113@sports-teams-calendar
+DTSTART:20261106T220000Z
+DTEND:20261107T001500Z
+SUMMARY:Wright St vs Ohio Christian (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929113/o
+ hio-christian-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929113/
+ ohio-christian-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927068@sports-teams-calendar
+DTSTART:20261108T190000Z
+DTEND:20261108T211500Z
+SUMMARY:Wright St @ Michigan (B1G+)
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927068/wr
+ ight-st-michigan
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927068/
+ wright-st-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919700@sports-teams-calendar
+DTSTART:20261114T000000Z
+DTEND:20261114T021500Z
+SUMMARY:Wright St @ Indiana St (ESPN+)
+LOCATION:Hulman Center\, Terre Haute\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919700/w
+ right-st-indiana-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919700/
+ wright-st-indiana-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918659@sports-teams-calendar
+DTSTART:20261118T220000Z
+DTEND:20261119T001500Z
+SUMMARY:Wright St vs Marshall (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918659/m
+ arshall-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918659/
+ marshall-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927088@sports-teams-calendar
+DTSTART:20261122T190000Z
+DTEND:20261122T211500Z
+SUMMARY:Wright St @ Stetson (ESPN+)
+LOCATION:Insight Credit Union Arena at Edmunds Center\, DeLand\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927088/w
+ right-st-stetson
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927088/
+ wright-st-stetson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918586@sports-teams-calendar
+DTSTART:20261124T180000Z
+DTEND:20261124T201500Z
+SUMMARY:Wright St @ Bethune (YouTube)
+LOCATION:Moore Gymnasium (FL)\, Daytona Beach\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
+ ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918586
+ /wright-st-bethune
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918586/
+ wright-st-bethune
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919086@sports-teams-calendar
+DTSTART:20261204T000000Z
+DTEND:20261204T021500Z
+SUMMARY:Wright St vs Detroit Mercy (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919086/d
+ etroit-mercy-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919086/
+ detroit-mercy-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919092@sports-teams-calendar
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+SUMMARY:Wright St @ Purdue FW (ESPN+)
+LOCATION:Hilliard Gates Sports Center\, Fort Wayne\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919092/w
+ right-st-purdue-fw
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919092/
+ wright-st-purdue-fw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929114@sports-teams-calendar
+DTSTART:20261213T190000Z
+DTEND:20261213T211500Z
+SUMMARY:Wright St vs Wilmington OH (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929114/w
+ ilmington-oh-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929114/
+ wilmington-oh-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915601@sports-teams-calendar
+DTSTART:20261215T160000Z
+DTEND:20261215T181500Z
+SUMMARY:Wright St vs Canisius (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915601/c
+ anisius-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915601/
+ canisius-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401920256@sports-teams-calendar
+DTSTART:20261219T170000Z
+DTEND:20261219T191500Z
+SUMMARY:Wright St @ Butler (ESPN+)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920256/w
+ right-st-butler
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920256/
+ wright-st-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401927066@sports-teams-calendar
+DTSTART:20261220T200000Z
+DTEND:20261220T221500Z
+SUMMARY:Wright St @ Illinois (B1G+)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927066/wr
+ ight-st-illinois
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927066/
+ wright-st-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919096@sports-teams-calendar
+DTSTART:20261231T180000Z
+DTEND:20261231T201500Z
+SUMMARY:Wright St @ IU Indy (ESPN+)
+LOCATION:James T. Morris Arena\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919096/w
+ right-st-iu-indy
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919096/
+ wright-st-iu-indy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919103@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:Wright St vs Oakland (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919103/o
+ akland-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919103/
+ oakland-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919106@sports-teams-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:Wright St vs Green Bay (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919106/g
+ reen-bay-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919106/
+ green-bay-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919117@sports-teams-calendar
+DTSTART:20270110T190000Z
+DTEND:20270110T211500Z
+SUMMARY:Wright St vs Robert Morris (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919117/r
+ obert-morris-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919117/
+ robert-morris-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919121@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Wright St @ N Illinois (ESPN+)
+LOCATION:NIU Convocation Center\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919121/w
+ right-st-n-illinois
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919121/
+ wright-st-n-illinois
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919127@sports-teams-calendar
+DTSTART:20270116T190000Z
+DTEND:20270116T211500Z
+SUMMARY:Wright St vs N Kentucky (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919127/n
+ -kentucky-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919127/
+ n-kentucky-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919132@sports-teams-calendar
+DTSTART:20270122T003000Z
+DTEND:20270122T024500Z
+SUMMARY:Wright St @ Green Bay (ESPN+)
+LOCATION:Kress Center\, Green Bay\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919132/w
+ right-st-green-bay
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919132/
+ wright-st-green-bay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919136@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:Wright St @ Milwaukee (ESPN+)
+LOCATION:Klotsche Center\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919136/w
+ right-st-milwaukee
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919136/
+ wright-st-milwaukee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919145@sports-teams-calendar
+DTSTART:20270128T220000Z
+DTEND:20270129T001500Z
+SUMMARY:Wright St vs IU Indy (ESPN+)
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919145/i
+ u-indy-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919145/
+ iu-indy-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919151@sports-teams-calendar
+DTSTART:20270131T180000Z
+DTEND:20270131T201500Z
+SUMMARY:Wright St @ Cleveland St (ESPN+)
+LOCATION:Wolstein Center\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919151/w
+ right-st-cleveland-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919151/
+ wright-st-cleveland-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919159@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T021500Z
+SUMMARY:Wright St vs Youngstown St
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919159/youngstown-st-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919159/
+ youngstown-st-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919160@sports-teams-calendar
+DTSTART:20270206T170000Z
+DTEND:20270206T191500Z
+SUMMARY:Wright St vs Milwaukee
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919160/milwaukee-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919160/
+ milwaukee-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919168@sports-teams-calendar
+DTSTART:20270211T000000Z
+DTEND:20270211T021500Z
+SUMMARY:Wright St @ Detroit Mercy
+LOCATION:Calihan Hall\, Detroit\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919168/wright-st-detroit-mercy
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919168/
+ wright-st-detroit-mercy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919174@sports-teams-calendar
+DTSTART:20270213T170000Z
+DTEND:20270213T191500Z
+SUMMARY:Wright St @ Oakland
+LOCATION:OU Credit Union O'rena\, Rochester\, MI
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919174/wright-st-oakland
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919174/
+ wright-st-oakland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919183@sports-teams-calendar
+DTSTART:20270218T000000Z
+DTEND:20270218T021500Z
+SUMMARY:Wright St vs Cleveland St
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919183/cleveland-st-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919183/
+ cleveland-st-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919187@sports-teams-calendar
+DTSTART:20270220T180000Z
+DTEND:20270220T201500Z
+SUMMARY:Wright St @ N Kentucky
+LOCATION:Truist Arena\, Highland Heights\, KY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919187/wright-st-n-kentucky
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919187/
+ wright-st-n-kentucky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919192@sports-teams-calendar
+DTSTART:20270225T233000Z
+DTEND:20270226T014500Z
+SUMMARY:Wright St @ Youngstown St
+LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919192/wright-st-youngstown-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919192/
+ wright-st-youngstown-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919197@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:Wright St vs Purdue FW
+LOCATION:Nutter Center\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919197/purdue-fw-wright-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919197/
+ purdue-fw-wright-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

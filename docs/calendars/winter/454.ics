@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glendale Desert Dogs
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867661@sports-teams-calendar
+DTSTART:20261104T013000Z
+DTEND:20261104T043000Z
+SUMMARY:Desert Dogs vs Solar Sox (MLB Video)
+LOCATION:Camelback Ranch\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nSolar Sox bro
+ adcast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.m
+ ilb.com/gameday/867661
+URL:https://www.milb.com/gameday/867661
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867656@sports-teams-calendar
+DTSTART:20261105T013000Z
+DTEND:20261105T043000Z
+SUMMARY:Desert Dogs vs Saguaros (MLB Video)
+LOCATION:Camelback Ranch\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nSaguaros broa
+ dcast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.mi
+ lb.com/gameday/867656
+URL:https://www.milb.com/gameday/867656
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867654@sports-teams-calendar
+DTSTART:20261105T203000Z
+DTEND:20261105T233000Z
+SUMMARY:Desert Dogs vs Solar Sox (MLB Video)
+LOCATION:Camelback Ranch\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nSolar Sox bro
+ adcast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.m
+ ilb.com/gameday/867654
+URL:https://www.milb.com/gameday/867654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867651@sports-teams-calendar
+DTSTART:20261107T013000Z
+DTEND:20261107T043000Z
+SUMMARY:Desert Dogs @ Scorpions (MLB Video)
+LOCATION:Scottsdale Stadium\, Scottsdale\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nScorpions bro
+ adcast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.m
+ ilb.com/gameday/867651
+URL:https://www.milb.com/gameday/867651
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867648@sports-teams-calendar
+DTSTART:20261110T203000Z
+DTEND:20261110T233000Z
+SUMMARY:Desert Dogs @ Solar Sox (MLB Video)
+LOCATION:Sloan Park\, Mesa\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nSolar Sox bro
+ adcast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.m
+ ilb.com/gameday/867648
+URL:https://www.milb.com/gameday/867648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867643@sports-teams-calendar
+DTSTART:20261111T223000Z
+DTEND:20261112T013000Z
+SUMMARY:Desert Dogs vs Scorpions (MLB Video)
+LOCATION:Camelback Ranch\, Glendale\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nScorpions bro
+ adcast: MLB Video\n\nWinter Baseball · Arizona Fall League\nhttps://www.m
+ ilb.com/gameday/867643
+URL:https://www.milb.com/gameday/867643
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867642@sports-teams-calendar
+DTSTART:20261112T203000Z
+DTEND:20261112T233000Z
+SUMMARY:Desert Dogs @ Scorpions (MLB Video)
+LOCATION:Sloan Park\, Mesa\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nScorpions bro
+ adcast: MLB Video\n\nWinter Baseball · Playoffs · Arizona Fall League\nh
+ ttps://www.milb.com/gameday/867642
+URL:https://www.milb.com/gameday/867642
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-winter-867640@sports-teams-calendar
+DTSTART:20261113T203000Z
+DTEND:20261113T233000Z
+SUMMARY:Desert Dogs @ Saguaros (MLB Video)
+LOCATION:Peoria Stadium\, Peoria\, AZ
+DESCRIPTION:WHERE TO WATCH\nDesert Dogs broadcast: MLB Video\nSaguaros broa
+ dcast: MLB Video\n\nWinter Baseball · Playoffs · Arizona Fall League\nht
+ tps://www.milb.com/gameday/867640
+URL:https://www.milb.com/gameday/867640
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

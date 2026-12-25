@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maryland Terrapins football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858515@sports-teams-calendar
+DTSTART:20261107T173000Z
+DTEND:20261107T210000Z
+SUMMARY:Maryland @ Purdue (Big Ten Network / Fox One)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858515/maryland-purdue
+URL:https://www.espn.com/college-football/game/_/gameId/401858515/maryland-
+ purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858520@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Maryland vs Wisconsin (FS1 / Fox One)
+LOCATION:SECU Stadium\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858520/
+ wisconsin-maryland
+URL:https://www.espn.com/college-football/game/_/gameId/401858520/wisconsin
+ -maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858534@sports-teams-calendar
+DTSTART:20261121T231500Z
+DTEND:20261122T024500Z
+SUMMARY:Maryland @ USC (Big Ten Network / Fox One)
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
+ d/401858534/maryland-usc
+URL:https://www.espn.com/college-football/game/_/gameId/401858534/maryland-
+ usc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858539@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Maryland vs Penn State (FS1 / Fox One)
+LOCATION:SECU Stadium\, College Park\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858539/
+ penn-state-maryland
+URL:https://www.espn.com/college-football/game/_/gameId/401858539/penn-stat
+ e-maryland
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

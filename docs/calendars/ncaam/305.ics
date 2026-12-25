@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DePaul Blue Demons men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909500@sports-teams-calendar
+DTSTART:20261103T010000Z
+DTEND:20261103T031500Z
+SUMMARY:DePaul vs West Georgia (ESPN+)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909500/west-
+ georgia-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909500/we
+ st-georgia-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909501@sports-teams-calendar
+DTSTART:20261106T013000Z
+DTEND:20261106T034500Z
+SUMMARY:DePaul vs South Florida (truTV)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909501/south
+ -florida-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909501/so
+ uth-florida-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909502@sports-teams-calendar
+DTSTART:20261110T020000Z
+DTEND:20261110T041500Z
+SUMMARY:DePaul vs Alabama A&M (truTV)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909502/alaba
+ ma-am-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909502/al
+ abama-am-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909503@sports-teams-calendar
+DTSTART:20261114T020000Z
+DTEND:20261114T041500Z
+SUMMARY:DePaul @ Northwestern (Big Ten Network / Fox One)
+LOCATION:Welsh-Ryan Arena\, Evanston\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
+ ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
+ ball/game/_/gameId/401909503/depaul-northwestern
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909503/de
+ paul-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909504@sports-teams-calendar
+DTSTART:20261118T010000Z
+DTEND:20261118T031500Z
+SUMMARY:DePaul vs MD Eastern (ESPN+)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909504/md-ea
+ stern-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909504/md
+ -eastern-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909505@sports-teams-calendar
+DTSTART:20261124T230000Z
+DTEND:20261125T011500Z
+SUMMARY:DePaul vs Purdue (FS1 / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401909505/depaul-purdue
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909505/de
+ paul-purdue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909506@sports-teams-calendar
+DTSTART:20261127T000000Z
+DTEND:20261127T021500Z
+SUMMARY:DePaul vs Pitt (FS1 / Fox One)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball · Fort Myers Tip-Off - Beach Division\nhttps://www.e
+ spn.com/mens-college-basketball/game/_/gameId/401909506/depaul-pitt
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909506/de
+ paul-pitt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909507@sports-teams-calendar
+DTSTART:20261202T010000Z
+DTEND:20261202T031500Z
+SUMMARY:DePaul vs North Alabama (ESPN+)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909507/north
+ -alabama-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909507/no
+ rth-alabama-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909508@sports-teams-calendar
+DTSTART:20261205T223000Z
+DTEND:20261206T004500Z
+SUMMARY:DePaul vs SMU (TNT)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401909508/smu-dep
+ aul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909508/sm
+ u-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909509@sports-teams-calendar
+DTSTART:20261209T020000Z
+DTEND:20261209T041500Z
+SUMMARY:DePaul vs Maine (truTV)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909509/maine
+ -depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909509/ma
+ ine-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909510@sports-teams-calendar
+DTSTART:20261212T233000Z
+DTEND:20261213T014500Z
+SUMMARY:DePaul @ Saint Louis (USA Network)
+LOCATION:Chaifetz Arena\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nMen’s college basket
+ ball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401909510
+ /depaul-saint-louis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909510/de
+ paul-saint-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920466@sports-teams-calendar
+DTSTART:20261220T013000Z
+DTEND:20261220T034500Z
+SUMMARY:DePaul @ St John's (Peacock)
+LOCATION:Madison Square Garden\, New York\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920466/dep
+ aul-st-johns
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920466/de
+ paul-st-johns
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401909511@sports-teams-calendar
+DTSTART:20261223T010000Z
+DTEND:20261223T031500Z
+SUMMARY:DePaul vs Canisius (ESPN+)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401909511/canis
+ ius-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909511/ca
+ nisius-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920580@sports-teams-calendar
+DTSTART:20261230T210000Z
+DTEND:20261230T231500Z
+SUMMARY:DePaul vs Seton Hall (truTV)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920580/seton
+ -hall-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920580/se
+ ton-hall-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920584@sports-teams-calendar
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+SUMMARY:DePaul vs Providence (FS1 / Fox One)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920584/providence-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920584/pr
+ ovidence-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920591@sports-teams-calendar
+DTSTART:20270106T233000Z
+DTEND:20270107T014500Z
+SUMMARY:DePaul @ UConn (FS1 / Fox One)
+LOCATION:M&T Bank Center at Gampel Pavilion\, Storrs\, CT
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920591/depaul-uconn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920591/de
+ paul-uconn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920594@sports-teams-calendar
+DTSTART:20270109T210000Z
+DTEND:20270109T231500Z
+SUMMARY:DePaul vs Butler (FS1 / Fox One)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920594/butler-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920594/bu
+ tler-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920603@sports-teams-calendar
+DTSTART:20270114T020000Z
+DTEND:20270114T041500Z
+SUMMARY:DePaul @ Creighton (FS1 / Fox One)
+LOCATION:CHI Health Center Omaha\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920603/depaul-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920603/de
+ paul-creighton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920606@sports-teams-calendar
+DTSTART:20270116T183000Z
+DTEND:20270116T204500Z
+SUMMARY:DePaul @ Marquette (TNT)
+LOCATION:Fiserv Forum\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920606/depaul-
+ marquette
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920606/de
+ paul-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920610@sports-teams-calendar
+DTSTART:20270120T003000Z
+DTEND:20270120T024500Z
+SUMMARY:DePaul vs St John's (truTV)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920610/st-jo
+ hns-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920610/st
+ -johns-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920614@sports-teams-calendar
+DTSTART:20270123T000000Z
+DTEND:20270123T021500Z
+SUMMARY:DePaul vs Villanova (FS1 / Fox One)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920614/villanova-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920614/vi
+ llanova-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920628@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:DePaul vs Xavier (FS1 / Fox One)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920628/xavier-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920628/xa
+ vier-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920633@sports-teams-calendar
+DTSTART:20270204T013000Z
+DTEND:20270204T034500Z
+SUMMARY:DePaul @ Georgetown (FS1 / Fox One)
+LOCATION:Capital One Arena\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920633/depaul-georgetown
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920633/de
+ paul-georgetown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920638@sports-teams-calendar
+DTSTART:20270207T193000Z
+DTEND:20270207T214500Z
+SUMMARY:DePaul @ Seton Hall (FS1 / Fox One)
+LOCATION:Prudential Center\, Newark\, NJ
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920638/depaul-seton-hall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920638/de
+ paul-seton-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920640@sports-teams-calendar
+DTSTART:20270211T013000Z
+DTEND:20270211T034500Z
+SUMMARY:DePaul vs UConn (FS1 / Fox One)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920640/uconn-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920640/uc
+ onn-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920645@sports-teams-calendar
+DTSTART:20270213T170000Z
+DTEND:20270213T191500Z
+SUMMARY:DePaul @ Providence (truTV)
+LOCATION:Amica Mutual Pavilion\, Providence\, RI
+DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920645/depau
+ l-providence
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920645/de
+ paul-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920649@sports-teams-calendar
+DTSTART:20270217T020000Z
+DTEND:20270217T041500Z
+SUMMARY:DePaul vs Georgetown (TNT)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920649/georget
+ own-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920649/ge
+ orgetown-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920656@sports-teams-calendar
+DTSTART:20270220T200000Z
+DTEND:20270220T221500Z
+SUMMARY:DePaul @ Xavier (TNT)
+LOCATION:Cintas Center\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nMen’s college basketball\nht
+ tps://www.espn.com/mens-college-basketball/game/_/gameId/401920656/depaul-
+ xavier
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920656/de
+ paul-xavier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920662@sports-teams-calendar
+DTSTART:20270224T010000Z
+DTEND:20270224T031500Z
+SUMMARY:DePaul @ Butler (FS1 / Fox One)
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
+ s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
+ gameId/401920662/depaul-butler
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920662/de
+ paul-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920666@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T021500Z
+SUMMARY:DePaul vs Creighton (Peacock)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920666/cre
+ ighton-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920666/cr
+ eighton-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920672@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T021500Z
+SUMMARY:DePaul @ Villanova (Peacock)
+LOCATION:Finneran Pavilion\, Villanova\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920672/dep
+ aul-villanova
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920672/de
+ paul-villanova
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920677@sports-teams-calendar
+DTSTART:20270307T000000Z
+DTEND:20270307T021500Z
+SUMMARY:DePaul vs Marquette (Peacock)
+LOCATION:Wintrust Arena\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
+ \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920677/mar
+ quette-depaul
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920677/ma
+ rquette-depaul
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

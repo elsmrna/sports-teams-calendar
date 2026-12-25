@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Notre Dame Fighting Irish football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858291@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Notre Dame vs Miami (NBC / Peacock)
+LOCATION:Notre Dame Stadium\, Notre Dame\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858291/
+ miami-notre-dame
+URL:https://www.espn.com/college-football/game/_/gameId/401858291/miami-not
+ re-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858294@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:Notre Dame vs Boston College (NBC / Peacock)
+LOCATION:Notre Dame Stadium\, Notre Dame\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858294/
+ boston-college-notre-dame
+URL:https://www.espn.com/college-football/game/_/gameId/401858294/boston-co
+ llege-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858307@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Notre Dame vs SMU (NBC / Peacock)
+LOCATION:Notre Dame Stadium\, Notre Dame\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401858307/
+ smu-notre-dame
+URL:https://www.espn.com/college-football/game/_/gameId/401858307/smu-notre
+ -dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858314@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Notre Dame @ Syracuse (ABC / ESPN app)
+LOCATION:JMA Wireless Dome\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401858314
+ /notre-dame-syracuse
+URL:https://www.espn.com/college-football/game/_/gameId/401858314/notre-dam
+ e-syracuse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874320@sports-teams-calendar
+DTSTART:20270101T170000Z
+DTEND:20270101T203000Z
+SUMMARY:Notre Dame vs Iowa (TNT)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football · Postseason
+  · College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Clas
+ sic\nhttps://www.espn.com/college-football/game/_/gameId/401874320/iowa-no
+ tre-dame
+URL:https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notr
+ e-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

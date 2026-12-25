@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arizona State Sun Devils football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856852@sports-teams-calendar
+DTSTART:20261108T003000Z
+DTEND:20261108T040000Z
+SUMMARY:Arizona St vs Colorado (ESPN2 / ESPN app)
+LOCATION:Mountain America Stadium\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 52/colorado-arizona-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856852/colorado-
+ arizona-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856857@sports-teams-calendar
+DTSTART:20261114T223000Z
+DTEND:20261115T020000Z
+SUMMARY:Arizona St @ UCF (ESPNU / ESPN app)
+LOCATION:Acrisure Bounce House\, Orlando\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018568
+ 57/arizona-st-ucf
+URL:https://www.espn.com/college-football/game/_/gameId/401856857/arizona-s
+ t-ucf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856870@sports-teams-calendar
+DTSTART:20261122T033000Z
+DTEND:20261122T070000Z
+SUMMARY:Arizona St vs Oklahoma St (ESPN / ESPN app)
+LOCATION:Mountain America Stadium\, Tempe\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185687
+ 0/oklahoma-st-arizona-st
+URL:https://www.espn.com/college-football/game/_/gameId/401856870/oklahoma-
+ st-arizona-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856873@sports-teams-calendar
+DTSTART:20261129T020000Z
+DTEND:20261129T053000Z
+SUMMARY:Arizona St @ Arizona (Fox / Fox One)
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856873/
+ arizona-st-arizona
+URL:https://www.espn.com/college-football/game/_/gameId/401856873/arizona-s
+ t-arizona
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874411@sports-teams-calendar
+DTSTART:20261223T014000Z
+DTEND:20261223T051000Z
+SUMMARY:Arizona St vs Washington (ESPN / ESPN app)
+LOCATION:Independence Stadium\, Shreveport\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Radiance Technologies Independence Bowl\nhtt
+ ps://www.espn.com/college-football/game/_/gameId/401874411/arizona-st-wash
+ ington
+URL:https://www.espn.com/college-football/game/_/gameId/401874411/arizona-s
+ t-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

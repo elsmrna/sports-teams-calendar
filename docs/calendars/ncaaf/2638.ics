@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UTEP Miners football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864532@sports-teams-calendar
+DTSTART:20261108T023000Z
+DTEND:20261108T060000Z
+SUMMARY:UTEP vs Hawai'i (FS1 / Fox One)
+LOCATION:Sun Bowl\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864532/
+ hawaii-utep
+URL:https://www.espn.com/college-football/game/_/gameId/401864532/hawaii-ut
+ ep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864540@sports-teams-calendar
+DTSTART:20261115T030000Z
+DTEND:20261115T063000Z
+SUMMARY:UTEP vs Wyoming (FS1 / Fox One)
+LOCATION:Sun Bowl\, El Paso\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401864540/
+ wyoming-utep
+URL:https://www.espn.com/college-football/game/_/gameId/401864540/wyoming-u
+ tep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864545@sports-teams-calendar
+DTSTART:20261121T010000Z
+DTEND:20261121T043000Z
+SUMMARY:UTEP @ Air Force (The CW)
+LOCATION:Falcon Stadium\, USAF Academy\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401864545/utep-air-force
+URL:https://www.espn.com/college-football/game/_/gameId/401864545/utep-air-
+ force
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401864550@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:UTEP @ N Illinois (MW+)
+LOCATION:Huskie Stadium\, Dekalb\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401864550/utep-n-illinois
+URL:https://www.espn.com/college-football/game/_/gameId/401864550/utep-n-il
+ linois
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:California Golden Bears football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858295@sports-teams-calendar
+DTSTART:20261114T203000Z
+DTEND:20261115T000000Z
+SUMMARY:California @ Virginia (ACC Network / ESPN app)
+LOCATION:Scott Stadium\, Charlottesville\, VA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858295/california-virginia
+URL:https://www.espn.com/college-football/game/_/gameId/401858295/californi
+ a-virginia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858308@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:California vs Stanford (ACC Network / ESPN app)
+LOCATION:California Memorial Stadium\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858308/stanford-california
+URL:https://www.espn.com/college-football/game/_/gameId/401858308/stanford-
+ california
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401858315@sports-teams-calendar
+DTSTART:20261129T003000Z
+DTEND:20261129T040000Z
+SUMMARY:California vs Pitt (ACC Network / ESPN app)
+LOCATION:California Memorial Stadium\, Berkeley\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
+ n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId/4
+ 01858315/pitt-california
+URL:https://www.espn.com/college-football/game/_/gameId/401858315/pitt-cali
+ fornia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

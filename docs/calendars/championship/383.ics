@@ -1,0 +1,485 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:West Bromwich Albion
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880177@sports-teams-calendar
+DTSTART:20261103T200000Z
+DTEND:20261103T220000Z
+SUMMARY:West Brom vs Southampton (Paramount+)
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880177/southampton-west-bromwich-
+ albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880177/southampton-west-b
+ romwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880162@sports-teams-calendar
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:West Brom vs Millwall (Paramount+)
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880162/millwall-west-bromwich-alb
+ ion
+URL:https://www.espn.com/soccer/match/_/gameId/401880162/millwall-west-brom
+ wich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880151@sports-teams-calendar
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:West Brom @ Swansea
+LOCATION:Swansea.com Stadium\, Swansea
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880151/west-bromwich-albion
+ -swansea-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880151/west-bromwich-albi
+ on-swansea-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880140@sports-teams-calendar
+DTSTART:20261125T194500Z
+DTEND:20261125T214500Z
+SUMMARY:West Brom @ Bolton
+LOCATION:Toughsheet Community Stadium\, Bolton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880140/west-bromwich-albion
+ -bolton-wanderers
+URL:https://www.espn.com/soccer/match/_/gameId/401880140/west-bromwich-albi
+ on-bolton-wanderers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880127@sports-teams-calendar
+DTSTART:20261128T150000Z
+DTEND:20261128T170000Z
+SUMMARY:West Brom vs Bristol City (Paramount+)
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880127/bristol-city-west-bromwich
+ -albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880127/bristol-city-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880117@sports-teams-calendar
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:West Brom @ Portsmouth
+LOCATION:Fratton Park\, Portsmouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880117/west-bromwich-albion
+ -portsmouth
+URL:https://www.espn.com/soccer/match/_/gameId/401880117/west-bromwich-albi
+ on-portsmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880107@sports-teams-calendar
+DTSTART:20261208T194500Z
+DTEND:20261208T214500Z
+SUMMARY:West Brom vs Cardiff
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880107/cardiff-city-west-br
+ omwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880107/cardiff-city-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880091@sports-teams-calendar
+DTSTART:20261212T123000Z
+DTEND:20261212T143000Z
+SUMMARY:West Brom @ Stoke (Paramount+)
+LOCATION:bet365 Stadium\, Stoke-on-Trent
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880091/west-bromwich-albion-stoke
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880091/west-bromwich-albi
+ on-stoke-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880078@sports-teams-calendar
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:West Brom vs Sheffield Utd (Paramount+)
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880078/sheffield-united-west-brom
+ wich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880078/sheffield-united-w
+ est-bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880072@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:West Brom @ Lincoln City
+LOCATION:LNER Stadium\, Lincoln
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880072/west-bromwich-albion
+ -lincoln-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880072/west-bromwich-albi
+ on-lincoln-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879667@sports-teams-calendar
+DTSTART:20261229T194500Z
+DTEND:20261229T214500Z
+SUMMARY:West Brom vs Preston
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401879667/preston-north-end-we
+ st-bromwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401879667/preston-north-end-
+ west-bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880563@sports-teams-calendar
+DTSTART:20270101T150000Z
+DTEND:20270101T170000Z
+SUMMARY:West Brom vs Stoke
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880563/stoke-city-west-brom
+ wich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880563/stoke-city-west-br
+ omwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401939127@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:West Brom vs Stoke (ESPN+)
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nEFL Championship · FA Cup\n
+ https://www.espn.com/soccer/match/_/gameId/401939127/stoke-city-west-bromw
+ ich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401939127/stoke-city-west-br
+ omwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880565@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:West Brom @ Blackburn
+LOCATION:Ewood Park\, Blackburn
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880565/west-bromwich-albion
+ -blackburn-rovers
+URL:https://www.espn.com/soccer/match/_/gameId/401880565/west-bromwich-albi
+ on-blackburn-rovers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880587@sports-teams-calendar
+DTSTART:20270123T123000Z
+DTEND:20270123T143000Z
+SUMMARY:West Brom vs West Ham
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880587/west-ham-united-west
+ -bromwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880587/west-ham-united-we
+ st-bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880595@sports-teams-calendar
+DTSTART:20270126T194500Z
+DTEND:20270126T214500Z
+SUMMARY:West Brom @ Southampton
+LOCATION:St. Mary's Stadium\, Southampton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880595/west-bromwich-albion
+ -southampton
+URL:https://www.espn.com/soccer/match/_/gameId/401880595/west-bromwich-albi
+ on-southampton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880552@sports-teams-calendar
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:West Brom @ Millwall
+LOCATION:The Den\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880552/west-bromwich-albion
+ -millwall
+URL:https://www.espn.com/soccer/match/_/gameId/401880552/west-bromwich-albi
+ on-millwall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880534@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:West Brom vs Swansea
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880534/swansea-city-west-br
+ omwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880534/swansea-city-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880524@sports-teams-calendar
+DTSTART:20270213T150000Z
+DTEND:20270213T170000Z
+SUMMARY:West Brom @ QPR
+LOCATION:MATRADE Loftus Road\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880524/west-bromwich-albion
+ -queens-park-rangers
+URL:https://www.espn.com/soccer/match/_/gameId/401880524/west-bromwich-albi
+ on-queens-park-rangers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880514@sports-teams-calendar
+DTSTART:20270216T194500Z
+DTEND:20270216T214500Z
+SUMMARY:West Brom vs Wrexham
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880514/wrexham-west-bromwic
+ h-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880514/wrexham-west-bromw
+ ich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880498@sports-teams-calendar
+DTSTART:20270220T123000Z
+DTEND:20270220T143000Z
+SUMMARY:West Brom vs Wolves
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880498/wolverhampton-wander
+ ers-west-bromwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880498/wolverhampton-wand
+ erers-west-bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880496@sports-teams-calendar
+DTSTART:20270226T200000Z
+DTEND:20270226T220000Z
+SUMMARY:West Brom @ Birmingham
+LOCATION:St. Andrew's Stadium\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880496/west-bromwich-albion
+ -birmingham-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880496/west-bromwich-albi
+ on-birmingham-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880482@sports-teams-calendar
+DTSTART:20270302T194500Z
+DTEND:20270302T214500Z
+SUMMARY:West Brom @ Burnley
+LOCATION:Turf Moor\, Burnley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880482/west-bromwich-albion
+ -burnley
+URL:https://www.espn.com/soccer/match/_/gameId/401880482/west-bromwich-albi
+ on-burnley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880463@sports-teams-calendar
+DTSTART:20270306T150000Z
+DTEND:20270306T170000Z
+SUMMARY:West Brom vs Norwich City
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880463/norwich-city-west-br
+ omwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880463/norwich-city-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880459@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:West Brom @ Bristol City
+LOCATION:Ashton Gate\, Bristol
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880459/west-bromwich-albion
+ -bristol-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880459/west-bromwich-albi
+ on-bristol-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880442@sports-teams-calendar
+DTSTART:20270316T194500Z
+DTEND:20270316T214500Z
+SUMMARY:West Brom vs Portsmouth
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880442/portsmouth-west-brom
+ wich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880442/portsmouth-west-br
+ omwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880426@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:West Brom vs Lincoln City
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880426/lincoln-city-west-br
+ omwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880426/lincoln-city-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880416@sports-teams-calendar
+DTSTART:20270403T140000Z
+DTEND:20270403T160000Z
+SUMMARY:West Brom @ Sheffield Utd
+LOCATION:Bramall Lane\, Sheffield
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880416/west-bromwich-albion
+ -sheffield-united
+URL:https://www.espn.com/soccer/match/_/gameId/401880416/west-bromwich-albi
+ on-sheffield-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880401@sports-teams-calendar
+DTSTART:20270407T184500Z
+DTEND:20270407T204500Z
+SUMMARY:West Brom vs Derby
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880401/derby-county-west-br
+ omwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880401/derby-county-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880391@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:West Brom @ Watford
+LOCATION:Vicarage Road\, Watford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880391/west-bromwich-albion
+ -watford
+URL:https://www.espn.com/soccer/match/_/gameId/401880391/west-bromwich-albi
+ on-watford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880378@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:West Brom vs Boro
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880378/middlesbrough-west-b
+ romwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880378/middlesbrough-west
+ -bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880375@sports-teams-calendar
+DTSTART:20270420T184500Z
+DTEND:20270420T204500Z
+SUMMARY:West Brom @ Charlton
+LOCATION:The Valley\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880375/west-bromwich-albion
+ -charlton-athletic
+URL:https://www.espn.com/soccer/match/_/gameId/401880375/west-bromwich-albi
+ on-charlton-athletic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880361@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:West Brom @ Cardiff
+LOCATION:Cardiff City Stadium\, Cardiff
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880361/west-bromwich-albion
+ -cardiff-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880361/west-bromwich-albi
+ on-cardiff-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880343@sports-teams-calendar
+DTSTART:20270501T113000Z
+DTEND:20270501T133000Z
+SUMMARY:West Brom vs Bolton
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880343/bolton-wanderers-wes
+ t-bromwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880343/bolton-wanderers-w
+ est-bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

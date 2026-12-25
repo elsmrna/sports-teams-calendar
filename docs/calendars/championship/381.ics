@@ -1,0 +1,478 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norwich City
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880182@sports-teams-calendar
+DTSTART:20261103T194500Z
+DTEND:20261103T214500Z
+SUMMARY:Norwich City @ Derby
+LOCATION:Pride Park\, Derby
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880182/norwich-city-derby-c
+ ounty
+URL:https://www.espn.com/soccer/match/_/gameId/401880182/norwich-city-derby
+ -county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880170@sports-teams-calendar
+DTSTART:20261107T123000Z
+DTEND:20261107T143000Z
+SUMMARY:Norwich City @ Bristol City (Paramount+)
+LOCATION:Ashton Gate\, Bristol
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880170/norwich-city-bristol-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880170/norwich-city-brist
+ ol-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880155@sports-teams-calendar
+DTSTART:20261121T123000Z
+DTEND:20261121T143000Z
+SUMMARY:Norwich City vs Cardiff (Paramount+)
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880155/cardiff-city-norwich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880155/cardiff-city-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880144@sports-teams-calendar
+DTSTART:20261124T194500Z
+DTEND:20261124T214500Z
+SUMMARY:Norwich City vs QPR
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880144/queens-park-rangers-
+ norwich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880144/queens-park-ranger
+ s-norwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880131@sports-teams-calendar
+DTSTART:20261128T123000Z
+DTEND:20261128T143000Z
+SUMMARY:Norwich City @ Preston (Paramount+)
+LOCATION:Deepdale\, Preston
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880131/norwich-city-preston-north
+ -end
+URL:https://www.espn.com/soccer/match/_/gameId/401880131/norwich-city-prest
+ on-north-end
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880118@sports-teams-calendar
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Norwich City vs Wrexham (Paramount+)
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880118/wrexham-norwich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880118/wrexham-norwich-ci
+ ty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880111@sports-teams-calendar
+DTSTART:20261208T194500Z
+DTEND:20261208T214500Z
+SUMMARY:Norwich City @ Blackburn
+LOCATION:Ewood Park\, Blackburn
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880111/norwich-city-blackbu
+ rn-rovers
+URL:https://www.espn.com/soccer/match/_/gameId/401880111/norwich-city-black
+ burn-rovers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880096@sports-teams-calendar
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Norwich City @ Lincoln City (Paramount+)
+LOCATION:LNER Stadium\, Lincoln
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401880096/norwich-city-lincoln-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880096/norwich-city-linco
+ ln-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880082@sports-teams-calendar
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Norwich City vs Wolves (CBS Sports Network / Paramount+)
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nEF
+ L Championship\nhttps://www.espn.com/soccer/match/_/gameId/401880082/wolve
+ rhampton-wanderers-norwich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880082/wolverhampton-wand
+ erers-norwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879679@sports-teams-calendar
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Norwich City @ West Ham (Paramount+)
+LOCATION:London Stadium\, London
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401879679/norwich-city-west-ham-unit
+ ed
+URL:https://www.espn.com/soccer/match/_/gameId/401879679/norwich-city-west-
+ ham-united
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879671@sports-teams-calendar
+DTSTART:20261229T194500Z
+DTEND:20261229T214500Z
+SUMMARY:Norwich City vs Charlton
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401879671/charlton-athletic-no
+ rwich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401879671/charlton-athletic-
+ norwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401879659@sports-teams-calendar
+DTSTART:20270101T150000Z
+DTEND:20270101T170000Z
+SUMMARY:Norwich City vs Lincoln City
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401879659/lincoln-city-norwich
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401879659/lincoln-city-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401939117@sports-teams-calendar
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:Norwich City vs Derby (ESPN+)
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nEFL Championship · FA Cup\n
+ https://www.espn.com/soccer/match/_/gameId/401939117/derby-county-norwich-
+ city
+URL:https://www.espn.com/soccer/match/_/gameId/401939117/derby-county-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880570@sports-teams-calendar
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Norwich City @ Portsmouth
+LOCATION:Fratton Park\, Portsmouth
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880570/norwich-city-portsmo
+ uth
+URL:https://www.espn.com/soccer/match/_/gameId/401880570/norwich-city-ports
+ mouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880586@sports-teams-calendar
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Norwich City @ Watford
+LOCATION:Vicarage Road\, Watford
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880586/norwich-city-watford
+URL:https://www.espn.com/soccer/match/_/gameId/401880586/norwich-city-watfo
+ rd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880593@sports-teams-calendar
+DTSTART:20270126T200000Z
+DTEND:20270126T220000Z
+SUMMARY:Norwich City vs Derby
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880593/derby-county-norwich
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880593/derby-county-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880551@sports-teams-calendar
+DTSTART:20270131T120000Z
+DTEND:20270131T140000Z
+SUMMARY:Norwich City vs Bristol City
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880551/bristol-city-norwich
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880551/bristol-city-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880541@sports-teams-calendar
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Norwich City @ Cardiff
+LOCATION:Cardiff City Stadium\, Cardiff
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880541/norwich-city-cardiff
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880541/norwich-city-cardi
+ ff-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880526@sports-teams-calendar
+DTSTART:20270213T150000Z
+DTEND:20270213T170000Z
+SUMMARY:Norwich City vs Boro
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880526/middlesbrough-norwic
+ h-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880526/middlesbrough-norw
+ ich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880510@sports-teams-calendar
+DTSTART:20270217T194500Z
+DTEND:20270217T214500Z
+SUMMARY:Norwich City @ Southampton
+LOCATION:St. Mary's Stadium\, Southampton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880510/norwich-city-southam
+ pton
+URL:https://www.espn.com/soccer/match/_/gameId/401880510/norwich-city-south
+ ampton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880507@sports-teams-calendar
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Norwich City @ Bolton
+LOCATION:Toughsheet Community Stadium\, Bolton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880507/norwich-city-bolton-
+ wanderers
+URL:https://www.espn.com/soccer/match/_/gameId/401880507/norwich-city-bolto
+ n-wanderers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880490@sports-teams-calendar
+DTSTART:20270227T123000Z
+DTEND:20270227T143000Z
+SUMMARY:Norwich City vs Swansea
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880490/swansea-city-norwich
+ -city
+URL:https://www.espn.com/soccer/match/_/gameId/401880490/swansea-city-norwi
+ ch-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880478@sports-teams-calendar
+DTSTART:20270302T194500Z
+DTEND:20270302T214500Z
+SUMMARY:Norwich City vs Millwall
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880478/millwall-norwich-cit
+ y
+URL:https://www.espn.com/soccer/match/_/gameId/401880478/millwall-norwich-c
+ ity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880463@sports-teams-calendar
+DTSTART:20270306T150000Z
+DTEND:20270306T170000Z
+SUMMARY:Norwich City @ West Brom
+LOCATION:The Hawthorns\, West Bromwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880463/norwich-city-west-br
+ omwich-albion
+URL:https://www.espn.com/soccer/match/_/gameId/401880463/norwich-city-west-
+ bromwich-albion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880454@sports-teams-calendar
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Norwich City vs Preston
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880454/preston-north-end-no
+ rwich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880454/preston-north-end-
+ norwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880441@sports-teams-calendar
+DTSTART:20270316T194500Z
+DTEND:20270316T214500Z
+SUMMARY:Norwich City @ Wrexham
+LOCATION:STōK Cae Ras\, Wrexham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880441/norwich-city-wrexham
+URL:https://www.espn.com/soccer/match/_/gameId/401880441/norwich-city-wrexh
+ am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880430@sports-teams-calendar
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Norwich City vs West Ham
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880430/west-ham-united-norw
+ ich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880430/west-ham-united-no
+ rwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880413@sports-teams-calendar
+DTSTART:20270403T140000Z
+DTEND:20270403T160000Z
+SUMMARY:Norwich City @ Wolves
+LOCATION:Molineux Stadium\, Wolverhampton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880413/norwich-city-wolverh
+ ampton-wanderers
+URL:https://www.espn.com/soccer/match/_/gameId/401880413/norwich-city-wolve
+ rhampton-wanderers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880404@sports-teams-calendar
+DTSTART:20270407T190000Z
+DTEND:20270407T210000Z
+SUMMARY:Norwich City @ Birmingham
+LOCATION:St. Andrew's Stadium\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880404/norwich-city-birming
+ ham-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880404/norwich-city-birmi
+ ngham-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880393@sports-teams-calendar
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Norwich City vs Sheffield Utd
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880393/sheffield-united-nor
+ wich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880393/sheffield-united-n
+ orwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880387@sports-teams-calendar
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Norwich City @ Burnley
+LOCATION:Turf Moor\, Burnley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880387/norwich-city-burnley
+URL:https://www.espn.com/soccer/match/_/gameId/401880387/norwich-city-burnl
+ ey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880372@sports-teams-calendar
+DTSTART:20270420T184500Z
+DTEND:20270420T204500Z
+SUMMARY:Norwich City vs Stoke
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880372/stoke-city-norwich-c
+ ity
+URL:https://www.espn.com/soccer/match/_/gameId/401880372/stoke-city-norwich
+ -city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880358@sports-teams-calendar
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Norwich City vs Blackburn
+LOCATION:Carrow Road\, Norwich
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880358/blackburn-rovers-nor
+ wich-city
+URL:https://www.espn.com/soccer/match/_/gameId/401880358/blackburn-rovers-n
+ orwich-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-championship-401880346@sports-teams-calendar
+DTSTART:20270501T113000Z
+DTEND:20270501T133000Z
+SUMMARY:Norwich City @ QPR
+LOCATION:MATRADE Loftus Road\, London
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nEFL Championship\
+ nhttps://www.espn.com/soccer/match/_/gameId/401880346/norwich-city-queens-
+ park-rangers
+URL:https://www.espn.com/soccer/match/_/gameId/401880346/norwich-city-queen
+ s-park-rangers
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

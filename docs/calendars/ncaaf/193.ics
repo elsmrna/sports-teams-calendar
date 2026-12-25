@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Miami (OH) RedHawks football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866454@sports-teams-calendar
+DTSTART:20261104T010000Z
+DTEND:20261104T043000Z
+SUMMARY:Miami OH vs Buffalo (ESPN / ESPN app)
+LOCATION:Yager Stadium\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186645
+ 4/buffalo-miami-oh
+URL:https://www.espn.com/college-football/game/_/gameId/401866454/buffalo-m
+ iami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866460@sports-teams-calendar
+DTSTART:20261111T010000Z
+DTEND:20261111T043000Z
+SUMMARY:Miami OH vs Ohio (ESPN2 / ESPN app)
+LOCATION:Yager Stadium\, Oxford\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 60/ohio-miami-oh
+URL:https://www.espn.com/college-football/game/_/gameId/401866460/ohio-miam
+ i-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866466@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T033000Z
+SUMMARY:Miami OH @ Kent State (ESPNU / ESPN app)
+LOCATION:Zoeller Field at Dix Stadium\, Kent\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 66/miami-oh-kent-state
+URL:https://www.espn.com/college-football/game/_/gameId/401866466/miami-oh-
+ kent-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866471@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T033000Z
+SUMMARY:Miami OH @ W Michigan (ESPN2 / ESPN app)
+LOCATION:Waldo Stadium\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 71/miami-oh-w-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866471/miami-oh-
+ w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874409@sports-teams-calendar
+DTSTART:20261222T183000Z
+DTEND:20261222T220000Z
+SUMMARY:Miami OH vs Delaware (ESPN / ESPN app)
+LOCATION:Juan Ramón Loubriel Stadium\, Bayamon
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Sanders Grossman Law Puerto Rico Bowl\nhttps
+ ://www.espn.com/college-football/game/_/gameId/401874409/delaware-miami-oh
+URL:https://www.espn.com/college-football/game/_/gameId/401874409/delaware-
+ miami-oh
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

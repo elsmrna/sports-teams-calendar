@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tennessee Volunteers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856745@sports-teams-calendar
+DTSTART:20261107T231500Z
+DTEND:20261108T024500Z
+SUMMARY:Tennessee vs Kentucky (ESPN / ESPN app)
+LOCATION:Neyland Stadium\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185674
+ 5/kentucky-tennessee
+URL:https://www.espn.com/college-football/game/_/gameId/401856745/kentucky-
+ tennessee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856888@sports-teams-calendar
+DTSTART:20261114T200000Z
+DTEND:20261114T233000Z
+SUMMARY:Tennessee @ Texas A&M (ESPN / ESPN app)
+LOCATION:Kyle Field\, College Station\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185688
+ 8/tennessee-texas-am
+URL:https://www.espn.com/college-football/game/_/gameId/401856888/tennessee
+ -texas-am
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856754@sports-teams-calendar
+DTSTART:20261121T203000Z
+DTEND:20261122T000000Z
+SUMMARY:Tennessee vs LSU (ABC / ESPN app)
+LOCATION:Neyland Stadium\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
+ ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856754
+ /lsu-tennessee
+URL:https://www.espn.com/college-football/game/_/gameId/401856754/lsu-tenne
+ ssee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856765@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T033000Z
+SUMMARY:Tennessee @ Vanderbilt (ESPN / ESPN app)
+LOCATION:FirstBank Stadium\, Nashville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185676
+ 5/tennessee-vanderbilt
+URL:https://www.espn.com/college-football/game/_/gameId/401856765/tennessee
+ -vanderbilt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874296@sports-teams-calendar
+DTSTART:20261219T170000Z
+DTEND:20261219T203000Z
+SUMMARY:Tennessee vs Iowa (ABC / ESPN app)
+LOCATION:Neyland Stadium\, Knoxville\, TN
+DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN\nStreaming app: ESPN app\n
+ \nCollege football · Postseason · College Football Playoff First Round G
+ ame\nhttps://www.espn.com/college-football/game/_/gameId/401874296/iowa-te
+ nnessee
+URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
+ essee
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ball State Cardinals football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866455@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T033000Z
+SUMMARY:Ball State @ UMass (ESPNU / ESPN app)
+LOCATION:Warren McGuirk Alumni Stadium\, Amherst\, MA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 55/ball-state-umass
+URL:https://www.espn.com/college-football/game/_/gameId/401866455/ball-stat
+ e-umass
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866461@sports-teams-calendar
+DTSTART:20261112T003000Z
+DTEND:20261112T040000Z
+SUMMARY:Ball State vs Buffalo (ESPN2 / ESPN app)
+LOCATION:Scheumann Stadium\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 61/buffalo-ball-state
+URL:https://www.espn.com/college-football/game/_/gameId/401866461/buffalo-b
+ all-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866464@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T033000Z
+SUMMARY:Ball State @ Ohio (CBS Sports Network)
+LOCATION:Peden Stadium\, Athens\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866464/ball-stat
+ e-ohio
+URL:https://www.espn.com/college-football/game/_/gameId/401866464/ball-stat
+ e-ohio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866474@sports-teams-calendar
+DTSTART:20261128T170000Z
+DTEND:20261128T203000Z
+SUMMARY:Ball State vs C Michigan (CBS Sports Network)
+LOCATION:Scheumann Stadium\, Muncie\, IN
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866474/c-michiga
+ n-ball-state
+URL:https://www.espn.com/college-football/game/_/gameId/401866474/c-michiga
+ n-ball-state
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

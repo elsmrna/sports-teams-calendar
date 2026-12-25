@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oregon State Beavers football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860912@sports-teams-calendar
+DTSTART:20261108T033000Z
+DTEND:20261108T070000Z
+SUMMARY:Oregon St vs Texas St (The CW)
+LOCATION:Reser Stadium\, Corvallis\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860912/texas-st-oregon-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860912/texas-st-
+ oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860914@sports-teams-calendar
+DTSTART:20261114T230000Z
+DTEND:20261115T023000Z
+SUMMARY:Oregon St @ Boise St (USA Network)
+LOCATION:Albertsons Stadium\, Boise\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860914/oregon-st-boise-
+ st
+URL:https://www.espn.com/college-football/game/_/gameId/401860914/oregon-st
+ -boise-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860919@sports-teams-calendar
+DTSTART:20261122T033000Z
+DTEND:20261122T070000Z
+SUMMARY:Oregon St vs Utah State (CBS Sports Network)
+LOCATION:Reser Stadium\, Corvallis\, OR
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401860919/utah-stat
+ e-oregon-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860919/utah-stat
+ e-oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860927@sports-teams-calendar
+DTSTART:20261129T030000Z
+DTEND:20261129T063000Z
+SUMMARY:Oregon St @ Fresno St (The CW)
+LOCATION:Valley Children's Stadium\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860927/oregon-st-fresno-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860927/oregon-st
+ -fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401915245@sports-teams-calendar
+DTSTART:20261224T003000Z
+DTEND:20261224T040000Z
+SUMMARY:Oregon St vs Stanford (The CW)
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football · Postsea
+ son · San Diego County Credit Union Poinsettia Bowl\nhttps://www.espn.com
+ /college-football/game/_/gameId/401915245/stanford-oregon-st
+URL:https://www.espn.com/college-football/game/_/gameId/401915245/stanford-
+ oregon-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

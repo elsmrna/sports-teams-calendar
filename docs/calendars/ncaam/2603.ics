@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saint Joseph's Hawks men’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920191@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T021500Z
+SUMMARY:Saint Joseph's vs Longwood (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920191/longw
+ ood-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920191/lo
+ ngwood-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920192@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261107T231500Z
+SUMMARY:Saint Joseph's vs Lafayette (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920192/lafay
+ ette-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920192/la
+ fayette-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401918992@sports-teams-calendar
+DTSTART:20261111T200000Z
+DTEND:20261111T221500Z
+SUMMARY:Saint Joseph's vs South Florida (CBS Sports Network)
+LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
+  basketball · Veterans Classic\nhttps://www.espn.com/mens-college-basketb
+ all/game/_/gameId/401918992/south-florida-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918992/so
+ uth-florida-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920193@sports-teams-calendar
+DTSTART:20261114T233000Z
+DTEND:20261115T014500Z
+SUMMARY:Saint Joseph's vs Penn (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
+ · Big 5 Classic - Campus Game\nhttps://www.espn.com/mens-college-basketba
+ ll/game/_/gameId/401920193/penn-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920193/pe
+ nn-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920194@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:Saint Joseph's vs Wagner (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920194/wagne
+ r-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920194/wa
+ gner-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920195@sports-teams-calendar
+DTSTART:20261121T000000Z
+DTEND:20261121T021500Z
+SUMMARY:Saint Joseph's @ Drexel
+LOCATION:Daskalakis Athletic Center\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nDrexel broadcast: FloSports\n\nMen’s college 
+ basketball · Big 5 Classic - Campus Game\nhttps://www.espn.com/mens-colle
+ ge-basketball/game/_/gameId/401920195/saint-josephs-drexel
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920195/sa
+ int-josephs-drexel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920196@sports-teams-calendar
+DTSTART:20261125T170000Z
+DTEND:20261125T191500Z
+SUMMARY:Saint Joseph's vs PSU Abington (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920196/psu-a
+ bington-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920196/ps
+ u-abington-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920197@sports-teams-calendar
+DTSTART:20261129T000000Z
+DTEND:20261129T021500Z
+SUMMARY:Saint Joseph's @ Monmouth
+LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
+DESCRIPTION:WHERE TO WATCH\nMonmouth broadcast: NBC Sports Philadelphia\, F
+ loSports\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-
+ basketball/game/_/gameId/401920197/saint-josephs-monmouth
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920197/sa
+ int-josephs-monmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401929280@sports-teams-calendar
+DTSTART:20261206T003000Z
+DTEND:20261206T024500Z
+SUMMARY:Saint Joseph's vs Villanova (NBC Sports Philadelphia+)
+LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nSaint Joseph's broadcast: NBC Sports Philadelph
+ ia+\n\nMen’s college basketball · Big 5 Classic - Championship\nhttps:/
+ /www.espn.com/mens-college-basketball/game/_/gameId/401929280/villanova-sa
+ int-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929280/vi
+ llanova-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920198@sports-teams-calendar
+DTSTART:20261209T000000Z
+DTEND:20261209T021500Z
+SUMMARY:Saint Joseph's vs Boston U (Patriot League TV / ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nSaint Joseph's broadcast: Patr
+ iot League TV\n\nMen’s college basketball\nhttps://www.espn.com/mens-col
+ lege-basketball/game/_/gameId/401920198/boston-u-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920198/bo
+ ston-u-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920199@sports-teams-calendar
+DTSTART:20261217T000000Z
+DTEND:20261217T021500Z
+SUMMARY:Saint Joseph's vs MD Eastern (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920199/md-ea
+ stern-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920199/md
+ -eastern-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401920200@sports-teams-calendar
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+SUMMARY:Saint Joseph's vs Coppin St (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920200/coppi
+ n-st-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920200/co
+ ppin-st-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401917179@sports-teams-calendar
+DTSTART:20261223T000000Z
+DTEND:20261223T021500Z
+SUMMARY:Saint Joseph's vs Penn State (B1G+)
+LOCATION:Giant Center\, Hershey\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
+ ttps://www.espn.com/mens-college-basketball/game/_/gameId/401917179/saint-
+ josephs-penn-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917179/sa
+ int-josephs-penn-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927337@sports-teams-calendar
+DTSTART:20261231T000000Z
+DTEND:20261231T021500Z
+SUMMARY:Saint Joseph's vs Rhode Island (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927337/rhode
+ -island-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927337/rh
+ ode-island-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927221@sports-teams-calendar
+DTSTART:20270102T210000Z
+DTEND:20270102T231500Z
+SUMMARY:Saint Joseph's @ G Washington (ESPN+)
+LOCATION:Charles E. Smith Center\, Washington\, DC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927221/saint
+ -josephs-g-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927221/sa
+ int-josephs-g-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927228@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:Saint Joseph's @ St Bonaventure (ESPN+)
+LOCATION:Reilly Center\, Saint Bonaventure\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927228/saint
+ -josephs-st-bonaventure
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927228/sa
+ int-josephs-st-bonaventure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927232@sports-teams-calendar
+DTSTART:20270109T213000Z
+DTEND:20270109T234500Z
+SUMMARY:Saint Joseph's vs George Mason
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27232/george-mason-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927232/ge
+ orge-mason-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927241@sports-teams-calendar
+DTSTART:20270114T000000Z
+DTEND:20270114T021500Z
+SUMMARY:Saint Joseph's @ Fordham (ESPN+)
+LOCATION:Rose Hill Gym\, Bronx\, NY
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927241/saint
+ -josephs-fordham
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927241/sa
+ int-josephs-fordham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927248@sports-teams-calendar
+DTSTART:20270118T200000Z
+DTEND:20270118T221500Z
+SUMMARY:Saint Joseph's vs VCU (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927248/vcu-s
+ aint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927248/vc
+ u-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927257@sports-teams-calendar
+DTSTART:20270124T010000Z
+DTEND:20270124T031500Z
+SUMMARY:Saint Joseph's vs Saint Louis (ESPN+)
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927257/saint
+ -louis-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927257/sa
+ int-louis-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927263@sports-teams-calendar
+DTSTART:20270128T000000Z
+DTEND:20270128T021500Z
+SUMMARY:Saint Joseph's @ Davidson (ESPN+)
+LOCATION:John M. Belk Arena\, Davidson\, NC
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401927263/saint
+ -josephs-davidson
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927263/sa
+ int-josephs-davidson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927270@sports-teams-calendar
+DTSTART:20270130T213000Z
+DTEND:20270130T234500Z
+SUMMARY:Saint Joseph's @ George Mason
+LOCATION:EagleBank Arena\, Fairfax\, VA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27270/saint-josephs-george-mason
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927270/sa
+ int-josephs-george-mason
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927280@sports-teams-calendar
+DTSTART:20270206T173000Z
+DTEND:20270206T194500Z
+SUMMARY:Saint Joseph's vs La Salle
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27280/la-salle-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927280/la
+ -salle-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927284@sports-teams-calendar
+DTSTART:20270210T000000Z
+DTEND:20270210T021500Z
+SUMMARY:Saint Joseph's vs Fordham
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27284/fordham-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927284/fo
+ rdham-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927290@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T021500Z
+SUMMARY:Saint Joseph's @ Saint Louis
+LOCATION:Chaifetz Arena\, St. Louis\, MO
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27290/saint-josephs-saint-louis
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927290/sa
+ int-josephs-saint-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927299@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:Saint Joseph's vs Loyola Chicago
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27299/loyola-chicago-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927299/lo
+ yola-chicago-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927303@sports-teams-calendar
+DTSTART:20270219T220000Z
+DTEND:20270220T001500Z
+SUMMARY:Saint Joseph's @ Dayton (ESPN2 / ESPN app)
+LOCATION:UD Arena\, Dayton\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
+ ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
+ /_/gameId/401927303/saint-josephs-dayton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927303/sa
+ int-josephs-dayton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927313@sports-teams-calendar
+DTSTART:20270225T000000Z
+DTEND:20270225T021500Z
+SUMMARY:Saint Joseph's @ Duquesne
+LOCATION:UPMC Cooper Fieldhouse\, Pittsburgh\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27313/saint-josephs-duquesne
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927313/sa
+ int-josephs-duquesne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927315@sports-teams-calendar
+DTSTART:20270227T193000Z
+DTEND:20270227T214500Z
+SUMMARY:Saint Joseph's vs Davidson
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27315/davidson-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927315/da
+ vidson-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927325@sports-teams-calendar
+DTSTART:20270303T190000Z
+DTEND:20270303T211500Z
+SUMMARY:Saint Joseph's vs Richmond
+LOCATION:Michael J. Hagan '85 Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27325/richmond-saint-josephs
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927325/ri
+ chmond-saint-josephs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaam-401927332@sports-teams-calendar
+DTSTART:20270306T210000Z
+DTEND:20270306T231500Z
+SUMMARY:Saint Joseph's @ La Salle
+LOCATION:John Glaser Arena\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 27332/saint-josephs-la-salle
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401927332/sa
+ int-josephs-la-salle
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fresno State Bulldogs football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860913@sports-teams-calendar
+DTSTART:20261108T023000Z
+DTEND:20261108T060000Z
+SUMMARY:Fresno St @ Utah State (USA Network)
+LOCATION:Maverik Stadium\, Logan\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
+ s://www.espn.com/college-football/game/_/gameId/401860913/fresno-st-utah-s
+ tate
+URL:https://www.espn.com/college-football/game/_/gameId/401860913/fresno-st
+ -utah-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860916@sports-teams-calendar
+DTSTART:20261114T210000Z
+DTEND:20261115T003000Z
+SUMMARY:Fresno St @ Texas St (The CW)
+LOCATION:UFCU Stadium\, San Marcos\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860916/fresno-st-texas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860916/fresno-st
+ -texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860918@sports-teams-calendar
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:Fresno St vs Colorado St (The CW)
+LOCATION:Valley Children's Stadium\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860918/colorado-st-fresno-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860918/colorado-
+ st-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401860927@sports-teams-calendar
+DTSTART:20261129T030000Z
+DTEND:20261129T063000Z
+SUMMARY:Fresno St vs Oregon St (The CW)
+LOCATION:Valley Children's Stadium\, Fresno\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
+ ww.espn.com/college-football/game/_/gameId/401860927/oregon-st-fresno-st
+URL:https://www.espn.com/college-football/game/_/gameId/401860927/oregon-st
+ -fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401932016@sports-teams-calendar
+DTSTART:20261217T003000Z
+DTEND:20261217T040000Z
+SUMMARY:Fresno St vs South Alabama (CBS Sports Network)
+LOCATION:Hiram Bithorn Stadium\, San Juan
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l · Postseason · TransPerfect San Juan Bowl\nhttps://www.espn.com/colleg
+ e-football/game/_/gameId/401932016/south-alabama-fresno-st
+URL:https://www.espn.com/college-football/game/_/gameId/401932016/south-ala
+ bama-fresno-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

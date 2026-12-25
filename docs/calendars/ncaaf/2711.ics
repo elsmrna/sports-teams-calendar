@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Western Michigan Broncos football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866458@sports-teams-calendar
+DTSTART:20261111T000000Z
+DTEND:20261111T033000Z
+SUMMARY:W Michigan @ Akron (CBS Sports Network)
+LOCATION:InfoCision Stadium\, Akron\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
+ l\nhttps://www.espn.com/college-football/game/_/gameId/401866458/w-michiga
+ n-akron
+URL:https://www.espn.com/college-football/game/_/gameId/401866458/w-michiga
+ n-akron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866465@sports-teams-calendar
+DTSTART:20261117T230000Z
+DTEND:20261118T023000Z
+SUMMARY:W Michigan vs E Michigan (ESPN2 / ESPN app)
+LOCATION:Waldo Stadium\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 65/e-michigan-w-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866465/e-michiga
+ n-w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401866471@sports-teams-calendar
+DTSTART:20261125T000000Z
+DTEND:20261125T033000Z
+SUMMARY:W Michigan vs Miami OH (ESPN2 / ESPN app)
+LOCATION:Waldo Stadium\, Kalamazoo\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018664
+ 71/miami-oh-w-michigan
+URL:https://www.espn.com/college-football/game/_/gameId/401866471/miami-oh-
+ w-michigan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874408@sports-teams-calendar
+DTSTART:20261221T193000Z
+DTEND:20261221T230000Z
+SUMMARY:W Michigan vs Texas St (ESPN / ESPN app)
+LOCATION:Albertsons Stadium\, Boise\, ID
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Famous Idaho Potato Bowl\nhttps://www.espn.c
+ om/college-football/game/_/gameId/401874408/w-michigan-texas-st
+URL:https://www.espn.com/college-football/game/_/gameId/401874408/w-michiga
+ n-texas-st
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

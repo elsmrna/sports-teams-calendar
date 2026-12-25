@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cincinnati Bearcats football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856851@sports-teams-calendar
+DTSTART:20261107T203000Z
+DTEND:20261108T000000Z
+SUMMARY:Cincinnati @ Houston (Fox / Fox One)
+LOCATION:TDECU Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856851/
+ cincinnati-houston
+URL:https://www.espn.com/college-football/game/_/gameId/401856851/cincinnat
+ i-houston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856859@sports-teams-calendar
+DTSTART:20261114T170000Z
+DTEND:20261114T203000Z
+SUMMARY:Cincinnati @ Iowa State (TNT)
+LOCATION:Jack Trice Stadium\, Ames\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football\nhttps://www.
+ espn.com/college-football/game/_/gameId/401856859/cincinnati-iowa-state
+URL:https://www.espn.com/college-football/game/_/gameId/401856859/cincinnat
+ i-iowa-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856867@sports-teams-calendar
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Cincinnati vs Colorado (ESPN+)
+LOCATION:Nippert Stadium\, Cincinnati\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401856867/colorado-cincinnati
+URL:https://www.espn.com/college-football/game/_/gameId/401856867/colorado-
+ cincinnati
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401856876@sports-teams-calendar
+DTSTART:20261128T203000Z
+DTEND:20261129T000000Z
+SUMMARY:Cincinnati @ BYU (Fox / Fox One)
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
+ e football\nhttps://www.espn.com/college-football/game/_/gameId/401856876/
+ cincinnati-byu
+URL:https://www.espn.com/college-football/game/_/gameId/401856876/cincinnat
+ i-byu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401874406@sports-teams-calendar
+DTSTART:20261218T193000Z
+DTEND:20261218T230000Z
+SUMMARY:Cincinnati vs Alabama (ESPN / ESPN app)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football · Postseason · Union Home Mortgage Gasparilla Bowl\nhttps:/
+ /www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama
+URL:https://www.espn.com/college-football/game/_/gameId/401874406/cincinnat
+ i-alabama
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,446 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paris Saint-Germain
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401915309@sports-teams-calendar
+DTSTART:20261103T200000Z
+DTEND:20261103T220000Z
+SUMMARY:PSG @ Villarreal (Paramount+)
+LOCATION:Estadio de la Cerámica\, Villarreal
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLigue 1 · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915309/paris-saint-ger
+ main-villarreal
+URL:https://www.espn.com/soccer/match/_/gameId/401915309/paris-saint-germai
+ n-villarreal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876407@sports-teams-calendar
+DTSTART:20261107T200500Z
+DTEND:20261107T220500Z
+SUMMARY:PSG vs Troyes (beIN Sports)
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876407/troyes-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876407/troyes-paris-saint
+ -germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876398@sports-teams-calendar
+DTSTART:20261121T161500Z
+DTEND:20261121T181500Z
+SUMMARY:PSG @ Nice (beIN Sports)
+LOCATION:Allianz Riviera\, Nice
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876398/paris-saint-germain-nice
+URL:https://www.espn.com/soccer/match/_/gameId/401876398/paris-saint-germai
+ n-nice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401915374@sports-teams-calendar
+DTSTART:20261125T200000Z
+DTEND:20261125T220000Z
+SUMMARY:PSG vs AS Roma (Paramount+)
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLigue 1 · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915374/as-roma-paris-s
+ aint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401915374/as-roma-paris-sain
+ t-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876387@sports-teams-calendar
+DTSTART:20261128T194500Z
+DTEND:20261128T214500Z
+SUMMARY:PSG vs Lorient
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876387/lorient-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876387/lorient-paris-sain
+ t-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876378@sports-teams-calendar
+DTSTART:20261204T194500Z
+DTEND:20261204T214500Z
+SUMMARY:PSG @ Toulouse (beIN Sports)
+LOCATION:Stadium Municipal de Toulouse\, Toulouse
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse
+URL:https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germai
+ n-toulouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401915286@sports-teams-calendar
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:PSG @ Aston Villa (Paramount+)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLigue 1 · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-ger
+ main-aston-villa
+URL:https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germai
+ n-aston-villa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876370@sports-teams-calendar
+DTSTART:20261212T161500Z
+DTEND:20261212T181500Z
+SUMMARY:PSG vs Paris FC (beIN Sports)
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401876370/paris-fc-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876370/paris-fc-paris-sai
+ nt-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401937577@sports-teams-calendar
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:PSG @ SP Milizac
+LOCATION:Stade Francis-Le Blé\, Brest
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1 · Coupe 
+ de France\nhttps://www.espn.com/soccer/match/_/gameId/401937577/paris-sain
+ t-germain-saint-pierre-milizac
+URL:https://www.espn.com/soccer/match/_/gameId/401937577/paris-saint-germai
+ n-saint-pierre-milizac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876359@sports-teams-calendar
+DTSTART:20270103T194500Z
+DTEND:20270103T214500Z
+SUMMARY:PSG @ Lens
+LOCATION:Stade Bollaert-Delelis\, Lens
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876359/paris-saint-germain-lens
+URL:https://www.espn.com/soccer/match/_/gameId/401876359/paris-saint-germai
+ n-lens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401947452@sports-teams-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:PSG @ Concarneau
+LOCATION:Stade Municipal de Roudourou\, Guingamp
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1 · Coupe 
+ de France\nhttps://www.espn.com/soccer/match/_/gameId/401947452/paris-sain
+ t-germain-concarneau
+URL:https://www.espn.com/soccer/match/_/gameId/401947452/paris-saint-germai
+ n-concarneau
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876358@sports-teams-calendar
+DTSTART:20270116T161500Z
+DTEND:20270116T181500Z
+SUMMARY:PSG @ Angers
+LOCATION:Stade Raymond Kopa\, Angers
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876358/paris-saint-germain-angers
+URL:https://www.espn.com/soccer/match/_/gameId/401876358/paris-saint-germai
+ n-angers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401915273@sports-teams-calendar
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:PSG @ Como (Paramount+)
+LOCATION:Giuseppe Sinigaglia\, Como
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLigue 1 · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915273/paris-saint-ger
+ main-como
+URL:https://www.espn.com/soccer/match/_/gameId/401915273/paris-saint-germai
+ n-como
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876344@sports-teams-calendar
+DTSTART:20270123T194500Z
+DTEND:20270123T214500Z
+SUMMARY:PSG vs Auxerre
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876344/aj-auxerre-paris-saint-germai
+ n
+URL:https://www.espn.com/soccer/match/_/gameId/401876344/aj-auxerre-paris-s
+ aint-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401915267@sports-teams-calendar
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:PSG vs Galatasaray (Paramount+)
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nLigue 1 · Champions Le
+ ague\nhttps://www.espn.com/soccer/match/_/gameId/401915267/galatasaray-par
+ is-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401915267/galatasaray-paris-
+ saint-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876335@sports-teams-calendar
+DTSTART:20270130T161500Z
+DTEND:20270130T181500Z
+SUMMARY:PSG @ Monaco
+LOCATION:Stade Louis II\, Monaco
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876335/paris-saint-germain-as-monaco
+URL:https://www.espn.com/soccer/match/_/gameId/401876335/paris-saint-germai
+ n-as-monaco
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876323@sports-teams-calendar
+DTSTART:20270207T194500Z
+DTEND:20270207T214500Z
+SUMMARY:PSG vs Marseille
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876323/marseille-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876323/marseille-paris-sa
+ int-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876320@sports-teams-calendar
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:PSG @ Le Mans
+LOCATION:Stade Marie-Marvingt\, Le Mans
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876320/par
+ is-saint-germain-le-mans
+URL:https://www.espn.com/soccer/match/_/gameId/401876320/paris-saint-germai
+ n-le-mans
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876307@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:PSG vs Brest
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876307/bre
+ st-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876307/brest-paris-saint-
+ germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876296@sports-teams-calendar
+DTSTART:20270228T194500Z
+DTEND:20270228T214500Z
+SUMMARY:PSG vs Lens
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876296/lens-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876296/lens-paris-saint-g
+ ermain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876289@sports-teams-calendar
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:PSG vs Rennes
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876289/sta
+ de-rennais-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876289/stade-rennais-pari
+ s-saint-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876286@sports-teams-calendar
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:PSG @ Auxerre
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876286/par
+ is-saint-germain-aj-auxerre
+URL:https://www.espn.com/soccer/match/_/gameId/401876286/paris-saint-germai
+ n-aj-auxerre
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876273@sports-teams-calendar
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:PSG vs Strasbourg
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876273/str
+ asbourg-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876273/strasbourg-paris-s
+ aint-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876261@sports-teams-calendar
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:PSG @ Paris FC
+LOCATION:Stade Jean Bouin\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876261/par
+ is-saint-germain-paris-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401876261/paris-saint-germai
+ n-paris-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876252@sports-teams-calendar
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:PSG vs Le Havre AC
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876252/le-
+ havre-ac-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876252/le-havre-ac-paris-
+ saint-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876244@sports-teams-calendar
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:PSG vs Lille
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876244/lil
+ le-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876244/lille-paris-saint-
+ germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876239@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:PSG @ Lorient
+LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876239/par
+ is-saint-germain-lorient
+URL:https://www.espn.com/soccer/match/_/gameId/401876239/paris-saint-germai
+ n-lorient
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876228@sports-teams-calendar
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:PSG vs Angers
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876228/ang
+ ers-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876228/angers-paris-saint
+ -germain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876215@sports-teams-calendar
+DTSTART:20270509T184500Z
+DTEND:20270509T204500Z
+SUMMARY:PSG @ Lyon
+LOCATION:Groupama Stadium\, Lyon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876215/paris-saint-germain-lyon
+URL:https://www.espn.com/soccer/match/_/gameId/401876215/paris-saint-germai
+ n-lyon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876208@sports-teams-calendar
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:PSG vs Nice
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876208/nic
+ e-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876208/nice-paris-saint-g
+ ermain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876197@sports-teams-calendar
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:PSG @ Troyes
+LOCATION:Stade de l'Aube\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876197/par
+ is-saint-germain-troyes
+URL:https://www.espn.com/soccer/match/_/gameId/401876197/paris-saint-germai
+ n-troyes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligue1-401876190@sports-teams-calendar
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:PSG vs Toulouse
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876190/tou
+ louse-paris-saint-germain
+URL:https://www.espn.com/soccer/match/_/gameId/401876190/toulouse-paris-sai
+ nt-germain
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

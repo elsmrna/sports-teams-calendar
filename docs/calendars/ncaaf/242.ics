@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rice Owls football
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862821@sports-teams-calendar
+DTSTART:20261107T210000Z
+DTEND:20261108T003000Z
+SUMMARY:Rice @ North Texas (ESPNU / ESPN app)
+LOCATION:DATCU Stadium\, Denton\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nCol
+ lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018628
+ 21/rice-north-texas
+URL:https://www.espn.com/college-football/game/_/gameId/401862821/rice-nort
+ h-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862828@sports-teams-calendar
+DTSTART:20261114T213000Z
+DTEND:20261115T010000Z
+SUMMARY:Rice vs Tulane (ESPN+)
+LOCATION:First Community Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862828/tulane-rice
+URL:https://www.espn.com/college-football/game/_/gameId/401862828/tulane-ri
+ ce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862830@sports-teams-calendar
+DTSTART:20261120T003000Z
+DTEND:20261120T040000Z
+SUMMARY:Rice @ Temple (ESPN / ESPN app)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
+ ege football\nhttps://www.espn.com/college-football/game/_/gameId/40186283
+ 0/rice-temple
+URL:https://www.espn.com/college-football/game/_/gameId/401862830/rice-temp
+ le
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaf-401862841@sports-teams-calendar
+DTSTART:20261128T190000Z
+DTEND:20261128T223000Z
+SUMMARY:Rice vs Army (ESPN+)
+LOCATION:First Community Stadium\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nCollege football\nhttps://ww
+ w.espn.com/college-football/game/_/gameId/401862841/army-rice
+URL:https://www.espn.com/college-football/game/_/gameId/401862841/army-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

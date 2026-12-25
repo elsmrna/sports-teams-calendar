@@ -1,0 +1,291 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Santos
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876912@sports-teams-calendar
+DTSTART:20261101T230000Z
+DTEND:20261102T010000Z
+SUMMARY:Santos vs Necaxa
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876912/necaxa-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401876912/necaxa-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401876908@sports-teams-calendar
+DTSTART:20261107T030000Z
+DTEND:20261107T050000Z
+SUMMARY:Santos @ Atlante
+LOCATION:Estadio Banorte\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876908/santos-atlante
+URL:https://www.espn.com/soccer/match/_/gameId/401876908/santos-atlante
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401877051@sports-teams-calendar
+DTSTART:20261121T230000Z
+DTEND:20261122T010000Z
+SUMMARY:Santos vs León
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401877051/leon-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401877051/leon-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944071@sports-teams-calendar
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+SUMMARY:Santos @ Tigres
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944071/santos-tigres-uanl
+URL:https://www.espn.com/soccer/match/_/gameId/401944071/santos-tigres-uanl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944082@sports-teams-calendar
+DTSTART:20270117T230000Z
+DTEND:20270118T010000Z
+SUMMARY:Santos vs Toluca
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944082/toluca-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944082/toluca-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944063@sports-teams-calendar
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+SUMMARY:Santos @ Pachuca
+LOCATION:Estadio Hidalgo\, Pachuca
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944063/santos-pachuca
+URL:https://www.espn.com/soccer/match/_/gameId/401944063/santos-pachuca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944159@sports-teams-calendar
+DTSTART:20270130T230000Z
+DTEND:20270131T010000Z
+SUMMARY:Santos vs Atl. San Luis
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944159/atletico-de-san-luis-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944159/atletico-de-san-lu
+ is-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944342@sports-teams-calendar
+DTSTART:20270206T230000Z
+DTEND:20270207T010000Z
+SUMMARY:Santos @ Necaxa
+LOCATION:Estadio Victoria\, Aguascalientes
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944342/santos-necaxa
+URL:https://www.espn.com/soccer/match/_/gameId/401944342/santos-necaxa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944084@sports-teams-calendar
+DTSTART:20270214T010000Z
+DTEND:20270214T030000Z
+SUMMARY:Santos vs Cruz Azul
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944084/cruz-azul-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944084/cruz-azul-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944110@sports-teams-calendar
+DTSTART:20270220T230000Z
+DTEND:20270221T010000Z
+SUMMARY:Santos @ Guadalajara
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944110/santos-guadalajara
+URL:https://www.espn.com/soccer/match/_/gameId/401944110/santos-guadalajara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944353@sports-teams-calendar
+DTSTART:20270228T230000Z
+DTEND:20270301T010000Z
+SUMMARY:Santos @ UNAM
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944353/santos-pumas-unam
+URL:https://www.espn.com/soccer/match/_/gameId/401944353/santos-pumas-unam
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944324@sports-teams-calendar
+DTSTART:20270307T230000Z
+DTEND:20270308T010000Z
+SUMMARY:Santos vs Tijuana
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944324/tijuana-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944324/tijuana-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944140@sports-teams-calendar
+DTSTART:20270314T230000Z
+DTEND:20270315T010000Z
+SUMMARY:Santos @ Atlas
+LOCATION:Estadio Jalisco\, Guadalajara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944140/santos-atlas
+URL:https://www.espn.com/soccer/match/_/gameId/401944140/santos-atlas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944331@sports-teams-calendar
+DTSTART:20270321T230000Z
+DTEND:20270322T010000Z
+SUMMARY:Santos vs Atlante
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944331/atlante-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944331/atlante-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944359@sports-teams-calendar
+DTSTART:20270403T230000Z
+DTEND:20270404T010000Z
+SUMMARY:Santos @ León
+LOCATION:Estadio León\, León de los Aldamas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944359/santos-leon
+URL:https://www.espn.com/soccer/match/_/gameId/401944359/santos-leon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944329@sports-teams-calendar
+DTSTART:20270411T010000Z
+DTEND:20270411T030000Z
+SUMMARY:Santos vs Monterrey
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944329/monterrey-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944329/monterrey-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944318@sports-teams-calendar
+DTSTART:20270417T030000Z
+DTEND:20270417T050000Z
+SUMMARY:Santos @ Juárez
+LOCATION:Estadio Olímpico Benito Juárez\, Ciudad Juárez
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944318/santos-fc-juarez
+URL:https://www.espn.com/soccer/match/_/gameId/401944318/santos-fc-juarez
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944130@sports-teams-calendar
+DTSTART:20270425T230000Z
+DTEND:20270426T010000Z
+SUMMARY:Santos vs Puebla
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944130/puebla-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944130/puebla-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944344@sports-teams-calendar
+DTSTART:20270502T030000Z
+DTEND:20270502T050000Z
+SUMMARY:Santos vs América
+LOCATION:Estadio Corona\, Torreón
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944344/america-santos
+URL:https://www.espn.com/soccer/match/_/gameId/401944344/america-santos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401944155@sports-teams-calendar
+DTSTART:20270508T230000Z
+DTEND:20270509T010000Z
+SUMMARY:Santos @ Queretaro
+LOCATION:Estadio Corregidora\, Santiago de Querétaro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
+ www.espn.com/soccer/match/_/gameId/401944155/santos-queretaro
+URL:https://www.espn.com/soccer/match/_/gameId/401944155/santos-queretaro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941658@sports-teams-calendar
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Santos @ Houston
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941658/santos-houston-dynamo-fc
+URL:https://www.espn.com/soccer/match/_/gameId/401941658/santos-houston-dyn
+ amo-fc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941604@sports-teams-calendar
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Santos @ Portland
+LOCATION:Providence Park\, Portland\, Oregon
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941604/santos-portland-timbers
+URL:https://www.espn.com/soccer/match/_/gameId/401941604/santos-portland-ti
+ mbers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ligamx-401941633@sports-teams-calendar
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Santos @ Dallas
+LOCATION:Toyota Stadium\, Toyota Stadium
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nLiga MX · Leagues Cup\nhttps://www.espn.com/soccer/match/_/gameI
+ d/401941633/santos-fc-dallas
+URL:https://www.espn.com/soccer/match/_/gameId/401941633/santos-fc-dallas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

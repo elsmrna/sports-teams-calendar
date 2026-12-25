@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fairleigh Dickinson Knights women’s basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918462@sports-teams-calendar
+DTSTART:20261103T000000Z
+DTEND:20261103T021500Z
+SUMMARY:FDU @ Baylor (ESPN+)
+LOCATION:Foster Pavilion\, Waco\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918462/f
+ du-baylor
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918462/
+ fdu-baylor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401918840@sports-teams-calendar
+DTSTART:20261105T010000Z
+DTEND:20261105T031500Z
+SUMMARY:FDU @ Texas (SEC Network+ / ESPN app)
+LOCATION:Moody Center\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401918840/fdu-texas
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918840/
+ fdu-texas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919897@sports-teams-calendar
+DTSTART:20261110T000000Z
+DTEND:20261110T021500Z
+SUMMARY:FDU vs E Stroudsburg
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919897/e-stroudsburg-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919897/
+ e-stroudsburg-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401915692@sports-teams-calendar
+DTSTART:20261113T000000Z
+DTEND:20261113T021500Z
+SUMMARY:FDU vs Manhattan (YES)
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nFDU broadcast: YES\n\nWomen’s college basketb
+ all\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/40191569
+ 2/manhattan-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915692/
+ manhattan-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919898@sports-teams-calendar
+DTSTART:20261115T180000Z
+DTEND:20261115T201500Z
+SUMMARY:FDU @ Ohio State (B1G+)
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
+ nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919898/fd
+ u-ohio-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919898/
+ fdu-ohio-state
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919409@sports-teams-calendar
+DTSTART:20261118T000000Z
+DTEND:20261118T021500Z
+SUMMARY:FDU vs Rider (YES)
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nFDU broadcast: YES\n\nWomen’s college basketb
+ all\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/40191940
+ 9/rider-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919409/
+ rider-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401912969@sports-teams-calendar
+DTSTART:20261120T010000Z
+DTEND:20261120T031500Z
+SUMMARY:FDU @ LSU (SEC Network+ / ESPN app)
+LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
+DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
+ \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
+ etball/game/_/gameId/401912969/fdu-lsu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912969/
+ fdu-lsu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919451@sports-teams-calendar
+DTSTART:20261124T000000Z
+DTEND:20261124T021500Z
+SUMMARY:FDU vs Saint Peter's (NEC Front Row)
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nFDU broadcast: NEC Front Row\n\nWomen’s colle
+ ge basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameI
+ d/401919451/saint-peters-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919451/
+ saint-peters-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919899@sports-teams-calendar
+DTSTART:20261129T180000Z
+DTEND:20261129T201500Z
+SUMMARY:FDU @ Monmouth
+LOCATION:Hackensack Meridian Athletic Center\, West Long Branch\, NJ
+DESCRIPTION:WHERE TO WATCH\nMonmouth broadcast: FloSports\n\nWomen’s coll
+ ege basketball\nhttps://www.espn.com/womens-college-basketball/game/_/game
+ Id/401919899/fdu-monmouth
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919899/
+ fdu-monmouth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919900@sports-teams-calendar
+DTSTART:20261202T230000Z
+DTEND:20261203T011500Z
+SUMMARY:FDU @ Lafayette (ESPN+)
+LOCATION:Kirby Sports Center\, Easton\, PA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401919900/f
+ du-lafayette
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919900/
+ fdu-lafayette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919901@sports-teams-calendar
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+SUMMARY:FDU @ Delaware St
+LOCATION:Memorial Hall (DE)\, Dover\, DE
+DESCRIPTION:WHERE TO WATCH\nDelaware St broadcast: MEAC Network\n\nWomen’
+ s college basketball\nhttps://www.espn.com/womens-college-basketball/game/
+ _/gameId/401919901/fdu-delaware-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919901/
+ fdu-delaware-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401913794@sports-teams-calendar
+DTSTART:20261210T000000Z
+DTEND:20261210T021500Z
+SUMMARY:FDU vs NJIT
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401913794/njit-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913794/
+ njit-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919902@sports-teams-calendar
+DTSTART:20261219T213000Z
+DTEND:20261219T234500Z
+SUMMARY:FDU vs Youngstown St
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · FDU Holiday Classic\nhttps://www.espn.com/womens-college-ba
+ sketball/game/_/gameId/401919902/youngstown-st-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919902/
+ youngstown-st-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401929634@sports-teams-calendar
+DTSTART:20261220T213000Z
+DTEND:20261220T234500Z
+SUMMARY:FDU vs La Salle
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball · FDU Holiday Classic - Championship\nhttps://www.espn.com/wo
+ mens-college-basketball/game/_/gameId/401929634/la-salle-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929634/
+ la-salle-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919903@sports-teams-calendar
+DTSTART:20261229T200000Z
+DTEND:20261229T221500Z
+SUMMARY:FDU vs Bloomfield
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919903/bloomfield-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919903/
+ bloomfield-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919883@sports-teams-calendar
+DTSTART:20270107T000000Z
+DTEND:20270107T021500Z
+SUMMARY:FDU @ Chicago St
+LOCATION:Jones Convocation Center\, Chicago\, IL
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919883/fdu-chicago-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919883/
+ fdu-chicago-st
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919904@sports-teams-calendar
+DTSTART:20270109T190000Z
+DTEND:20270109T211500Z
+SUMMARY:FDU vs Long Island
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919904/long-island-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919904/
+ long-island-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919905@sports-teams-calendar
+DTSTART:20270114T230000Z
+DTEND:20270115T011500Z
+SUMMARY:FDU @ Le Moyne
+LOCATION:Ted Grant Court\, Syracuse\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919905/fdu-le-moyne
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919905/
+ fdu-le-moyne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919906@sports-teams-calendar
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:FDU @ Mercyhurst
+LOCATION:Mercyhurst Athletic Center\, Erie\, PA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401919906/fdu-mercyhurst
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919906/
+ fdu-mercyhurst
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919907@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T021500Z
+SUMMARY:FDU vs New Haven
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919907/new-haven-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919907/
+ new-haven-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919863@sports-teams-calendar
+DTSTART:20270123T190000Z
+DTEND:20270123T211500Z
+SUMMARY:FDU vs C Connecticut
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919863/c-connecticut-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919863/
+ c-connecticut-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919908@sports-teams-calendar
+DTSTART:20270129T000000Z
+DTEND:20270129T021500Z
+SUMMARY:FDU @ Wagner
+LOCATION:Spiro Sports Center\, Staten Island\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919908/fdu-wagner
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919908/
+ fdu-wagner
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919909@sports-teams-calendar
+DTSTART:20270130T190000Z
+DTEND:20270130T211500Z
+SUMMARY:FDU vs Stonehill
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919909/stonehill-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919909/
+ stonehill-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919866@sports-teams-calendar
+DTSTART:20270205T000000Z
+DTEND:20270205T021500Z
+SUMMARY:FDU @ C Connecticut
+LOCATION:Detrick Gymnasium\, New Britain\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919866/fdu-c-connecticut
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919866/
+ fdu-c-connecticut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919891@sports-teams-calendar
+DTSTART:20270206T190000Z
+DTEND:20270206T211500Z
+SUMMARY:FDU vs Chicago St
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919891/chicago-st-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919891/
+ chicago-st-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919910@sports-teams-calendar
+DTSTART:20270211T230000Z
+DTEND:20270212T011500Z
+SUMMARY:FDU @ New Haven
+LOCATION:Jeffery P. Hazell Athletics Center\, West Haven\, CT
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919910/fdu-new-haven
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919910/
+ fdu-new-haven
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919911@sports-teams-calendar
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:FDU vs Wagner
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
+ -basketball/game/_/gameId/401919911/wagner-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919911/
+ wagner-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919912@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T211500Z
+SUMMARY:FDU @ Long Island
+LOCATION:Brooklyn Athletic Center\, Brooklyn\, NY
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919912/fdu-long-island
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919912/
+ fdu-long-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919913@sports-teams-calendar
+DTSTART:20270225T220000Z
+DTEND:20270226T001500Z
+SUMMARY:FDU vs Mercyhurst
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919913/mercyhurst-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919913/
+ mercyhurst-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919914@sports-teams-calendar
+DTSTART:20270227T190000Z
+DTEND:20270227T211500Z
+SUMMARY:FDU vs Le Moyne
+LOCATION:Bogota Savings Bank Center\, Hackensack\, NJ
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919914/le-moyne-fdu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919914/
+ le-moyne-fdu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T203322Z
+UID:espn-ncaaw-401919915@sports-teams-calendar
+DTSTART:20270304T230000Z
+DTEND:20270305T011500Z
+SUMMARY:FDU @ Stonehill
+LOCATION:Merkert Gymnasium\, South Easton\, MA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
+  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
+ 401919915/fdu-stonehill
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919915/
+ fdu-stonehill
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
