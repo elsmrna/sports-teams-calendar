@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { toGame, describe } from '../lib/games.mjs';
 import { toICS } from '../lib/ics.mjs';
 import { months } from '../lib/feed.mjs';
-import { toTournament } from '../lib/tours.mjs';
+import { toTournament, toTimedEvents } from '../lib/tours.mjs';
+import { collegeTeams, days } from '../lib/college.mjs';
 import { parseMinors } from '../lib/milb.mjs';
 import { parseUnrivaled, toUTC } from '../lib/unrivaled.mjs';
 
@@ -160,4 +161,56 @@ test('minor league games come from MLB, with parent clubs and channels', () => {
   assert.equal(parse(game({ status: { detailedState: 'Cancelled' } })).games.length, 0);
   assert.throws(() => parseMinors({ teams: [] }, { dates: [] }, 'aaa'));
   assert.throws(() => parseMinors(list, {}, 'aaa'));
+});
+
+test('winter and summer baseball teams name their league, not a parent club', () => {
+  const office = 'Office of the Commissioner';
+  const list = { teams: [
+    { id: 672, name: 'Tigres del Licey', teamName: 'Tigres', abbreviation: 'LIC', parentOrgName: office, league: { id: 131 } },
+    { id: 671, name: 'Leones del Escogido', teamName: 'Leones', abbreviation: 'ESC', parentOrgName: office, league: { id: 131 } }] };
+  const game = names => ({ gamePk: 8, gameType: 'R', gameDate: '2027-01-08T23:30:00Z', officialDate: '2027-01-08',
+    status: { detailedState: 'Scheduled' }, teams: { home: { team: { id: 672 } }, away: { team: { id: 671 } } },
+    broadcasts: names.map(name => ({ type: 'TV', name, homeAway: 'home' })) });
+  const parse = (...names) => parseMinors(list, { dates: [{ games: [game(names)] }] }, 'winter');
+  const { teams, games: [g] } = parse('MLB.TV');
+  assert.deepEqual([teams[0].circuit, teams[0].parent], ['Dominican Winter League', undefined]);
+  const d = describe(g, '671', 'Winter Baseball');
+  assert.equal(d.title, 'Leones @ Tigres (MLB.TV)');
+  assert.match(d.description, /Winter Baseball · Dominican Winter League/);
+  assert.deepEqual(parse('MLBN', 'Pixellot').games[0].watch.national, ['MLB Network']);
+  // The minor leagues' usual stream doesn't cover these leagues.
+  assert.equal(describe(parse().games[0], '671', 'Winter Baseball').title, 'Leones @ Tigres');
+  // Touring national sides in the Draft League don't get calendars of their own.
+  assert.throws(() => parseMinors({ teams: [{ id: 2578, name: 'Canada' }] }, { dates: [] }, 'summer'), /no teams/);
+});
+
+test('college teams come from the standings, with colors from the team list', () => {
+  const standings = { name: 'NCAA', children: [
+    { name: 'Big Ten Conference', standings: { entries: [{ team: { id: '194', displayName: 'Ohio State Buckeyes' } }] } },
+    { name: 'NCAA Women’s Hockey', standings: { entries: [{ team: { id: 7, displayName: 'New U Owls' } }] } }] };
+  const all = [{ id: '194', name: 'Ohio State Buckeyes', color: 'ba0c2f' }, { id: '11', name: 'Colorado Mesa Mavericks' }];
+  const teams = collegeTeams(standings, all);
+  assert.deepEqual(teams.map(t => [t.id, t.color, t.circuit]),
+    [['194', 'ba0c2f', 'Big Ten Conference'], ['7', '444444', 'NCAA Division I']]);
+  const d = days(['202701', '202702', '202707'], [1, 2]);
+  assert.deepEqual([d.length, d[0], d.at(-1)], [59, '20270101', '20270228']);
+  assert.equal(toGame(event({ season: { slug: 'post-season' } }), 'ncaaf').label, 'Postseason');
+});
+
+test('races keep the race and sprint, and open times become all-day', () => {
+  const tv = names => [{ market: 'national', names }];
+  const f1 = toTimedEvents({ id: '5', name: 'Bahrain GP', date: '2027-03-12T11:30Z', links: [{ href: 'https://www.espn.com/f1/race/_/id/5' }],
+    competitions: [['FP1', '2027-03-12T11:30Z'], ['SR', '2027-03-13T12:00Z'], ['Race', '2027-03-14T04:00Z']]
+      .map(([abbreviation, date]) => ({ type: { abbreviation }, date, broadcasts: tv(['Apple TV']) })) }, { id: 'f1', name: 'Formula 1' });
+  assert.deepEqual(f1.map(e => [e.id, e.text.title, e.allDay]),
+    [['5-sprint', 'Bahrain GP: Sprint (Apple TV)', null], ['5', 'Bahrain GP (Apple TV)', null]]);
+  const cup = date => toTimedEvents({ id: '6', name: 'Bristol', date, links: [{ href: 'https://www.vividseats.com/x' }],
+    competitions: [{ date, timeValid: true, broadcasts: tv(['Fox']) }] }, { id: 'nascar', name: 'Cup', site: 'https://www.espn.com/racing/schedule' })[0];
+  assert.equal(cup('2027-04-11T04:00Z').allDay, '2027-04-11');
+  assert.equal(cup('2027-04-11T19:00Z').allDay, null);
+  assert.equal(cup('2027-04-11T19:00Z').url, 'https://www.espn.com/racing/schedule');
+  const card = toTimedEvents({ id: '8', name: 'UFC 1', date: '2027-01-16T22:00Z',
+    competitions: ['2027-01-16T22:00Z', '2027-01-17T01:00Z'].map(date => ({ date })) }, { id: 'ufc', name: 'UFC', card: true });
+  assert.equal(card.length, 1);
+  assert.match(card[0].text.description, /main card starts about 3 hours after/);
 });

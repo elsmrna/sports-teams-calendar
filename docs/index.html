@@ -30,6 +30,8 @@ h1 { font-size:clamp(2rem,5vw,3.1rem); font-stretch:75%; font-weight:800; line-h
 .teams button::before { content:""; flex:none; width:.45rem; height:1.25rem; background:var(--c); box-shadow:0 0 0 1px rgba(20,35,58,.25); }
 .teams button:hover { background:#fff; }
 .teams button[aria-pressed=true] { background:var(--c); color:var(--t); font-weight:700; }
+.show { margin-top:.6rem; padding:.5rem .8rem; border:1px solid var(--quiet); border-radius:4px; background:none; cursor:pointer; }
+.show:hover { background:#fff; }
 #none { margin-top:1.5rem; }
 
 /* The pocket schedule: a folded card in the team's color */
@@ -62,7 +64,7 @@ footer p { margin:0 0 .4rem; max-width:75ch; }
 <div class="page">
   <header>
     <h1>Put your team’s games in your calendar</h1>
-    <p class="intro">Pick a team or golf tour. Every game shows up with where to watch it, and stays current when times or channels change.</p>
+    <p class="intro">Pick a team, tour or racing series. Every game shows up with where to watch it, and stays current when times or channels change.</p>
     <input id="search" type="search" placeholder="Find a team or city" aria-label="Find a team or city" autocomplete="off">
     <nav id="jump" aria-label="Leagues"></nav>
   </header>
@@ -93,24 +95,33 @@ try {
 if (data) start();
 
 function start() {
-  const buttons = new Map();
+  const buttons = new Map(), opened = new Set();
   const none = el('p', { id: 'none', hidden: true, textContent: 'No team matches that. Try a city or nickname.' });
   for (const league of data.leagues) {
     const ul = el('ul', { className: 'teams' });
+    // Hundreds of colleges would bury the leagues below, so long lists start closed.
+    const long = league.teams.length > 60;
+    ul.hidden = long;
     for (const team of league.teams) {
       const b = el('button', { type: 'button', textContent: team.name });
       b.style.setProperty('--c', '#' + team.color);
       b.style.setProperty('--t', textOn(team.color));
       b.setAttribute('aria-pressed', 'false');
       b.onclick = () => pick(league, team, true);
-      b.dataset.find = plain(`${team.name} ${team.abbr} ${team.parent ?? ''} ${league.name}${team.parent ? ' minor league milb' : ''}`);
+      b.dataset.find = plain(`${team.name} ${team.abbr} ${team.parent ?? team.circuit ?? ''} ${league.name}${team.parent ? ' minor league milb' : ''}`);
       buttons.set(`${league.key}/${team.id}`, { b, league, team });
       ul.append(el('li', {}, b));
     }
     const h = el('h2', { textContent: league.name });
     if (Date.now() - Date.parse(league.updated) > 3 * 864e5)
       h.append(el('small', { textContent: `last updated ${new Date(league.updated).toLocaleDateString()}` }));
-    $('list').append(el('section', { className: 'league', id: league.key }, h, ul));
+    $('list').append(el('section', { className: 'league', id: league.key }, h));
+    if (long) {
+      const show = el('button', { type: 'button', className: 'show', textContent: `Show all ${league.teams.length} teams` });
+      show.onclick = () => { ul.hidden = false; show.hidden = true; opened.add(ul); };
+      $('list').lastChild.append(show);
+    }
+    $('list').lastChild.append(ul);
     $('jump').append(el('a', { href: '#' + league.key, textContent: league.name }));
   }
   $('list').append(none);
@@ -127,6 +138,12 @@ function start() {
         shown += hit;
       }
       sec.hidden = !shown;
+      const show = sec.querySelector('.show');
+      if (show) {
+        const ul = sec.querySelector('.teams');
+        ul.hidden = !words.length && !opened.has(ul);
+        show.hidden = !ul.hidden;
+      }
       any ||= shown > 0;
     }
     none.hidden = any;
@@ -160,7 +177,8 @@ function start() {
     };
     card.replaceChildren(
       el('h2', { textContent: team.name }),
-      ...(team.parent ? [el('p', { className: 'parent', textContent: `${league.name} · ${team.parent} affiliate` })] : []),
+      ...(team.parent ? [el('p', { className: 'parent', textContent: `${league.name} · ${team.parent} affiliate` })]
+        : team.circuit ? [el('p', { className: 'parent', textContent: `${league.name} · ${team.circuit}` })] : []),
       el('p', { className: 'count', textContent: team.games ? `${team.games} upcoming ${league.noun ?? 'game'}${team.games === 1 ? '' : 's'}` : 'No games scheduled yet. Add it now and they’ll appear when the schedule comes out.' }),
       ...(team.next.length ? [games] : []),
       el('a', { className: 'act main', target: '_blank', rel: 'noopener', textContent: 'Add to Google Calendar',
@@ -173,7 +191,10 @@ function start() {
   }
 
   const saved = buttons.get(store.get());
-  if (saved) pick(saved.league, saved.team, false);
+  if (saved) {
+    saved.b.closest('.league').querySelector('.show')?.click();
+    pick(saved.league, saved.team, false);
+  }
   $('foot').append(
     el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN, MLB and Unrivaled.` }),
     el('p', { textContent: '“Usually” means that’s the team’s regular local channel, but this game’s listing isn’t confirmed. Local blackouts can apply.' }));
