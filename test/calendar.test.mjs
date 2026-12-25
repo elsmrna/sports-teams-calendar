@@ -4,6 +4,7 @@ import { toGame, describe } from '../lib/games.mjs';
 import { toICS } from '../lib/ics.mjs';
 import { months } from '../lib/feed.mjs';
 import { toTournament } from '../lib/tours.mjs';
+import { parseMinors } from '../lib/milb.mjs';
 import { parseUnrivaled, toUTC } from '../lib/unrivaled.mjs';
 
 const cast = (name, market = 'National', type = 'TV') => ({ type: { shortName: type }, market: { type: market }, media: { shortName: name } });
@@ -126,4 +127,37 @@ test('golf tournaments are one multi-day event, with the usual channel marked', 
   assert.equal(toTournament(e("U.S. Women's Open"), tour).text.title, "U.S. Women's Open");
   // Events ESPN lists without a competition, like the Ryder Cup.
   assert.equal(toTournament({ ...e('Ryder Cup'), competitions: undefined }, tour).text.title, 'Ryder Cup');
+});
+
+test('minor league games come from MLB, with parent clubs and channels', () => {
+  const list = { teams: [
+    { id: 512, name: 'Toledo Mud Hens', teamName: 'Mud Hens', abbreviation: 'TOL', parentOrgName: 'Detroit Tigers', active: true },
+    { id: 422, name: 'Buffalo Bisons', teamName: 'Bisons', abbreviation: 'BUF', parentOrgName: 'Toronto Blue Jays', active: true }] };
+  const game = (over = {}) => ({ gamePk: 7, gameType: 'R', gameDate: '2027-04-16T01:05:00Z', officialDate: '2027-04-15',
+    status: { detailedState: 'Scheduled', startTimeTBD: false }, gameNumber: 1, doubleHeader: 'N',
+    teams: { home: { team: { id: 422, name: 'Buffalo Bisons' } }, away: { team: { id: 512, name: 'Toledo Mud Hens' } } },
+    venue: { name: 'Sahlen Field', location: { city: 'Buffalo', stateAbbrev: 'NY' } }, ...over });
+  const parse = (...games) => parseMinors(list, { dates: [{ games }] }, 'aaa');
+  const title = g => describe(g, '512', 'Triple-A Baseball').title;
+  const tv = (name, homeAway) => ({ type: 'TV', name, homeAway });
+
+  const { teams, games: [g] } = parse(game());
+  assert.equal(teams[0].parent, 'Detroit Tigers');
+  assert.equal(teams[0].color, '0a2240');
+  assert.equal(g.venue, 'Sahlen Field, Buffalo, NY');
+  assert.equal(title(g), 'Mud Hens @ Bisons (usually Bally Sports Live)');
+  // Listed channels replace the usual one; radio is ignored.
+  const listed = parse(game({ broadcasts: [tv('Bally Sports Live', 'home'), tv('Bally Sports Live', 'away'), tv('MiLB.TV', 'home'), { type: 'AM', name: 'WXYZ' }] })).games[0];
+  assert.equal(title(listed), 'Mud Hens @ Bisons (Bally Sports Live / MiLB.TV)');
+  assert.equal(title(parse(game({ gameType: 'E' })).games[0]), 'Mud Hens @ Bisons');
+  assert.equal(title(parse(game({ gameDate: '2028-04-16T01:05:00Z' })).games[0]), 'Mud Hens @ Bisons');
+  // A makeup keeps its id, so only the new date is shown; its time may be open.
+  const off = game({ status: { detailedState: 'Postponed' } });
+  const makeup = game({ gameDate: '2027-04-17T00:35:00Z', officialDate: '2027-04-16', status: { detailedState: 'Scheduled', startTimeTBD: true }, doubleHeader: 'Y', gameNumber: 2 });
+  const moved = parse(off, makeup).games;
+  assert.deepEqual(moved.map(m => [m.allDay, m.postponed, m.note]), [['2027-04-16', false, 'Doubleheader, game 2']]);
+  assert.equal(title(parse(off).games[0]), 'Postponed: Mud Hens @ Bisons');
+  assert.equal(parse(game({ status: { detailedState: 'Cancelled' } })).games.length, 0);
+  assert.throws(() => parseMinors({ teams: [] }, { dates: [] }, 'aaa'));
+  assert.throws(() => parseMinors(list, {}, 'aaa'));
 });
