@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T12:24:59.127Z",
+ "updated": "2026-12-25T19:47:17.854Z",
  "leagues": [
   {
    "key": "nfl",
    "name": "NFL",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "22",
@@ -895,7 +895,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "1",
@@ -1549,14 +1549,8 @@
      "short": "Knicks",
      "abbr": "NY",
      "color": "1d428a",
-     "games": 52,
+     "games": 51,
      "next": [
-      {
-       "start": "2026-12-25T17:00:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "Knicks vs Spurs"
-      },
       {
        "start": "2026-12-27T23:00:00.000Z",
        "allDay": null,
@@ -1574,6 +1568,12 @@
        "allDay": null,
        "where": "NBA TV",
        "title": "Knicks @ Suns"
+      },
+      {
+       "start": "2027-01-02T22:00:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Knicks @ Nuggets"
       }
      ]
     },
@@ -1787,14 +1787,8 @@
      "short": "Spurs",
      "abbr": "SA",
      "color": "000000",
-     "games": 50,
+     "games": 49,
      "next": [
-      {
-       "start": "2026-12-25T17:00:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "Spurs @ Knicks"
-      },
       {
        "start": "2026-12-28T00:00:00.000Z",
        "allDay": null,
@@ -1812,6 +1806,12 @@
        "allDay": null,
        "where": "DAZN SAS / NBA TV",
        "title": "Spurs @ Hornets"
+      },
+      {
+       "start": "2027-01-01T22:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN SAS / NBA TV",
+       "title": "Spurs @ Wizards"
       }
      ]
     },
@@ -1922,7 +1922,7 @@
   {
    "key": "mlb",
    "name": "MLB",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "29",
@@ -2949,7 +2949,7 @@
   {
    "key": "nhl",
    "name": "NHL",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "25",
@@ -4044,7 +4044,7 @@
   {
    "key": "wnba",
    "name": "WNBA",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "20",
@@ -4561,7 +4561,7 @@
   {
    "key": "mls",
    "name": "MLS",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "18418",
@@ -5588,7 +5588,7 @@
   {
    "key": "nwsl",
    "name": "NWSL",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "21422",
@@ -6139,7 +6139,7 @@
   {
    "key": "unrivaled",
    "name": "Unrivaled",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "breeze",
@@ -6418,7 +6418,7 @@
   {
    "key": "pwhl",
    "name": "PWHL",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "135279",
@@ -6833,7 +6833,7 @@
   {
    "key": "tgl",
    "name": "TGL",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "130349",
@@ -7067,7 +7067,7 @@
    "key": "golf",
    "name": "Golf tours",
    "noun": "tournament",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "dpworld",
@@ -7226,7 +7226,7 @@
   {
    "key": "gleague",
    "name": "NBA G League",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "2",
@@ -8285,9 +8285,4237 @@
    ]
   },
   {
+   "key": "aaa",
+   "name": "Triple-A Baseball",
+   "updated": "2026-12-25T19:47:17.854Z",
+   "teams": [
+    {
+     "id": "342",
+     "name": "Albuquerque Isotopes",
+     "short": "Isotopes",
+     "abbr": "ABQ",
+     "color": "33006f",
+     "parent": "Colorado Rockies",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Isotopes vs River Cats"
+      },
+      {
+       "start": "2027-03-28T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Isotopes vs River Cats"
+      },
+      {
+       "start": "2027-03-28T19:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Isotopes vs River Cats"
+      },
+      {
+       "start": "2027-03-30T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Isotopes @ Comets"
+      }
+     ]
+    },
+    {
+     "id": "422",
+     "name": "Buffalo Bisons",
+     "short": "Bisons",
+     "abbr": "BUF",
+     "color": "134a8e",
+     "parent": "Toronto Blue Jays",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bisons @ Storm Chasers"
+      },
+      {
+       "start": "2027-03-27T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bisons @ Storm Chasers"
+      },
+      {
+       "start": "2027-03-28T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bisons @ Storm Chasers"
+      },
+      {
+       "start": "2027-03-30T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bisons vs Highlanders"
+      }
+     ]
+    },
+    {
+     "id": "494",
+     "name": "Charlotte Knights",
+     "short": "Knights",
+     "abbr": "CLT",
+     "color": "000000",
+     "parent": "Chicago White Sox",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Knights @ Jumbo Shrimp"
+      },
+      {
+       "start": "2027-03-27T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Knights @ Jumbo Shrimp"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Knights @ Jumbo Shrimp"
+      },
+      {
+       "start": "2027-03-30T23:04:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Knights vs Redbirds"
+      }
+     ]
+    },
+    {
+     "id": "445",
+     "name": "Columbus Clippers",
+     "short": "Clippers",
+     "abbr": "COL",
+     "color": "002b5c",
+     "parent": "Cleveland Guardians",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clippers vs Cubs"
+      },
+      {
+       "start": "2027-03-27T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clippers vs Cubs"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clippers vs Cubs"
+      },
+      {
+       "start": "2027-03-30T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clippers @ Mets"
+      }
+     ]
+    },
+    {
+     "id": "234",
+     "name": "Durham Bulls",
+     "short": "Bulls",
+     "abbr": "DUR",
+     "color": "092c5c",
+     "parent": "Tampa Bay Rays",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bulls vs Sounds"
+      },
+      {
+       "start": "2027-03-27T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bulls vs Sounds"
+      },
+      {
+       "start": "2027-03-28T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bulls vs Sounds"
+      },
+      {
+       "start": "2027-03-30T15:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bulls vs Red Wings"
+      }
+     ]
+    },
+    {
+     "id": "4904",
+     "name": "El Paso Chihuahuas",
+     "short": "Chihuahuas",
+     "abbr": "ELP",
+     "color": "2f241d",
+     "parent": "San Diego Padres",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chihuahuas @ Bees"
+      },
+      {
+       "start": "2027-03-28T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chihuahuas @ Bees"
+      },
+      {
+       "start": "2027-03-28T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chihuahuas @ Bees"
+      },
+      {
+       "start": "2027-03-31T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chihuahuas @ Aviators"
+      }
+     ]
+    },
+    {
+     "id": "431",
+     "name": "Gwinnett Stripers",
+     "short": "Stripers",
+     "abbr": "GWN",
+     "color": "0c2340",
+     "parent": "Atlanta Braves",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Stripers @ Redbirds"
+      },
+      {
+       "start": "2027-03-27T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Stripers @ Redbirds"
+      },
+      {
+       "start": "2027-03-28T17:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Stripers @ Redbirds"
+      },
+      {
+       "start": "2027-03-30T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Stripers vs Tides"
+      }
+     ]
+    },
+    {
+     "id": "484",
+     "name": "Indianapolis Indians",
+     "short": "Indians",
+     "abbr": "IND",
+     "color": "000000",
+     "parent": "Pittsburgh Pirates",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians @ Mud Hens"
+      },
+      {
+       "start": "2027-03-27T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians @ Mud Hens"
+      },
+      {
+       "start": "2027-03-28T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians @ Mud Hens"
+      },
+      {
+       "start": "2027-03-30T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians @ Bats"
+      }
+     ]
+    },
+    {
+     "id": "451",
+     "name": "Iowa Cubs",
+     "short": "Cubs",
+     "abbr": "IOW",
+     "color": "0e3386",
+     "parent": "Chicago Cubs",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs @ Clippers"
+      },
+      {
+       "start": "2027-03-27T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs @ Clippers"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs @ Clippers"
+      },
+      {
+       "start": "2027-03-30T23:38:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs vs Mud Hens"
+      }
+     ]
+    },
+    {
+     "id": "564",
+     "name": "Jacksonville Jumbo Shrimp",
+     "short": "Jumbo Shrimp",
+     "abbr": "JAX",
+     "color": "00a3e0",
+     "parent": "Miami Marlins",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Jumbo Shrimp vs Knights"
+      },
+      {
+       "start": "2027-03-27T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Jumbo Shrimp vs Knights"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Jumbo Shrimp vs Knights"
+      },
+      {
+       "start": "2027-03-30T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Jumbo Shrimp vs Express"
+      }
+     ]
+    },
+    {
+     "id": "400",
+     "name": "Las Vegas Aviators",
+     "short": "Aviators",
+     "abbr": "LV",
+     "color": "003831",
+     "parent": "Athletics",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aviators @ Rainiers"
+      },
+      {
+       "start": "2027-03-28T01:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aviators @ Rainiers"
+      },
+      {
+       "start": "2027-03-28T20:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aviators @ Rainiers"
+      },
+      {
+       "start": "2027-03-31T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aviators vs Chihuahuas"
+      }
+     ]
+    },
+    {
+     "id": "1410",
+     "name": "Lehigh Valley IronPigs",
+     "short": "IronPigs",
+     "abbr": "LHV",
+     "color": "e81828",
+     "parent": "Philadelphia Phillies",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "IronPigs @ Tides"
+      },
+      {
+       "start": "2027-03-27T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "IronPigs @ Tides"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "IronPigs @ Tides"
+      },
+      {
+       "start": "2027-03-30T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "IronPigs vs Red Sox"
+      }
+     ]
+    },
+    {
+     "id": "416",
+     "name": "Louisville Bats",
+     "short": "Bats",
+     "abbr": "LOU",
+     "color": "c6011f",
+     "parent": "Cincinnati Reds",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T23:37:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bats @ Saints"
+      },
+      {
+       "start": "2027-03-27T19:07:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bats @ Saints"
+      },
+      {
+       "start": "2027-03-28T19:07:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bats @ Saints"
+      },
+      {
+       "start": "2027-03-30T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bats vs Indians"
+      }
+     ]
+    },
+    {
+     "id": "235",
+     "name": "Memphis Redbirds",
+     "short": "Redbirds",
+     "abbr": "MEM",
+     "color": "be0a14",
+     "parent": "St. Louis Cardinals",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Redbirds vs Stripers"
+      },
+      {
+       "start": "2027-03-27T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Redbirds vs Stripers"
+      },
+      {
+       "start": "2027-03-28T17:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Redbirds vs Stripers"
+      },
+      {
+       "start": "2027-03-30T23:04:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Redbirds @ Knights"
+      }
+     ]
+    },
+    {
+     "id": "556",
+     "name": "Nashville Sounds",
+     "short": "Sounds",
+     "abbr": "NAS",
+     "color": "13294b",
+     "parent": "Milwaukee Brewers",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sounds @ Bulls"
+      },
+      {
+       "start": "2027-03-27T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sounds @ Bulls"
+      },
+      {
+       "start": "2027-03-28T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sounds @ Bulls"
+      },
+      {
+       "start": "2027-03-30T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sounds vs Storm Chasers"
+      }
+     ]
+    },
+    {
+     "id": "568",
+     "name": "Norfolk Tides",
+     "short": "Tides",
+     "abbr": "NOR",
+     "color": "df4601",
+     "parent": "Baltimore Orioles",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tides vs IronPigs"
+      },
+      {
+       "start": "2027-03-27T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tides vs IronPigs"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tides vs IronPigs"
+      },
+      {
+       "start": "2027-03-30T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tides @ Stripers"
+      }
+     ]
+    },
+    {
+     "id": "238",
+     "name": "Oklahoma City Comets",
+     "short": "Comets",
+     "abbr": "OKC",
+     "color": "005a9c",
+     "parent": "Los Angeles Dodgers",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Comets vs Space Cowboys"
+      },
+      {
+       "start": "2027-03-27T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Comets vs Space Cowboys"
+      },
+      {
+       "start": "2027-03-28T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Comets vs Space Cowboys"
+      },
+      {
+       "start": "2027-03-30T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Comets vs Isotopes"
+      }
+     ]
+    },
+    {
+     "id": "541",
+     "name": "Omaha Storm Chasers",
+     "short": "Storm Chasers",
+     "abbr": "OMA",
+     "color": "004687",
+     "parent": "Kansas City Royals",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm Chasers vs Bisons"
+      },
+      {
+       "start": "2027-03-27T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm Chasers vs Bisons"
+      },
+      {
+       "start": "2027-03-28T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm Chasers vs Bisons"
+      },
+      {
+       "start": "2027-03-30T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm Chasers @ Sounds"
+      }
+     ]
+    },
+    {
+     "id": "2310",
+     "name": "Reno Aces",
+     "short": "Aces",
+     "abbr": "RNO",
+     "color": "aa182c",
+     "parent": "Arizona Diamondbacks",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aces @ Express"
+      },
+      {
+       "start": "2027-03-28T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aces @ Express"
+      },
+      {
+       "start": "2027-03-28T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aces @ Express"
+      },
+      {
+       "start": "2027-03-30T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Aces vs Rainiers"
+      }
+     ]
+    },
+    {
+     "id": "534",
+     "name": "Rochester Red Wings",
+     "short": "Red Wings",
+     "abbr": "ROC",
+     "color": "ab0003",
+     "parent": "Washington Nationals",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Wings vs Mets"
+      },
+      {
+       "start": "2027-03-27T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Wings vs Mets"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Wings vs Mets"
+      },
+      {
+       "start": "2027-03-30T15:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Wings @ Bulls"
+      }
+     ]
+    },
+    {
+     "id": "102",
+     "name": "Round Rock Express",
+     "short": "Express",
+     "abbr": "RR",
+     "color": "003278",
+     "parent": "Texas Rangers",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Express vs Aces"
+      },
+      {
+       "start": "2027-03-28T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Express vs Aces"
+      },
+      {
+       "start": "2027-03-28T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Express vs Aces"
+      },
+      {
+       "start": "2027-03-30T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Express @ Jumbo Shrimp"
+      }
+     ]
+    },
+    {
+     "id": "105",
+     "name": "Sacramento River Cats",
+     "short": "River Cats",
+     "abbr": "SAC",
+     "color": "000000",
+     "parent": "San Francisco Giants",
+     "games": 151,
+     "next": [
+      {
+       "start": "2027-03-21T10:33:00.000Z",
+       "allDay": "2027-03-21",
+       "where": "",
+       "title": "River Cats vs San Francisco Giants"
+      },
+      {
+       "start": "2027-03-27T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "River Cats @ Isotopes"
+      },
+      {
+       "start": "2027-03-28T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "River Cats @ Isotopes"
+      },
+      {
+       "start": "2027-03-28T19:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "River Cats @ Isotopes"
+      }
+     ]
+    },
+    {
+     "id": "561",
+     "name": "Salt Lake Bees",
+     "short": "Bees",
+     "abbr": "SL",
+     "color": "ba0021",
+     "parent": "Los Angeles Angels",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bees vs Chihuahuas"
+      },
+      {
+       "start": "2027-03-28T00:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bees vs Chihuahuas"
+      },
+      {
+       "start": "2027-03-28T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bees vs Chihuahuas"
+      },
+      {
+       "start": "2027-03-31T01:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Bees @ River Cats"
+      }
+     ]
+    },
+    {
+     "id": "531",
+     "name": "Scranton/Wilkes-Barre Highlanders",
+     "short": "Highlanders",
+     "abbr": "SWB",
+     "color": "132448",
+     "parent": "New York Yankees",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Highlanders @ Red Sox"
+      },
+      {
+       "start": "2027-03-27T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Highlanders @ Red Sox"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Highlanders @ Red Sox"
+      },
+      {
+       "start": "2027-03-30T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Highlanders @ Bisons"
+      }
+     ]
+    },
+    {
+     "id": "1960",
+     "name": "St. Paul Saints",
+     "short": "Saints",
+     "abbr": "STP",
+     "color": "031f40",
+     "parent": "Minnesota Twins",
+     "games": 151,
+     "next": [
+      {
+       "start": "2027-03-22T17:05:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Saints @ Minnesota Twins"
+      },
+      {
+       "start": "2027-03-26T23:37:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Saints vs Bats"
+      },
+      {
+       "start": "2027-03-27T19:07:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Saints vs Bats"
+      },
+      {
+       "start": "2027-03-28T19:07:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Saints vs Bats"
+      }
+     ]
+    },
+    {
+     "id": "5434",
+     "name": "Sugar Land Space Cowboys",
+     "short": "Space Cowboys",
+     "abbr": "SUG",
+     "color": "002d62",
+     "parent": "Houston Astros",
+     "games": 152,
+     "next": [
+      {
+       "start": "2027-03-23T00:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Space Cowboys @ Houston Astros"
+      },
+      {
+       "start": "2027-03-24T00:10:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Space Cowboys @ Houston Astros"
+      },
+      {
+       "start": "2027-03-27T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Space Cowboys @ Comets"
+      },
+      {
+       "start": "2027-03-27T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Space Cowboys @ Comets"
+      }
+     ]
+    },
+    {
+     "id": "552",
+     "name": "Syracuse Mets",
+     "short": "Mets",
+     "abbr": "SYR",
+     "color": "002d72",
+     "parent": "New York Mets",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets @ Red Wings"
+      },
+      {
+       "start": "2027-03-27T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets @ Red Wings"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets @ Red Wings"
+      },
+      {
+       "start": "2027-03-30T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets vs Clippers"
+      }
+     ]
+    },
+    {
+     "id": "529",
+     "name": "Tacoma Rainiers",
+     "short": "Rainiers",
+     "abbr": "TAC",
+     "color": "005c5c",
+     "parent": "Seattle Mariners",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-27T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rainiers vs Aviators"
+      },
+      {
+       "start": "2027-03-28T01:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rainiers vs Aviators"
+      },
+      {
+       "start": "2027-03-28T20:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rainiers vs Aviators"
+      },
+      {
+       "start": "2027-03-30T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rainiers @ Aces"
+      }
+     ]
+    },
+    {
+     "id": "512",
+     "name": "Toledo Mud Hens",
+     "short": "Mud Hens",
+     "abbr": "TOL",
+     "color": "0a2240",
+     "parent": "Detroit Tigers",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mud Hens vs Indians"
+      },
+      {
+       "start": "2027-03-27T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mud Hens vs Indians"
+      },
+      {
+       "start": "2027-03-28T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mud Hens vs Indians"
+      },
+      {
+       "start": "2027-03-30T23:38:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mud Hens @ Cubs"
+      }
+     ]
+    },
+    {
+     "id": "533",
+     "name": "Worcester Red Sox",
+     "short": "Red Sox",
+     "abbr": "WOR",
+     "color": "0d2b56",
+     "parent": "Boston Red Sox",
+     "games": 150,
+     "next": [
+      {
+       "start": "2027-03-26T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Sox vs Highlanders"
+      },
+      {
+       "start": "2027-03-27T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Sox vs Highlanders"
+      },
+      {
+       "start": "2027-03-28T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Sox vs Highlanders"
+      },
+      {
+       "start": "2027-03-30T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Red Sox @ IronPigs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aa",
+   "name": "Double-A Baseball",
+   "updated": "2026-12-25T19:47:17.854Z",
+   "teams": [
+    {
+     "id": "402",
+     "name": "Akron RubberDucks",
+     "short": "RubberDucks",
+     "abbr": "AKR",
+     "color": "002b5c",
+     "parent": "Cleveland Guardians",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:17:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RubberDucks vs SeaWolves"
+      },
+      {
+       "start": "2027-04-03T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RubberDucks vs SeaWolves"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RubberDucks vs SeaWolves"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RubberDucks @ Curve"
+      }
+     ]
+    },
+    {
+     "id": "452",
+     "name": "Altoona Curve",
+     "short": "Curve",
+     "abbr": "ALT",
+     "color": "000000",
+     "parent": "Pittsburgh Pirates",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Curve @ Flying Squirrels"
+      },
+      {
+       "start": "2027-04-03T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Curve @ Flying Squirrels"
+      },
+      {
+       "start": "2027-04-04T18:15:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Curve @ Flying Squirrels"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Curve vs RubberDucks"
+      }
+     ]
+    },
+    {
+     "id": "5368",
+     "name": "Amarillo Sod Poodles",
+     "short": "Sod Poodles",
+     "abbr": "AMA",
+     "color": "aa182c",
+     "parent": "Arizona Diamondbacks",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sod Poodles @ Missions"
+      },
+      {
+       "start": "2027-04-04T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sod Poodles @ Missions"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sod Poodles @ Missions"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sod Poodles vs Naturals"
+      }
+     ]
+    },
+    {
+     "id": "574",
+     "name": "Arkansas Travelers",
+     "short": "Travelers",
+     "abbr": "ARK",
+     "color": "005c5c",
+     "parent": "Seattle Mariners",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Travelers @ Naturals"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Travelers @ Naturals"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Travelers @ Naturals"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Travelers vs Springbirds"
+      }
+     ]
+    },
+    {
+     "id": "5015",
+     "name": "Biloxi Shuckers",
+     "short": "Shuckers",
+     "abbr": "BLX",
+     "color": "13294b",
+     "parent": "Milwaukee Brewers",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shuckers vs Blue Wahoos"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shuckers vs Blue Wahoos"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shuckers vs Blue Wahoos"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shuckers @ Biscuits"
+      }
+     ]
+    },
+    {
+     "id": "505",
+     "name": "Binghamton Rumble Ponies",
+     "short": "Rumble Ponies",
+     "abbr": "BNG",
+     "color": "002d72",
+     "parent": "New York Mets",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rumble Ponies @ Sea Dogs"
+      },
+      {
+       "start": "2027-04-03T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rumble Ponies @ Sea Dogs"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rumble Ponies @ Sea Dogs"
+      },
+      {
+       "start": "2027-04-06T22:07:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rumble Ponies vs Fightin Phils"
+      }
+     ]
+    },
+    {
+     "id": "247",
+     "name": "Birmingham Barons",
+     "short": "Barons",
+     "abbr": "BIR",
+     "color": "000000",
+     "parent": "Chicago White Sox",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Barons vs Biscuits"
+      },
+      {
+       "start": "2027-04-03T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Barons vs Biscuits"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Barons vs Biscuits"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Barons @ Blue Wahoos"
+      }
+     ]
+    },
+    {
+     "id": "498",
+     "name": "Chattanooga Lookouts",
+     "short": "Lookouts",
+     "abbr": "CHA",
+     "color": "c6011f",
+     "parent": "Cincinnati Reds",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lookouts @ Smokies"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lookouts @ Smokies"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lookouts @ Smokies"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lookouts vs Trash Pandas"
+      }
+     ]
+    },
+    {
+     "id": "418",
+     "name": "Chesapeake Baysox",
+     "short": "Baysox",
+     "abbr": "CHE",
+     "color": "df4601",
+     "parent": "Baltimore Orioles",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Baysox @ Senators"
+      },
+      {
+       "start": "2027-04-03T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Baysox @ Senators"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Baysox @ Senators"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Baysox vs Flying Squirrels"
+      }
+     ]
+    },
+    {
+     "id": "6325",
+     "name": "Columbus Clingstones",
+     "short": "Clingstones",
+     "abbr": "COL",
+     "color": "0c2340",
+     "parent": "Atlanta Braves",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clingstones @ Trash Pandas"
+      },
+      {
+       "start": "2027-04-03T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clingstones @ Trash Pandas"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clingstones @ Trash Pandas"
+      },
+      {
+       "start": "2027-04-06T23:06:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Clingstones vs Smokies"
+      }
+     ]
+    },
+    {
+     "id": "482",
+     "name": "Corpus Christi Hooks",
+     "short": "Hooks",
+     "abbr": "CC",
+     "color": "002d62",
+     "parent": "Houston Astros",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hooks vs RockHounds"
+      },
+      {
+       "start": "2027-04-04T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hooks vs RockHounds"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hooks vs RockHounds"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hooks @ RoughRiders"
+      }
+     ]
+    },
+    {
+     "id": "106",
+     "name": "Erie SeaWolves",
+     "short": "SeaWolves",
+     "abbr": "ERI",
+     "color": "0a2240",
+     "parent": "Detroit Tigers",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:17:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "SeaWolves @ RubberDucks"
+      },
+      {
+       "start": "2027-04-03T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "SeaWolves @ RubberDucks"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "SeaWolves @ RubberDucks"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "SeaWolves vs Senators"
+      }
+     ]
+    },
+    {
+     "id": "540",
+     "name": "Frisco RoughRiders",
+     "short": "RoughRiders",
+     "abbr": "FRI",
+     "color": "003278",
+     "parent": "Texas Rangers",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RoughRiders @ Turbo Tubs"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RoughRiders @ Turbo Tubs"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RoughRiders @ Turbo Tubs"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RoughRiders vs Hooks"
+      }
+     ]
+    },
+    {
+     "id": "547",
+     "name": "Harrisburg Senators",
+     "short": "Senators",
+     "abbr": "HBG",
+     "color": "ab0003",
+     "parent": "Washington Nationals",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Senators vs Baysox"
+      },
+      {
+       "start": "2027-04-03T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Senators vs Baysox"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Senators vs Baysox"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Senators @ SeaWolves"
+      }
+     ]
+    },
+    {
+     "id": "538",
+     "name": "Hartford Yard Goats",
+     "short": "Yard Goats",
+     "abbr": "HFD",
+     "color": "33006f",
+     "parent": "Colorado Rockies",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Yard Goats @ Patriots"
+      },
+      {
+       "start": "2027-04-03T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Yard Goats @ Patriots"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Yard Goats @ Patriots"
+      },
+      {
+       "start": "2027-04-06T23:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Yard Goats vs Sea Dogs"
+      }
+     ]
+    },
+    {
+     "id": "553",
+     "name": "Knoxville Smokies",
+     "short": "Smokies",
+     "abbr": "KNX",
+     "color": "0e3386",
+     "parent": "Chicago Cubs",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Smokies vs Lookouts"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Smokies vs Lookouts"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Smokies vs Lookouts"
+      },
+      {
+       "start": "2027-04-06T23:06:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Smokies @ Clingstones"
+      }
+     ]
+    },
+    {
+     "id": "237",
+     "name": "Midland RockHounds",
+     "short": "RockHounds",
+     "abbr": "MID",
+     "color": "003831",
+     "parent": "Athletics",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RockHounds @ Hooks"
+      },
+      {
+       "start": "2027-04-04T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RockHounds @ Hooks"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RockHounds @ Hooks"
+      },
+      {
+       "start": "2027-04-06T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RockHounds vs Missions"
+      }
+     ]
+    },
+    {
+     "id": "421",
+     "name": "Montgomery Biscuits",
+     "short": "Biscuits",
+     "abbr": "MTG",
+     "color": "092c5c",
+     "parent": "Tampa Bay Rays",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Biscuits @ Barons"
+      },
+      {
+       "start": "2027-04-03T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Biscuits @ Barons"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Biscuits @ Barons"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Biscuits vs Shuckers"
+      }
+     ]
+    },
+    {
+     "id": "463",
+     "name": "New Hampshire Fisher Cats",
+     "short": "Fisher Cats",
+     "abbr": "NH",
+     "color": "134a8e",
+     "parent": "Toronto Blue Jays",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fisher Cats @ Fightin Phils"
+      },
+      {
+       "start": "2027-04-03T21:15:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fisher Cats @ Fightin Phils"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fisher Cats @ Fightin Phils"
+      },
+      {
+       "start": "2027-04-06T22:03:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fisher Cats vs Patriots"
+      }
+     ]
+    },
+    {
+     "id": "1350",
+     "name": "Northwest Arkansas Naturals",
+     "short": "Naturals",
+     "abbr": "NWA",
+     "color": "004687",
+     "parent": "Kansas City Royals",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Naturals vs Travelers"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Naturals vs Travelers"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Naturals vs Travelers"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Naturals @ Sod Poodles"
+      }
+     ]
+    },
+    {
+     "id": "440",
+     "name": "Ozarks Springbirds",
+     "short": "Springbirds",
+     "abbr": "OZK",
+     "color": "be0a14",
+     "parent": "St. Louis Cardinals",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Springbirds vs Drillers"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Springbirds vs Drillers"
+      },
+      {
+       "start": "2027-04-04T18:15:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Springbirds vs Drillers"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Springbirds @ Travelers"
+      }
+     ]
+    },
+    {
+     "id": "4124",
+     "name": "Pensacola Blue Wahoos",
+     "short": "Blue Wahoos",
+     "abbr": "PNS",
+     "color": "00a3e0",
+     "parent": "Miami Marlins",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Wahoos @ Shuckers"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Wahoos @ Shuckers"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Wahoos @ Shuckers"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Wahoos vs Barons"
+      }
+     ]
+    },
+    {
+     "id": "546",
+     "name": "Portland Sea Dogs",
+     "short": "Sea Dogs",
+     "abbr": "POR",
+     "color": "0d2b56",
+     "parent": "Boston Red Sox",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sea Dogs vs Rumble Ponies"
+      },
+      {
+       "start": "2027-04-03T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sea Dogs vs Rumble Ponies"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sea Dogs vs Rumble Ponies"
+      },
+      {
+       "start": "2027-04-06T23:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sea Dogs @ Yard Goats"
+      }
+     ]
+    },
+    {
+     "id": "522",
+     "name": "Reading Fightin Phils",
+     "short": "Fightin Phils",
+     "abbr": "REA",
+     "color": "e81828",
+     "parent": "Philadelphia Phillies",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fightin Phils vs Fisher Cats"
+      },
+      {
+       "start": "2027-04-03T21:15:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fightin Phils vs Fisher Cats"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fightin Phils vs Fisher Cats"
+      },
+      {
+       "start": "2027-04-06T22:07:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fightin Phils @ Rumble Ponies"
+      }
+     ]
+    },
+    {
+     "id": "3410",
+     "name": "Richmond Flying Squirrels",
+     "short": "Flying Squirrels",
+     "abbr": "RIC",
+     "color": "000000",
+     "parent": "San Francisco Giants",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Squirrels vs Curve"
+      },
+      {
+       "start": "2027-04-03T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Squirrels vs Curve"
+      },
+      {
+       "start": "2027-04-04T18:15:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Squirrels vs Curve"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Squirrels @ Baysox"
+      }
+     ]
+    },
+    {
+     "id": "559",
+     "name": "Rocket City Trash Pandas",
+     "short": "Trash Pandas",
+     "abbr": "RCT",
+     "color": "ba0021",
+     "parent": "Los Angeles Angels",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Trash Pandas vs Clingstones"
+      },
+      {
+       "start": "2027-04-03T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Trash Pandas vs Clingstones"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Trash Pandas vs Clingstones"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Trash Pandas @ Lookouts"
+      }
+     ]
+    },
+    {
+     "id": "510",
+     "name": "San Antonio Missions",
+     "short": "Missions",
+     "abbr": "SA",
+     "color": "2f241d",
+     "parent": "San Diego Padres",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-03T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Missions vs Sod Poodles"
+      },
+      {
+       "start": "2027-04-04T00:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Missions vs Sod Poodles"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Missions vs Sod Poodles"
+      },
+      {
+       "start": "2027-04-06T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Missions @ RockHounds"
+      }
+     ]
+    },
+    {
+     "id": "1956",
+     "name": "Somerset Patriots",
+     "short": "Patriots",
+     "abbr": "SOM",
+     "color": "132448",
+     "parent": "New York Yankees",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Patriots vs Yard Goats"
+      },
+      {
+       "start": "2027-04-03T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Patriots vs Yard Goats"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Patriots vs Yard Goats"
+      },
+      {
+       "start": "2027-04-06T22:03:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Patriots @ Fisher Cats"
+      }
+     ]
+    },
+    {
+     "id": "260",
+     "name": "Tulsa Drillers",
+     "short": "Drillers",
+     "abbr": "TUL",
+     "color": "005a9c",
+     "parent": "Los Angeles Dodgers",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drillers @ Springbirds"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drillers @ Springbirds"
+      },
+      {
+       "start": "2027-04-04T18:15:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drillers @ Springbirds"
+      },
+      {
+       "start": "2027-04-06T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drillers vs Turbo Tubs"
+      }
+     ]
+    },
+    {
+     "id": "3898",
+     "name": "Wichita Turbo Tubs",
+     "short": "Turbo Tubs",
+     "abbr": "WCH",
+     "color": "031f40",
+     "parent": "Minnesota Twins",
+     "games": 138,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Turbo Tubs vs RoughRiders"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Turbo Tubs vs RoughRiders"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Turbo Tubs vs RoughRiders"
+      },
+      {
+       "start": "2027-04-06T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Turbo Tubs @ Drillers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "higha",
+   "name": "High-A Baseball",
+   "updated": "2026-12-25T19:47:17.854Z",
+   "teams": [
+    {
+     "id": "573",
+     "name": "Asheville Tourists",
+     "short": "Tourists",
+     "abbr": "ASH",
+     "color": "002d62",
+     "parent": "Houston Astros",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tourists vs Hot Rods"
+      },
+      {
+       "start": "2027-04-03T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tourists vs Hot Rods"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tourists vs Hot Rods"
+      },
+      {
+       "start": "2027-04-06T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tourists @ Drive"
+      }
+     ]
+    },
+    {
+     "id": "554",
+     "name": "Beloit Sky Carp",
+     "short": "Sky Carp",
+     "abbr": "BEL",
+     "color": "00a3e0",
+     "parent": "Miami Marlins",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sky Carp vs Kernels"
+      },
+      {
+       "start": "2027-04-03T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sky Carp vs Kernels"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sky Carp vs Kernels"
+      },
+      {
+       "start": "2027-04-06T23:40:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Sky Carp @ Timber Rattlers"
+      }
+     ]
+    },
+    {
+     "id": "2498",
+     "name": "Bowling Green Hot Rods",
+     "short": "Hot Rods",
+     "abbr": "BG",
+     "color": "092c5c",
+     "parent": "Tampa Bay Rays",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hot Rods @ Tourists"
+      },
+      {
+       "start": "2027-04-03T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hot Rods @ Tourists"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hot Rods @ Tourists"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hot Rods vs Renegades"
+      }
+     ]
+    },
+    {
+     "id": "453",
+     "name": "Brooklyn Cyclones",
+     "short": "Cyclones",
+     "abbr": "BRK",
+     "color": "002d72",
+     "parent": "New York Mets",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cyclones @ Keys"
+      },
+      {
+       "start": "2027-04-03T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cyclones @ Keys"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cyclones @ Keys"
+      },
+      {
+       "start": "2027-04-06T22:40:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cyclones vs BlueClaws"
+      }
+     ]
+    },
+    {
+     "id": "492",
+     "name": "Cedar Rapids Kernels",
+     "short": "Kernels",
+     "abbr": "CR",
+     "color": "031f40",
+     "parent": "Minnesota Twins",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Kernels @ Sky Carp"
+      },
+      {
+       "start": "2027-04-03T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Kernels @ Sky Carp"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Kernels @ Sky Carp"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Kernels vs River Bandits"
+      }
+     ]
+    },
+    {
+     "id": "459",
+     "name": "Dayton Dragons",
+     "short": "Dragons",
+     "abbr": "DAY",
+     "color": "c6011f",
+     "parent": "Cincinnati Reds",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dragons vs Loons"
+      },
+      {
+       "start": "2027-04-03T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dragons vs Loons"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dragons vs Loons"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dragons @ Captains"
+      }
+     ]
+    },
+    {
+     "id": "461",
+     "name": "Eugene Emeralds",
+     "short": "Emeralds",
+     "abbr": "EUG",
+     "color": "000000",
+     "parent": "San Francisco Giants",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emeralds @ Hops"
+      },
+      {
+       "start": "2027-04-04T00:03:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emeralds @ Hops"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emeralds @ Hops"
+      },
+      {
+       "start": "2027-04-07T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emeralds vs Canadians"
+      }
+     ]
+    },
+    {
+     "id": "403",
+     "name": "Everett AquaSox",
+     "short": "AquaSox",
+     "abbr": "EVE",
+     "color": "005c5c",
+     "parent": "Seattle Mariners",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "AquaSox vs Indians"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "AquaSox vs Indians"
+      },
+      {
+       "start": "2027-04-04T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "AquaSox vs Indians"
+      },
+      {
+       "start": "2027-04-07T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "AquaSox @ Dust Devils"
+      }
+     ]
+    },
+    {
+     "id": "584",
+     "name": "Fort Wayne TinCaps",
+     "short": "TinCaps",
+     "abbr": "FW",
+     "color": "2f241d",
+     "parent": "San Diego Padres",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "TinCaps vs Lugnuts"
+      },
+      {
+       "start": "2027-04-03T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "TinCaps vs Lugnuts"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "TinCaps vs Lugnuts"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "TinCaps @ Loons"
+      }
+     ]
+    },
+    {
+     "id": "493",
+     "name": "Frederick Keys",
+     "short": "Keys",
+     "abbr": "FRE",
+     "color": "df4601",
+     "parent": "Baltimore Orioles",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Keys vs Cyclones"
+      },
+      {
+       "start": "2027-04-03T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Keys vs Cyclones"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Keys vs Cyclones"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Keys @ Grasshoppers"
+      }
+     ]
+    },
+    {
+     "id": "456",
+     "name": "Great Lakes Loons",
+     "short": "Loons",
+     "abbr": "GL",
+     "color": "005a9c",
+     "parent": "Los Angeles Dodgers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Loons @ Dragons"
+      },
+      {
+       "start": "2027-04-03T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Loons @ Dragons"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Loons @ Dragons"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Loons vs TinCaps"
+      }
+     ]
+    },
+    {
+     "id": "477",
+     "name": "Greensboro Grasshoppers",
+     "short": "Grasshoppers",
+     "abbr": "GBO",
+     "color": "000000",
+     "parent": "Pittsburgh Pirates",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grasshoppers vs Spartanburgers"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grasshoppers vs Spartanburgers"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grasshoppers vs Spartanburgers"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grasshoppers vs Keys"
+      }
+     ]
+    },
+    {
+     "id": "428",
+     "name": "Greenville Drive",
+     "short": "Drive",
+     "abbr": "GVL",
+     "color": "0d2b56",
+     "parent": "Boston Red Sox",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drive @ Emperors"
+      },
+      {
+       "start": "2027-04-03T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drive @ Emperors"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drive @ Emperors"
+      },
+      {
+       "start": "2027-04-06T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Drive vs Tourists"
+      }
+     ]
+    },
+    {
+     "id": "419",
+     "name": "Hillsboro Hops",
+     "short": "Hops",
+     "abbr": "HIL",
+     "color": "aa182c",
+     "parent": "Arizona Diamondbacks",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hops vs Emeralds"
+      },
+      {
+       "start": "2027-04-04T00:03:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hops vs Emeralds"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hops vs Emeralds"
+      },
+      {
+       "start": "2027-04-07T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hops @ Indians"
+      }
+     ]
+    },
+    {
+     "id": "6324",
+     "name": "Hub City Spartanburgers",
+     "short": "Spartanburgers",
+     "abbr": "HCS",
+     "color": "003278",
+     "parent": "Texas Rangers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Spartanburgers @ Grasshoppers"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Spartanburgers @ Grasshoppers"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Spartanburgers @ Grasshoppers"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Spartanburgers vs Emperors"
+      }
+     ]
+    },
+    {
+     "id": "537",
+     "name": "Hudson Valley Renegades",
+     "short": "Renegades",
+     "abbr": "HV",
+     "color": "132448",
+     "parent": "New York Yankees",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Renegades vs Blue Rocks"
+      },
+      {
+       "start": "2027-04-03T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Renegades vs Blue Rocks"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Renegades vs Blue Rocks"
+      },
+      {
+       "start": "2027-04-06T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Renegades @ Hot Rods"
+      }
+     ]
+    },
+    {
+     "id": "427",
+     "name": "Jersey Shore BlueClaws",
+     "short": "BlueClaws",
+     "abbr": "JS",
+     "color": "e81828",
+     "parent": "Philadelphia Phillies",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "BlueClaws vs Dash"
+      },
+      {
+       "start": "2027-04-03T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "BlueClaws vs Dash"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "BlueClaws vs Dash"
+      },
+      {
+       "start": "2027-04-06T22:40:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "BlueClaws @ Cyclones"
+      }
+     ]
+    },
+    {
+     "id": "437",
+     "name": "Lake County Captains",
+     "short": "Captains",
+     "abbr": "LC",
+     "color": "002b5c",
+     "parent": "Cleveland Guardians",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Captains @ Whitecaps"
+      },
+      {
+       "start": "2027-04-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Captains @ Whitecaps"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Captains @ Whitecaps"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Captains vs Dragons"
+      }
+     ]
+    },
+    {
+     "id": "499",
+     "name": "Lansing Lugnuts",
+     "short": "Lugnuts",
+     "abbr": "LAN",
+     "color": "003831",
+     "parent": "Athletics",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lugnuts @ TinCaps"
+      },
+      {
+       "start": "2027-04-03T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lugnuts @ TinCaps"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lugnuts @ TinCaps"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Lugnuts vs Whitecaps"
+      }
+     ]
+    },
+    {
+     "id": "443",
+     "name": "Peoria Chiefs",
+     "short": "Chiefs",
+     "abbr": "PEO",
+     "color": "be0a14",
+     "parent": "St. Louis Cardinals",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chiefs vs Timber Rattlers"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chiefs vs Timber Rattlers"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chiefs vs Timber Rattlers"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Chiefs @ Cubs"
+      }
+     ]
+    },
+    {
+     "id": "565",
+     "name": "Quad Cities River Bandits",
+     "short": "River Bandits",
+     "abbr": "QC",
+     "color": "004687",
+     "parent": "Kansas City Royals",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "River Bandits vs Cubs"
+      },
+      {
+       "start": "2027-04-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "River Bandits vs Cubs"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "River Bandits vs Cubs"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "River Bandits @ Kernels"
+      }
+     ]
+    },
+    {
+     "id": "432",
+     "name": "Rome Emperors",
+     "short": "Emperors",
+     "abbr": "ROM",
+     "color": "0c2340",
+     "parent": "Atlanta Braves",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emperors vs Drive"
+      },
+      {
+       "start": "2027-04-03T22:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emperors vs Drive"
+      },
+      {
+       "start": "2027-04-04T17:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emperors vs Drive"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Emperors @ Spartanburgers"
+      }
+     ]
+    },
+    {
+     "id": "550",
+     "name": "South Bend Cubs",
+     "short": "Cubs",
+     "abbr": "SB",
+     "color": "0e3386",
+     "parent": "Chicago Cubs",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs @ River Bandits"
+      },
+      {
+       "start": "2027-04-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs @ River Bandits"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs @ River Bandits"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cubs vs Chiefs"
+      }
+     ]
+    },
+    {
+     "id": "486",
+     "name": "Spokane Indians",
+     "short": "Indians",
+     "abbr": "SPO",
+     "color": "33006f",
+     "parent": "Colorado Rockies",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians @ AquaSox"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians @ AquaSox"
+      },
+      {
+       "start": "2027-04-04T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians @ AquaSox"
+      },
+      {
+       "start": "2027-04-07T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Indians vs Hops"
+      }
+     ]
+    },
+    {
+     "id": "460",
+     "name": "Tri-City Dust Devils",
+     "short": "Dust Devils",
+     "abbr": "TRI",
+     "color": "ba0021",
+     "parent": "Los Angeles Angels",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dust Devils @ Canadians"
+      },
+      {
+       "start": "2027-04-03T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dust Devils @ Canadians"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dust Devils @ Canadians"
+      },
+      {
+       "start": "2027-04-07T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dust Devils vs AquaSox"
+      }
+     ]
+    },
+    {
+     "id": "435",
+     "name": "Vancouver Canadians",
+     "short": "Canadians",
+     "abbr": "VAN",
+     "color": "134a8e",
+     "parent": "Toronto Blue Jays",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Canadians vs Dust Devils"
+      },
+      {
+       "start": "2027-04-03T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Canadians vs Dust Devils"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Canadians vs Dust Devils"
+      },
+      {
+       "start": "2027-04-07T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Canadians @ Emeralds"
+      }
+     ]
+    },
+    {
+     "id": "582",
+     "name": "West Michigan Whitecaps",
+     "short": "Whitecaps",
+     "abbr": "WM",
+     "color": "0a2240",
+     "parent": "Detroit Tigers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Whitecaps vs Captains"
+      },
+      {
+       "start": "2027-04-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Whitecaps vs Captains"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Whitecaps vs Captains"
+      },
+      {
+       "start": "2027-04-06T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Whitecaps @ Lugnuts"
+      }
+     ]
+    },
+    {
+     "id": "426",
+     "name": "Wilmington Blue Rocks",
+     "short": "Blue Rocks",
+     "abbr": "WIL",
+     "color": "ab0003",
+     "parent": "Washington Nationals",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Rocks @ Renegades"
+      },
+      {
+       "start": "2027-04-03T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Rocks @ Renegades"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Rocks @ Renegades"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Rocks vs Dash"
+      }
+     ]
+    },
+    {
+     "id": "580",
+     "name": "Winston-Salem Dash",
+     "short": "Dash",
+     "abbr": "WS",
+     "color": "000000",
+     "parent": "Chicago White Sox",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dash @ BlueClaws"
+      },
+      {
+       "start": "2027-04-03T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dash @ BlueClaws"
+      },
+      {
+       "start": "2027-04-04T17:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dash @ BlueClaws"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Dash @ Blue Rocks"
+      }
+     ]
+    },
+    {
+     "id": "572",
+     "name": "Wisconsin Timber Rattlers",
+     "short": "Timber Rattlers",
+     "abbr": "WIS",
+     "color": "13294b",
+     "parent": "Milwaukee Brewers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Timber Rattlers @ Chiefs"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Timber Rattlers @ Chiefs"
+      },
+      {
+       "start": "2027-04-04T19:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Timber Rattlers @ Chiefs"
+      },
+      {
+       "start": "2027-04-06T23:40:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Timber Rattlers vs Sky Carp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "name": "Single-A Baseball",
+   "updated": "2026-12-25T19:47:17.854Z",
+   "teams": [
+    {
+     "id": "478",
+     "name": "Augusta GreenJackets",
+     "short": "GreenJackets",
+     "abbr": "AUG",
+     "color": "0c2340",
+     "parent": "Atlanta Braves",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "GreenJackets @ Warbirds"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "GreenJackets @ Warbirds"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "GreenJackets @ Warbirds"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "GreenJackets @ Woodpeckers"
+      }
+     ]
+    },
+    {
+     "id": "3390",
+     "name": "Bradenton Marauders",
+     "short": "Marauders",
+     "abbr": "BRD",
+     "color": "000000",
+     "parent": "Pittsburgh Pirates",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Marauders vs Mighty Mussels"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Marauders vs Mighty Mussels"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Marauders vs Mighty Mussels"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Marauders @ Blue Jays"
+      }
+     ]
+    },
+    {
+     "id": "233",
+     "name": "Charleston RiverDogs",
+     "short": "RiverDogs",
+     "abbr": "CHS",
+     "color": "092c5c",
+     "parent": "Tampa Bay Rays",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RiverDogs @ Fireflies"
+      },
+      {
+       "start": "2027-04-03T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RiverDogs @ Fireflies"
+      },
+      {
+       "start": "2027-04-04T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RiverDogs @ Fireflies"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RiverDogs vs Warbirds"
+      }
+     ]
+    },
+    {
+     "id": "566",
+     "name": "Clearwater Threshers",
+     "short": "Threshers",
+     "abbr": "CLR",
+     "color": "e81828",
+     "parent": "Philadelphia Phillies",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Threshers vs Tarpons"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Threshers vs Tarpons"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Threshers vs Tarpons"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Threshers @ Tortugas"
+      }
+     ]
+    },
+    {
+     "id": "3705",
+     "name": "Columbia Fireflies",
+     "short": "Fireflies",
+     "abbr": "COL",
+     "color": "004687",
+     "parent": "Kansas City Royals",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fireflies vs RiverDogs"
+      },
+      {
+       "start": "2027-04-03T22:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fireflies vs RiverDogs"
+      },
+      {
+       "start": "2027-04-04T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fireflies vs RiverDogs"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Fireflies vs Pelicans"
+      }
+     ]
+    },
+    {
+     "id": "450",
+     "name": "Daytona Tortugas",
+     "short": "Tortugas",
+     "abbr": "DBT",
+     "color": "c6011f",
+     "parent": "Cincinnati Reds",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tortugas @ Mets"
+      },
+      {
+       "start": "2027-04-03T22:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tortugas @ Mets"
+      },
+      {
+       "start": "2027-04-04T16:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tortugas @ Mets"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tortugas vs Threshers"
+      }
+     ]
+    },
+    {
+     "id": "548",
+     "name": "Delmarva Shorebirds",
+     "short": "Shorebirds",
+     "abbr": "DEL",
+     "color": "df4601",
+     "parent": "Baltimore Orioles",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shorebirds vs Nationals"
+      },
+      {
+       "start": "2027-04-03T20:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shorebirds vs Nationals"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shorebirds vs Nationals"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Shorebirds @ Crawdads"
+      }
+     ]
+    },
+    {
+     "id": "424",
+     "name": "Dunedin Blue Jays",
+     "short": "Blue Jays",
+     "abbr": "DUN",
+     "color": "134a8e",
+     "parent": "Toronto Blue Jays",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Jays @ Flying Tigers"
+      },
+      {
+       "start": "2027-04-03T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Jays @ Flying Tigers"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Jays @ Flying Tigers"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Blue Jays vs Marauders"
+      }
+     ]
+    },
+    {
+     "id": "3712",
+     "name": "Fayetteville Woodpeckers",
+     "short": "Woodpeckers",
+     "abbr": "FAY",
+     "color": "002d62",
+     "parent": "Houston Astros",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Woodpeckers @ RidgeYaks"
+      },
+      {
+       "start": "2027-04-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Woodpeckers @ RidgeYaks"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Woodpeckers @ RidgeYaks"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Woodpeckers vs GreenJackets"
+      }
+     ]
+    },
+    {
+     "id": "509",
+     "name": "Fort Myers Mighty Mussels",
+     "short": "Mighty Mussels",
+     "abbr": "FTM",
+     "color": "031f40",
+     "parent": "Minnesota Twins",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mighty Mussels @ Marauders"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mighty Mussels @ Marauders"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mighty Mussels @ Marauders"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mighty Mussels vs Hammerheads"
+      }
+     ]
+    },
+    {
+     "id": "436",
+     "name": "Fredericksburg Nationals",
+     "short": "Nationals",
+     "abbr": "FBG",
+     "color": "ab0003",
+     "parent": "Washington Nationals",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Nationals @ Shorebirds"
+      },
+      {
+       "start": "2027-04-03T20:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Nationals @ Shorebirds"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Nationals @ Shorebirds"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Nationals vs Howlers"
+      }
+     ]
+    },
+    {
+     "id": "259",
+     "name": "Fresno Grizzlies",
+     "short": "Grizzlies",
+     "abbr": "FRE",
+     "color": "33006f",
+     "parent": "Colorado Rockies",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grizzlies vs Rawhide"
+      },
+      {
+       "start": "2027-04-04T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grizzlies vs Rawhide"
+      },
+      {
+       "start": "2027-04-04T20:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grizzlies vs Rawhide"
+      },
+      {
+       "start": "2027-04-07T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Grizzlies @ Ports"
+      }
+     ]
+    },
+    {
+     "id": "448",
+     "name": "Hickory Crawdads",
+     "short": "Crawdads",
+     "abbr": "HIC",
+     "color": "003278",
+     "parent": "Texas Rangers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Crawdads @ Pelicans"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Crawdads @ Pelicans"
+      },
+      {
+       "start": "2027-04-04T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Crawdads @ Pelicans"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Crawdads vs Shorebirds"
+      }
+     ]
+    },
+    {
+     "id": "481",
+     "name": "Hill City Howlers",
+     "short": "Howlers",
+     "abbr": "HC",
+     "color": "002b5c",
+     "parent": "Cleveland Guardians",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Howlers vs Cannon Ballers"
+      },
+      {
+       "start": "2027-04-03T21:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Howlers vs Cannon Ballers"
+      },
+      {
+       "start": "2027-04-04T16:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Howlers vs Cannon Ballers"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Howlers @ Nationals"
+      }
+     ]
+    },
+    {
+     "id": "401",
+     "name": "Inland Empire 66ers",
+     "short": "66ers",
+     "abbr": "IE",
+     "color": "005c5c",
+     "parent": "Seattle Mariners",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "66ers vs Quakes"
+      },
+      {
+       "start": "2027-04-04T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "66ers vs Quakes"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "66ers vs Quakes"
+      },
+      {
+       "start": "2027-04-07T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "66ers @ Tower Buzzers"
+      }
+     ]
+    },
+    {
+     "id": "479",
+     "name": "Jupiter Hammerheads",
+     "short": "Hammerheads",
+     "abbr": "JUP",
+     "color": "00a3e0",
+     "parent": "Miami Marlins",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hammerheads vs Cardinals"
+      },
+      {
+       "start": "2027-04-03T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hammerheads vs Cardinals"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hammerheads vs Cardinals"
+      },
+      {
+       "start": "2027-04-06T22:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Hammerheads @ Mighty Mussels"
+      }
+     ]
+    },
+    {
+     "id": "487",
+     "name": "Kannapolis Cannon Ballers",
+     "short": "Cannon Ballers",
+     "abbr": "KAN",
+     "color": "000000",
+     "parent": "Chicago White Sox",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cannon Ballers @ Howlers"
+      },
+      {
+       "start": "2027-04-03T21:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cannon Ballers @ Howlers"
+      },
+      {
+       "start": "2027-04-04T16:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cannon Ballers @ Howlers"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cannon Ballers vs RidgeYaks"
+      }
+     ]
+    },
+    {
+     "id": "103",
+     "name": "Lake Elsinore Storm",
+     "short": "Storm",
+     "abbr": "LE",
+     "color": "2f241d",
+     "parent": "San Diego Padres",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T01:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm vs Tower Buzzers"
+      },
+      {
+       "start": "2027-04-04T01:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm vs Tower Buzzers"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm vs Tower Buzzers"
+      },
+      {
+       "start": "2027-04-07T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Storm @ Quakes"
+      }
+     ]
+    },
+    {
+     "id": "570",
+     "name": "Lakeland Flying Tigers",
+     "short": "Flying Tigers",
+     "abbr": "LAK",
+     "color": "0a2240",
+     "parent": "Detroit Tigers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Tigers vs Blue Jays"
+      },
+      {
+       "start": "2027-04-03T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Tigers vs Blue Jays"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Tigers vs Blue Jays"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Flying Tigers vs Tarpons"
+      }
+     ]
+    },
+    {
+     "id": "521",
+     "name": "Myrtle Beach Pelicans",
+     "short": "Pelicans",
+     "abbr": "MB",
+     "color": "0e3386",
+     "parent": "Chicago Cubs",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Pelicans vs Crawdads"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Pelicans vs Crawdads"
+      },
+      {
+       "start": "2027-04-04T21:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Pelicans vs Crawdads"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Pelicans @ Fireflies"
+      }
+     ]
+    },
+    {
+     "id": "6482",
+     "name": "Ontario Tower Buzzers",
+     "short": "Tower Buzzers",
+     "abbr": "ONT",
+     "color": "005a9c",
+     "parent": "Los Angeles Dodgers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T01:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tower Buzzers @ Storm"
+      },
+      {
+       "start": "2027-04-04T01:45:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tower Buzzers @ Storm"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tower Buzzers @ Storm"
+      },
+      {
+       "start": "2027-04-07T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tower Buzzers vs 66ers"
+      }
+     ]
+    },
+    {
+     "id": "279",
+     "name": "Palm Beach Cardinals",
+     "short": "Cardinals",
+     "abbr": "PMB",
+     "color": "be0a14",
+     "parent": "St. Louis Cardinals",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cardinals @ Hammerheads"
+      },
+      {
+       "start": "2027-04-03T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cardinals @ Hammerheads"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cardinals @ Hammerheads"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Cardinals vs Mets"
+      }
+     ]
+    },
+    {
+     "id": "526",
+     "name": "Rancho Cucamonga Quakes",
+     "short": "Quakes",
+     "abbr": "RC",
+     "color": "ba0021",
+     "parent": "Los Angeles Angels",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Quakes @ 66ers"
+      },
+      {
+       "start": "2027-04-04T01:35:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Quakes @ 66ers"
+      },
+      {
+       "start": "2027-04-04T20:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Quakes @ 66ers"
+      },
+      {
+       "start": "2027-04-07T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Quakes vs Storm"
+      }
+     ]
+    },
+    {
+     "id": "414",
+     "name": "Salem RidgeYaks",
+     "short": "RidgeYaks",
+     "abbr": "SAL",
+     "color": "0d2b56",
+     "parent": "Boston Red Sox",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RidgeYaks vs Woodpeckers"
+      },
+      {
+       "start": "2027-04-03T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RidgeYaks vs Woodpeckers"
+      },
+      {
+       "start": "2027-04-04T18:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RidgeYaks vs Woodpeckers"
+      },
+      {
+       "start": "2027-04-06T22:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "RidgeYaks @ Cannon Ballers"
+      }
+     ]
+    },
+    {
+     "id": "476",
+     "name": "San Jose Giants",
+     "short": "Giants",
+     "abbr": "SJ",
+     "color": "000000",
+     "parent": "San Francisco Giants",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Giants vs Ports"
+      },
+      {
+       "start": "2027-04-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Giants vs Ports"
+      },
+      {
+       "start": "2027-04-04T20:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Giants vs Ports"
+      },
+      {
+       "start": "2027-04-07T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Giants @ Rawhide"
+      }
+     ]
+    },
+    {
+     "id": "507",
+     "name": "St. Lucie Mets",
+     "short": "Mets",
+     "abbr": "SLU",
+     "color": "002d72",
+     "parent": "New York Mets",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets vs Tortugas"
+      },
+      {
+       "start": "2027-04-03T22:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets vs Tortugas"
+      },
+      {
+       "start": "2027-04-04T16:10:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets vs Tortugas"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Mets @ Cardinals"
+      }
+     ]
+    },
+    {
+     "id": "524",
+     "name": "Stockton Ports",
+     "short": "Ports",
+     "abbr": "STK",
+     "color": "003831",
+     "parent": "Athletics",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Ports @ Giants"
+      },
+      {
+       "start": "2027-04-04T00:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Ports @ Giants"
+      },
+      {
+       "start": "2027-04-04T20:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Ports @ Giants"
+      },
+      {
+       "start": "2027-04-07T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Ports vs Grizzlies"
+      }
+     ]
+    },
+    {
+     "id": "587",
+     "name": "Tampa Tarpons",
+     "short": "Tarpons",
+     "abbr": "TAM",
+     "color": "132448",
+     "parent": "New York Yankees",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tarpons @ Threshers"
+      },
+      {
+       "start": "2027-04-03T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tarpons @ Threshers"
+      },
+      {
+       "start": "2027-04-04T16:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tarpons @ Threshers"
+      },
+      {
+       "start": "2027-04-06T22:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Tarpons @ Flying Tigers"
+      }
+     ]
+    },
+    {
+     "id": "516",
+     "name": "Visalia Rawhide",
+     "short": "Rawhide",
+     "abbr": "VIS",
+     "color": "aa182c",
+     "parent": "Arizona Diamondbacks",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-03T02:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rawhide @ Grizzlies"
+      },
+      {
+       "start": "2027-04-04T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rawhide @ Grizzlies"
+      },
+      {
+       "start": "2027-04-04T20:00:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rawhide @ Grizzlies"
+      },
+      {
+       "start": "2027-04-07T02:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Rawhide vs Giants"
+      }
+     ]
+    },
+    {
+     "id": "249",
+     "name": "Wilson Warbirds",
+     "short": "Warbirds",
+     "abbr": "WIL",
+     "color": "13294b",
+     "parent": "Milwaukee Brewers",
+     "games": 132,
+     "next": [
+      {
+       "start": "2027-04-02T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Warbirds vs GreenJackets"
+      },
+      {
+       "start": "2027-04-03T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Warbirds vs GreenJackets"
+      },
+      {
+       "start": "2027-04-04T18:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Warbirds vs GreenJackets"
+      },
+      {
+       "start": "2027-04-06T23:05:00.000Z",
+       "allDay": null,
+       "where": "usually Bally Sports Live",
+       "title": "Warbirds @ RiverDogs"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "key": "nll",
    "name": "NLL",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "125429",
@@ -8702,7 +12930,7 @@
   {
    "key": "pll",
    "name": "Premier Lacrosse League",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "122997",
@@ -8781,7 +13009,7 @@
   {
    "key": "ufl",
    "name": "UFL",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "126073",
@@ -8860,7 +13088,7 @@
   {
    "key": "epl",
    "name": "Premier League",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "349",
@@ -9547,7 +13775,7 @@
   {
    "key": "wsl",
    "name": "Women’s Super League",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "19973",
@@ -10030,7 +14258,7 @@
   {
    "key": "laliga",
    "name": "La Liga",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "96",
@@ -10717,7 +14945,7 @@
   {
    "key": "seriea",
    "name": "Serie A",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "103",
@@ -11404,7 +15632,7 @@
   {
    "key": "bundesliga",
    "name": "Bundesliga",
-   "updated": "2026-12-25T12:24:59.127Z",
+   "updated": "2026-12-25T19:47:17.854Z",
    "teams": [
     {
      "id": "598",
