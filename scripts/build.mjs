@@ -11,7 +11,7 @@ const now = new Date();
 const previous = JSON.parse((await read('data.json')) ?? '{"leagues":[]}');
 
 async function buildLeague(key) {
-  const { name, hours, noun } = LEAGUES[key];
+  const { name, hours, noun, college } = LEAGUES[key];
   const before = previous.leagues.find(l => l.key === key);
   try {
     const { teams, games } = await loadLeague(key, now);
@@ -23,7 +23,7 @@ async function buildLeague(key) {
       const events = games.filter(g => g.home.id === team.id || g.away.id === team.id).map(g => ({
         uid: `espn-${key}-${g.id}@sports-teams-calendar`, ...g, hours, ...(g.text ?? describe(g, team.id, name)),
       }));
-      await writeFile(new URL(file, OUT), toICS(team.name, events, await read(file), now));
+      await writeFile(new URL(file, OUT), toICS(college ? `${team.name} ${college.sport}` : team.name, events, await read(file), now));
       const upcoming = events.filter(e => !e.postponed && Date.parse(e.lastDay ? e.lastDay + 'T00:00Z' : e.start) + (e.lastDay ? 32 : hours) * 3600e3 > now);
       summary.push({
         ...team, games: upcoming.length,
