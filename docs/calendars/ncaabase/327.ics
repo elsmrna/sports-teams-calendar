@@ -7,50 +7,46 @@ X-WR-CALNAME:Cal State Bakersfield Roadrunners baseball
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261226T000753Z
 UID:espn-ncaabase-401947995@sports-teams-calendar
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
+DTSTART:20270220T023000Z
+DTEND:20270220T053000Z
 SUMMARY:Bakersfield vs NJIT
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261226T000753Z
 UID:espn-ncaabase-401947824@sports-teams-calendar
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+DTSTART:20270220T220000Z
+DTEND:20270221T010000Z
 SUMMARY:Bakersfield vs NJIT
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261226T000753Z
 UID:espn-ncaabase-401947996@sports-teams-calendar
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+DTSTART:20270221T020000Z
+DTEND:20270221T050000Z
 SUMMARY:Bakersfield vs NJIT
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261226T000753Z
 UID:espn-ncaabase-401947997@sports-teams-calendar
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+DTSTART:20270221T210000Z
+DTEND:20270222T000000Z
 SUMMARY:Bakersfield vs NJIT
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT

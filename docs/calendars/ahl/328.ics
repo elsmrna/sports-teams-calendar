@@ -1,0 +1,753 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grand Rapids Griffins
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029233@sports-teams-calendar
+DTSTART:20261101T210000Z
+DTEND:20261101T233000Z
+SUMMARY:Griffins @ Wolves (FloHockey)
+LOCATION:Allstate Arena\, Rosemont\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052282
+URL:https://www.flohockey.tv/events/16052282
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029243@sports-teams-calendar
+DTSTART:20261105T000000Z
+DTEND:20261105T023000Z
+SUMMARY:Griffins vs Stars (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052804
+URL:https://www.flohockey.tv/events/16052804
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029254@sports-teams-calendar
+DTSTART:20261107T000000Z
+DTEND:20261107T023000Z
+SUMMARY:Griffins vs Admirals (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052501
+URL:https://www.flohockey.tv/events/16052501
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029274@sports-teams-calendar
+DTSTART:20261108T010000Z
+DTEND:20261108T033000Z
+SUMMARY:Griffins @ IceHogs (FloHockey)
+LOCATION:BMO Center\, Rockford\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051813
+URL:https://www.flohockey.tv/events/16051813
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029291@sports-teams-calendar
+DTSTART:20261111T160000Z
+DTEND:20261111T183000Z
+SUMMARY:Griffins vs IceHogs (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052961
+URL:https://www.flohockey.tv/events/16052961
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029301@sports-teams-calendar
+DTSTART:20261114T010000Z
+DTEND:20261114T033000Z
+SUMMARY:Griffins @ Wild (FloHockey)
+LOCATION:Casey’s Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052752
+URL:https://www.flohockey.tv/events/16052752
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029311@sports-teams-calendar
+DTSTART:20261115T000000Z
+DTEND:20261115T023000Z
+SUMMARY:Griffins @ Wild (FloHockey)
+LOCATION:Casey’s Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052721
+URL:https://www.flohockey.tv/events/16052721
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029336@sports-teams-calendar
+DTSTART:20261119T000000Z
+DTEND:20261119T023000Z
+SUMMARY:Griffins vs Moose (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053213
+URL:https://www.flohockey.tv/events/16053213
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029343@sports-teams-calendar
+DTSTART:20261121T020500Z
+DTEND:20261121T043500Z
+SUMMARY:Griffins @ Eagles (FloHockey)
+LOCATION:Blue Federal Credit Union Arena\, Loveland\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053055
+URL:https://www.flohockey.tv/events/16053055
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029354@sports-teams-calendar
+DTSTART:20261122T010500Z
+DTEND:20261122T033500Z
+SUMMARY:Griffins @ Eagles (FloHockey)
+LOCATION:Blue Federal Credit Union Arena\, Loveland\, CO
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052660
+URL:https://www.flohockey.tv/events/16052660
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029373@sports-teams-calendar
+DTSTART:20261124T153000Z
+DTEND:20261124T180000Z
+SUMMARY:Griffins @ Moose (FloHockey)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051763
+URL:https://www.flohockey.tv/events/16051763
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029381@sports-teams-calendar
+DTSTART:20261126T000000Z
+DTEND:20261126T023000Z
+SUMMARY:Griffins @ Moose (FloHockey)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052940
+URL:https://www.flohockey.tv/events/16052940
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029391@sports-teams-calendar
+DTSTART:20261128T000000Z
+DTEND:20261128T023000Z
+SUMMARY:Griffins vs Wild (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051783
+URL:https://www.flohockey.tv/events/16051783
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029413@sports-teams-calendar
+DTSTART:20261129T210000Z
+DTEND:20261129T233000Z
+SUMMARY:Griffins vs Wild (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053161
+URL:https://www.flohockey.tv/events/16053161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029426@sports-teams-calendar
+DTSTART:20261203T000000Z
+DTEND:20261203T023000Z
+SUMMARY:Griffins vs Moose (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053186
+URL:https://www.flohockey.tv/events/16053186
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029445@sports-teams-calendar
+DTSTART:20261206T000000Z
+DTEND:20261206T023000Z
+SUMMARY:Griffins @ Wild (FloHockey)
+LOCATION:Casey’s Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053589
+URL:https://www.flohockey.tv/events/16053589
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029457@sports-teams-calendar
+DTSTART:20261206T210000Z
+DTEND:20261206T233000Z
+SUMMARY:Griffins @ Wild (FloHockey)
+LOCATION:Casey’s Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053630
+URL:https://www.flohockey.tv/events/16053630
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029482@sports-teams-calendar
+DTSTART:20261212T010000Z
+DTEND:20261212T033000Z
+SUMMARY:Griffins @ Stars (FloHockey)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053167
+URL:https://www.flohockey.tv/events/16053167
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029495@sports-teams-calendar
+DTSTART:20261213T010000Z
+DTEND:20261213T033000Z
+SUMMARY:Griffins @ Stars (FloHockey)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051687
+URL:https://www.flohockey.tv/events/16051687
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029525@sports-teams-calendar
+DTSTART:20261219T000000Z
+DTEND:20261219T023000Z
+SUMMARY:Griffins vs Admirals (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051812
+URL:https://www.flohockey.tv/events/16051812
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029536@sports-teams-calendar
+DTSTART:20261220T000000Z
+DTEND:20261220T023000Z
+SUMMARY:Griffins vs Admirals (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051982
+URL:https://www.flohockey.tv/events/16051982
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029552@sports-teams-calendar
+DTSTART:20261220T220000Z
+DTEND:20261221T003000Z
+SUMMARY:Griffins @ IceHogs (FloHockey)
+LOCATION:BMO Center\, Rockford\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053613
+URL:https://www.flohockey.tv/events/16053613
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029555@sports-teams-calendar
+DTSTART:20261227T210000Z
+DTEND:20261227T233000Z
+SUMMARY:Griffins @ Wolves (FloHockey)
+LOCATION:Allstate Arena\, Rosemont\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051658
+URL:https://www.flohockey.tv/events/16051658
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029584@sports-teams-calendar
+DTSTART:20261231T230000Z
+DTEND:20270101T013000Z
+SUMMARY:Griffins vs Admirals (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053897
+URL:https://www.flohockey.tv/events/16053897
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029599@sports-teams-calendar
+DTSTART:20270103T000000Z
+DTEND:20270103T023000Z
+SUMMARY:Griffins @ Admirals (FloHockey)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053376
+URL:https://www.flohockey.tv/events/16053376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029643@sports-teams-calendar
+DTSTART:20270110T000000Z
+DTEND:20270110T023000Z
+SUMMARY:Griffins vs Wild (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053322
+URL:https://www.flohockey.tv/events/16053322
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029653@sports-teams-calendar
+DTSTART:20270110T210000Z
+DTEND:20270110T233000Z
+SUMMARY:Griffins vs IceHogs (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053018
+URL:https://www.flohockey.tv/events/16053018
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029671@sports-teams-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T023000Z
+SUMMARY:Griffins vs Hammers (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16058815
+URL:https://www.flohockey.tv/events/16058815
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029683@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T023000Z
+SUMMARY:Griffins vs Hammers (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052183
+URL:https://www.flohockey.tv/events/16052183
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029710@sports-teams-calendar
+DTSTART:20270121T000000Z
+DTEND:20270121T023000Z
+SUMMARY:Griffins vs Monsters (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052880
+URL:https://www.flohockey.tv/events/16052880
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029740@sports-teams-calendar
+DTSTART:20270124T210000Z
+DTEND:20270124T233000Z
+SUMMARY:Griffins @ Monsters (FloHockey)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053638
+URL:https://www.flohockey.tv/events/16053638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029758@sports-teams-calendar
+DTSTART:20270130T000000Z
+DTEND:20270130T023000Z
+SUMMARY:Griffins vs Wolves (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052590
+URL:https://www.flohockey.tv/events/16052590
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029770@sports-teams-calendar
+DTSTART:20270131T010000Z
+DTEND:20270131T033000Z
+SUMMARY:Griffins @ Wolves (FloHockey)
+LOCATION:Allstate Arena\, Rosemont\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052765
+URL:https://www.flohockey.tv/events/16052765
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029784@sports-teams-calendar
+DTSTART:20270131T210000Z
+DTEND:20270131T233000Z
+SUMMARY:Griffins vs IceHogs (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052971
+URL:https://www.flohockey.tv/events/16052971
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029792@sports-teams-calendar
+DTSTART:20270204T000000Z
+DTEND:20270204T023000Z
+SUMMARY:Griffins vs Marlies (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053004
+URL:https://www.flohockey.tv/events/16053004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029818@sports-teams-calendar
+DTSTART:20270207T000000Z
+DTEND:20270207T023000Z
+SUMMARY:Griffins vs Wild (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053604
+URL:https://www.flohockey.tv/events/16053604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029831@sports-teams-calendar
+DTSTART:20270213T000000Z
+DTEND:20270213T023000Z
+SUMMARY:Griffins vs Stars (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052438
+URL:https://www.flohockey.tv/events/16052438
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029857@sports-teams-calendar
+DTSTART:20270215T200000Z
+DTEND:20270215T223000Z
+SUMMARY:Griffins @ Monsters (FloHockey)
+LOCATION:Rocket Arena\, Cleveland\, OH
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052922
+URL:https://www.flohockey.tv/events/16052922
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029870@sports-teams-calendar
+DTSTART:20270217T160000Z
+DTEND:20270217T183000Z
+SUMMARY:Griffins @ Marlies (FloHockey)
+LOCATION:Coca-Cola Coliseum\, Toronto\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051619
+URL:https://www.flohockey.tv/events/16051619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029877@sports-teams-calendar
+DTSTART:20270220T000000Z
+DTEND:20270220T023000Z
+SUMMARY:Griffins @ Hammers (FloHockey)
+LOCATION:TD Coliseum\, Hamilton\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052070
+URL:https://www.flohockey.tv/events/16052070
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029889@sports-teams-calendar
+DTSTART:20270220T220000Z
+DTEND:20270221T003000Z
+SUMMARY:Griffins @ Hammers (FloHockey)
+LOCATION:TD Coliseum\, Hamilton\, ON
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052046
+URL:https://www.flohockey.tv/events/16052046
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029908@sports-teams-calendar
+DTSTART:20270224T010000Z
+DTEND:20270224T033000Z
+SUMMARY:Griffins @ Stars (FloHockey)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052928
+URL:https://www.flohockey.tv/events/16052928
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029920@sports-teams-calendar
+DTSTART:20270225T010000Z
+DTEND:20270225T033000Z
+SUMMARY:Griffins @ Stars (FloHockey)
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053061
+URL:https://www.flohockey.tv/events/16053061
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029936@sports-teams-calendar
+DTSTART:20270228T000000Z
+DTEND:20270228T023000Z
+SUMMARY:Griffins vs Stars (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052048
+URL:https://www.flohockey.tv/events/16052048
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029957@sports-teams-calendar
+DTSTART:20270304T000000Z
+DTEND:20270304T023000Z
+SUMMARY:Griffins vs Stars (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052098
+URL:https://www.flohockey.tv/events/16052098
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029968@sports-teams-calendar
+DTSTART:20270306T000000Z
+DTEND:20270306T023000Z
+SUMMARY:Griffins vs Wild (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053711
+URL:https://www.flohockey.tv/events/16053711
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1029990@sports-teams-calendar
+DTSTART:20270307T210000Z
+DTEND:20270307T233000Z
+SUMMARY:Griffins @ Wild (FloHockey)
+LOCATION:Casey’s Center\, Des Moines\, IA
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053563
+URL:https://www.flohockey.tv/events/16053563
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030002@sports-teams-calendar
+DTSTART:20270311T000000Z
+DTEND:20270311T023000Z
+SUMMARY:Griffins vs Monsters (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053682
+URL:https://www.flohockey.tv/events/16053682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030018@sports-teams-calendar
+DTSTART:20270313T010000Z
+DTEND:20270313T033000Z
+SUMMARY:Griffins @ IceHogs (FloHockey)
+LOCATION:BMO Center\, Rockford\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053552
+URL:https://www.flohockey.tv/events/16053552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030028@sports-teams-calendar
+DTSTART:20270314T010000Z
+DTEND:20270314T033000Z
+SUMMARY:Griffins @ IceHogs (FloHockey)
+LOCATION:BMO Center\, Rockford\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051891
+URL:https://www.flohockey.tv/events/16051891
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030045@sports-teams-calendar
+DTSTART:20270317T000000Z
+DTEND:20270317T023000Z
+SUMMARY:Griffins @ Admirals (FloHockey)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052182
+URL:https://www.flohockey.tv/events/16052182
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030058@sports-teams-calendar
+DTSTART:20270319T230000Z
+DTEND:20270320T013000Z
+SUMMARY:Griffins vs IceHogs (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051685
+URL:https://www.flohockey.tv/events/16051685
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030069@sports-teams-calendar
+DTSTART:20270320T230000Z
+DTEND:20270321T013000Z
+SUMMARY:Griffins vs Admirals (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051950
+URL:https://www.flohockey.tv/events/16051950
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030080@sports-teams-calendar
+DTSTART:20270321T200000Z
+DTEND:20270321T223000Z
+SUMMARY:Griffins @ Wolves (FloHockey)
+LOCATION:Allstate Arena\, Rosemont\, IL
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052014
+URL:https://www.flohockey.tv/events/16052014
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030092@sports-teams-calendar
+DTSTART:20270324T230000Z
+DTEND:20270325T013000Z
+SUMMARY:Griffins vs Wolves (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052266
+URL:https://www.flohockey.tv/events/16052266
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030108@sports-teams-calendar
+DTSTART:20270326T230000Z
+DTEND:20270327T013000Z
+SUMMARY:Griffins vs Wolves (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052424
+URL:https://www.flohockey.tv/events/16052424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030125@sports-teams-calendar
+DTSTART:20270327T230000Z
+DTEND:20270328T013000Z
+SUMMARY:Griffins @ Admirals (FloHockey)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052623
+URL:https://www.flohockey.tv/events/16052623
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030147@sports-teams-calendar
+DTSTART:20270402T230000Z
+DTEND:20270403T013000Z
+SUMMARY:Griffins vs Eagles (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052569
+URL:https://www.flohockey.tv/events/16052569
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030158@sports-teams-calendar
+DTSTART:20270403T230000Z
+DTEND:20270404T013000Z
+SUMMARY:Griffins vs Eagles (FloHockey)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052125
+URL:https://www.flohockey.tv/events/16052125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030172@sports-teams-calendar
+DTSTART:20270404T220000Z
+DTEND:20270405T003000Z
+SUMMARY:Griffins @ Admirals (FloHockey)
+LOCATION:UW-Milwaukee Panther Arena\, Milwaukee\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16051761
+URL:https://www.flohockey.tv/events/16051761
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030209@sports-teams-calendar
+DTSTART:20270410T190000Z
+DTEND:20270410T213000Z
+SUMMARY:Griffins @ Moose (FloHockey)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16052378
+URL:https://www.flohockey.tv/events/16052378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T000753Z
+UID:espn-ahl-1030219@sports-teams-calendar
+DTSTART:20270411T190000Z
+DTEND:20270411T213000Z
+SUMMARY:Griffins @ Moose (FloHockey)
+LOCATION:Canada Life Centre\, Winnipeg\, MB
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nAHL\nhttps://www.flohock
+ ey.tv/events/16053696
+URL:https://www.flohockey.tv/events/16053696
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
