@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T00:07:53.271Z",
+ "updated": "2026-12-26T11:47:45.444Z",
  "leagues": [
   {
    "key": "nfl",
    "name": "NFL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "22",
@@ -96,14 +96,8 @@
      "short": "Bills",
      "abbr": "BUF",
      "color": "00338d",
-     "games": 3,
+     "games": 2,
      "next": [
-      {
-       "start": "2026-12-25T21:30:00.000Z",
-       "allDay": null,
-       "where": "Netflix",
-       "title": "Bills @ Broncos"
-      },
       {
        "start": "2027-01-03T18:00:00.000Z",
        "allDay": null,
@@ -258,14 +252,8 @@
      "short": "Broncos",
      "abbr": "DEN",
      "color": "0a2343",
-     "games": 3,
+     "games": 2,
      "next": [
-      {
-       "start": "2026-12-25T21:30:00.000Z",
-       "allDay": null,
-       "where": "Netflix",
-       "title": "Broncos vs Bills"
-      },
       {
        "start": "2027-01-04T01:20:00.000Z",
        "allDay": null,
@@ -498,14 +486,8 @@
      "short": "Rams",
      "abbr": "LAR",
      "color": "003594",
-     "games": 3,
+     "games": 2,
      "next": [
-      {
-       "start": "2026-12-26T01:15:00.000Z",
-       "allDay": null,
-       "where": "Fox / Fox One",
-       "title": "Rams @ Seahawks"
-      },
       {
        "start": "2027-01-03T18:00:00.000Z",
        "allDay": null,
@@ -772,14 +754,8 @@
      "short": "Seahawks",
      "abbr": "SEA",
      "color": "002a5c",
-     "games": 3,
+     "games": 2,
      "next": [
-      {
-       "start": "2026-12-26T01:15:00.000Z",
-       "allDay": null,
-       "where": "Fox / Fox One",
-       "title": "Seahawks vs Rams"
-      },
       {
        "start": "2027-01-03T18:00:00.000Z",
        "allDay": null,
@@ -883,7 +859,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "1",
@@ -1129,14 +1105,8 @@
      "short": "Nuggets",
      "abbr": "DEN",
      "color": "0e2240",
-     "games": 54,
+     "games": 53,
      "next": [
-      {
-       "start": "2026-12-26T03:30:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "Nuggets @ Warriors"
-      },
       {
        "start": "2026-12-28T01:00:00.000Z",
        "allDay": null,
@@ -1154,6 +1124,12 @@
        "allDay": null,
        "where": "Prime Video",
        "title": "Nuggets @ Timberwolves"
+      },
+      {
+       "start": "2027-01-02T22:00:00.000Z",
+       "allDay": null,
+       "where": "NBA TV",
+       "title": "Nuggets vs Knicks"
       }
      ]
     },
@@ -1197,14 +1173,8 @@
      "short": "Warriors",
      "abbr": "GS",
      "color": "fdb927",
-     "games": 52,
+     "games": 51,
      "next": [
-      {
-       "start": "2026-12-26T03:30:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "Warriors vs Nuggets"
-      },
       {
        "start": "2026-12-28T01:30:00.000Z",
        "allDay": null,
@@ -1222,6 +1192,12 @@
        "allDay": null,
        "where": "NBA TV",
        "title": "Warriors vs Rockets"
+      },
+      {
+       "start": "2027-01-03T01:30:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Bay Area",
+       "title": "Warriors vs Nets"
       }
      ]
     },
@@ -1333,14 +1309,8 @@
      "short": "Lakers",
      "abbr": "LAL",
      "color": "552583",
-     "games": 52,
+     "games": 51,
      "next": [
-      {
-       "start": "2026-12-25T22:00:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "Lakers vs 76ers"
-      },
       {
        "start": "2026-12-28T02:00:00.000Z",
        "allDay": null,
@@ -1358,6 +1328,12 @@
        "allDay": null,
        "where": "Spectrum SportsNet / Spectrum SportsNet+",
        "title": "Lakers @ Pelicans"
+      },
+      {
+       "start": "2027-01-03T01:00:00.000Z",
+       "allDay": null,
+       "where": "Spectrum SportsNet / Spectrum SportsNet+",
+       "title": "Lakers @ Bulls"
       }
      ]
     },
@@ -1469,14 +1445,8 @@
      "short": "Timberwolves",
      "abbr": "MIN",
      "color": "266092",
-     "games": 51,
+     "games": 50,
      "next": [
-      {
-       "start": "2026-12-26T01:00:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "Timberwolves vs Thunder"
-      },
       {
        "start": "2026-12-28T01:30:00.000Z",
        "allDay": null,
@@ -1494,6 +1464,12 @@
        "allDay": null,
        "where": "Prime Video",
        "title": "Timberwolves vs Nuggets"
+      },
+      {
+       "start": "2027-01-03T00:00:00.000Z",
+       "allDay": null,
+       "where": "DAZN MIN",
+       "title": "Timberwolves @ Pacers"
       }
      ]
     },
@@ -1571,14 +1547,8 @@
      "short": "Thunder",
      "abbr": "OKC",
      "color": "007ac1",
-     "games": 52,
+     "games": 51,
      "next": [
-      {
-       "start": "2026-12-26T01:00:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "Thunder @ Timberwolves"
-      },
       {
        "start": "2026-12-27T20:30:00.000Z",
        "allDay": null,
@@ -1596,6 +1566,12 @@
        "allDay": null,
        "where": "KSBI / Thunder App",
        "title": "Thunder vs Heat"
+      },
+      {
+       "start": "2027-01-03T01:00:00.000Z",
+       "allDay": null,
+       "where": "KSBI / Thunder App",
+       "title": "Thunder vs Jazz"
       }
      ]
     },
@@ -1639,14 +1615,8 @@
      "short": "76ers",
      "abbr": "PHI",
      "color": "1d428a",
-     "games": 52,
+     "games": 51,
      "next": [
-      {
-       "start": "2026-12-25T22:00:00.000Z",
-       "allDay": null,
-       "where": "ABC / ESPN app",
-       "title": "76ers @ Lakers"
-      },
       {
        "start": "2026-12-28T02:00:00.000Z",
        "allDay": null,
@@ -1664,6 +1634,12 @@
        "allDay": null,
        "where": "usually NBC Sports Philadelphia",
        "title": "76ers @ Suns"
+      },
+      {
+       "start": "2027-01-02T01:00:00.000Z",
+       "allDay": null,
+       "where": "usually NBC Sports Philadelphia",
+       "title": "76ers @ Bucks"
       }
      ]
     },
@@ -1910,7 +1886,7 @@
   {
    "key": "mlb",
    "name": "MLB",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "29",
@@ -2937,7 +2913,7 @@
   {
    "key": "nhl",
    "name": "NHL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "25",
@@ -4032,7 +4008,7 @@
   {
    "key": "ncaaf",
    "name": "College football",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "2005",
@@ -5755,7 +5731,7 @@
   {
    "key": "ncaam",
    "name": "Men’s college basketball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "2000",
@@ -9722,8 +9698,8 @@
      "games": 17,
      "next": [
       {
-       "start": "2026-12-31T05:00:00.000Z",
-       "allDay": "2026-12-31",
+       "start": "2026-12-31T18:00:00.000Z",
+       "allDay": null,
        "where": "",
        "title": "Howard vs Bowie St"
       },
@@ -9792,7 +9768,7 @@
      "games": 18,
      "next": [
       {
-       "start": "2027-01-01T02:00:00.000Z",
+       "start": "2027-01-01T01:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Idaho vs Utah Tech"
@@ -10807,7 +10783,7 @@
      "games": 20,
      "next": [
       {
-       "start": "2027-01-01T02:00:00.000Z",
+       "start": "2026-12-31T23:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Long Beach St vs UC Irvine"
@@ -12102,7 +12078,7 @@
      "games": 19,
      "next": [
       {
-       "start": "2027-01-01T02:00:00.000Z",
+       "start": "2026-12-31T21:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Montana St vs Portland St"
@@ -13887,7 +13863,7 @@
      "games": 18,
      "next": [
       {
-       "start": "2027-01-01T02:00:00.000Z",
+       "start": "2026-12-31T21:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Portland St @ Montana St"
@@ -16623,7 +16599,7 @@
        "title": "UC Irvine vs Fresno St"
       },
       {
-       "start": "2027-01-01T02:00:00.000Z",
+       "start": "2026-12-31T23:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "UC Irvine @ Long Beach St"
@@ -17317,7 +17293,7 @@
      "games": 18,
      "next": [
       {
-       "start": "2027-01-01T02:00:00.000Z",
+       "start": "2027-01-01T01:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Utah Tech @ Idaho"
@@ -18537,7 +18513,7 @@
   {
    "key": "ncaaw",
    "name": "Women’s college basketball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "2000",
@@ -21244,7 +21220,7 @@
      "games": 18,
      "next": [
       {
-       "start": "2026-12-31T23:00:00.000Z",
+       "start": "2026-12-31T22:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "E Kentucky vs West Florida"
@@ -30665,7 +30641,7 @@
        "title": "West Florida vs UT Arlington"
       },
       {
-       "start": "2026-12-31T23:00:00.000Z",
+       "start": "2026-12-31T22:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "West Florida @ E Kentucky"
@@ -31249,7 +31225,7 @@
   {
    "key": "wnba",
    "name": "WNBA",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "20",
@@ -31766,7 +31742,7 @@
   {
    "key": "mls",
    "name": "MLS",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "18418",
@@ -32793,7 +32769,7 @@
   {
    "key": "nwsl",
    "name": "NWSL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "21422",
@@ -33344,7 +33320,7 @@
   {
    "key": "unrivaled",
    "name": "Unrivaled",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "breeze",
@@ -33623,7 +33599,7 @@
   {
    "key": "pwhl",
    "name": "PWHL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "135279",
@@ -34038,7 +34014,7 @@
   {
    "key": "tgl",
    "name": "TGL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "130349",
@@ -34272,7 +34248,7 @@
    "key": "golf",
    "name": "Golf tours",
    "noun": "tournament",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "dpworld",
@@ -34470,7 +34446,7 @@
    "key": "racing",
    "name": "Auto racing",
    "noun": "race",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "f1",
@@ -34648,7 +34624,7 @@
    "key": "tennis",
    "name": "Tennis tours",
    "noun": "tournament",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "atp",
@@ -34732,7 +34708,7 @@
    "key": "ufc",
    "name": "UFC",
    "noun": "event",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "ufc",
@@ -34773,7 +34749,7 @@
   {
    "key": "gleague",
    "name": "NBA G League",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "2",
@@ -35834,7 +35810,7 @@
   {
    "key": "aaa",
    "name": "Triple-A Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "342",
@@ -36891,7 +36867,7 @@
   {
    "key": "aa",
    "name": "Double-A Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "402",
@@ -37948,7 +37924,7 @@
   {
    "key": "higha",
    "name": "High-A Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "573",
@@ -39005,7 +38981,7 @@
   {
    "key": "a",
    "name": "Single-A Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "478",
@@ -40062,7 +40038,7 @@
   {
    "key": "rookie",
    "name": "Rookie Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "circuit": "Arizona Complex League",
@@ -40399,7 +40375,7 @@
   {
    "key": "lmb",
    "name": "Mexican League Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "circuit": "Mexican League",
@@ -40606,7 +40582,7 @@
   {
    "key": "winter",
    "name": "Winter Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "circuit": "Australian Baseball League",
@@ -40743,14 +40719,8 @@
      "short": "Guasave",
      "abbr": "GSV",
      "color": "444444",
-     "games": 6,
+     "games": 5,
      "next": [
-      {
-       "start": "2026-12-26T00:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Guasave @ Mazatlan"
-      },
       {
        "start": "2026-12-27T00:00:00.000Z",
        "allDay": null,
@@ -40765,6 +40735,12 @@
       },
       {
        "start": "2026-12-29T02:30:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Guasave vs Los Mochis"
+      },
+      {
+       "start": "2026-12-30T02:30:00.000Z",
        "allDay": null,
        "where": "MLB.TV",
        "title": "Guasave vs Los Mochis"
@@ -40807,14 +40783,8 @@
      "short": "Bandits",
      "abbr": "BRI",
      "color": "444444",
-     "games": 19,
+     "games": 18,
      "next": [
-      {
-       "start": "2026-12-26T08:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Bandits vs Blue Sox"
-      },
       {
        "start": "2026-12-27T04:30:00.000Z",
        "allDay": null,
@@ -40832,6 +40802,12 @@
        "allDay": null,
        "where": "MLB.TV",
        "title": "Bandits @ Blue Sox"
+      },
+      {
+       "start": "2027-01-01T08:00:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Bandits @ Blue Sox"
       }
      ]
     },
@@ -40842,14 +40818,8 @@
      "short": "Los Mochis",
      "abbr": "MOC",
      "color": "444444",
-     "games": 6,
+     "games": 5,
      "next": [
-      {
-       "start": "2026-12-26T01:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Los Mochis vs Culiacan"
-      },
       {
        "start": "2026-12-27T01:00:00.000Z",
        "allDay": null,
@@ -40864,6 +40834,12 @@
       },
       {
        "start": "2026-12-29T02:30:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Los Mochis @ Guasave"
+      },
+      {
+       "start": "2026-12-30T02:30:00.000Z",
        "allDay": null,
        "where": "MLB.TV",
        "title": "Los Mochis @ Guasave"
@@ -40964,14 +40940,8 @@
      "short": "Jalisco",
      "abbr": "JAL",
      "color": "444444",
-     "games": 6,
+     "games": 5,
      "next": [
-      {
-       "start": "2026-12-26T01:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Jalisco @ Nayarit"
-      },
       {
        "start": "2026-12-27T01:00:00.000Z",
        "allDay": null,
@@ -40986,6 +40956,12 @@
       },
       {
        "start": "2026-12-29T01:30:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Jalisco vs Mexicali"
+      },
+      {
+       "start": "2026-12-30T01:30:00.000Z",
        "allDay": null,
        "where": "MLB.TV",
        "title": "Jalisco vs Mexicali"
@@ -41194,14 +41170,8 @@
      "short": "Nayarit",
      "abbr": "NAY",
      "color": "444444",
-     "games": 7,
+     "games": 6,
      "next": [
-      {
-       "start": "2026-12-26T01:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Nayarit vs Jalisco"
-      },
       {
        "start": "2026-12-27T01:00:00.000Z",
        "allDay": null,
@@ -41219,6 +41189,12 @@
        "allDay": null,
        "where": "MLB.TV",
        "title": "Nayarit @ Hermosillo"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": "2026-12-29",
+       "where": "MLB.TV",
+       "title": "Nayarit vs Hermosillo"
       }
      ]
     },
@@ -41357,14 +41333,8 @@
      "short": "Navojoa",
      "abbr": "NAV",
      "color": "444444",
-     "games": 6,
+     "games": 5,
      "next": [
-      {
-       "start": "2026-12-26T01:30:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Navojoa vs Hermosillo"
-      },
       {
        "start": "2026-12-27T01:00:00.000Z",
        "allDay": null,
@@ -41379,6 +41349,12 @@
       },
       {
        "start": "2026-12-29T02:05:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Navojoa @ Culiacan"
+      },
+      {
+       "start": "2026-12-30T02:05:00.000Z",
        "allDay": null,
        "where": "MLB.TV",
        "title": "Navojoa @ Culiacan"
@@ -41437,14 +41413,8 @@
      "short": "Hermosillo",
      "abbr": "HER",
      "color": "444444",
-     "games": 7,
+     "games": 6,
      "next": [
-      {
-       "start": "2026-12-26T01:30:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Hermosillo @ Navojoa"
-      },
       {
        "start": "2026-12-27T01:00:00.000Z",
        "allDay": null,
@@ -41462,6 +41432,12 @@
        "allDay": null,
        "where": "MLB.TV",
        "title": "Hermosillo vs Nayarit"
+      },
+      {
+       "start": "2026-12-30T00:00:00.000Z",
+       "allDay": "2026-12-29",
+       "where": "MLB.TV",
+       "title": "Hermosillo @ Nayarit"
       }
      ]
     },
@@ -41640,14 +41616,8 @@
      "short": "Blue Sox",
      "abbr": "SYD",
      "color": "444444",
-     "games": 21,
+     "games": 20,
      "next": [
-      {
-       "start": "2026-12-26T08:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Blue Sox @ Bandits"
-      },
       {
        "start": "2026-12-27T04:30:00.000Z",
        "allDay": null,
@@ -41662,6 +41632,12 @@
       },
       {
        "start": "2026-12-31T08:00:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Blue Sox vs Bandits"
+      },
+      {
+       "start": "2027-01-01T08:00:00.000Z",
        "allDay": null,
        "where": "MLB.TV",
        "title": "Blue Sox vs Bandits"
@@ -41756,14 +41732,8 @@
      "short": "Culiacan",
      "abbr": "CUL",
      "color": "444444",
-     "games": 6,
+     "games": 5,
      "next": [
-      {
-       "start": "2026-12-26T01:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Culiacan @ Los Mochis"
-      },
       {
        "start": "2026-12-27T01:00:00.000Z",
        "allDay": null,
@@ -41778,6 +41748,12 @@
       },
       {
        "start": "2026-12-29T02:05:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Culiacan vs Navojoa"
+      },
+      {
+       "start": "2026-12-30T02:05:00.000Z",
        "allDay": null,
        "where": "MLB.TV",
        "title": "Culiacan vs Navojoa"
@@ -41801,14 +41777,8 @@
      "short": "Mazatlan",
      "abbr": "MAZ",
      "color": "444444",
-     "games": 7,
+     "games": 6,
      "next": [
-      {
-       "start": "2026-12-26T00:00:00.000Z",
-       "allDay": null,
-       "where": "MLB.TV",
-       "title": "Mazatlan vs Guasave"
-      },
       {
        "start": "2026-12-27T00:00:00.000Z",
        "allDay": null,
@@ -41826,6 +41796,12 @@
        "allDay": null,
        "where": "MLB.TV",
        "title": "Mazatlan @ Obregon"
+      },
+      {
+       "start": "2026-12-30T01:00:00.000Z",
+       "allDay": null,
+       "where": "MLB.TV",
+       "title": "Mazatlan vs Obregon"
       }
      ]
     },
@@ -41904,7 +41880,7 @@
   {
    "key": "summer",
    "name": "Summer College Baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "circuit": "MLB Draft League",
@@ -42301,7 +42277,7 @@
   {
    "key": "ahl",
    "name": "AHL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "440",
@@ -43428,7 +43404,7 @@
   {
    "key": "echl",
    "name": "ECHL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "74",
@@ -44484,7 +44460,7 @@
   {
    "key": "ncaabase",
    "name": "College baseball",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "148",
@@ -44808,7 +44784,7 @@
      "abbr": "CP",
      "color": "083808",
      "circuit": "NCAA Division I",
-     "games": 9,
+     "games": 55,
      "next": [
       {
        "start": "2027-02-19T21:00:00.000Z",
@@ -44829,10 +44805,10 @@
        "title": "Cal Poly @ Georgia Tech"
       },
       {
-       "start": "2027-02-27T02:30:00.000Z",
+       "start": "2027-02-25T01:05:00.000Z",
        "allDay": null,
        "where": "",
-       "title": "Cal Poly @ USC"
+       "title": "Cal Poly vs Saint Mary's"
       }
      ]
     },
@@ -44843,7 +44819,7 @@
      "abbr": "CSUB",
      "color": "003BAB",
      "circuit": "NCAA Division I",
-     "games": 6,
+     "games": 56,
      "next": [
       {
        "start": "2027-02-20T02:30:00.000Z",
@@ -44878,7 +44854,7 @@
      "abbr": "CSUF",
      "color": "10219C",
      "circuit": "NCAA Division I",
-     "games": 13,
+     "games": 19,
      "next": [
       {
        "start": "2027-02-24T01:00:00.000Z",
@@ -44913,7 +44889,7 @@
      "abbr": "CSUN",
      "color": "B50000",
      "circuit": "NCAA Division I",
-     "games": 7,
+     "games": 13,
      "next": [
       {
        "start": "2027-02-24T01:30:00.000Z",
@@ -45613,7 +45589,7 @@
      "abbr": "LBSU",
      "color": "000000",
      "circuit": "NCAA Division I",
-     "games": 11,
+     "games": 14,
      "next": [
       {
        "start": "2027-02-26T05:00:00.000Z",
@@ -46908,7 +46884,7 @@
      "abbr": "UCD",
      "color": "103670",
      "circuit": "NCAA Division I",
-     "games": 9,
+     "games": 10,
      "next": [
       {
        "start": "2027-03-02T05:00:00.000Z",
@@ -46943,7 +46919,7 @@
      "abbr": "UCI",
      "color": "00108C",
      "circuit": "NCAA Division I",
-     "games": 13,
+     "games": 16,
      "next": [
       {
        "start": "2027-02-20T02:00:00.000Z",
@@ -46978,7 +46954,7 @@
      "abbr": "UCR",
      "color": "13214E",
      "circuit": "NCAA Division I",
-     "games": 3,
+     "games": 11,
      "next": [
       {
        "start": "2027-03-12T05:00:00.000Z",
@@ -46997,6 +46973,12 @@
        "allDay": "2027-03-14",
        "where": "",
        "title": "UC Riverside @ South Carolina"
+      },
+      {
+       "start": "2027-03-20T01:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "UC Riverside @ Bakersfield"
       }
      ]
     },
@@ -47007,7 +46989,7 @@
      "abbr": "UCSB",
      "color": "000000",
      "circuit": "NCAA Division I",
-     "games": 12,
+     "games": 18,
      "next": [
       {
        "start": "2027-02-20T03:00:00.000Z",
@@ -47495,7 +47477,7 @@
   {
    "key": "ncaamh",
    "name": "Men’s college hockey",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "2005",
@@ -49672,7 +49654,7 @@
   {
    "key": "ncaawh",
    "name": "Women’s college hockey",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "127962",
@@ -51254,7 +51236,7 @@
   {
    "key": "nll",
    "name": "NLL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "125429",
@@ -51669,7 +51651,7 @@
   {
    "key": "pll",
    "name": "Premier Lacrosse League",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "122997",
@@ -51748,7 +51730,7 @@
   {
    "key": "ufl",
    "name": "UFL",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "126073",
@@ -51827,7 +51809,7 @@
   {
    "key": "uslc",
    "name": "USL Championship",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "19405",
@@ -52059,7 +52041,7 @@
   {
    "key": "usl1",
    "name": "USL League One",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "131581",
@@ -52219,7 +52201,7 @@
   {
    "key": "uslw",
    "name": "USL Super League",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "131452",
@@ -52298,7 +52280,7 @@
   {
    "key": "ligamx",
    "name": "Liga MX",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "227",
@@ -52917,7 +52899,7 @@
   {
    "key": "epl",
    "name": "Premier League",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "349",
@@ -53604,7 +53586,7 @@
   {
    "key": "championship",
    "name": "EFL Championship",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "392",
@@ -54427,7 +54409,7 @@
   {
    "key": "wsl",
    "name": "Women’s Super League",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "19973",
@@ -54910,7 +54892,7 @@
   {
    "key": "laliga",
    "name": "La Liga",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "96",
@@ -55597,7 +55579,7 @@
   {
    "key": "seriea",
    "name": "Serie A",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "103",
@@ -56284,7 +56266,7 @@
   {
    "key": "bundesliga",
    "name": "Bundesliga",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "598",
@@ -56903,7 +56885,7 @@
   {
    "key": "ligue1",
    "name": "Ligue 1",
-   "updated": "2026-12-26T00:07:53.271Z",
+   "updated": "2026-12-26T11:47:45.444Z",
    "teams": [
     {
      "id": "172",

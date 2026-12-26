@@ -197,17 +197,6 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-tennis-25-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270221
-SUMMARY:Dubai Duty Free Tennis Championships
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
- /www.espn.com/tennis/schedule
-URL:https://www.espn.com/tennis/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-tennis-119-2027@sports-teams-calendar
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270221
@@ -234,6 +223,17 @@ UID:espn-tennis-375-2027@sports-teams-calendar
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270222
 SUMMARY:Rio Open presented by Claro
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
+ /www.espn.com/tennis/schedule
+URL:https://www.espn.com/tennis/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T114745Z
+UID:espn-tennis-25-2027@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270228
+SUMMARY:Dubai Duty Free Tennis Championships
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
  /www.espn.com/tennis/schedule
 URL:https://www.espn.com/tennis/schedule
@@ -361,9 +361,9 @@ URL:https://www.espn.com/tennis/schedule
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261226T114745Z
 UID:espn-tennis-414-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270502
+DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270517
 SUMMARY:Internazionali BNL d'Italia
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
@@ -636,10 +636,10 @@ URL:https://www.espn.com/tennis/schedule
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261226T114745Z
 UID:espn-tennis-959-2027@sports-teams-calendar
 DTSTART;VALUE=DATE:20270927
-DTEND;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271011
 SUMMARY:China Open
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
  /www.espn.com/tennis/schedule
