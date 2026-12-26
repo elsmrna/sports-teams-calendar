@@ -108,7 +108,7 @@ function start() {
       b.style.setProperty('--t', textOn(team.color));
       b.setAttribute('aria-pressed', 'false');
       b.onclick = () => pick(league, team, true);
-      b.dataset.find = plain(`${team.name} ${team.abbr} ${team.parent ?? team.circuit ?? ''} ${league.name}${team.parent ? ' minor league milb' : ''}`);
+      b.dataset.find = plain(`${team.name} ${team.abbr} ${team.parent ?? team.circuit ?? ''} ${league.name}${team.parent ? ` minor league ${/baseball/i.test(league.name) ? 'milb' : 'hockey'}` : ''}`);
       buttons.set(`${league.key}/${team.id}`, { b, league, team });
       ul.append(el('li', {}, b));
     }
@@ -196,7 +196,7 @@ function start() {
     pick(saved.league, saved.team, false);
   }
   $('foot').append(
-    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN, MLB and Unrivaled.` }),
+    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN, MLB, HockeyTech and Unrivaled.` }),
     el('p', { textContent: '“Usually” means that’s the team’s regular local channel, but this game’s listing isn’t confirmed. Local blackouts can apply.' }));
 }
 </script>

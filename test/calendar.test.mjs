@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { toGame, describe } from '../lib/games.mjs';
 import { toICS } from '../lib/ics.mjs';
-import { months } from '../lib/feed.mjs';
+import { months } from '../lib/months.mjs';
+import { loadHockey, toHockeyGame } from '../lib/hockeytech.mjs';
 import { toTournament, toTimedEvents } from '../lib/tours.mjs';
 import { collegeTeams, days } from '../lib/college.mjs';
 import { parseMinors } from '../lib/milb.mjs';
@@ -213,4 +214,36 @@ test('races keep the race and sprint, and open times become all-day', () => {
     competitions: ['2027-01-16T22:00Z', '2027-01-17T01:00Z'].map(date => ({ date })) }, { id: 'ufc', name: 'UFC', card: true });
   assert.equal(card.length, 1);
   assert.match(card[0].text.description, /main card starts about 3 hours after/);
+});
+
+test('AHL games use the true offset, name FloHockey, and keep to the calendar window', async () => {
+  const game = (over = {}) => ({ game_id: '9', date_played: '2026-12-28', date_time_played: '2026-12-28T18:30:00Z',
+    GameDateISO8601: '2026-12-28T18:30:00-05:00', time_tbd: '0', date_tbd: '0', game_status: '6:30 pm EST', schedule_notes: '',
+    home_team: '373', home_team_name: 'Cleveland Monsters', home_team_nickname: 'Monsters',
+    visiting_team: '384', visiting_team_name: 'Charlotte Checkers', visiting_team_nickname: 'Checkers',
+    venue_name: 'Rocket Arena', venue_location: 'Cleveland, OH', flo_core_event_id: '160', if_necessary: '0', ...over });
+  const g = toHockeyGame(game(), 'ahl');
+  assert.equal(g.start, '2026-12-28T23:30:00.000Z');
+  assert.equal(describe(g, '384', 'AHL').title, 'Checkers @ Monsters (FloHockey)');
+  assert.equal(g.url, 'https://www.flohockey.tv/events/160');
+  assert.equal(toHockeyGame(game({ time_tbd: '1' }), 'ahl').allDay, '2026-12-28');
+  assert.equal(toHockeyGame(game({ game_status: 'Postponed' }), 'ahl').postponed, true);
+  assert.equal(toHockeyGame(game({ game_status: 'Cancelled' }), 'ahl'), null);
+  assert.equal(toHockeyGame(game({ schedule_notes: '*rescheduled from 10/23/26' }), 'ahl').note, 'rescheduled from 10/23/26');
+  assert.equal(toHockeyGame(game({ schedule_notes: 'P1 Start 7:02PM' }), 'echl').note, '');
+
+  const season = (season_id, season_name, start_date, end_date, playoff = '0') => ({ season_id, season_name, start_date, end_date, playoff });
+  const replies = {
+    seasons: { Seasons: [season('3', '2026-27 Regular Season', '2026-10-01', '2027-04-11'), season('2', '2027 All-Star Challenge', '2027-02-07', '2027-02-08'),
+      season('1', '2026 Calder Cup Playoffs', '2026-04-20', '2026-06-20', '1')] },
+    teamsbyseason: { Teamsbyseason: [{ id: '373', name: 'Cleveland Monsters', nickname: 'Monsters', code: 'CLE' }] },
+    schedule: { Schedule: [game(), game({ game_id: '8', date_played: '2026-10-09' })] },
+  };
+  const asked = [];
+  const get = async url => { const q = new URL(url).searchParams; asked.push(q.get('view') + (q.get('season_id') ?? '')); return { SiteKit: replies[q.get('view')] }; };
+  const { teams, games } = await loadHockey(get, 'ahl', new Date('2026-12-26'));
+  assert.deepEqual(asked, ['seasons', 'teamsbyseason3', 'schedule3']);
+  assert.equal(teams[0].parent, 'Columbus Blue Jackets');
+  assert.deepEqual(games.map(x => x.id), ['9']);
+  await assert.rejects(loadHockey(async () => ({ error: 'bad key' }), 'ahl', new Date()), /unexpected/);
 });
