@@ -63,7 +63,7 @@ URL:https://www.espn.com/college-football/game/_/gameId/401858537/illinois-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261226T205919Z
 UID:espn-ncaaf-401874419@sports-teams-calendar
 DTSTART:20261226T203000Z
 DTEND:20261227T000000Z
@@ -71,9 +71,8 @@ SUMMARY:Illinois vs North Carolina (ABC / ESPN app)
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
  ge football · Postseason · Duke's Mayo Bowl\nhttps://www.espn.com/colleg
- e-football/game/_/gameId/401874419/illinois-north-carolina
-URL:https://www.espn.com/college-football/game/_/gameId/401874419/illinois-
- north-carolina
+ e-football/game?gameId=401874419
+URL:https://www.espn.com/college-football/game?gameId=401874419
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
