@@ -7,6 +7,39 @@ X-WR-CALNAME:Cal State Fullerton Titans baseball
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954052@sports-teams-calendar
+DTSTART:20270220T020500Z
+DTEND:20270220T050500Z
+SUMMARY:Fullerton vs Washington St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954053@sports-teams-calendar
+DTSTART:20270221T000500Z
+DTEND:20270221T030500Z
+SUMMARY:Fullerton vs Washington St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954054@sports-teams-calendar
+DTSTART:20270221T210500Z
+DTEND:20270222T000500Z
+SUMMARY:Fullerton vs Washington St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401946062@sports-teams-calendar
 DTSTART:20270224T010000Z
@@ -51,14 +84,13 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T115506Z
 UID:espn-ncaabase-401945788@sports-teams-calendar
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
+DTSTART:20270304T020500Z
+DTEND:20270304T050500Z
 SUMMARY:Fullerton vs Arizona St
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -96,11 +128,66 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954055@sports-teams-calendar
+DTSTART:20270310T020500Z
+DTEND:20270310T050500Z
+SUMMARY:Fullerton vs LMU
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401943330@sports-teams-calendar
 DTSTART:20270311T020000Z
 DTEND:20270311T050000Z
 SUMMARY:Fullerton vs Michigan
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954056@sports-teams-calendar
+DTSTART:20270313T020500Z
+DTEND:20270313T050500Z
+SUMMARY:Fullerton vs San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954057@sports-teams-calendar
+DTSTART:20270314T000500Z
+DTEND:20270314T030500Z
+SUMMARY:Fullerton vs San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954058@sports-teams-calendar
+DTSTART:20270314T200500Z
+DTEND:20270314T230500Z
+SUMMARY:Fullerton vs San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954059@sports-teams-calendar
+DTSTART:20270318T010500Z
+DTEND:20270318T040500Z
+SUMMARY:Fullerton vs UNLV
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
@@ -140,11 +227,165 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954060@sports-teams-calendar
+DTSTART:20270324T010500Z
+DTEND:20270324T040500Z
+SUMMARY:Fullerton vs San Diego St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954061@sports-teams-calendar
+DTSTART:20270326T010500Z
+DTEND:20270326T040500Z
+SUMMARY:Fullerton vs UC San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954062@sports-teams-calendar
+DTSTART:20270327T010500Z
+DTEND:20270327T040500Z
+SUMMARY:Fullerton vs UC San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954063@sports-teams-calendar
+DTSTART:20270327T200500Z
+DTEND:20270327T230500Z
+SUMMARY:Fullerton vs UC San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401950371@sports-teams-calendar
 DTSTART:20270331T010500Z
 DTEND:20270331T040500Z
 SUMMARY:Fullerton vs Fresno St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954064@sports-teams-calendar
+DTSTART:20270403T010000Z
+DTEND:20270403T040000Z
+SUMMARY:Fullerton @ Sacramento St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954065@sports-teams-calendar
+DTSTART:20270403T210000Z
+DTEND:20270404T000000Z
+SUMMARY:Fullerton @ Sacramento St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954066@sports-teams-calendar
+DTSTART:20270404T200000Z
+DTEND:20270404T230000Z
+SUMMARY:Fullerton @ Sacramento St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954067@sports-teams-calendar
+DTSTART:20270410T010500Z
+DTEND:20270410T040500Z
+SUMMARY:Fullerton vs Utah Valley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954068@sports-teams-calendar
+DTSTART:20270410T230500Z
+DTEND:20270411T020500Z
+SUMMARY:Fullerton vs Utah Valley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954069@sports-teams-calendar
+DTSTART:20270411T200500Z
+DTEND:20270411T230500Z
+SUMMARY:Fullerton vs Utah Valley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954070@sports-teams-calendar
+DTSTART:20270415T003000Z
+DTEND:20270415T033000Z
+SUMMARY:Fullerton @ CSU Northridge
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954071@sports-teams-calendar
+DTSTART:20270416T210000Z
+DTEND:20270417T000000Z
+SUMMARY:Fullerton @ UC Riverside
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954072@sports-teams-calendar
+DTSTART:20270417T210000Z
+DTEND:20270418T000000Z
+SUMMARY:Fullerton @ UC Riverside
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954073@sports-teams-calendar
+DTSTART:20270418T200000Z
+DTEND:20270418T230000Z
+SUMMARY:Fullerton @ UC Riverside
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
@@ -207,11 +448,154 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954040@sports-teams-calendar
+DTSTART:20270501T010000Z
+DTEND:20270501T040000Z
+SUMMARY:Fullerton @ CA Baptist
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954041@sports-teams-calendar
+DTSTART:20270502T000000Z
+DTEND:20270502T030000Z
+SUMMARY:Fullerton @ CA Baptist
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954042@sports-teams-calendar
+DTSTART:20270502T200000Z
+DTEND:20270502T230000Z
+SUMMARY:Fullerton @ CA Baptist
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954074@sports-teams-calendar
+DTSTART:20270505T010000Z
+DTEND:20270505T040000Z
+SUMMARY:Fullerton @ San Diego St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954075@sports-teams-calendar
+DTSTART:20270508T010500Z
+DTEND:20270508T040500Z
+SUMMARY:Fullerton vs Santa Barbara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954076@sports-teams-calendar
+DTSTART:20270508T230500Z
+DTEND:20270509T020500Z
+SUMMARY:Fullerton vs Santa Barbara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954077@sports-teams-calendar
+DTSTART:20270509T200500Z
+DTEND:20270509T230500Z
+SUMMARY:Fullerton vs Santa Barbara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401946118@sports-teams-calendar
 DTSTART:20270512T010000Z
 DTEND:20270512T040000Z
 SUMMARY:Fullerton vs USC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954078@sports-teams-calendar
+DTSTART:20270515T010000Z
+DTEND:20270515T040000Z
+SUMMARY:Fullerton @ UC Irvine
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954079@sports-teams-calendar
+DTSTART:20270515T200000Z
+DTEND:20270515T230000Z
+SUMMARY:Fullerton @ UC Irvine
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954080@sports-teams-calendar
+DTSTART:20270516T200000Z
+DTEND:20270516T230000Z
+SUMMARY:Fullerton @ UC Irvine
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954081@sports-teams-calendar
+DTSTART:20270521T010500Z
+DTEND:20270521T040500Z
+SUMMARY:Fullerton vs Long Beach St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954082@sports-teams-calendar
+DTSTART:20270522T010500Z
+DTEND:20270522T040500Z
+SUMMARY:Fullerton vs Long Beach St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954083@sports-teams-calendar
+DTSTART:20270522T200500Z
+DTEND:20270522T230500Z
+SUMMARY:Fullerton vs Long Beach St
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard

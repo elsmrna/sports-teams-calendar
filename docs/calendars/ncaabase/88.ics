@@ -7,6 +7,18 @@ X-WR-CALNAME:Michigan State Spartans baseball
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401955124@sports-teams-calendar
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Michigan St vs Rider
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball · Swig & Swine College Classic\nhttps://www.esp
+ n.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401949210@sports-teams-calendar
 DTSTART:20270220T170000Z
@@ -441,6 +453,39 @@ SUMMARY:Michigan St @ E Michigan
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
  t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
  d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954360@sports-teams-calendar
+DTSTART:20270520T230000Z
+DTEND:20270521T020000Z
+SUMMARY:Michigan St @ Minnesota
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954361@sports-teams-calendar
+DTSTART:20270521T230000Z
+DTEND:20270522T020000Z
+SUMMARY:Michigan St @ Minnesota
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954362@sports-teams-calendar
+DTSTART:20270522T180000Z
+DTEND:20270522T210000Z
+SUMMARY:Michigan St @ Minnesota
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT

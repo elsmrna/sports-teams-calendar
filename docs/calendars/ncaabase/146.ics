@@ -7,6 +7,39 @@ X-WR-CALNAME:Coastal Carolina Chanticleers baseball
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954653@sports-teams-calendar
+DTSTART:20270219T210000Z
+DTEND:20270220T000000Z
+SUMMARY:Coastal vs Liberty
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954654@sports-teams-calendar
+DTSTART:20270220T190000Z
+DTEND:20270220T220000Z
+SUMMARY:Coastal vs Liberty
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954655@sports-teams-calendar
+DTSTART:20270221T180000Z
+DTEND:20270221T210000Z
+SUMMARY:Coastal vs Liberty
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401941477@sports-teams-calendar
 DTSTART:20270223T210000Z
@@ -128,6 +161,29 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954444@sports-teams-calendar
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Coastal vs Charleston
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954586@sports-teams-calendar
+DTSTART:20270330T220000Z
+DTEND:20270331T010000Z
+SUMMARY:Coastal @ UNC Wilmington
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401941799@sports-teams-calendar
 DTSTART:20270406T220000Z
@@ -144,6 +200,17 @@ UID:espn-ncaabase-401941230@sports-teams-calendar
 DTSTART:20270414T210000Z
 DTEND:20270415T000000Z
 SUMMARY:Coastal @ Clemson
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954457@sports-teams-calendar
+DTSTART:20270420T220000Z
+DTEND:20270421T010000Z
+SUMMARY:Coastal @ Charleston
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard

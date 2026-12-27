@@ -7,50 +7,112 @@ X-WR-CALNAME:Long Beach State Beach baseball
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954120@sports-teams-calendar
+DTSTART:20270220T020000Z
+DTEND:20270220T050000Z
+SUMMARY:Long Beach St vs St Thomas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954121@sports-teams-calendar
+DTSTART:20270221T020000Z
+DTEND:20270221T050000Z
+SUMMARY:Long Beach St vs St Thomas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954122@sports-teams-calendar
+DTSTART:20270221T210000Z
+DTEND:20270222T000000Z
+SUMMARY:Long Beach St vs St Thomas
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
 UID:espn-ncaabase-401941616@sports-teams-calendar
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
+DTSTART:20270226T220500Z
+DTEND:20270227T010500Z
 SUMMARY:Long Beach St @ Stanford
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T115506Z
 UID:espn-ncaabase-401941617@sports-teams-calendar
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+DTSTART:20270227T220500Z
+DTEND:20270228T010500Z
 SUMMARY:Long Beach St @ Stanford
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T115506Z
 UID:espn-ncaabase-401941618@sports-teams-calendar
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
+DTSTART:20270228T210500Z
+DTEND:20270301T000500Z
 SUMMARY:Long Beach St @ Stanford
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T115506Z
 UID:espn-ncaabase-401941619@sports-teams-calendar
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
+DTSTART:20270301T210500Z
+DTEND:20270302T000500Z
 SUMMARY:Long Beach St @ Stanford
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954123@sports-teams-calendar
+DTSTART:20270305T020000Z
+DTEND:20270305T050000Z
+SUMMARY:Long Beach St vs Merrimack
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954124@sports-teams-calendar
+DTSTART:20270306T020000Z
+DTEND:20270306T050000Z
+SUMMARY:Long Beach St vs Merrimack
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954125@sports-teams-calendar
+DTSTART:20270306T210000Z
+DTEND:20270307T000000Z
+SUMMARY:Long Beach St vs Merrimack
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -60,6 +122,39 @@ UID:espn-ncaabase-401943059@sports-teams-calendar
 DTSTART:20270311T020500Z
 DTEND:20270311T050500Z
 SUMMARY:Long Beach St vs Xavier
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954126@sports-teams-calendar
+DTSTART:20270313T020500Z
+DTEND:20270313T050500Z
+SUMMARY:Long Beach St @ UNLV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954127@sports-teams-calendar
+DTSTART:20270313T220500Z
+DTEND:20270314T010500Z
+SUMMARY:Long Beach St @ UNLV
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954128@sports-teams-calendar
+DTSTART:20270314T200500Z
+DTEND:20270314T230500Z
+SUMMARY:Long Beach St @ UNLV
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
@@ -77,11 +172,132 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954020@sports-teams-calendar
+DTSTART:20270320T010000Z
+DTEND:20270320T040000Z
+SUMMARY:Long Beach St vs CA Baptist
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954021@sports-teams-calendar
+DTSTART:20270321T010000Z
+DTEND:20270321T040000Z
+SUMMARY:Long Beach St vs CA Baptist
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954022@sports-teams-calendar
+DTSTART:20270321T200000Z
+DTEND:20270321T230000Z
+SUMMARY:Long Beach St vs CA Baptist
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401946068@sports-teams-calendar
 DTSTART:20270324T010000Z
 DTEND:20270324T040000Z
 SUMMARY:Long Beach St @ UCLA
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954129@sports-teams-calendar
+DTSTART:20270325T210000Z
+DTEND:20270326T000000Z
+SUMMARY:Long Beach St @ UC Riverside
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954130@sports-teams-calendar
+DTSTART:20270326T210000Z
+DTEND:20270327T000000Z
+SUMMARY:Long Beach St @ UC Riverside
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954131@sports-teams-calendar
+DTSTART:20270327T200000Z
+DTEND:20270327T230000Z
+SUMMARY:Long Beach St @ UC Riverside
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954132@sports-teams-calendar
+DTSTART:20270330T010000Z
+DTEND:20270330T040000Z
+SUMMARY:Long Beach St vs San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954133@sports-teams-calendar
+DTSTART:20270403T010000Z
+DTEND:20270403T040000Z
+SUMMARY:Long Beach St @ UC San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954134@sports-teams-calendar
+DTSTART:20270403T210000Z
+DTEND:20270404T000000Z
+SUMMARY:Long Beach St @ UC San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954135@sports-teams-calendar
+DTSTART:20270404T200000Z
+DTEND:20270404T230000Z
+SUMMARY:Long Beach St @ UC San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954136@sports-teams-calendar
+DTSTART:20270407T010000Z
+DTEND:20270407T040000Z
+SUMMARY:Long Beach St vs Pepperdine
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
@@ -132,11 +348,121 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954137@sports-teams-calendar
+DTSTART:20270417T010000Z
+DTEND:20270417T040000Z
+SUMMARY:Long Beach St @ Utah Valley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954138@sports-teams-calendar
+DTSTART:20270417T220000Z
+DTEND:20270418T010000Z
+SUMMARY:Long Beach St @ Utah Valley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954139@sports-teams-calendar
+DTSTART:20270418T190000Z
+DTEND:20270418T220000Z
+SUMMARY:Long Beach St @ Utah Valley
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401945961@sports-teams-calendar
 DTSTART:20270420T000000Z
 DTEND:20270420T030000Z
 SUMMARY:Long Beach St @ BYU
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954140@sports-teams-calendar
+DTSTART:20270424T010000Z
+DTEND:20270424T040000Z
+SUMMARY:Long Beach St vs Sacramento St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954141@sports-teams-calendar
+DTSTART:20270425T010000Z
+DTEND:20270425T040000Z
+SUMMARY:Long Beach St vs Sacramento St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954142@sports-teams-calendar
+DTSTART:20270425T200000Z
+DTEND:20270425T230000Z
+SUMMARY:Long Beach St vs Sacramento St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954143@sports-teams-calendar
+DTSTART:20270428T010000Z
+DTEND:20270428T040000Z
+SUMMARY:Long Beach St @ San Diego
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954112@sports-teams-calendar
+DTSTART:20270501T010000Z
+DTEND:20270501T040000Z
+SUMMARY:Long Beach St vs CSU Northridge
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954113@sports-teams-calendar
+DTSTART:20270502T010000Z
+DTEND:20270502T040000Z
+SUMMARY:Long Beach St vs CSU Northridge
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954114@sports-teams-calendar
+DTSTART:20270502T200000Z
+DTEND:20270502T230000Z
+SUMMARY:Long Beach St vs CSU Northridge
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
@@ -159,6 +485,116 @@ UID:espn-ncaabase-401950387@sports-teams-calendar
 DTSTART:20270505T230000Z
 DTEND:20270506T020000Z
 SUMMARY:Long Beach St vs Fresno St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954144@sports-teams-calendar
+DTSTART:20270508T010000Z
+DTEND:20270508T040000Z
+SUMMARY:Long Beach St @ UC Irvine
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954145@sports-teams-calendar
+DTSTART:20270508T200000Z
+DTEND:20270508T230000Z
+SUMMARY:Long Beach St @ UC Irvine
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954146@sports-teams-calendar
+DTSTART:20270509T200000Z
+DTEND:20270509T230000Z
+SUMMARY:Long Beach St @ UC Irvine
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954147@sports-teams-calendar
+DTSTART:20270512T010000Z
+DTEND:20270512T040000Z
+SUMMARY:Long Beach St @ San Diego St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954148@sports-teams-calendar
+DTSTART:20270515T010000Z
+DTEND:20270515T040000Z
+SUMMARY:Long Beach St vs Santa Barbara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954149@sports-teams-calendar
+DTSTART:20270516T010000Z
+DTEND:20270516T040000Z
+SUMMARY:Long Beach St vs Santa Barbara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954150@sports-teams-calendar
+DTSTART:20270516T200000Z
+DTEND:20270516T230000Z
+SUMMARY:Long Beach St vs Santa Barbara
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954081@sports-teams-calendar
+DTSTART:20270521T010500Z
+DTEND:20270521T040500Z
+SUMMARY:Long Beach St @ Fullerton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954082@sports-teams-calendar
+DTSTART:20270522T010500Z
+DTEND:20270522T040500Z
+SUMMARY:Long Beach St @ Fullerton
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401954083@sports-teams-calendar
+DTSTART:20270522T200500Z
+DTEND:20270522T230500Z
+SUMMARY:Long Beach St @ Fullerton
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard

@@ -7,26 +7,13 @@ X-WR-CALNAME:Villanova Wildcats baseball
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T115506Z
 UID:espn-ncaabase-401943009@sports-teams-calendar
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
+DTSTART:20270220T040500Z
+DTEND:20270220T070500Z
 SUMMARY:Villanova @ Hawai'i
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
-URL:https://www.espn.com/college-baseball/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaabase-401943010@sports-teams-calendar
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:Villanova @ Hawai'i
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,14 +30,24 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaabase-401943012@sports-teams-calendar
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401943010@sports-teams-calendar
+DTSTART:20270221T000500Z
+DTEND:20270221T030500Z
 SUMMARY:Villanova @ Hawai'i
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T115506Z
+UID:espn-ncaabase-401943012@sports-teams-calendar
+DTSTART:20270221T230500Z
+DTEND:20270222T020500Z
+SUMMARY:Villanova @ Hawai'i
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -388,14 +385,13 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T115506Z
 UID:espn-ncaabase-401943039@sports-teams-calendar
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
+DTSTART:20270420T190000Z
+DTEND:20270420T220000Z
 SUMMARY:Villanova @ La Salle
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
