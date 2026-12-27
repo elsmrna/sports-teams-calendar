@@ -189,17 +189,15 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911259/ja
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261227T212930Z
 UID:espn-ncaam-401911260@sports-teams-calendar
 DTSTART:20261227T200000Z
 DTEND:20261227T221500Z
 SUMMARY:Saint Louis vs Missouri Bapt (ESPN+)
 LOCATION:Chaifetz Arena\, St. Louis\, MO
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401911260/misso
- uri-bapt-saint-louis
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911260/mi
- ssouri-bapt-saint-louis
+ https://www.espn.com/mens-college-basketball/game?gameId=401911260
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401911260
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
