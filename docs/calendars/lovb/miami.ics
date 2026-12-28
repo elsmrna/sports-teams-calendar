@@ -1,0 +1,273 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LOVB Miami
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-162@sports-teams-calendar
+DTSTART:20261223T010000Z
+DTEND:20261223T031500Z
+SUMMARY:LOVB Miami @ LOVB Minnesota (Yahoo Sports Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/261222-mia-min
+URL:https://www.lovb.com/2027/schedule/261222-mia-min
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-168@sports-teams-calendar
+DTSTART:20270103T230000Z
+DTEND:20270104T011500Z
+SUMMARY:LOVB Miami @ LOVB Houston (ESPN+)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270103-mia-htx
+URL:https://www.lovb.com/2027/schedule/270103-mia-htx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-169@sports-teams-calendar
+DTSTART:20270107T010000Z
+DTEND:20270107T031500Z
+SUMMARY:LOVB Miami vs LOVB Austin (USA Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270106-atx-mia
+URL:https://www.lovb.com/2027/schedule/270106-atx-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-177@sports-teams-calendar
+DTSTART:20270113T000000Z
+DTEND:20270113T021500Z
+SUMMARY:LOVB Miami vs LOVB Nebraska (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270112-neb-mia
+URL:https://www.lovb.com/2027/schedule/270112-neb-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-181@sports-teams-calendar
+DTSTART:20270115T010000Z
+DTEND:20270115T031500Z
+SUMMARY:LOVB Miami @ LOVB Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270114-mia-mad
+URL:https://www.lovb.com/2027/schedule/270114-mia-mad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-186@sports-teams-calendar
+DTSTART:20270123T010000Z
+DTEND:20270123T031500Z
+SUMMARY:LOVB Miami @ LOVB Minnesota (Fandango Stream)
+LOCATION:Target Center\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270122-mia-min
+URL:https://www.lovb.com/2027/schedule/270122-mia-min
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-191@sports-teams-calendar
+DTSTART:20270124T220000Z
+DTEND:20270125T001500Z
+SUMMARY:LOVB Miami vs LOVB Minnesota (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270124-min-mia
+URL:https://www.lovb.com/2027/schedule/270124-min-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-194@sports-teams-calendar
+DTSTART:20270130T220000Z
+DTEND:20270131T001500Z
+SUMMARY:LOVB Miami @ LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270130-mia-sl
+URL:https://www.lovb.com/2027/schedule/270130-mia-sl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-198@sports-teams-calendar
+DTSTART:20270203T000000Z
+DTEND:20270203T021500Z
+SUMMARY:LOVB Miami vs Los Angeles Orbit (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270202-la-mia
+URL:https://www.lovb.com/2027/schedule/270202-la-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-206@sports-teams-calendar
+DTSTART:20270210T030000Z
+DTEND:20270210T051500Z
+SUMMARY:LOVB Miami @ San Francisco Signal (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270209-mia-sf
+URL:https://www.lovb.com/2027/schedule/270209-mia-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-209@sports-teams-calendar
+DTSTART:20270217T000000Z
+DTEND:20270217T021500Z
+SUMMARY:LOVB Miami vs LOVB Nebraska (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270216-neb-mia
+URL:https://www.lovb.com/2027/schedule/270216-neb-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-213@sports-teams-calendar
+DTSTART:20270221T220000Z
+DTEND:20270222T001500Z
+SUMMARY:LOVB Miami @ LOVB Atlanta (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270221-mia-atl
+URL:https://www.lovb.com/2027/schedule/270221-mia-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-216@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T021500Z
+SUMMARY:LOVB Miami vs LOVB Madison (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270223-mad-mia
+URL:https://www.lovb.com/2027/schedule/270223-mad-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-224@sports-teams-calendar
+DTSTART:20270304T010000Z
+DTEND:20270304T031500Z
+SUMMARY:LOVB Miami vs LOVB Houston (USA Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270303-htx-mia
+URL:https://www.lovb.com/2027/schedule/270303-htx-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-228@sports-teams-calendar
+DTSTART:20270307T000000Z
+DTEND:20270307T021500Z
+SUMMARY:LOVB Miami vs LOVB Salt Lake (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270306-sl-mia
+URL:https://www.lovb.com/2027/schedule/270306-sl-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-234@sports-teams-calendar
+DTSTART:20270313T200000Z
+DTEND:20270313T221500Z
+SUMMARY:LOVB Miami vs LOVB Atlanta (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270313-atl-mia
+URL:https://www.lovb.com/2027/schedule/270313-atl-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-240@sports-teams-calendar
+DTSTART:20270320T020000Z
+DTEND:20270320T041500Z
+SUMMARY:LOVB Miami @ Los Angeles Orbit (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270319-mia-la
+URL:https://www.lovb.com/2027/schedule/270319-mia-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-244@sports-teams-calendar
+DTSTART:20270321T220000Z
+DTEND:20270322T001500Z
+SUMMARY:LOVB Miami @ LOVB Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270321-mia-atx
+URL:https://www.lovb.com/2027/schedule/270321-mia-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-251@sports-teams-calendar
+DTSTART:20270328T000000Z
+DTEND:20270328T021500Z
+SUMMARY:LOVB Miami @ LOVB Nebraska (Yahoo Sports Network)
+LOCATION:Devaney Center\, Lincoln\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270327-mia-neb
+URL:https://www.lovb.com/2027/schedule/270327-mia-neb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-255@sports-teams-calendar
+DTSTART:20270401T230000Z
+DTEND:20270402T011500Z
+SUMMARY:LOVB Miami vs San Francisco Signal (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270401-sf-mia
+URL:https://www.lovb.com/2027/schedule/270401-sf-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-259@sports-teams-calendar
+DTSTART:20270404T210000Z
+DTEND:20270404T231500Z
+SUMMARY:LOVB Miami vs LOVB Atlanta (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270404-atl-mia
+URL:https://www.lovb.com/2027/schedule/270404-atl-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-267@sports-teams-calendar
+DTSTART:20270411T000000Z
+DTEND:20270411T021500Z
+SUMMARY:LOVB Miami @ LOVB Madison (Yahoo Sports Network)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270410-mia-mad
+URL:https://www.lovb.com/2027/schedule/270410-mia-mad
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

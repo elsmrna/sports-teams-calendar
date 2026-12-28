@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Francisco Signal
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-159@sports-teams-calendar
+DTSTART:20261220T000000Z
+DTEND:20261220T021500Z
+SUMMARY:San Francisco Signal @ LOVB Atlanta (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/261219-sf-atl
+URL:https://www.lovb.com/2027/schedule/261219-sf-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-163@sports-teams-calendar
+DTSTART:20261224T010000Z
+DTEND:20261224T031500Z
+SUMMARY:San Francisco Signal @ LOVB Nebraska (USA Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/261223-sf-neb
+URL:https://www.lovb.com/2027/schedule/261223-sf-neb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-171@sports-teams-calendar
+DTSTART:20270108T020000Z
+DTEND:20270108T041500Z
+SUMMARY:San Francisco Signal @ LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270107-sf-sl
+URL:https://www.lovb.com/2027/schedule/270107-sf-sl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-176@sports-teams-calendar
+DTSTART:20270111T010000Z
+DTEND:20270111T031500Z
+SUMMARY:San Francisco Signal vs LOVB Atlanta (ESPN+)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270110-atl-sf
+URL:https://www.lovb.com/2027/schedule/270110-atl-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-179@sports-teams-calendar
+DTSTART:20270115T030000Z
+DTEND:20270115T051500Z
+SUMMARY:San Francisco Signal @ Los Angeles Orbit (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270114-sf-la
+URL:https://www.lovb.com/2027/schedule/270114-sf-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-187@sports-teams-calendar
+DTSTART:20270123T030000Z
+DTEND:20270123T051500Z
+SUMMARY:San Francisco Signal vs LOVB Madison (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270122-mad-sf
+URL:https://www.lovb.com/2027/schedule/270122-mad-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-192@sports-teams-calendar
+DTSTART:20270129T030000Z
+DTEND:20270129T051500Z
+SUMMARY:San Francisco Signal vs LOVB Austin (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270128-atx-sf
+URL:https://www.lovb.com/2027/schedule/270128-atx-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-195@sports-teams-calendar
+DTSTART:20270131T010000Z
+DTEND:20270131T031500Z
+SUMMARY:San Francisco Signal @ LOVB Houston (Yahoo Sports Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270130-sf-htx
+URL:https://www.lovb.com/2027/schedule/270130-sf-htx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-201@sports-teams-calendar
+DTSTART:20270205T030000Z
+DTEND:20270205T051500Z
+SUMMARY:San Francisco Signal vs LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270204-sl-sf
+URL:https://www.lovb.com/2027/schedule/270204-sl-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-206@sports-teams-calendar
+DTSTART:20270210T030000Z
+DTEND:20270210T051500Z
+SUMMARY:San Francisco Signal vs LOVB Miami (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270209-mia-sf
+URL:https://www.lovb.com/2027/schedule/270209-mia-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-214@sports-teams-calendar
+DTSTART:20270221T230000Z
+DTEND:20270222T011500Z
+SUMMARY:San Francisco Signal @ LOVB Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270221-sf-atx
+URL:https://www.lovb.com/2027/schedule/270221-sf-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-220@sports-teams-calendar
+DTSTART:20270227T030000Z
+DTEND:20270227T051500Z
+SUMMARY:San Francisco Signal vs Los Angeles Orbit (Fandango Stream)
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270226-la-sf
+URL:https://www.lovb.com/2027/schedule/270226-la-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-223@sports-teams-calendar
+DTSTART:20270228T230000Z
+DTEND:20270301T011500Z
+SUMMARY:San Francisco Signal @ LOVB Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270228-sf-mad
+URL:https://www.lovb.com/2027/schedule/270228-sf-mad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-227@sports-teams-calendar
+DTSTART:20270306T030000Z
+DTEND:20270306T051500Z
+SUMMARY:San Francisco Signal vs LOVB Minnesota (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270305-min-sf
+URL:https://www.lovb.com/2027/schedule/270305-min-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-232@sports-teams-calendar
+DTSTART:20270311T030000Z
+DTEND:20270311T051500Z
+SUMMARY:San Francisco Signal vs LOVB Salt Lake (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270310-sl-sf
+URL:https://www.lovb.com/2027/schedule/270310-sl-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-235@sports-teams-calendar
+DTSTART:20270313T230000Z
+DTEND:20270314T011500Z
+SUMMARY:San Francisco Signal @ LOVB Houston (Yahoo Sports Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270313-sf-htx
+URL:https://www.lovb.com/2027/schedule/270313-sf-htx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-241@sports-teams-calendar
+DTSTART:20270320T020000Z
+DTEND:20270320T041500Z
+SUMMARY:San Francisco Signal vs LOVB Nebraska (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270319-neb-sf
+URL:https://www.lovb.com/2027/schedule/270319-neb-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-248@sports-teams-calendar
+DTSTART:20270325T020000Z
+DTEND:20270325T041500Z
+SUMMARY:San Francisco Signal vs Los Angeles Orbit (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270324-la-sf
+URL:https://www.lovb.com/2027/schedule/270324-la-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-252@sports-teams-calendar
+DTSTART:20270328T220000Z
+DTEND:20270329T001500Z
+SUMMARY:San Francisco Signal @ LOVB Austin (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270328-sf-atx
+URL:https://www.lovb.com/2027/schedule/270328-sf-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-255@sports-teams-calendar
+DTSTART:20270401T230000Z
+DTEND:20270402T011500Z
+SUMMARY:San Francisco Signal @ LOVB Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270401-sf-mia
+URL:https://www.lovb.com/2027/schedule/270401-sf-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-261@sports-teams-calendar
+DTSTART:20270408T020000Z
+DTEND:20270408T041500Z
+SUMMARY:San Francisco Signal vs LOVB Houston (USA Network)
+LOCATION:Chase Center\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270407-htx-sf
+URL:https://www.lovb.com/2027/schedule/270407-htx-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-266@sports-teams-calendar
+DTSTART:20270411T220000Z
+DTEND:20270412T001500Z
+SUMMARY:San Francisco Signal @ LOVB Minnesota (ESPN+)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270411-sf-min
+URL:https://www.lovb.com/2027/schedule/270411-sf-min
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

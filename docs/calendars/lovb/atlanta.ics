@@ -1,0 +1,273 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LOVB Atlanta
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-159@sports-teams-calendar
+DTSTART:20261220T000000Z
+DTEND:20261220T021500Z
+SUMMARY:LOVB Atlanta vs San Francisco Signal (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/261219-sf-atl
+URL:https://www.lovb.com/2027/schedule/261219-sf-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-167@sports-teams-calendar
+DTSTART:20270102T010000Z
+DTEND:20270102T031500Z
+SUMMARY:LOVB Atlanta @ LOVB Madison (Fandango Stream)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270101-atl-mad
+URL:https://www.lovb.com/2027/schedule/270101-atl-mad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-172@sports-teams-calendar
+DTSTART:20270109T003000Z
+DTEND:20270109T024500Z
+SUMMARY:LOVB Atlanta vs LOVB Minnesota (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270108-min-atl
+URL:https://www.lovb.com/2027/schedule/270108-min-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-176@sports-teams-calendar
+DTSTART:20270111T010000Z
+DTEND:20270111T031500Z
+SUMMARY:LOVB Atlanta @ San Francisco Signal (ESPN+)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270110-atl-sf
+URL:https://www.lovb.com/2027/schedule/270110-atl-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-180@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:LOVB Atlanta vs LOVB Austin (Yahoo Sports Network)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270116-atx-atl
+URL:https://www.lovb.com/2027/schedule/270116-atx-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-183@sports-teams-calendar
+DTSTART:20270121T010000Z
+DTEND:20270121T031500Z
+SUMMARY:LOVB Atlanta vs LOVB Houston (USA Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270120-htx-atl
+URL:https://www.lovb.com/2027/schedule/270120-htx-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-189@sports-teams-calendar
+DTSTART:20270124T010000Z
+DTEND:20270124T031500Z
+SUMMARY:LOVB Atlanta @ LOVB Nebraska (ESPN+)
+LOCATION:BigIron Events Center\, Grand Island\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270123-atl-neb
+URL:https://www.lovb.com/2027/schedule/270123-atl-neb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-193@sports-teams-calendar
+DTSTART:20270130T003000Z
+DTEND:20270130T024500Z
+SUMMARY:LOVB Atlanta vs LOVB Madison (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270129-mad-atl
+URL:https://www.lovb.com/2027/schedule/270129-mad-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-199@sports-teams-calendar
+DTSTART:20270204T010000Z
+DTEND:20270204T031500Z
+SUMMARY:LOVB Atlanta @ LOVB Austin (USA Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270203-atl-atx
+URL:https://www.lovb.com/2027/schedule/270203-atl-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-202@sports-teams-calendar
+DTSTART:20270206T030000Z
+DTEND:20270206T051500Z
+SUMMARY:LOVB Atlanta @ Los Angeles Orbit (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270205-atl-la
+URL:https://www.lovb.com/2027/schedule/270205-atl-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-210@sports-teams-calendar
+DTSTART:20270218T010000Z
+DTEND:20270218T031500Z
+SUMMARY:LOVB Atlanta @ LOVB Houston (USA Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270217-atl-htx
+URL:https://www.lovb.com/2027/schedule/270217-atl-htx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-213@sports-teams-calendar
+DTSTART:20270221T220000Z
+DTEND:20270222T001500Z
+SUMMARY:LOVB Atlanta vs LOVB Miami (ESPN+)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270221-mia-atl
+URL:https://www.lovb.com/2027/schedule/270221-mia-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-218@sports-teams-calendar
+DTSTART:20270226T003000Z
+DTEND:20270226T024500Z
+SUMMARY:LOVB Atlanta vs LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270225-sl-atl
+URL:https://www.lovb.com/2027/schedule/270225-sl-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-221@sports-teams-calendar
+DTSTART:20270228T010000Z
+DTEND:20270228T031500Z
+SUMMARY:LOVB Atlanta @ LOVB Minnesota (ESPN+)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270227-atl-min
+URL:https://www.lovb.com/2027/schedule/270227-atl-min
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-226@sports-teams-calendar
+DTSTART:20270306T003000Z
+DTEND:20270306T024500Z
+SUMMARY:LOVB Atlanta vs LOVB Nebraska (Fandango Stream)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270305-neb-atl
+URL:https://www.lovb.com/2027/schedule/270305-neb-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-234@sports-teams-calendar
+DTSTART:20270313T200000Z
+DTEND:20270313T221500Z
+SUMMARY:LOVB Atlanta @ LOVB Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270313-atl-mia
+URL:https://www.lovb.com/2027/schedule/270313-atl-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-239@sports-teams-calendar
+DTSTART:20270319T010000Z
+DTEND:20270319T031500Z
+SUMMARY:LOVB Atlanta @ LOVB Salt Lake (ESPN+)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270318-atl-sl
+URL:https://www.lovb.com/2027/schedule/270318-atl-sl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-243@sports-teams-calendar
+DTSTART:20270320T230000Z
+DTEND:20270321T011500Z
+SUMMARY:LOVB Atlanta vs LOVB Minnesota (Yahoo Sports Network)
+LOCATION:Gateway Center Arena\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270320-min-atl
+URL:https://www.lovb.com/2027/schedule/270320-min-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-249@sports-teams-calendar
+DTSTART:20270327T210000Z
+DTEND:20270327T231500Z
+SUMMARY:LOVB Atlanta vs Los Angeles Orbit (ESPN+)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270327-la-atl
+URL:https://www.lovb.com/2027/schedule/270327-la-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-256@sports-teams-calendar
+DTSTART:20270401T233000Z
+DTEND:20270402T014500Z
+SUMMARY:LOVB Atlanta vs LOVB Madison (Yahoo Sports Network)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270401-mad-atl
+URL:https://www.lovb.com/2027/schedule/270401-mad-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-259@sports-teams-calendar
+DTSTART:20270404T210000Z
+DTEND:20270404T231500Z
+SUMMARY:LOVB Atlanta @ LOVB Miami (ESPN+)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270404-atl-mia
+URL:https://www.lovb.com/2027/schedule/270404-atl-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-262@sports-teams-calendar
+DTSTART:20270408T233000Z
+DTEND:20270409T014500Z
+SUMMARY:LOVB Atlanta @ LOVB Nebraska (Yahoo Sports Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270408-atl-neb
+URL:https://www.lovb.com/2027/schedule/270408-atl-neb
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

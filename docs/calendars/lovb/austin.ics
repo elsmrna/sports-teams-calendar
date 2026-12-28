@@ -1,0 +1,274 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LOVB Austin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-157@sports-teams-calendar
+DTSTART:20261217T010000Z
+DTEND:20261217T031500Z
+SUMMARY:LOVB Austin vs LOVB Nebraska (ESPNU / ESPN app)
+LOCATION:Frost Bank Center\, San Antonio\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPNU\nStreaming app: ESPN app\n\nLea
+ gue One Volleyball (LOVB) · LOVB First Serve\nhttps://www.lovb.com/2027/s
+ chedule/261216-neb-atx
+URL:https://www.lovb.com/2027/schedule/261216-neb-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-160@sports-teams-calendar
+DTSTART:20261220T020000Z
+DTEND:20261220T041500Z
+SUMMARY:LOVB Austin @ LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/261219-atx-sl
+URL:https://www.lovb.com/2027/schedule/261219-atx-sl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-166@sports-teams-calendar
+DTSTART:20261231T010000Z
+DTEND:20261231T031500Z
+SUMMARY:LOVB Austin @ LOVB Madison (USA Network)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/261230-atx-mad
+URL:https://www.lovb.com/2027/schedule/261230-atx-mad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-169@sports-teams-calendar
+DTSTART:20270107T010000Z
+DTEND:20270107T031500Z
+SUMMARY:LOVB Austin @ LOVB Miami (USA Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270106-atx-mia
+URL:https://www.lovb.com/2027/schedule/270106-atx-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-175@sports-teams-calendar
+DTSTART:20270110T230000Z
+DTEND:20270111T011500Z
+SUMMARY:LOVB Austin vs LOVB Minnesota (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270110-min-atx
+URL:https://www.lovb.com/2027/schedule/270110-min-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-180@sports-teams-calendar
+DTSTART:20270117T000000Z
+DTEND:20270117T021500Z
+SUMMARY:LOVB Austin @ LOVB Atlanta (Yahoo Sports Network)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270116-atx-atl
+URL:https://www.lovb.com/2027/schedule/270116-atx-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-185@sports-teams-calendar
+DTSTART:20270122T010000Z
+DTEND:20270122T031500Z
+SUMMARY:LOVB Austin vs Los Angeles Orbit (Yahoo Sports Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270121-la-atx
+URL:https://www.lovb.com/2027/schedule/270121-la-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-192@sports-teams-calendar
+DTSTART:20270129T030000Z
+DTEND:20270129T051500Z
+SUMMARY:LOVB Austin @ San Francisco Signal (Yahoo Sports Network)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270128-atx-sf
+URL:https://www.lovb.com/2027/schedule/270128-atx-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-199@sports-teams-calendar
+DTSTART:20270204T010000Z
+DTEND:20270204T031500Z
+SUMMARY:LOVB Austin vs LOVB Atlanta (USA Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270203-atl-atx
+URL:https://www.lovb.com/2027/schedule/270203-atl-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-203@sports-teams-calendar
+DTSTART:20270206T230000Z
+DTEND:20270207T011500Z
+SUMMARY:LOVB Austin @ LOVB Houston (ESPN+)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270206-atx-htx
+URL:https://www.lovb.com/2027/schedule/270206-atx-htx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-214@sports-teams-calendar
+DTSTART:20270221T230000Z
+DTEND:20270222T011500Z
+SUMMARY:LOVB Austin vs San Francisco Signal (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270221-sf-atx
+URL:https://www.lovb.com/2027/schedule/270221-sf-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-217@sports-teams-calendar
+DTSTART:20270225T010000Z
+DTEND:20270225T031500Z
+SUMMARY:LOVB Austin @ LOVB Minnesota (USA Network)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270224-atx-min
+URL:https://www.lovb.com/2027/schedule/270224-atx-min
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-222@sports-teams-calendar
+DTSTART:20270228T210000Z
+DTEND:20270228T231500Z
+SUMMARY:LOVB Austin @ LOVB Nebraska (ESPN+)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270228-atx-neb
+URL:https://www.lovb.com/2027/schedule/270228-atx-neb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-230@sports-teams-calendar
+DTSTART:20270308T010000Z
+DTEND:20270308T031500Z
+SUMMARY:LOVB Austin @ Los Angeles Orbit (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270307-atx-la
+URL:https://www.lovb.com/2027/schedule/270307-atx-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-233@sports-teams-calendar
+DTSTART:20270313T010000Z
+DTEND:20270313T031500Z
+SUMMARY:LOVB Austin vs LOVB Madison (Fandango Stream)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270312-mad-atx
+URL:https://www.lovb.com/2027/schedule/270312-mad-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-238@sports-teams-calendar
+DTSTART:20270318T000000Z
+DTEND:20270318T021500Z
+SUMMARY:LOVB Austin @ LOVB Houston (USA Network)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270317-atx-htx
+URL:https://www.lovb.com/2027/schedule/270317-atx-htx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-244@sports-teams-calendar
+DTSTART:20270321T220000Z
+DTEND:20270322T001500Z
+SUMMARY:LOVB Austin vs LOVB Miami (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270321-mia-atx
+URL:https://www.lovb.com/2027/schedule/270321-mia-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-246@sports-teams-calendar
+DTSTART:20270325T000000Z
+DTEND:20270325T021500Z
+SUMMARY:LOVB Austin vs LOVB Salt Lake (USA Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nLeague One Volleyball 
+ (LOVB)\nhttps://www.lovb.com/2027/schedule/270324-sl-atx
+URL:https://www.lovb.com/2027/schedule/270324-sl-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-252@sports-teams-calendar
+DTSTART:20270328T220000Z
+DTEND:20270329T001500Z
+SUMMARY:LOVB Austin vs San Francisco Signal (ESPN+)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270328-sf-atx
+URL:https://www.lovb.com/2027/schedule/270328-sf-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-257@sports-teams-calendar
+DTSTART:20270403T000000Z
+DTEND:20270403T021500Z
+SUMMARY:LOVB Austin vs LOVB Houston (Fandango Stream)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270402-htx-atx
+URL:https://www.lovb.com/2027/schedule/270402-htx-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-260@sports-teams-calendar
+DTSTART:20270408T000000Z
+DTEND:20270408T021500Z
+SUMMARY:LOVB Austin @ Los Angeles Orbit (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270407-atx-la
+URL:https://www.lovb.com/2027/schedule/270407-atx-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-265@sports-teams-calendar
+DTSTART:20270410T220000Z
+DTEND:20270411T001500Z
+SUMMARY:LOVB Austin vs LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270410-sl-atx
+URL:https://www.lovb.com/2027/schedule/270410-sl-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

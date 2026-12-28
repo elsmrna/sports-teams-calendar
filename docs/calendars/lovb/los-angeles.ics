@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sports-teams-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Angeles Orbit
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-161@sports-teams-calendar
+DTSTART:20261219T010000Z
+DTEND:20261219T031500Z
+SUMMARY:Los Angeles Orbit @ LOVB Houston (Fandango Stream)
+LOCATION:Berry Center\, Houston\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/261218-la-htx
+URL:https://www.lovb.com/2027/schedule/261218-la-htx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-170@sports-teams-calendar
+DTSTART:20270107T030000Z
+DTEND:20270107T051500Z
+SUMMARY:Los Angeles Orbit vs LOVB Nebraska (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270106-neb-la
+URL:https://www.lovb.com/2027/schedule/270106-neb-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-173@sports-teams-calendar
+DTSTART:20270110T010000Z
+DTEND:20270110T031500Z
+SUMMARY:Los Angeles Orbit @ LOVB Madison (ESPN+)
+LOCATION:Alliant Energy Center\, Madison\, WI
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270109-la-mad
+URL:https://www.lovb.com/2027/schedule/270109-la-mad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-179@sports-teams-calendar
+DTSTART:20270115T030000Z
+DTEND:20270115T051500Z
+SUMMARY:Los Angeles Orbit vs San Francisco Signal (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270114-sf-la
+URL:https://www.lovb.com/2027/schedule/270114-sf-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-185@sports-teams-calendar
+DTSTART:20270122T010000Z
+DTEND:20270122T031500Z
+SUMMARY:Los Angeles Orbit @ LOVB Austin (Yahoo Sports Network)
+LOCATION:H-E-B Center at Cedar Park\, Austin\, TX
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270121-la-atx
+URL:https://www.lovb.com/2027/schedule/270121-la-atx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-188@sports-teams-calendar
+DTSTART:20270123T220000Z
+DTEND:20270124T001500Z
+SUMMARY:Los Angeles Orbit @ LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270123-la-sl
+URL:https://www.lovb.com/2027/schedule/270123-la-sl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-196@sports-teams-calendar
+DTSTART:20270131T030000Z
+DTEND:20270131T051500Z
+SUMMARY:Los Angeles Orbit vs LOVB Minnesota (Yahoo Sports Network)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270130-min-la
+URL:https://www.lovb.com/2027/schedule/270130-min-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-198@sports-teams-calendar
+DTSTART:20270203T000000Z
+DTEND:20270203T021500Z
+SUMMARY:Los Angeles Orbit @ LOVB Miami (Yahoo Sports Network)
+LOCATION:Watsco Center\, Coral Gables\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270202-la-mia
+URL:https://www.lovb.com/2027/schedule/270202-la-mia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-202@sports-teams-calendar
+DTSTART:20270206T030000Z
+DTEND:20270206T051500Z
+SUMMARY:Los Angeles Orbit vs LOVB Atlanta (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270205-atl-la
+URL:https://www.lovb.com/2027/schedule/270205-atl-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-205@sports-teams-calendar
+DTSTART:20270210T003000Z
+DTEND:20270210T024500Z
+SUMMARY:Los Angeles Orbit @ LOVB Nebraska (Yahoo Sports Network)
+LOCATION:Baxter Arena\, Omaha\, NE
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270209-la-neb
+URL:https://www.lovb.com/2027/schedule/270209-la-neb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-215@sports-teams-calendar
+DTSTART:20270222T010000Z
+DTEND:20270222T031500Z
+SUMMARY:Los Angeles Orbit vs LOVB Houston (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270221-htx-la
+URL:https://www.lovb.com/2027/schedule/270221-htx-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-220@sports-teams-calendar
+DTSTART:20270227T030000Z
+DTEND:20270227T051500Z
+SUMMARY:Los Angeles Orbit @ San Francisco Signal (Fandango Stream)
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270226-la-sf
+URL:https://www.lovb.com/2027/schedule/270226-la-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-225@sports-teams-calendar
+DTSTART:20270304T023000Z
+DTEND:20270304T044500Z
+SUMMARY:Los Angeles Orbit @ LOVB Salt Lake (Yahoo Sports Network)
+LOCATION:SLCC Bruin Arena\, Salt Lake\, UT
+DESCRIPTION:WHERE TO WATCH\nNational: Yahoo Sports Network\n\nLeague One Vo
+ lleyball (LOVB)\nhttps://www.lovb.com/2027/schedule/270303-la-sl
+URL:https://www.lovb.com/2027/schedule/270303-la-sl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-230@sports-teams-calendar
+DTSTART:20270308T010000Z
+DTEND:20270308T031500Z
+SUMMARY:Los Angeles Orbit vs LOVB Austin (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270307-atx-la
+URL:https://www.lovb.com/2027/schedule/270307-atx-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-231@sports-teams-calendar
+DTSTART:20270311T010000Z
+DTEND:20270311T031500Z
+SUMMARY:Los Angeles Orbit @ LOVB Minnesota (Fandango Stream)
+LOCATION:Maturi Pavilion\, Minneapolis\, MN
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270310-la-min
+URL:https://www.lovb.com/2027/schedule/270310-la-min
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-237@sports-teams-calendar
+DTSTART:20270315T000000Z
+DTEND:20270315T021500Z
+SUMMARY:Los Angeles Orbit vs LOVB Madison (ESPN+)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270314-mad-la
+URL:https://www.lovb.com/2027/schedule/270314-mad-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-240@sports-teams-calendar
+DTSTART:20270320T020000Z
+DTEND:20270320T041500Z
+SUMMARY:Los Angeles Orbit vs LOVB Miami (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270319-mia-la
+URL:https://www.lovb.com/2027/schedule/270319-mia-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-248@sports-teams-calendar
+DTSTART:20270325T020000Z
+DTEND:20270325T041500Z
+SUMMARY:Los Angeles Orbit @ San Francisco Signal (Fandango Stream)
+LOCATION:Bill Graham Civic Auditorium\, San Francisco\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270324-la-sf
+URL:https://www.lovb.com/2027/schedule/270324-la-sf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-249@sports-teams-calendar
+DTSTART:20270327T210000Z
+DTEND:20270327T231500Z
+SUMMARY:Los Angeles Orbit @ LOVB Atlanta (ESPN+)
+LOCATION:Georgia Tech McCamish Pavilion\, Atlanta\, GA
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLeague One Volleyball (LOVB)
+ \nhttps://www.lovb.com/2027/schedule/270327-la-atl
+URL:https://www.lovb.com/2027/schedule/270327-la-atl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-254@sports-teams-calendar
+DTSTART:20270401T020000Z
+DTEND:20270401T041500Z
+SUMMARY:Los Angeles Orbit vs LOVB Salt Lake (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270331-sl-la
+URL:https://www.lovb.com/2027/schedule/270331-sl-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-260@sports-teams-calendar
+DTSTART:20270408T000000Z
+DTEND:20270408T021500Z
+SUMMARY:Los Angeles Orbit vs LOVB Austin (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270407-atx-la
+URL:https://www.lovb.com/2027/schedule/270407-atx-la
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T010607Z
+UID:espn-lovb-264@sports-teams-calendar
+DTSTART:20270410T020000Z
+DTEND:20270410T041500Z
+SUMMARY:Los Angeles Orbit vs LOVB Houston (Fandango Stream)
+LOCATION:Intuit Dome\, Inglewood\, CA
+DESCRIPTION:WHERE TO WATCH\nNational: Fandango Stream\n\nLeague One Volleyb
+ all (LOVB)\nhttps://www.lovb.com/2027/schedule/270409-htx-la
+URL:https://www.lovb.com/2027/schedule/270409-htx-la
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
