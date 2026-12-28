@@ -179,7 +179,7 @@ function start() {
       el('h2', { textContent: team.name }),
       ...(team.parent ? [el('p', { className: 'parent', textContent: `${league.name} · ${team.parent} affiliate` })]
         : team.circuit ? [el('p', { className: 'parent', textContent: `${league.name} · ${team.circuit}` })] : []),
-      el('p', { className: 'count', textContent: team.games ? `${team.games} upcoming ${league.noun ?? 'game'}${team.games === 1 ? '' : 's'}` : 'No games scheduled yet. Add it now and they’ll appear when the schedule comes out.' }),
+      el('p', { className: 'count', textContent: team.games ? `${team.games} upcoming ${league.noun ?? 'game'}${team.games === 1 ? '' : league.noun === 'match' ? 'es' : 's'}` : 'No games scheduled yet. Add it now and they’ll appear when the schedule comes out.' }),
       ...(team.next.length ? [games] : []),
       el('a', { className: 'act main', target: '_blank', rel: 'noopener', textContent: 'Add to Google Calendar',
         href: 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(webcal) }),
@@ -196,7 +196,7 @@ function start() {
     pick(saved.league, saved.team, false);
   }
   $('foot').append(
-    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN, MLB, HockeyTech and Unrivaled.` }),
+    el('p', { textContent: `Schedules last updated ${new Date(data.updated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}. Schedule data comes from ESPN, MLB, HockeyTech, Unrivaled and League One Volleyball.` }),
     el('p', { textContent: '“Usually” means that’s the team’s regular local channel, but this game’s listing isn’t confirmed. Local blackouts can apply.' }));
 }
 </script>
