@@ -7,6 +7,7 @@ import { loadHockey, toHockeyGame } from '../lib/hockeytech.mjs';
 import { toTournament, toTimedEvents } from '../lib/tours.mjs';
 import { collegeTeams, days } from '../lib/college.mjs';
 import { parseMinors } from '../lib/milb.mjs';
+import { parseLovb } from '../lib/lovb.mjs';
 import { parseUnrivaled, toUTC } from '../lib/unrivaled.mjs';
 
 const cast = (name, market = 'National', type = 'TV') => ({ type: { shortName: type }, market: { type: market }, media: { shortName: name } });
@@ -116,6 +117,42 @@ test('Unrivaled games are read from the schedule page', () => {
   // An unreadable upcoming game, or an empty page, must not wipe the calendars.
   assert.throws(() => parseUnrivaled(night('2027-01-19', 'Something new'), now));
   assert.throws(() => parseUnrivaled('<html></html>', now));
+});
+
+const lovbPage = (...matches) => {
+  const text = `80:["$",{"games":${JSON.stringify(matches)}}]`;
+  // The site splits its data across several script tags, at any point.
+  return [text.slice(0, 90), text.slice(90)].map(s => `<script>self.__next_f.push([1,${JSON.stringify(s)}])</script>`).join('');
+};
+const lovbMatch = (over = {}) => ({
+  id: '157', game_id: 157, gameSlug: '261216-neb-atx', gamePageSlug: '261216-neb-atx', host: { name: 'Austin' }, guest: { name: 'Los Angeles' },
+  startDate: '2026-12-17T01:00:00.000Z', display_time: true, game_status: 'scheduled', game_type: 'regular',
+  special_event_description: '$undefined', venue: { name: 'The "Box" {1}', city: 'Austin, TX' },
+  watch_platforms: [{ label: 'YouTube' }],
+  restrictions: [{ type: 'stream', countryCodes: ['US'], watchPlatforms: [{ label: 'ESPNU' }] },
+    { type: 'vod', countryCodes: ['US'], watchPlatforms: [{ label: 'ESPN+' }] }],
+  ...over,
+});
+test('League One Volleyball matches are read from the schedule page', () => {
+  const read = over => parseLovb(lovbPage(lovbMatch(over))).games[0];
+  const { teams, games: [g] } = parseLovb(lovbPage(lovbMatch()));
+  assert.deepEqual(teams.map(t => [t.id, t.name]), [['austin', 'LOVB Austin'], ['los-angeles', 'Los Angeles Orbit']]);
+  assert.equal(g.start, '2026-12-17T01:00:00.000Z');
+  assert.equal(g.venue, 'The "Box" {1}, Austin, TX');
+  assert.equal(g.note, '');
+  assert.equal(g.url, 'https://www.lovb.com/2027/schedule/261216-neb-atx');
+  // The US channel for the live match, not the replay or the stream for other countries.
+  assert.equal(describe(g, 'los-angeles', 'LOVB').title, 'Los Angeles Orbit @ LOVB Austin (ESPNU / ESPN app)');
+  assert.deepEqual(read({ restrictions: '$undefined' }).watch.national, ['YouTube']);
+  assert.equal(read({ display_time: false }).allDay, '2026-12-16');
+  assert.equal(read({ game_status: 'postponed' }).postponed, true);
+  assert.equal(read({ game_type: 'semifinal' }).label, 'Playoffs');
+  // All-star, canceled and undecided playoff matches are left out; unreadable ones must not wipe the calendars.
+  const others = [{ game_type: 'allStar' }, { game_status: 'canceled' }, { game_type: 'final', host: '$undefined' }];
+  assert.equal(parseLovb(lovbPage(lovbMatch(), ...others.map((o, i) => lovbMatch({ game_id: i, ...o })))).games.length, 1);
+  assert.throws(() => read({ host: '$undefined' }));
+  assert.throws(() => read({ startDate: 'soon' }));
+  assert.throws(() => parseLovb('<html></html>'));
 });
 
 test('golf tournaments are one multi-day event, with the usual channel marked', () => {
