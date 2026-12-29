@@ -204,7 +204,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913925/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaaw-401913926@sports-teams-calendar
 DTSTART:20261229T010000Z
 DTEND:20261229T031500Z
@@ -212,9 +212,8 @@ SUMMARY:Harvard @ Texas (SEC Network+ / ESPN app)
 LOCATION:Moody Center\, Austin\, TX
 DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
  \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401913926/harvard-texas
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913926/
- harvard-texas
+ etball/game?gameId=401913926
+URL:https://www.espn.com/womens-college-basketball/game?gameId=401913926
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

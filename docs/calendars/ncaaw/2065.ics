@@ -189,7 +189,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918591/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaaw-401913734@sports-teams-calendar
 DTSTART:20261229T000000Z
 DTEND:20261229T021500Z
@@ -197,9 +197,8 @@ SUMMARY:Bethune @ Miami (ACC Network Extra / ESPN app)
 LOCATION:Watsco Center\, Coral Gables\, FL
 DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
  N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401913734/bethune-miami
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913734/
- bethune-miami
+ -basketball/game?gameId=401913734
+URL:https://www.espn.com/womens-college-basketball/game?gameId=401913734
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

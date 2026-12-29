@@ -203,7 +203,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918653/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaaw-401918654@sports-teams-calendar
 DTSTART:20261229T003000Z
 DTEND:20261229T024500Z
@@ -211,16 +211,15 @@ SUMMARY:UL Monroe @ Arkansas (SEC Network+ / ESPN app)
 LOCATION:Bud Walton Arena\, Fayetteville\, AR
 DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
  \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401918654/ul-monroe-arkansas
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918654/
- ul-monroe-arkansas
+ etball/game?gameId=401918654
+URL:https://www.espn.com/womens-college-basketball/game?gameId=401918654
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaaw-401912088@sports-teams-calendar
-DTSTART:20270101T003000Z
-DTEND:20270101T024500Z
+DTSTART:20261231T220000Z
+DTEND:20270101T001500Z
 SUMMARY:UL Monroe vs Old Dominion (ESPN+)
 LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball

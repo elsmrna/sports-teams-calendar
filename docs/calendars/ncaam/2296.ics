@@ -190,7 +190,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921040/ja
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaam-401921041@sports-teams-calendar
 DTSTART:20261229T000000Z
 DTEND:20261229T021500Z
@@ -198,9 +198,8 @@ SUMMARY:Jackson St @ Ole Miss (SEC Network+ / ESPN app)
 LOCATION:The Sandy and John Black Pavilion at Ole Miss\, Oxford\, MS
 DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
  \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
- ll/game/_/gameId/401921041/jackson-st-ole-miss
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921041/ja
- ckson-st-ole-miss
+ ll/game?gameId=401921041
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401921041
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

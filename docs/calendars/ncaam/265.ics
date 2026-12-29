@@ -217,7 +217,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920725/wa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaam-401921814@sports-teams-calendar
 DTSTART:20261229T010000Z
 DTEND:20261229T031500Z
@@ -225,9 +225,8 @@ SUMMARY:Washington St @ LSU (SEC Network+ / ESPN app)
 LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
 DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
  \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
- ll/game/_/gameId/401921814/washington-st-lsu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921814/wa
- shington-st-lsu
+ ll/game?gameId=401921814
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401921814
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

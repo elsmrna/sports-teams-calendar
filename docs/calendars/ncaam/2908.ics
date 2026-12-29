@@ -217,15 +217,15 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921726/sc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaam-401922289@sports-teams-calendar
 DTSTART:20261228T190000Z
 DTEND:20261228T211500Z
-SUMMARY:SC Upstate vs VA Lynchburg (ESPN+)
+SUMMARY:Postponed: SC Upstate vs VA Lynchburg
 LOCATION:G.B. Hodge Center\, Spartanburg\, SC
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922289/va-ly
- nchburg-sc-upstate
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 22289/va-lynchburg-sc-upstate
 URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922289/va
  -lynchburg-sc-upstate
 TRANSP:TRANSPARENT
@@ -298,6 +298,20 @@ DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
  state-charleston-so
 URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924047/sc
  -upstate-charleston-so
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T011004Z
+UID:espn-ncaam-401955574@sports-teams-calendar
+DTSTART:20270115T233000Z
+DTEND:20270116T014500Z
+SUMMARY:SC Upstate vs VA Lynchburg
+LOCATION:G.B. Hodge Center\, Spartanburg\, SC
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
+ asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 55574/va-lynchburg-sc-upstate
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401955574/va
+ -lynchburg-sc-upstate
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

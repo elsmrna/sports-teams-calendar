@@ -203,17 +203,15 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911956/ol
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261227T212930Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaam-401930569@sports-teams-calendar
 DTSTART:20261229T000000Z
 DTEND:20261229T021500Z
 SUMMARY:South Alabama vs Mobile (ESPN+)
 LOCATION:Mitchell Center\, Mobile\, AL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401930569/mobil
- e-south-alabama
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401930569/mo
- bile-south-alabama
+ https://www.espn.com/mens-college-basketball/game?gameId=401930569
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401930569
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

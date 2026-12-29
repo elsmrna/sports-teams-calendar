@@ -608,18 +608,6 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261226T000753Z
-UID:espn-echl-26063@sports-teams-calendar
-DTSTART:20270302T000000Z
-DTEND:20270302T023000Z
-SUMMARY:Ghost Pirates @ Solar Bears (FloHockey)
-LOCATION:Kia Center\, Orlando\, Florida
-DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nECHL\nhttps://www.flohoc
- key.tv/events/16025023
-URL:https://www.flohockey.tv/events/16025023
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261226T000753Z
 UID:espn-echl-26316@sports-teams-calendar
 DTSTART:20270306T000000Z
 DTEND:20270306T023000Z
@@ -748,6 +736,18 @@ LOCATION:North Charleston Coliseum\, North Charleston\, South Carolina
 DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nECHL\nhttps://www.flohoc
  key.tv/events/16023091
 URL:https://www.flohockey.tv/events/16023091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T011004Z
+UID:espn-echl-26480@sports-teams-calendar
+DTSTART:20270331T230500Z
+DTEND:20270401T013500Z
+SUMMARY:Ghost Pirates @ Swamp Rabbits (FloHockey)
+LOCATION:Bon Secours Wellness Arena\, Greenville\, South Carolina
+DESCRIPTION:WHERE TO WATCH\nNational: FloHockey\n\nECHL\nhttps://www.flohoc
+ key.tv/events/16023799
+URL:https://www.flohockey.tv/events/16023799
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

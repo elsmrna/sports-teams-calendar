@@ -62,17 +62,16 @@ URL:https://www.espn.com/college-football/game/_/gameId/401858312/duke-wake
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaaf-401915453@sports-teams-calendar
 DTSTART:20261228T220000Z
 DTEND:20261229T013000Z
 SUMMARY:Duke vs Arizona (The CW)
 LOCATION:Snapdragon Stadium\, San Diego\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football · Postsea
- son · The Onion Holiday Bowl\nhttps://www.espn.com/college-football/game/
- _/gameId/401915453/duke-arizona
-URL:https://www.espn.com/college-football/game/_/gameId/401915453/duke-ariz
- ona
+ son · The Onion Holiday Bowl\nhttps://www.espn.com/college-football/game?
+ gameId=401915453
+URL:https://www.espn.com/college-football/game?gameId=401915453
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

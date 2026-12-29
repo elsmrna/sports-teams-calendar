@@ -189,7 +189,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918984/ca
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaam-401906799@sports-teams-calendar
 DTSTART:20261229T003000Z
 DTEND:20261229T024500Z
@@ -197,9 +197,8 @@ SUMMARY:Campbell @ Mississippi St (SEC Network+ / ESPN app)
 LOCATION:Humphrey Coliseum\, Starkville\, MS
 DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
  \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
- ll/game/_/gameId/401906799/campbell-mississippi-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906799/ca
- mpbell-mississippi-st
+ ll/game?gameId=401906799
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401906799
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

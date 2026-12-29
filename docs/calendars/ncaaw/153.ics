@@ -217,7 +217,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906100/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T011004Z
 UID:espn-ncaaw-401906101@sports-teams-calendar
 DTSTART:20261229T010000Z
 DTEND:20261229T031500Z
@@ -225,9 +225,8 @@ SUMMARY:North Carolina vs UNC Wilmington (ACC Network / ESPN app)
 LOCATION:Carmichael Arena\, Chapel Hill\, NC
 DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
  n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
- tball/game/_/gameId/401906101/unc-wilmington-north-carolina
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906101/
- unc-wilmington-north-carolina
+ tball/game?gameId=401906101
+URL:https://www.espn.com/womens-college-basketball/game?gameId=401906101
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
