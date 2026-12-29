@@ -191,7 +191,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927468/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261229T011004Z
+DTSTAMP:20261229T134429Z
 UID:espn-ncaaw-401918839@sports-teams-calendar
 DTSTART:20261229T003000Z
 DTEND:20261229T024500Z
@@ -199,8 +199,9 @@ SUMMARY:Little Rock @ Vanderbilt (SEC Network+ / ESPN app)
 LOCATION:Memorial Gymnasium (TN)\, Nashville\, TN
 DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
  \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game?gameId=401918839
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401918839
+ etball/game/_/gameId/401918839/little-rock-vanderbilt
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918839/
+ little-rock-vanderbilt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

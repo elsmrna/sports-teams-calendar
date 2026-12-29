@@ -7,26 +7,57 @@ X-WR-CALNAME:Southern Miss Golden Eagles baseball
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaabase-401945617@sports-teams-calendar
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Southern Miss vs Kansas St
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956084@sports-teams-calendar
+DTSTART:20270219T220000Z
+DTEND:20270220T010000Z
+SUMMARY:Southern Miss vs N Dakota St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaabase-401945618@sports-teams-calendar
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956085@sports-teams-calendar
+DTSTART:20270220T200000Z
+DTEND:20270220T230000Z
+SUMMARY:Southern Miss vs N Dakota St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956086@sports-teams-calendar
+DTSTART:20270221T190000Z
+DTEND:20270221T220000Z
+SUMMARY:Southern Miss vs N Dakota St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401945617@sports-teams-calendar
+DTSTART:20270224T000000Z
+DTEND:20270224T030000Z
 SUMMARY:Southern Miss vs Kansas St
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401945618@sports-teams-calendar
+DTSTART:20270224T210000Z
+DTEND:20270225T000000Z
+SUMMARY:Southern Miss vs Kansas St
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -58,6 +89,17 @@ UID:espn-ncaabase-401948266@sports-teams-calendar
 DTSTART:20270228T180000Z
 DTEND:20270228T210000Z
 SUMMARY:Southern Miss vs South Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956087@sports-teams-calendar
+DTSTART:20270303T000000Z
+DTEND:20270303T030000Z
+SUMMARY:Southern Miss @ SE Louisiana
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
@@ -100,14 +142,13 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T134429Z
 UID:espn-ncaabase-401939378@sports-teams-calendar
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
+DTSTART:20270310T000000Z
+DTEND:20270310T030000Z
 SUMMARY:Southern Miss vs Mississippi St
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -156,6 +197,130 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956067@sports-teams-calendar
+DTSTART:20270319T230000Z
+DTEND:20270320T020000Z
+SUMMARY:Southern Miss vs Marshall
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956068@sports-teams-calendar
+DTSTART:20270320T190000Z
+DTEND:20270320T220000Z
+SUMMARY:Southern Miss vs Marshall
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956069@sports-teams-calendar
+DTSTART:20270321T180000Z
+DTEND:20270321T210000Z
+SUMMARY:Southern Miss vs Marshall
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956088@sports-teams-calendar
+DTSTART:20270323T230000Z
+DTEND:20270324T020000Z
+SUMMARY:Southern Miss vs LSU N Orleans
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956089@sports-teams-calendar
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Southern Miss @ Coastal
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956090@sports-teams-calendar
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Southern Miss @ Coastal
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956091@sports-teams-calendar
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Southern Miss @ Coastal
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956092@sports-teams-calendar
+DTSTART:20270330T230000Z
+DTEND:20270331T020000Z
+SUMMARY:Southern Miss vs SE Louisiana
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956034@sports-teams-calendar
+DTSTART:20270402T230000Z
+DTEND:20270403T020000Z
+SUMMARY:Southern Miss @ Louisiana Tech
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956035@sports-teams-calendar
+DTSTART:20270403T190000Z
+DTEND:20270403T220000Z
+SUMMARY:Southern Miss @ Louisiana Tech
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956036@sports-teams-calendar
+DTSTART:20270404T180000Z
+DTEND:20270404T210000Z
+SUMMARY:Southern Miss @ Louisiana Tech
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401939546@sports-teams-calendar
 DTSTART:20270406T233000Z
@@ -167,38 +332,35 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261228T143543Z
+DTSTAMP:20261229T134429Z
 UID:espn-ncaabase-401955514@sports-teams-calendar
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTART:20270409T230000Z
+DTEND:20270410T020000Z
 SUMMARY:Southern Miss vs Arkansas St
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261228T143543Z
+DTSTAMP:20261229T134429Z
 UID:espn-ncaabase-401955515@sports-teams-calendar
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
+DTSTART:20270410T200000Z
+DTEND:20270410T230000Z
 SUMMARY:Southern Miss vs Arkansas St
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261228T143543Z
+DTSTAMP:20261229T134429Z
 UID:espn-ncaabase-401955516@sports-teams-calendar
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTART:20270411T180000Z
+DTEND:20270411T210000Z
 SUMMARY:Southern Miss vs Arkansas St
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
- d
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -208,6 +370,39 @@ UID:espn-ncaabase-401939550@sports-teams-calendar
 DTSTART:20270414T230000Z
 DTEND:20270415T020000Z
 SUMMARY:Southern Miss vs Ole Miss
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956005@sports-teams-calendar
+DTSTART:20270416T230000Z
+DTEND:20270417T020000Z
+SUMMARY:Southern Miss vs Louisiana
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956006@sports-teams-calendar
+DTSTART:20270417T190000Z
+DTEND:20270417T220000Z
+SUMMARY:Southern Miss vs Louisiana
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956007@sports-teams-calendar
+DTSTART:20270418T180000Z
+DTEND:20270418T210000Z
+SUMMARY:Southern Miss vs Louisiana
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
 URL:https://www.espn.com/college-baseball/scoreboard
@@ -226,6 +421,42 @@ URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956093@sports-teams-calendar
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Southern Miss @ Troy
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956094@sports-teams-calendar
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Southern Miss @ Troy
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956095@sports-teams-calendar
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Southern Miss @ Troy
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-ncaabase-401948311@sports-teams-calendar
 DTSTART:20270427T233000Z
@@ -233,6 +464,51 @@ DTEND:20270428T023000Z
 SUMMARY:Southern Miss @ Tulane
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956096@sports-teams-calendar
+DTSTART:20270430T230000Z
+DTEND:20270501T020000Z
+SUMMARY:Southern Miss vs South Alabama
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956097@sports-teams-calendar
+DTSTART:20270501T190000Z
+DTEND:20270501T220000Z
+SUMMARY:Southern Miss vs South Alabama
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956098@sports-teams-calendar
+DTSTART:20270502T180000Z
+DTEND:20270502T210000Z
+SUMMARY:Southern Miss vs South Alabama
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956099@sports-teams-calendar
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Southern Miss vs Nicholls
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -266,6 +542,75 @@ DTEND:20270509T193000Z
 SUMMARY:Southern Miss @ GA Southern
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
  nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401955976@sports-teams-calendar
+DTSTART:20270514T230000Z
+DTEND:20270515T020000Z
+SUMMARY:Southern Miss vs James Madison
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401955977@sports-teams-calendar
+DTSTART:20270515T190000Z
+DTEND:20270515T220000Z
+SUMMARY:Southern Miss vs James Madison
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401955978@sports-teams-calendar
+DTSTART:20270516T180000Z
+DTEND:20270516T210000Z
+SUMMARY:Southern Miss vs James Madison
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nCollege baseball\
+ nhttps://www.espn.com/college-baseball/scoreboard
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956100@sports-teams-calendar
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Southern Miss @ UL Monroe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956101@sports-teams-calendar
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Southern Miss @ UL Monroe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
+URL:https://www.espn.com/college-baseball/scoreboard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T134429Z
+UID:espn-ncaabase-401956102@sports-teams-calendar
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Southern Miss @ UL Monroe
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
+ t yet\n\nCollege baseball\nhttps://www.espn.com/college-baseball/scoreboar
+ d
 URL:https://www.espn.com/college-baseball/scoreboard
 TRANSP:TRANSPARENT
 END:VEVENT
