@@ -62,7 +62,7 @@ URL:https://www.espn.com/college-football/game/_/gameId/401862837/fau-east-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261229T224452Z
 UID:espn-ncaaf-401874424@sports-teams-calendar
 DTSTART:20261229T190000Z
 DTEND:20261229T223000Z
@@ -70,9 +70,8 @@ SUMMARY:East Carolina vs South Carolina (ESPN / ESPN app)
 LOCATION:Protective Stadium\, Birmingham\, AL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
  ege football · Postseason · JLab Birmingham Bowl\nhttps://www.espn.com/c
- ollege-football/game/_/gameId/401874424/east-carolina-south-carolina
-URL:https://www.espn.com/college-football/game/_/gameId/401874424/east-caro
- lina-south-carolina
+ ollege-football/game?gameId=401874424
+URL:https://www.espn.com/college-football/game?gameId=401874424
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

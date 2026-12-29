@@ -207,15 +207,14 @@ URL:https://www.espn.com/soccer/match/_/gameId/401882739/levante-real-madri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
+DTSTAMP:20261229T224452Z
 UID:espn-laliga-401882730@sports-teams-calendar
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
 SUMMARY:Real Madrid @ Málaga (ESPN+)
 LOCATION:La Rosaleda\, Malaga
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nStart time not set yet\n\nLa
-  Liga\nhttps://www.espn.com/soccer/match/_/gameId/401882730/real-madrid-ma
- laga
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
+ m/soccer/match/_/gameId/401882730/real-madrid-malaga
 URL:https://www.espn.com/soccer/match/_/gameId/401882730/real-madrid-malaga
 TRANSP:TRANSPARENT
 END:VEVENT
