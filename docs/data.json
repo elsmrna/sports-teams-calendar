@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T12:58:15.106Z",
+ "updated": "2026-12-30T22:49:14.841Z",
  "leagues": [
   {
    "key": "nfl",
    "name": "NFL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "22",
@@ -715,7 +715,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "1",
@@ -1742,7 +1742,7 @@
   {
    "key": "mlb",
    "name": "MLB",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "29",
@@ -2769,7 +2769,7 @@
   {
    "key": "nhl",
    "name": "NHL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "25",
@@ -3802,7 +3802,7 @@
       {
        "start": "2026-12-30T21:00:00.000Z",
        "allDay": null,
-       "where": "Monumental Sports Network",
+       "where": "",
        "title": "Capitals @ Islanders"
       },
       {
@@ -3864,7 +3864,7 @@
   {
    "key": "ncaaf",
    "name": "College football",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "2005",
@@ -3963,15 +3963,8 @@
      "abbr": "AUB",
      "color": "002b5c",
      "circuit": "Southeastern Conference",
-     "games": 1,
-     "next": [
-      {
-       "start": "2026-12-30T16:30:00.000Z",
-       "allDay": null,
-       "where": "ESPN / ESPN app",
-       "title": "Auburn vs Louisville"
-      }
-     ]
+     "games": 0,
+     "next": []
     },
     {
      "id": "2050",
@@ -4476,15 +4469,8 @@
      "abbr": "LOU",
      "color": "c9001f",
      "circuit": "Atlantic Coast Conference",
-     "games": 1,
-     "next": [
-      {
-       "start": "2026-12-30T16:30:00.000Z",
-       "allDay": null,
-       "where": "ESPN / ESPN app",
-       "title": "Louisville vs Auburn"
-      }
-     ]
+     "games": 0,
+     "next": []
     },
     {
      "id": "99",
@@ -5447,7 +5433,7 @@
   {
    "key": "ncaam",
    "name": "Men’s college basketball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "2000",
@@ -5946,14 +5932,8 @@
      "abbr": "ARMY",
      "color": "000000",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Army @ Holy Cross"
-      },
       {
        "start": "2027-01-02T22:00:00.000Z",
        "allDay": null,
@@ -5971,6 +5951,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Army @ Colgate"
+      },
+      {
+       "start": "2027-01-13T23:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Army vs Bucknell"
       }
      ]
     },
@@ -6025,7 +6011,7 @@
        "title": "Austin Peay @ Queens"
       },
       {
-       "start": "2027-01-02T18:00:00.000Z",
+       "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Austin Peay @ West Florida"
@@ -6331,14 +6317,8 @@
      "abbr": "BU",
      "color": "cc0000",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Boston U @ Loyola MD"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -6356,6 +6336,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Boston U vs Navy"
+      },
+      {
+       "start": "2027-01-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Boston U @ Lafayette"
       }
      ]
     },
@@ -6416,8 +6402,8 @@
        "title": "Bradley @ S Illinois"
       },
       {
-       "start": "2027-01-12T05:00:00.000Z",
-       "allDay": "2027-01-12",
+       "start": "2027-01-13T00:00:00.000Z",
+       "allDay": null,
        "where": "ESPN+",
        "title": "Bradley @ Indiana St"
       },
@@ -7136,14 +7122,8 @@
      "abbr": "UTC",
      "color": "00386b",
      "circuit": "Southern Conference",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Chattanooga @ W Carolina"
-      },
       {
        "start": "2027-01-02T18:00:00.000Z",
        "allDay": null,
@@ -7161,6 +7141,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Chattanooga vs VMI"
+      },
+      {
+       "start": "2027-01-16T22:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Chattanooga @ Wofford"
       }
      ]
     },
@@ -8020,7 +8006,7 @@
        "title": "East Carolina @ Memphis"
       },
       {
-       "start": "2027-01-02T21:00:00.000Z",
+       "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
        "where": "ESPN2 / ESPN app",
        "title": "East Carolina @ UAB"
@@ -9306,14 +9292,8 @@
      "abbr": "HC",
      "color": "582c83",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Holy Cross vs Army"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -9331,6 +9311,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Holy Cross @ Loyola MD"
+      },
+      {
+       "start": "2027-01-13T23:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Holy Cross @ Lehigh"
       }
      ]
     },
@@ -9566,8 +9552,8 @@
        "title": "Illinois St @ Belmont"
       },
       {
-       "start": "2027-01-12T05:00:00.000Z",
-       "allDay": "2027-01-12",
+       "start": "2027-01-13T00:00:00.000Z",
+       "allDay": null,
        "where": "ESPN+",
        "title": "Illinois St @ Northern Iowa"
       },
@@ -9677,8 +9663,8 @@
        "title": "Indiana St vs Northern Iowa"
       },
       {
-       "start": "2027-01-12T05:00:00.000Z",
-       "allDay": "2027-01-12",
+       "start": "2027-01-13T00:00:00.000Z",
+       "allDay": null,
        "where": "MVC / ESPN+",
        "title": "Indiana St vs Bradley"
       }
@@ -10741,14 +10727,8 @@
      "abbr": "L-MD",
      "color": "76a7a0",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "Patriot League TV / ESPN+",
-       "title": "Loyola MD vs Boston U"
-      },
       {
        "start": "2027-01-02T22:00:00.000Z",
        "allDay": null,
@@ -10766,6 +10746,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Loyola MD vs Holy Cross"
+      },
+      {
+       "start": "2027-01-11T23:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Loyola MD vs American"
       }
      ]
     },
@@ -11059,8 +11045,8 @@
      "games": 14,
      "next": [
       {
-       "start": "2027-01-02T05:00:00.000Z",
-       "allDay": "2027-01-02",
+       "start": "2027-01-02T21:00:00.000Z",
+       "allDay": null,
        "where": "",
        "title": "MD Eastern @ Morgan St"
       },
@@ -11172,7 +11158,7 @@
       {
        "start": "2027-01-05T02:30:00.000Z",
        "allDay": null,
-       "where": "CBS Sports Network",
+       "where": "ESPN+",
        "title": "McNeese vs SF Austin"
       },
       {
@@ -11441,14 +11427,8 @@
      "abbr": "MICH",
      "color": "00274c",
      "circuit": "Big Ten Conference",
-     "games": 19,
+     "games": 18,
      "next": [
-      {
-       "start": "2026-12-30T17:00:00.000Z",
-       "allDay": null,
-       "where": "Big Ten Network / Fox One",
-       "title": "Michigan vs Toledo"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -11466,6 +11446,12 @@
        "allDay": null,
        "where": "Fox / Fox One",
        "title": "Michigan vs Purdue"
+      },
+      {
+       "start": "2027-01-12T23:30:00.000Z",
+       "allDay": null,
+       "where": "Big Ten Network / Fox One",
+       "title": "Michigan vs Minnesota"
       }
      ]
     },
@@ -11864,8 +11850,8 @@
      "games": 14,
      "next": [
       {
-       "start": "2027-01-02T05:00:00.000Z",
-       "allDay": "2027-01-02",
+       "start": "2027-01-02T21:00:00.000Z",
+       "allDay": null,
        "where": "",
        "title": "Morgan St vs MD Eastern"
       },
@@ -11952,9 +11938,9 @@
        "title": "Murray St vs Evansville"
       },
       {
-       "start": "2027-01-12T05:00:00.000Z",
-       "allDay": "2027-01-12",
-       "where": "ESPN+",
+       "start": "2027-01-13T02:00:00.000Z",
+       "allDay": null,
+       "where": "ESPNU / ESPN app",
        "title": "Murray St @ S Illinois"
       }
      ]
@@ -12036,14 +12022,8 @@
      "abbr": "NEB",
      "color": "e31937",
      "circuit": "Big Ten Conference",
-     "games": 19,
+     "games": 18,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "Big Ten Network / Fox One",
-       "title": "Nebraska vs New Haven"
-      },
       {
        "start": "2027-01-02T20:45:00.000Z",
        "allDay": null,
@@ -12061,6 +12041,12 @@
        "allDay": null,
        "where": "Big Ten Network / Fox One",
        "title": "Nebraska @ Oregon"
+      },
+      {
+       "start": "2027-01-14T04:00:00.000Z",
+       "allDay": null,
+       "where": "Big Ten Network / Fox One",
+       "title": "Nebraska @ Washington"
       }
      ]
     },
@@ -12141,14 +12127,8 @@
      "abbr": "NHVN",
      "color": "041e42",
      "circuit": "Northeast Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "Big Ten Network / Fox One",
-       "title": "New Haven @ Nebraska"
-      },
       {
        "start": "2027-01-02T18:00:00.000Z",
        "allDay": null,
@@ -12166,6 +12146,12 @@
        "allDay": null,
        "where": "",
        "title": "New Haven vs Wagner"
+      },
+      {
+       "start": "2027-01-15T00:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "New Haven @ C Connecticut"
       }
      ]
     },
@@ -12827,8 +12813,8 @@
        "title": "Northern Iowa @ Indiana St"
       },
       {
-       "start": "2027-01-12T05:00:00.000Z",
-       "allDay": "2027-01-12",
+       "start": "2027-01-13T00:00:00.000Z",
+       "allDay": null,
        "where": "ESPN+",
        "title": "Northern Iowa vs Illinois St"
       }
@@ -12946,14 +12932,8 @@
      "abbr": "ND",
      "color": "062340",
      "circuit": "Atlantic Coast Conference",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ACC Network / ESPN app",
-       "title": "Notre Dame vs Stanford"
-      },
       {
        "start": "2027-01-07T00:00:00.000Z",
        "allDay": null,
@@ -12971,6 +12951,12 @@
        "allDay": null,
        "where": "ACC Network / ESPN app",
        "title": "Notre Dame @ Wake Forest"
+      },
+      {
+       "start": "2027-01-16T19:00:00.000Z",
+       "allDay": null,
+       "where": "ACC Network / ESPN app",
+       "title": "Notre Dame vs California"
       }
      ]
     },
@@ -13961,14 +13947,8 @@
      "abbr": "RICE",
      "color": "00205b",
      "circuit": "American Conference",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Rice vs Temple"
-      },
       {
        "start": "2027-01-03T22:00:00.000Z",
        "allDay": null,
@@ -13986,6 +13966,12 @@
        "allDay": null,
        "where": "ESPNU / ESPN app",
        "title": "Rice vs North Texas"
+      },
+      {
+       "start": "2027-01-17T19:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Rice @ Temple"
       }
      ]
     },
@@ -15102,9 +15088,9 @@
        "title": "S Illinois vs Bradley"
       },
       {
-       "start": "2027-01-12T05:00:00.000Z",
-       "allDay": "2027-01-12",
-       "where": "ESPN+",
+       "start": "2027-01-13T02:00:00.000Z",
+       "allDay": null,
+       "where": "ESPNU / ESPN app",
        "title": "S Illinois vs Murray St"
       }
      ]
@@ -15361,14 +15347,8 @@
      "abbr": "STAN",
      "color": "8c1515",
      "circuit": "Atlantic Coast Conference",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ACC Network / ESPN app",
-       "title": "Stanford @ Notre Dame"
-      },
       {
        "start": "2027-01-02T23:00:00.000Z",
        "allDay": null,
@@ -15386,6 +15366,12 @@
        "allDay": null,
        "where": "ACC Network / ESPN app",
        "title": "Stanford vs Florida St"
+      },
+      {
+       "start": "2027-01-14T02:00:00.000Z",
+       "allDay": null,
+       "where": "ACC Network / ESPN app",
+       "title": "Stanford @ Duke"
       }
      ]
     },
@@ -15407,7 +15393,7 @@
       {
        "start": "2027-01-05T02:30:00.000Z",
        "allDay": null,
-       "where": "CBS Sports Network",
+       "where": "ESPN+",
        "title": "SF Austin @ McNeese"
       },
       {
@@ -15641,14 +15627,8 @@
      "abbr": "TEM",
      "color": "a41e35",
      "circuit": "American Conference",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Temple @ Rice"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -15666,6 +15646,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Temple @ Charlotte"
+      },
+      {
+       "start": "2027-01-14T23:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Temple vs South Florida"
       }
      ]
     },
@@ -16026,14 +16012,8 @@
      "abbr": "TOL",
      "color": "0b2240",
      "circuit": "Mid-American Conference",
-     "games": 19,
+     "games": 18,
      "next": [
-      {
-       "start": "2026-12-30T17:00:00.000Z",
-       "allDay": null,
-       "where": "Big Ten Network / Fox One",
-       "title": "Toledo @ Michigan"
-      },
       {
        "start": "2027-01-02T20:00:00.000Z",
        "allDay": null,
@@ -16051,6 +16031,12 @@
        "allDay": null,
        "where": "",
        "title": "Toledo vs Buffalo"
+      },
+      {
+       "start": "2027-01-13T00:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Toledo @ UMass"
       }
      ]
     },
@@ -16210,7 +16196,7 @@
        "title": "UAB vs Tulane"
       },
       {
-       "start": "2027-01-02T21:00:00.000Z",
+       "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
        "where": "ESPN2 / ESPN app",
        "title": "UAB vs East Carolina"
@@ -17645,7 +17631,7 @@
        "title": "West Florida vs E Kentucky"
       },
       {
-       "start": "2027-01-02T18:00:00.000Z",
+       "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "West Florida vs Austin Peay"
@@ -17741,14 +17727,8 @@
      "abbr": "WCU",
      "color": "492F91",
      "circuit": "Southern Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "W Carolina vs Chattanooga"
-      },
       {
        "start": "2027-01-02T18:00:00.000Z",
        "allDay": null,
@@ -17766,6 +17746,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "W Carolina @ ETSU"
+      },
+      {
+       "start": "2027-01-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "W Carolina @ UNC Greensboro"
       }
      ]
     },
@@ -17776,14 +17762,8 @@
      "abbr": "WIU",
      "color": "4e1e8a",
      "circuit": "Ohio Valley Conference",
-     "games": 16,
+     "games": 15,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "W Illinois vs Culver Stock"
-      },
       {
        "start": "2027-01-02T21:30:00.000Z",
        "allDay": null,
@@ -17801,6 +17781,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "W Illinois @ SE Missouri"
+      },
+      {
+       "start": "2027-01-15T01:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "W Illinois vs E Illinois"
       }
      ]
     },
@@ -18229,7 +18215,7 @@
   {
    "key": "ncaaw",
    "name": "Women’s college basketball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "2000",
@@ -18483,14 +18469,8 @@
      "abbr": "AMER",
      "color": "c41130",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "American @ Lehigh"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -18508,6 +18488,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "American @ Lafayette"
+      },
+      {
+       "start": "2027-01-13T23:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "American vs Loyola MD"
       }
      ]
     },
@@ -19288,14 +19274,8 @@
      "abbr": "BUCK",
      "color": "000060",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Bucknell @ Colgate"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -19313,6 +19293,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Bucknell @ Lehigh"
+      },
+      {
+       "start": "2027-01-13T23:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Bucknell vs Army"
       }
      ]
     },
@@ -19883,16 +19869,10 @@
      "abbr": "CLT",
      "color": "005035",
      "circuit": "American Conference",
-     "games": 18,
+     "games": 17,
      "next": [
       {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Charlotte @ Temple"
-      },
-      {
-       "start": "2027-01-02T21:00:00.000Z",
+       "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Charlotte vs Tulane"
@@ -19908,6 +19888,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Charlotte @ Memphis"
+      },
+      {
+       "start": "2027-01-15T00:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Charlotte vs South Florida"
       }
      ]
     },
@@ -20128,14 +20114,8 @@
      "abbr": "COLG",
      "color": "821019",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Colgate vs Bucknell"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -20153,6 +20133,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Colgate @ Army"
+      },
+      {
+       "start": "2027-01-13T23:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Colgate vs Navy"
       }
      ]
     },
@@ -20198,14 +20184,8 @@
      "abbr": "CSU",
      "color": "004c23",
      "circuit": "Pac-12 Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T20:00:00.000Z",
-       "allDay": null,
-       "where": "YouTube",
-       "title": "Colorado St vs SD Mines"
-      },
       {
        "start": "2027-01-08T01:30:00.000Z",
        "allDay": null,
@@ -20223,6 +20203,12 @@
        "allDay": null,
        "where": "The CW",
        "title": "Colorado St vs San Diego St"
+      },
+      {
+       "start": "2027-01-21T02:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Colorado St @ Washington St"
       }
      ]
     },
@@ -20338,14 +20324,8 @@
      "abbr": "CREI",
      "color": "005ca9",
      "circuit": "Big East Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Creighton @ Seton Hall"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -20363,6 +20343,12 @@
        "allDay": null,
        "where": "Peacock",
        "title": "Creighton vs UConn"
+      },
+      {
+       "start": "2027-01-15T00:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Creighton vs St John's"
       }
      ]
     },
@@ -20443,14 +20429,8 @@
      "abbr": "DAY",
      "color": "004B8D",
      "circuit": "Atlantic 10 Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T17:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Dayton @ George Mason"
-      },
       {
        "start": "2027-01-03T16:30:00.000Z",
        "allDay": null,
@@ -20468,6 +20448,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Dayton vs Saint Louis"
+      },
+      {
+       "start": "2027-01-17T19:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Dayton @ Loyola Chicago"
       }
      ]
     },
@@ -20478,14 +20464,8 @@
      "abbr": "DEL",
      "color": "00539f",
      "circuit": "Conference USA",
-     "games": 19,
+     "games": 18,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Delaware vs Saint Francis"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -20503,6 +20483,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Delaware vs FIU"
+      },
+      {
+       "start": "2027-01-15T00:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Delaware @ Western KY"
       }
      ]
     },
@@ -21528,14 +21514,8 @@
      "abbr": "GMU",
      "color": "016600",
      "circuit": "Atlantic 10 Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T17:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "George Mason vs Dayton"
-      },
       {
        "start": "2027-01-02T20:00:00.000Z",
        "allDay": null,
@@ -21553,6 +21533,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "George Mason vs St Bonaventure"
+      },
+      {
+       "start": "2027-01-13T23:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "George Mason @ Richmond"
       }
      ]
     },
@@ -22998,14 +22984,8 @@
      "abbr": "LAF",
      "color": "790000",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Lafayette vs Navy"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -23023,6 +23003,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Lafayette vs American"
+      },
+      {
+       "start": "2027-01-13T16:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Lafayette @ Boston U"
       }
      ]
     },
@@ -23068,14 +23054,8 @@
      "abbr": "LEM",
      "color": "000000",
      "circuit": "Northeast Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T23:00:00.000Z",
-       "allDay": null,
-       "where": "NEC Front Row",
-       "title": "Le Moyne vs Marywood"
-      },
       {
        "start": "2027-01-02T18:00:00.000Z",
        "allDay": null,
@@ -23093,6 +23073,12 @@
        "allDay": null,
        "where": "",
        "title": "Le Moyne @ Stonehill"
+      },
+      {
+       "start": "2027-01-14T23:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Le Moyne vs FDU"
       }
      ]
     },
@@ -23103,14 +23089,8 @@
      "abbr": "LEH",
      "color": "6c2b2a",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Lehigh vs American"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -23128,6 +23108,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Lehigh vs Bucknell"
+      },
+      {
+       "start": "2027-01-13T15:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Lehigh @ Holy Cross"
       }
      ]
     },
@@ -23348,14 +23334,8 @@
      "abbr": "LONG",
      "color": "003273",
      "circuit": "Big South Conference",
-     "games": 16,
+     "games": 15,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Longwood vs Presbyterian"
-      },
       {
        "start": "2027-01-06T16:00:00.000Z",
        "allDay": null,
@@ -23373,6 +23353,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Longwood vs Radford"
+      },
+      {
+       "start": "2027-01-16T19:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Longwood @ Winthrop"
       }
      ]
     },
@@ -23427,7 +23413,7 @@
        "title": "Louisiana Tech vs Coastal"
       },
       {
-       "start": "2027-01-02T21:00:00.000Z",
+       "start": "2027-01-02T18:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Louisiana Tech vs Old Dominion"
@@ -24576,7 +24562,7 @@
      "games": 19,
      "next": [
       {
-       "start": "2026-12-31T22:00:00.000Z",
+       "start": "2026-12-31T21:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Montana St @ Portland St"
@@ -24748,14 +24734,8 @@
      "abbr": "NAVY",
      "color": "00225b",
      "circuit": "Patriot League",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Navy @ Lafayette"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -24773,6 +24753,12 @@
        "allDay": null,
        "where": "Patriot League TV / ESPN+",
        "title": "Navy vs Boston U"
+      },
+      {
+       "start": "2027-01-13T23:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Navy @ Colgate"
       }
      ]
     },
@@ -25947,7 +25933,7 @@
        "title": "Old Dominion @ UL Monroe"
       },
       {
-       "start": "2027-01-02T21:00:00.000Z",
+       "start": "2027-01-02T18:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Old Dominion @ Louisiana Tech"
@@ -26361,7 +26347,7 @@
      "games": 18,
      "next": [
       {
-       "start": "2026-12-31T22:00:00.000Z",
+       "start": "2026-12-31T21:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Portland St vs Montana St"
@@ -26428,14 +26414,8 @@
      "abbr": "PRES",
      "color": "194896",
      "circuit": "Big South Conference",
-     "games": 16,
+     "games": 15,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Presbyterian @ Longwood"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -26453,6 +26433,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Presbyterian vs Winthrop"
+      },
+      {
+       "start": "2027-01-16T21:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Presbyterian @ SC Upstate"
       }
      ]
     },
@@ -27443,14 +27429,8 @@
      "abbr": "HALL",
      "color": "0857B1",
      "circuit": "Big East Conference",
-     "games": 16,
+     "games": 15,
      "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Seton Hall vs Creighton"
-      },
       {
        "start": "2027-01-03T20:00:00.000Z",
        "allDay": null,
@@ -27468,6 +27448,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Seton Hall vs Butler"
+      },
+      {
+       "start": "2027-01-14T00:00:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Seton Hall @ Georgetown"
       }
      ]
     },
@@ -28423,14 +28409,8 @@
      "abbr": "TEM",
      "color": "a41e35",
      "circuit": "American Conference",
-     "games": 18,
+     "games": 17,
      "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "ESPN+",
-       "title": "Temple vs Charlotte"
-      },
       {
        "start": "2027-01-02T22:00:00.000Z",
        "allDay": null,
@@ -28448,6 +28428,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Temple @ UAB"
+      },
+      {
+       "start": "2027-01-13T23:30:00.000Z",
+       "allDay": null,
+       "where": "ESPN+",
+       "title": "Temple vs East Carolina"
       }
      ]
     },
@@ -28887,7 +28873,7 @@
        "title": "Tulane vs Wichita St"
       },
       {
-       "start": "2027-01-02T21:00:00.000Z",
+       "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
        "where": "ESPN+",
        "title": "Tulane @ Charlotte"
@@ -30173,14 +30159,8 @@
      "abbr": "WAG",
      "color": "00483A",
      "circuit": "Northeast Conference",
-     "games": 17,
+     "games": 16,
      "next": [
-      {
-       "start": "2026-12-30T19:00:00.000Z",
-       "allDay": null,
-       "where": "NEC Front Row",
-       "title": "Wagner vs SUNY New Paltz"
-      },
       {
        "start": "2027-01-02T19:00:00.000Z",
        "allDay": null,
@@ -30198,6 +30178,12 @@
        "allDay": null,
        "where": "",
        "title": "Wagner @ Chicago St"
+      },
+      {
+       "start": "2027-01-14T23:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Wagner @ Mercyhurst"
       }
      ]
     },
@@ -30941,7 +30927,7 @@
   {
    "key": "wnba",
    "name": "WNBA",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "20",
@@ -31458,7 +31444,7 @@
   {
    "key": "mls",
    "name": "MLS",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "18418",
@@ -32485,7 +32471,7 @@
   {
    "key": "nwsl",
    "name": "NWSL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "21422",
@@ -33036,7 +33022,7 @@
   {
    "key": "unrivaled",
    "name": "Unrivaled",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "breeze",
@@ -33316,7 +33302,7 @@
    "key": "lovb",
    "name": "League One Volleyball (LOVB)",
    "noun": "match",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "los-angeles",
@@ -33663,7 +33649,7 @@
   {
    "key": "pwhl",
    "name": "PWHL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "135279",
@@ -34078,7 +34064,7 @@
   {
    "key": "tgl",
    "name": "TGL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "130349",
@@ -34288,7 +34274,7 @@
    "key": "golf",
    "name": "Golf tours",
    "noun": "tournament",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "dpworld",
@@ -34486,7 +34472,7 @@
    "key": "racing",
    "name": "Auto racing",
    "noun": "race",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "f1",
@@ -34664,7 +34650,7 @@
    "key": "tennis",
    "name": "Tennis tours",
    "noun": "tournament",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "atp",
@@ -34748,7 +34734,7 @@
    "key": "ufc",
    "name": "UFC",
    "noun": "event",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "ufc",
@@ -34777,7 +34763,7 @@
        "title": "UFC 336: Van vs. Kape"
       },
       {
-       "start": "2027-02-06T19:00:00.000Z",
+       "start": "2027-02-06T22:00:00.000Z",
        "allDay": null,
        "where": "Paramount+",
        "title": "UFC Fight Night: Salkilld vs. Saint Denis"
@@ -34789,7 +34775,7 @@
   {
    "key": "gleague",
    "name": "NBA G League",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "2",
@@ -35850,7 +35836,7 @@
   {
    "key": "aaa",
    "name": "Triple-A Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "342",
@@ -36907,7 +36893,7 @@
   {
    "key": "aa",
    "name": "Double-A Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "402",
@@ -37964,7 +37950,7 @@
   {
    "key": "higha",
    "name": "High-A Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "573",
@@ -39021,7 +39007,7 @@
   {
    "key": "a",
    "name": "Single-A Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "478",
@@ -40078,7 +40064,7 @@
   {
    "key": "rookie",
    "name": "Rookie Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "circuit": "Arizona Complex League",
@@ -40415,7 +40401,7 @@
   {
    "key": "lmb",
    "name": "Mexican League Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "circuit": "Mexican League",
@@ -40622,7 +40608,7 @@
   {
    "key": "winter",
    "name": "Winter Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "circuit": "Australian Baseball League",
@@ -40964,15 +40950,8 @@
      "short": "Mayaguez",
      "abbr": "MAY",
      "color": "444444",
-     "games": 1,
-     "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "",
-       "title": "Mayaguez vs San Juan"
-      }
-     ]
+     "games": 0,
+     "next": []
     },
     {
      "circuit": "Mexican Pacific League",
@@ -41277,15 +41256,8 @@
      "short": "San Juan",
      "abbr": "SJU",
      "color": "444444",
-     "games": 1,
-     "next": [
-      {
-       "start": "2026-12-30T18:00:00.000Z",
-       "allDay": null,
-       "where": "",
-       "title": "San Juan @ Mayaguez"
-      }
-     ]
+     "games": 0,
+     "next": []
     },
     {
      "circuit": "Arizona Fall League",
@@ -41488,7 +41460,7 @@
   {
    "key": "summer",
    "name": "Summer College Baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "circuit": "MLB Draft League",
@@ -41885,7 +41857,7 @@
   {
    "key": "ahl",
    "name": "AHL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "440",
@@ -43012,7 +42984,7 @@
   {
    "key": "echl",
    "name": "ECHL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "74",
@@ -44068,7 +44040,7 @@
   {
    "key": "ncaabase",
    "name": "College baseball",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "148",
@@ -45579,7 +45551,7 @@
      "id": "95",
      "name": "NC State Wolfpack",
      "short": "NC State",
-     "abbr": "NCSU",
+     "abbr": "NCST",
      "color": "D60039",
      "circuit": "NCAA Division I",
      "games": 55,
@@ -47085,7 +47057,7 @@
   {
    "key": "ncaamh",
    "name": "Men’s college hockey",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "2005",
@@ -49262,7 +49234,7 @@
   {
    "key": "ncaawh",
    "name": "Women’s college hockey",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "127962",
@@ -50844,7 +50816,7 @@
   {
    "key": "nll",
    "name": "NLL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "125429",
@@ -51259,7 +51231,7 @@
   {
    "key": "pll",
    "name": "Premier Lacrosse League",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "122997",
@@ -51338,7 +51310,7 @@
   {
    "key": "ufl",
    "name": "UFL",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "126073",
@@ -51417,7 +51389,7 @@
   {
    "key": "uslc",
    "name": "USL Championship",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "19405",
@@ -51649,7 +51621,7 @@
   {
    "key": "usl1",
    "name": "USL League One",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "131581",
@@ -51809,7 +51781,7 @@
   {
    "key": "uslw",
    "name": "USL Super League",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "131452",
@@ -51888,7 +51860,7 @@
   {
    "key": "ligamx",
    "name": "Liga MX",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "227",
@@ -52507,7 +52479,7 @@
   {
    "key": "epl",
    "name": "Premier League",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "349",
@@ -52515,14 +52487,8 @@
      "short": "Bournemouth",
      "abbr": "BOU",
      "color": "f42727",
-     "games": 24,
+     "games": 23,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Bournemouth @ C Palace"
-      },
       {
        "start": "2027-01-02T17:30:00.000Z",
        "allDay": null,
@@ -52540,6 +52506,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Bournemouth @ Ipswich"
+      },
+      {
+       "start": "2027-01-17T14:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Bournemouth vs Ipswich"
       }
      ]
     },
@@ -52549,14 +52521,8 @@
      "short": "Arsenal",
      "abbr": "ARS",
      "color": "e20520",
-     "games": 24,
+     "games": 23,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Arsenal @ Fulham"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -52574,6 +52540,12 @@
        "allDay": null,
        "where": "ESPN2 / ESPN app",
        "title": "Arsenal @ Bradford"
+      },
+      {
+       "start": "2027-01-16T15:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Arsenal @ Hull"
       }
      ]
     },
@@ -52583,14 +52555,8 @@
      "short": "Aston Villa",
      "abbr": "AVL",
      "color": "660e36",
-     "games": 24,
+     "games": 23,
      "next": [
-      {
-       "start": "2026-12-30T20:15:00.000Z",
-       "allDay": null,
-       "where": "USA Network / Universo",
-       "title": "Aston Villa vs Liverpool"
-      },
       {
        "start": "2027-01-02T17:30:00.000Z",
        "allDay": null,
@@ -52608,6 +52574,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Aston Villa vs Bristol City"
+      },
+      {
+       "start": "2027-01-16T17:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Aston Villa vs Man Utd"
       }
      ]
     },
@@ -52617,14 +52589,8 @@
      "short": "Brentford",
      "abbr": "BRE",
      "color": "f42727",
-     "games": 22,
+     "games": 21,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Brentford @ Coventry"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -52642,6 +52608,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Brentford vs Hull"
+      },
+      {
+       "start": "2027-01-18T20:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Brentford vs Brighton"
       }
      ]
     },
@@ -52685,14 +52657,8 @@
      "short": "Chelsea",
      "abbr": "CHE",
      "color": "144992",
-     "games": 22,
+     "games": 21,
      "next": [
-      {
-       "start": "2026-12-30T20:15:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Chelsea @ Ipswich"
-      },
       {
        "start": "2027-01-03T14:00:00.000Z",
        "allDay": null,
@@ -52710,6 +52676,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Chelsea vs Man Utd"
+      },
+      {
+       "start": "2027-01-16T15:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Chelsea vs Sunderland"
       }
      ]
     },
@@ -52719,14 +52691,8 @@
      "short": "Coventry",
      "abbr": "COV",
      "color": "87cced",
-     "games": 22,
+     "games": 21,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Coventry vs Brentford"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -52744,6 +52710,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Coventry vs Barrow"
+      },
+      {
+       "start": "2027-01-16T12:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Coventry vs Everton"
       }
      ]
     },
@@ -52753,14 +52725,8 @@
      "short": "C Palace",
      "abbr": "CRY",
      "color": "0202fb",
-     "games": 26,
+     "games": 25,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "C Palace vs Bournemouth"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -52778,6 +52744,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "C Palace @ Leeds"
+      },
+      {
+       "start": "2027-01-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "C Palace @ Liverpool"
       }
      ]
     },
@@ -52821,14 +52793,8 @@
      "short": "Fulham",
      "abbr": "FUL",
      "color": "ffffff",
-     "games": 22,
+     "games": 21,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Fulham vs Arsenal"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -52846,6 +52812,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Fulham vs Brighton"
+      },
+      {
+       "start": "2027-01-16T15:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Fulham @ Newcastle"
       }
      ]
     },
@@ -52889,14 +52861,8 @@
      "short": "Ipswich",
      "abbr": "IPS",
      "color": "0000fa",
-     "games": 22,
+     "games": 21,
      "next": [
-      {
-       "start": "2026-12-30T20:15:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Ipswich vs Chelsea"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -52914,6 +52880,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Ipswich vs Bournemouth"
+      },
+      {
+       "start": "2027-01-17T14:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Ipswich @ Bournemouth"
       }
      ]
     },
@@ -52957,14 +52929,8 @@
      "short": "Liverpool",
      "abbr": "LIV",
      "color": "d11317",
-     "games": 26,
+     "games": 25,
      "next": [
-      {
-       "start": "2026-12-30T20:15:00.000Z",
-       "allDay": null,
-       "where": "USA Network / Universo",
-       "title": "Liverpool @ Aston Villa"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -52982,6 +52948,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Liverpool @ Nottm Forest"
+      },
+      {
+       "start": "2027-01-13T20:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Liverpool vs C Palace"
       }
      ]
     },
@@ -53025,14 +52997,8 @@
      "short": "Man Utd",
      "abbr": "MAN",
      "color": "da020e",
-     "games": 24,
+     "games": 23,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Man Utd vs Sunderland"
-      },
       {
        "start": "2027-01-02T12:30:00.000Z",
        "allDay": null,
@@ -53050,6 +53016,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Man Utd @ Chelsea"
+      },
+      {
+       "start": "2027-01-16T17:30:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Man Utd @ Aston Villa"
       }
      ]
     },
@@ -53059,14 +53031,8 @@
      "short": "Newcastle",
      "abbr": "NEW",
      "color": "000000",
-     "games": 22,
+     "games": 21,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Newcastle vs Nottm Forest"
-      },
       {
        "start": "2027-01-03T14:00:00.000Z",
        "allDay": null,
@@ -53084,6 +53050,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Newcastle @ Blackburn"
+      },
+      {
+       "start": "2027-01-16T15:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Newcastle vs Fulham"
       }
      ]
     },
@@ -53093,14 +53065,8 @@
      "short": "Nottm Forest",
      "abbr": "NFO",
      "color": "c8102e",
-     "games": 22,
+     "games": 21,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Nottm Forest @ Newcastle"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -53118,6 +53084,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Nottm Forest vs Liverpool"
+      },
+      {
+       "start": "2027-01-16T15:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Nottm Forest @ Man City"
       }
      ]
     },
@@ -53127,14 +53099,8 @@
      "short": "Sunderland",
      "abbr": "SUN",
      "color": "EB172B",
-     "games": 24,
+     "games": 23,
      "next": [
-      {
-       "start": "2026-12-30T19:30:00.000Z",
-       "allDay": null,
-       "where": "Peacock",
-       "title": "Sunderland @ Man Utd"
-      },
       {
        "start": "2027-01-02T15:00:00.000Z",
        "allDay": null,
@@ -53152,6 +53118,12 @@
        "allDay": null,
        "where": "ESPN+",
        "title": "Sunderland vs Boro"
+      },
+      {
+       "start": "2027-01-16T15:00:00.000Z",
+       "allDay": null,
+       "where": "",
+       "title": "Sunderland @ Chelsea"
       }
      ]
     },
@@ -53194,7 +53166,7 @@
   {
    "key": "championship",
    "name": "EFL Championship",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "392",
@@ -54017,7 +53989,7 @@
   {
    "key": "wsl",
    "name": "Women’s Super League",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "19973",
@@ -54500,7 +54472,7 @@
   {
    "key": "laliga",
    "name": "La Liga",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "96",
@@ -55187,7 +55159,7 @@
   {
    "key": "seriea",
    "name": "Serie A",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "103",
@@ -55874,7 +55846,7 @@
   {
    "key": "bundesliga",
    "name": "Bundesliga",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "598",
@@ -56493,7 +56465,7 @@
   {
    "key": "ligue1",
    "name": "Ligue 1",
-   "updated": "2026-12-30T12:58:15.106Z",
+   "updated": "2026-12-30T22:49:14.841Z",
    "teams": [
     {
      "id": "172",

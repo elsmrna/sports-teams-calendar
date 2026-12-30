@@ -191,7 +191,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913103/th
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261230T224914Z
 UID:espn-ncaam-401918096@sports-teams-calendar
 DTSTART:20261230T210000Z
 DTEND:20261230T231500Z
@@ -199,9 +199,8 @@ SUMMARY:North Carolina vs California (ACC Network / ESPN app)
 LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
 DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
  n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
- l/game/_/gameId/401918096/california-north-carolina
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401918096/ca
- lifornia-north-carolina
+ l/game?gameId=401918096
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401918096
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -203,7 +203,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921247/pr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261230T224914Z
 UID:espn-ncaam-401921248@sports-teams-calendar
 DTSTART:20261230T210000Z
 DTEND:20261230T231500Z
@@ -211,9 +211,8 @@ SUMMARY:Navy vs Lafayette (Patriot League TV / ESPN+)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nNavy broadcast: Patriot League
   TV\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-baske
- tball/game/_/gameId/401921248/lafayette-navy
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921248/la
- fayette-navy
+ tball/game?gameId=401921248
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401921248
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -259,15 +258,15 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921251/na
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261230T224914Z
 UID:espn-ncaam-401920784@sports-teams-calendar
 DTSTART:20270113T230000Z
 DTEND:20270114T011500Z
-SUMMARY:Navy vs Colgate
+SUMMARY:Navy vs Colgate (ESPN+)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
- asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
- 20784/colgate-navy
+DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401920784/colga
+ te-navy
 URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920784/co
  lgate-navy
 TRANSP:TRANSPARENT

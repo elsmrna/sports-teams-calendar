@@ -203,7 +203,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911247/la
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261230T224914Z
 UID:espn-ncaam-401921248@sports-teams-calendar
 DTSTART:20261230T210000Z
 DTEND:20261230T231500Z
@@ -211,9 +211,8 @@ SUMMARY:Lafayette @ Navy (ESPN+)
 LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nNavy broadcast: Patriot League
   TV\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-baske
- tball/game/_/gameId/401921248/lafayette-navy
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921248/la
- fayette-navy
+ tball/game?gameId=401921248
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401921248
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
