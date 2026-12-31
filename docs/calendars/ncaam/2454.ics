@@ -231,17 +231,15 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906790/no
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaam-401917975@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:North Florida @ Abilene Chrstn (ESPN+)
 LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/north
- -florida-abilene-chrstn
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/no
- rth-florida-abilene-chrstn
+ https://www.espn.com/mens-college-basketball/game?gameId=401917975
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401917975
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -287,10 +285,10 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905404/li
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaam-401905410@sports-teams-calendar
-DTSTART:20270114T230000Z
-DTEND:20270115T011500Z
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
 SUMMARY:North Florida @ West Florida (ESPN+)
 LOCATION:UWF Field House\, Pensacola\, FL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n

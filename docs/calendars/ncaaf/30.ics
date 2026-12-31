@@ -48,7 +48,7 @@ URL:https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T224914Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaaf-401874430@sports-teams-calendar
 DTSTART:20261231T204500Z
 DTEND:20270101T001500Z
@@ -56,9 +56,8 @@ SUMMARY:USC vs Ole Miss (ESPN / ESPN app)
 LOCATION:Allegiant Stadium\, Las Vegas\, NV
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
  ege football · Postseason · Las Vegas Bowl Presented by AWM\nhttps://www
- .espn.com/college-football/game/_/gameId/401874430/usc-ole-miss
-URL:https://www.espn.com/college-football/game/_/gameId/401874430/usc-ole-m
- iss
+ .espn.com/college-football/game?gameId=401874430
+URL:https://www.espn.com/college-football/game?gameId=401874430
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

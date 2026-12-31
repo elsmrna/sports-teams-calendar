@@ -203,17 +203,15 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920863/wv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaam-401911962@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Marshall vs South Alabama (ESPN+)
 LOCATION:Cam Henderson Center\, Huntington\, WV
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401911962/south
- -alabama-marshall
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911962/so
- uth-alabama-marshall
+ https://www.espn.com/mens-college-basketball/game?gameId=401911962
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401911962
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -157,15 +157,14 @@ URL:https://www.espn.com/soccer/match/_/gameId/401876324/lille-troyes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ligue1-401876315@sports-teams-calendar
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+DTSTART:20270213T194500Z
+DTEND:20270213T214500Z
 SUMMARY:Troyes @ Paris FC
 LOCATION:Stade Jean Bouin\, Paris
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876315/tro
- yes-paris-fc
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876315/troyes-paris-fc
 URL:https://www.espn.com/soccer/match/_/gameId/401876315/troyes-paris-fc
 TRANSP:TRANSPARENT
 END:VEVENT

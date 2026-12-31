@@ -205,7 +205,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920576/ma
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaam-401920582@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
@@ -213,9 +213,8 @@ SUMMARY:Marquette @ Creighton (NBCSN / Peacock)
 LOCATION:CHI Health Center Omaha\, Omaha\, NE
 DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
  ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
- /_/gameId/401920582/marquette-creighton
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920582/ma
- rquette-creighton
+ ?gameId=401920582
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401920582
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

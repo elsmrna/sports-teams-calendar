@@ -232,17 +232,15 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922258/we
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaam-401922259@sports-teams-calendar
-DTSTART:20261231T210000Z
-DTEND:20261231T231500Z
+DTSTART:20261231T220000Z
+DTEND:20270101T001500Z
 SUMMARY:West Florida vs E Kentucky (ESPN+)
 LOCATION:UWF Field House\, Pensacola\, FL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922259/e-ken
- tucky-west-florida
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922259/e-
- kentucky-west-florida
+ https://www.espn.com/mens-college-basketball/game?gameId=401922259
+URL:https://www.espn.com/mens-college-basketball/game?gameId=401922259
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -274,10 +272,10 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905405/qu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaam-401905410@sports-teams-calendar
-DTSTART:20270114T230000Z
-DTEND:20270115T011500Z
+DTSTART:20270115T000000Z
+DTEND:20270115T021500Z
 SUMMARY:West Florida vs North Florida (ESPN+)
 LOCATION:UWF Field House\, Pensacola\, FL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n

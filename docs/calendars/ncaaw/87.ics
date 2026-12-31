@@ -204,7 +204,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918269/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ncaaw-401918270@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
@@ -212,9 +212,8 @@ SUMMARY:Notre Dame vs California (ACC Network Extra / ESPN app)
 LOCATION:Purcell Pavilion\, South Bend\, IN
 DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
  N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401918270/california-notre-dame
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918270/
- california-notre-dame
+ -basketball/game?gameId=401918270
+URL:https://www.espn.com/womens-college-basketball/game?gameId=401918270
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

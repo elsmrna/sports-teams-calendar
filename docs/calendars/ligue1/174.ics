@@ -227,15 +227,14 @@ URL:https://www.espn.com/soccer/match/_/gameId/401876331/as-monaco-aj-auxer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20261231T224355Z
 UID:espn-ligue1-401876314@sports-teams-calendar
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+DTSTART:20270214T140000Z
+DTEND:20270214T160000Z
 SUMMARY:Monaco @ Toulouse
 LOCATION:Stadium Municipal de Toulouse\, Toulouse
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nLigue 1\nhttps://www.espn.com/soccer/match/_/gameId/401876314/as-
- monaco-toulouse
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
+ www.espn.com/soccer/match/_/gameId/401876314/as-monaco-toulouse
 URL:https://www.espn.com/soccer/match/_/gameId/401876314/as-monaco-toulouse
 TRANSP:TRANSPARENT
 END:VEVENT
