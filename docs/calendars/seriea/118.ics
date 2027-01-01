@@ -8,45 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874815@sports-teams-calendar
-DTSTART:20261106T194500Z
-DTEND:20261106T214500Z
-SUMMARY:Udinese @ Venezia (CBS Sports Network / Paramount+)
-LOCATION:Stadio Pier Luigi Penzo\, Venezia
-DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nSe
- rie A\nhttps://www.espn.com/soccer/match/_/gameId/401874815/udinese-venezi
- a
-URL:https://www.espn.com/soccer/match/_/gameId/401874815/udinese-venezia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875047@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Udinese @ Bologna (CBS Sports Network / Paramount+)
-LOCATION:Renato Dall'Ara\, Bologna
-DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nSe
- rie A\nhttps://www.espn.com/soccer/match/_/gameId/401875047/udinese-bologn
- a
-URL:https://www.espn.com/soccer/match/_/gameId/401875047/udinese-bologna
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875031@sports-teams-calendar
-DTSTART:20261129T113000Z
-DTEND:20261129T133000Z
-SUMMARY:Udinese vs Fiorentina (CBS Sports Network / Paramount+)
-LOCATION:Stadio Friuli\, Udine
-DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nSe
- rie A\nhttps://www.espn.com/soccer/match/_/gameId/401875031/fiorentina-udi
- nese
-URL:https://www.espn.com/soccer/match/_/gameId/401875031/fiorentina-udinese
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-seriea-401875006@sports-teams-calendar
 DTSTART:20261206T170000Z
 DTEND:20261206T190000Z

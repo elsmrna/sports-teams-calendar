@@ -8,133 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401929167@sports-teams-calendar
-DTSTART:20261102T160000Z
-DTEND:20261102T181500Z
-SUMMARY:Old Dominion @ C Michigan (ESPN+)
-LOCATION:McGuirk Arena\, Mount Pleasant\, MI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · MAC-SBC Challenge\nhttps://www.espn.com/womens-college-basketball/game
- /_/gameId/401929167/old-dominion-c-michigan
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929167/
- old-dominion-c-michigan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401929340@sports-teams-calendar
-DTSTART:20261105T233000Z
-DTEND:20261106T014500Z
-SUMMARY:Old Dominion vs Virginia St (ESPN+)
-LOCATION:Chartway Arena\, Norfolk\, VA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929340/v
- irginia-st-old-dominion
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929340/
- virginia-st-old-dominion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401929301@sports-teams-calendar
-DTSTART:20261108T190000Z
-DTEND:20261108T211500Z
-SUMMARY:Old Dominion vs Tennessee St (ESPN+)
-LOCATION:Chartway Arena\, Norfolk\, VA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401929301/t
- ennessee-st-old-dominion
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929301/
- tennessee-st-old-dominion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913678@sports-teams-calendar
-DTSTART:20261112T230000Z
-DTEND:20261113T011500Z
-SUMMARY:Old Dominion @ Richmond (ESPN+)
-LOCATION:Robins Center\, Richmond\, VA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913678/o
- ld-dominion-richmond
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913678/
- old-dominion-richmond
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401916007@sports-teams-calendar
-DTSTART:20261115T190000Z
-DTEND:20261115T211500Z
-SUMMARY:Old Dominion vs Virginia (ESPN+)
-LOCATION:Chartway Arena\, Norfolk\, VA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916007/v
- irginia-old-dominion
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916007/
- virginia-old-dominion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927982@sports-teams-calendar
-DTSTART:20261119T233000Z
-DTEND:20261120T014500Z
-SUMMARY:Old Dominion vs William & Mary (ESPN+)
-LOCATION:Chartway Arena\, Norfolk\, VA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927982/w
- illiam-mary-old-dominion
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927982/
- william-mary-old-dominion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926044@sports-teams-calendar
-DTSTART:20261123T210000Z
-DTEND:20261123T231500Z
-SUMMARY:Old Dominion vs Memphis
-LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Hoopfest Women’s Basketball Classic\nhttps://www.espn.com
- /womens-college-basketball/game/_/gameId/401926044/memphis-old-dominion
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926044/
- memphis-old-dominion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401929342@sports-teams-calendar
-DTSTART:20261125T180000Z
-DTEND:20261125T201500Z
-SUMMARY:Old Dominion vs Saint Mary's
-LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Hoopfest Women’s Basketball Classic\nhttps://www.espn.com
- /womens-college-basketball/game/_/gameId/401929342/saint-marys-old-dominio
- n
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929342/
- saint-marys-old-dominion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926089@sports-teams-calendar
-DTSTART:20261130T230000Z
-DTEND:20261201T011500Z
-SUMMARY:Old Dominion @ Navy (ESPN+)
-LOCATION:Alumni Hall (Navy)\, Annapolis\, MD
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nNavy broadcast: Patriot League
-  TV\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-b
- asketball/game/_/gameId/401926089/old-dominion-navy
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926089/
- old-dominion-navy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401919326@sports-teams-calendar
 DTSTART:20261204T000000Z
 DTEND:20261204T021500Z
@@ -204,15 +77,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929348/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401912088@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Old Dominion @ UL Monroe (ESPN+)
 LOCATION:b1Bank Fant Coliseum\, Monroe\, LA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401912088
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401912088
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401912088/o
+ ld-dominion-ul-monroe
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912088/
+ old-dominion-ul-monroe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

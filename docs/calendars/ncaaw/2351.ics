@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917682@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:LMU vs Nevada (ESPN+)
-LOCATION:Gersten Pavilion\, Los Angeles\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917682/n
- evada-lmu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917682/
- nevada-lmu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917687@sports-teams-calendar
-DTSTART:20261106T210000Z
-DTEND:20261106T231500Z
-SUMMARY:LMU @ Utah State (YouTube)
-LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917687
- /lmu-utah-state
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917687/
- lmu-utah-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917696@sports-teams-calendar
-DTSTART:20261110T200000Z
-DTEND:20261110T221500Z
-SUMMARY:LMU vs La Sierra (ESPN+)
-LOCATION:Gersten Pavilion\, Los Angeles\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917696/l
- a-sierra-lmu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917696/
- la-sierra-lmu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927487@sports-teams-calendar
-DTSTART:20261114T003000Z
-DTEND:20261114T024500Z
-SUMMARY:LMU vs Alabama A&M
-LOCATION:Stan Sheriff Center\, Honolulu\, HI
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Bank of Hawaii Classic\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401927487/lmu-alabama-am
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927487/
- lmu-alabama-am
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401928046@sports-teams-calendar
-DTSTART:20261116T003000Z
-DTEND:20261116T024500Z
-SUMMARY:LMU @ Hawai'i (MW+)
-LOCATION:Stan Sheriff Center\, Honolulu\, HI
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball 
- · Bank of Hawaii Classic\nhttps://www.espn.com/womens-college-basketball/
- game/_/gameId/401928046/lmu-hawaii
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928046/
- lmu-hawaii
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917712@sports-teams-calendar
-DTSTART:20261121T030000Z
-DTEND:20261121T051500Z
-SUMMARY:LMU vs Idaho St (ESPN+)
-LOCATION:Gersten Pavilion\, Los Angeles\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917712/i
- daho-st-lmu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917712/
- idaho-st-lmu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917723@sports-teams-calendar
-DTSTART:20261125T200000Z
-DTEND:20261125T221500Z
-SUMMARY:LMU @ UNLV (MW+)
-LOCATION:Thomas & Mack Center\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball 
- · UNLV Thanksgiving Turkey Tip-Off\nhttps://www.espn.com/womens-college-b
- asketball/game/_/gameId/401917723/lmu-unlv
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917723/
- lmu-unlv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917726@sports-teams-calendar
-DTSTART:20261127T200000Z
-DTEND:20261127T221500Z
-SUMMARY:LMU vs Oral Roberts
-LOCATION:The Pavilion\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
- 401917726/oral-roberts-lmu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917726/
- oral-roberts-lmu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401917734@sports-teams-calendar
 DTSTART:20261203T020000Z
 DTEND:20261203T041500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917771/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401917777@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:LMU vs Seattle U (ESPN+)
 LOCATION:Gersten Pavilion\, Los Angeles\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401917777
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401917777
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917777/s
+ eattle-u-lmu
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917777/
+ seattle-u-lmu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

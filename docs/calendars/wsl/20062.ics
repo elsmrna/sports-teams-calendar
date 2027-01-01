@@ -8,62 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902877@sports-teams-calendar
-DTSTART:20261101T140000Z
-DTEND:20261101T160000Z
-SUMMARY:Spurs @ Birmingham (Paramount+)
-LOCATION:St. Andrew's Stadium\, Birmingham
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902877/tottenham-hotspur-bi
- rmingham-city
-URL:https://www.espn.com/soccer/match/_/gameId/401902877/tottenham-hotspur-
- birmingham-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902866@sports-teams-calendar
-DTSTART:20261108T140000Z
-DTEND:20261108T160000Z
-SUMMARY:Spurs vs Brighton (Paramount+)
-LOCATION:Gaughan Group Stadium\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902866/brighton-hove-albion
- -tottenham-hotspur
-URL:https://www.espn.com/soccer/match/_/gameId/401902866/brighton-hove-albi
- on-tottenham-hotspur
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902861@sports-teams-calendar
-DTSTART:20261114T150000Z
-DTEND:20261114T170000Z
-SUMMARY:Spurs vs Everton (Paramount+)
-LOCATION:Gaughan Group Stadium\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902861/everton-tottenham-ho
- tspur
-URL:https://www.espn.com/soccer/match/_/gameId/401902861/everton-tottenham-
- hotspur
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902852@sports-teams-calendar
-DTSTART:20261122T120000Z
-DTEND:20261122T140000Z
-SUMMARY:Spurs @ Man City (Paramount+)
-LOCATION:Joie Stadium\, Manchester
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902852/tottenham-hotspur-ma
- nchester-city
-URL:https://www.espn.com/soccer/match/_/gameId/401902852/tottenham-hotspur-
- manchester-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-wsl-401902846@sports-teams-calendar
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z

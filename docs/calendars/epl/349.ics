@@ -8,74 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401915528@sports-teams-calendar
-DTSTART:20261105T174500Z
-DTEND:20261105T194500Z
-SUMMARY:Bournemouth @ Sparta (Paramount+)
-LOCATION:Generali Arena\, Prague
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Europ
- a League\nhttps://www.espn.com/soccer/match/_/gameId/401915528/afc-bournem
- outh-sparta-prague
-URL:https://www.espn.com/soccer/match/_/gameId/401915528/afc-bournemouth-sp
- arta-prague
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401878759@sports-teams-calendar
-DTSTART:20261108T140000Z
-DTEND:20261108T160000Z
-SUMMARY:Bournemouth @ Ipswich (Peacock)
-LOCATION:Portman Road\, Ipswich
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401878759/afc-bournemouth-ipswich-town
-URL:https://www.espn.com/soccer/match/_/gameId/401878759/afc-bournemouth-ip
- swich-town
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879238@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:Bournemouth vs Nottm Forest (Peacock)
-LOCATION:Vitality Stadium\, Bournemouth
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879238/nottingham-forest-afc-bournemou
- th
-URL:https://www.espn.com/soccer/match/_/gameId/401879238/nottingham-forest-
- afc-bournemouth
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401915519@sports-teams-calendar
-DTSTART:20261126T174500Z
-DTEND:20261126T194500Z
-SUMMARY:Bournemouth @ Celta Vigo (Paramount+)
-LOCATION:Balaidos\, Vigo
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Europ
- a League\nhttps://www.espn.com/soccer/match/_/gameId/401915519/afc-bournem
- outh-celta-vigo
-URL:https://www.espn.com/soccer/match/_/gameId/401915519/afc-bournemouth-ce
- lta-vigo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879228@sports-teams-calendar
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:Bournemouth @ Fulham (Peacock)
-LOCATION:Craven Cottage\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879228/afc-bournemouth-fulham
-URL:https://www.espn.com/soccer/match/_/gameId/401879228/afc-bournemouth-fu
- lham
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401879223@sports-teams-calendar
 DTSTART:20261202T201500Z
 DTEND:20261202T221500Z
@@ -184,15 +116,15 @@ URL:https://www.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-cr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-epl-401878729@sports-teams-calendar
 DTSTART:20270102T173000Z
 DTEND:20270102T193000Z
 SUMMARY:Bournemouth vs Aston Villa (NBC / Peacock)
 LOCATION:Vitality Stadium\, Bournemouth
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Universo\nStreaming app: Peacoc
- k\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878729/
- aston-villa-afc-bournemouth
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Peacock\, Universo\n\nPremier L
+ eague\nhttps://www.espn.com/soccer/match/_/gameId/401878729/aston-villa-af
+ c-bournemouth
 URL:https://www.espn.com/soccer/match/_/gameId/401878729/aston-villa-afc-bo
  urnemouth
 TRANSP:TRANSPARENT

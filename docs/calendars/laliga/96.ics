@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882809@sports-teams-calendar
-DTSTART:20261106T200000Z
-DTEND:20261106T220000Z
-SUMMARY:Alavés @ Sevilla (ESPN+ / ESPN Deportes)
-LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882809/alaves-sevilla
-URL:https://www.espn.com/soccer/match/_/gameId/401882809/alaves-sevilla
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401928514@sports-teams-calendar
-DTSTART:20261110T180000Z
-DTEND:20261110T200000Z
-SUMMARY:Alavés @ Anaitasuna (ESPN+)
-LOCATION:Txerloia\, Azkoitia
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga · Copa del Rey\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401928514/alaves-anaitasuna
-URL:https://www.espn.com/soccer/match/_/gameId/401928514/alaves-anaitasuna
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882806@sports-teams-calendar
-DTSTART:20261121T130000Z
-DTEND:20261121T150000Z
-SUMMARY:Alavés vs Deportivo (ESPN+ / ESPN Deportes)
-LOCATION:Mendizorrotza\, Vitoria-Gasteiz
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882806/deportivo-alaves
-URL:https://www.espn.com/soccer/match/_/gameId/401882806/deportivo-alaves
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882789@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:Alavés @ Real Madrid (ESPN+ / ESPN Deportes)
-LOCATION:Santiago Bernabéu\, Madrid
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882789/alaves-real-madrid
-URL:https://www.espn.com/soccer/match/_/gameId/401882789/alaves-real-madrid
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401936397@sports-teams-calendar
 DTSTART:20261201T200000Z
 DTEND:20261201T220000Z

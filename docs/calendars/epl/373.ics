@@ -8,47 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401878759@sports-teams-calendar
-DTSTART:20261108T140000Z
-DTEND:20261108T160000Z
-SUMMARY:Ipswich vs Bournemouth (Peacock)
-LOCATION:Portman Road\, Ipswich
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401878759/afc-bournemouth-ipswich-town
-URL:https://www.espn.com/soccer/match/_/gameId/401878759/afc-bournemouth-ip
- swich-town
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401878754@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:Ipswich @ Spurs (USA Network / Universo)
-LOCATION:Tottenham Hotspur Stadium\, London
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401878754/ipswich-town-tot
- tenham-hotspur
-URL:https://www.espn.com/soccer/match/_/gameId/401878754/ipswich-town-totte
- nham-hotspur
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401878752@sports-teams-calendar
-DTSTART:20261128T173000Z
-DTEND:20261128T193000Z
-SUMMARY:Ipswich vs Aston Villa (USA Network / Telemundo)
-LOCATION:Portman Road\, Ipswich
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
- ague\nhttps://www.espn.com/soccer/match/_/gameId/401878752/aston-villa-ips
- wich-town
-URL:https://www.espn.com/soccer/match/_/gameId/401878752/aston-villa-ipswic
- h-town
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401879221@sports-teams-calendar
 DTSTART:20261201T200000Z
 DTEND:20261201T220000Z

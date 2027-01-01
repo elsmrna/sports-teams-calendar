@@ -8,119 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401911736@sports-teams-calendar
-DTSTART:20261102T220000Z
-DTEND:20261103T001500Z
-SUMMARY:UConn vs Cornell (Peacock)
-LOCATION:PeoplesBank Arena\, Hartford\, CT
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401911736
- /cornell-uconn
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911736/
- cornell-uconn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401911737@sports-teams-calendar
-DTSTART:20261105T233000Z
-DTEND:20261106T014500Z
-SUMMARY:UConn @ Michigan (FS1 / Fox One)
-LOCATION:Crisler Center\, Ann Arbor\, MI
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nWomen
- ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
- me/_/gameId/401911737/uconn-michigan
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911737/
- uconn-michigan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401911738@sports-teams-calendar
-DTSTART:20261108T190000Z
-DTEND:20261108T211500Z
-SUMMARY:UConn vs Iowa (FS1 / Fox One)
-LOCATION:M&T Bank Center at Gampel Pavilion\, Storrs\, CT
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nWomen
- ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
- me/_/gameId/401911738/iowa-uconn
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911738/
- iowa-uconn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401911739@sports-teams-calendar
-DTSTART:20261112T233000Z
-DTEND:20261113T014500Z
-SUMMARY:UConn @ Ohio State (FS1 / Fox One)
-LOCATION:Schottenstein Center\, Columbus\, OH
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nWomen
- ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
- me/_/gameId/401911739/uconn-ohio-state
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911739/
- uconn-ohio-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906079@sports-teams-calendar
-DTSTART:20261115T223000Z
-DTEND:20261116T004500Z
-SUMMARY:UConn @ Louisville (ESPN / ESPN app)
-LOCATION:KFC Yum! Center\, Louisville\, KY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nWome
- n’s college basketball\nhttps://www.espn.com/womens-college-basketball/g
- ame/_/gameId/401906079/uconn-louisville
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906079/
- uconn-louisville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923012@sports-teams-calendar
-DTSTART:20261121T010000Z
-DTEND:20261121T031500Z
-SUMMARY:UConn vs Seton Hall (Peacock)
-LOCATION:PeoplesBank Arena\, Hartford\, CT
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923012
- /seton-hall-uconn
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923012/
- seton-hall-uconn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401911740@sports-teams-calendar
-DTSTART:20261125T010000Z
-DTEND:20261125T031500Z
-SUMMARY:UConn vs South Carolina (FS1 / Fox One)
-LOCATION:Mohegan Sun Arena\, Uncasville\, CT
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nWomen
- ’s college basketball · Hall of Fame Women's Showcase\nhttps://www.espn
- .com/womens-college-basketball/game/_/gameId/401911740/south-carolina-ucon
- n
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911740/
- south-carolina-uconn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401911741@sports-teams-calendar
-DTSTART:20261129T000000Z
-DTEND:20261129T021500Z
-SUMMARY:UConn vs Duke (Fox / Fox One)
-LOCATION:TD Garden\, Boston\, MA
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nWomen
- ’s college basketball · Bad Boy Mowers Series\nhttps://www.espn.com/wom
- ens-college-basketball/game/_/gameId/401911741/duke-uconn
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911741/
- duke-uconn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401911742@sports-teams-calendar
 DTSTART:20261202T233000Z
 DTEND:20261203T014500Z
@@ -220,7 +107,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923024/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401923030@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
@@ -228,8 +115,9 @@ SUMMARY:UConn @ Xavier (FS1 / Fox One)
 LOCATION:Cintas Center\, Cincinnati\, OH
 DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nWomen
  ’s college basketball\nhttps://www.espn.com/womens-college-basketball/ga
- me?gameId=401923030
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401923030
+ me/_/gameId/401923030/uconn-xavier
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923030/
+ uconn-xavier
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

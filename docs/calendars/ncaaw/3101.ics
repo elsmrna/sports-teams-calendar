@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927011@sports-teams-calendar
-DTSTART:20261102T180000Z
-DTEND:20261102T201500Z
-SUMMARY:Utah Tech vs Life Pacific (ESPN+)
-LOCATION:Burns Arena\, St. George\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927011/l
- ife-pacific-utah-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927011/
- life-pacific-utah-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921578@sports-teams-calendar
-DTSTART:20261107T010000Z
-DTEND:20261107T031500Z
-SUMMARY:Utah Tech vs CA Baptist (ESPN+)
-LOCATION:Burns Arena\, St. George\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921578/c
- a-baptist-utah-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921578/
- ca-baptist-utah-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927012@sports-teams-calendar
-DTSTART:20261112T020000Z
-DTEND:20261112T041500Z
-SUMMARY:Utah Tech vs Nelson AIC (ESPN+)
-LOCATION:Burns Arena\, St. George\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927012/n
- elson-aic-utah-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927012/
- nelson-aic-utah-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927013@sports-teams-calendar
-DTSTART:20261115T200000Z
-DTEND:20261115T221500Z
-SUMMARY:Utah Tech @ Boise St (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927013
- /utah-tech-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927013/
- utah-tech-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921496@sports-teams-calendar
-DTSTART:20261119T023000Z
-DTEND:20261119T044500Z
-SUMMARY:Utah Tech @ Bakersfield (ESPN+)
-LOCATION:Icardo Center\, Bakersfield\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921496/u
- tah-tech-bakersfield
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921496/
- utah-tech-bakersfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927014@sports-teams-calendar
-DTSTART:20261121T020000Z
-DTEND:20261121T041500Z
-SUMMARY:Utah Tech @ Santa Barbara (ESPN+)
-LOCATION:The Thunderdome\, Santa Barbara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927014/u
- tah-tech-santa-barbara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927014/
- utah-tech-santa-barbara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917720@sports-teams-calendar
-DTSTART:20261126T020000Z
-DTEND:20261126T041500Z
-SUMMARY:Utah Tech vs San Diego (ESPN+)
-LOCATION:Burns Arena\, St. George\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917720/s
- an-diego-utah-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917720/
- san-diego-utah-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927015@sports-teams-calendar
-DTSTART:20261201T020000Z
-DTEND:20261201T041500Z
-SUMMARY:Utah Tech vs Park U Gilbert (ESPN+)
-LOCATION:Burns Arena\, St. George\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927015/p
- ark-u-gilbert-utah-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927015/
- park-u-gilbert-utah-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401914333@sports-teams-calendar
 DTSTART:20261204T010000Z
 DTEND:20261204T031500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927016/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401914340@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Utah Tech vs Idaho (ESPN+)
 LOCATION:Burns Arena\, St. George\, UT
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401914340
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401914340
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401914340/i
+ daho-utah-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401914340/
+ idaho-utah-tech
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

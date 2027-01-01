@@ -8,31 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401854038@sports-teams-calendar
-DTSTART:20261101T220000Z
-DTEND:20261102T000000Z
-SUMMARY:Portland @ Houston (ESPN+)
-LOCATION:Shell Energy Stadium\, Houston\, Texas
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
- occer/match/_/gameId/401854038
-URL:https://www.espn.com/soccer/match/_/gameId/401854038
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401932957@sports-teams-calendar
-DTSTART:20261108T200000Z
-DTEND:20261108T220000Z
-SUMMARY:Portland @ Washington (ABC / ESPN app)
-LOCATION:Audi Field\, Washington\, District of Columbia
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Unlimited\nStreaming app: 
- ESPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/4
- 01932957
-URL:https://www.espn.com/soccer/match/_/gameId/401932957
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nwsl-401943796@sports-teams-calendar
 DTSTART:20270214T014500Z
 DTEND:20270214T034500Z

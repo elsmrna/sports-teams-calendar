@@ -8,211 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nba-401909914@sports-teams-calendar
-DTSTART:20261103T010000Z
-DTEND:20261103T033000Z
-SUMMARY:Grizzlies vs Pelicans (usually DAZN)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: usually DAZN (not confirme
- d for this game)\nPelicans broadcast: GCSEN\, Pelicans.com\nOutside both t
- eams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_
- /gameId/401909914
-URL:https://www.espn.com/nba/game/_/gameId/401909914
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909927@sports-teams-calendar
-DTSTART:20261105T010000Z
-DTEND:20261105T033000Z
-SUMMARY:Grizzlies vs Pacers (DAZN MEM)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nPacers broadcast
- : DAZN IND\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps
- ://www.espn.com/nba/game/_/gameId/401909927
-URL:https://www.espn.com/nba/game/_/gameId/401909927
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909291@sports-teams-calendar
-DTSTART:20261107T010000Z
-DTEND:20261107T033000Z
-SUMMARY:Grizzlies vs Thunder (DAZN MEM)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nThunder broadcas
- t: KSBI\, Thunder App\nOutside both teams' local areas: NBA League Pass\n\
- nNBA · NBA Cup - Group Play\nhttps://www.espn.com/nba/game/_/gameId/40190
- 9291
-URL:https://www.espn.com/nba/game/_/gameId/401909291
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909955@sports-teams-calendar
-DTSTART:20261110T003000Z
-DTEND:20261110T030000Z
-SUMMARY:Grizzlies @ Raptors (DAZN MEM)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nRaptors broadcas
- t: usually Sportsnet\, TSN (not confirmed for this game)\nOutside both tea
- ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
- ameId/401909955
-URL:https://www.espn.com/nba/game/_/gameId/401909955
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909970@sports-teams-calendar
-DTSTART:20261112T010000Z
-DTEND:20261112T033000Z
-SUMMARY:Grizzlies vs Nuggets (usually DAZN)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: usually DAZN (not confirme
- d for this game)\nNuggets broadcast: usually Altitude Sports\, Altitude+\,
-  KTVD 20 (not confirmed for this game)\nOutside both teams' local areas: N
- BA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909970
-URL:https://www.espn.com/nba/game/_/gameId/401909970
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909300@sports-teams-calendar
-DTSTART:20261114T010000Z
-DTEND:20261114T033000Z
-SUMMARY:Grizzlies @ Pelicans (DAZN MEM)
-LOCATION:Smoothie King Center\, New Orleans\, LA
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nPelicans broadca
- st: GCSEN\, Pelicans.com\nOutside both teams' local areas: NBA League Pass
- \n\nNBA · NBA Cup - Group Play\nhttps://www.espn.com/nba/game/_/gameId/40
- 1909300
-URL:https://www.espn.com/nba/game/_/gameId/401909300
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909983@sports-teams-calendar
-DTSTART:20261115T010000Z
-DTEND:20261115T033000Z
-SUMMARY:Grizzlies vs Nets (DAZN MEM)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nNets broadcast: 
- DAZN (YES)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps
- ://www.espn.com/nba/game/_/gameId/401909983
-URL:https://www.espn.com/nba/game/_/gameId/401909983
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909996@sports-teams-calendar
-DTSTART:20261117T000000Z
-DTEND:20261117T023000Z
-SUMMARY:Grizzlies @ Wizards (usually DAZN)
-LOCATION:Capital One Arena\, Washington\, DC
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: usually DAZN (not confirme
- d for this game)\nWizards broadcast: Monumental Sports Network\nOutside bo
- th teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/ga
- me/_/gameId/401909996
-URL:https://www.espn.com/nba/game/_/gameId/401909996
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910007@sports-teams-calendar
-DTSTART:20261119T000000Z
-DTEND:20261119T023000Z
-SUMMARY:Grizzlies @ Cavaliers (DAZN MEM)
-LOCATION:Rocket Arena\, Cleveland\, OH
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nCavaliers broadc
- ast: DAZN CLE\nOutside both teams' local areas: NBA League Pass\n\nNBA\nht
- tps://www.espn.com/nba/game/_/gameId/401910007
-URL:https://www.espn.com/nba/game/_/gameId/401910007
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910019@sports-teams-calendar
-DTSTART:20261120T010000Z
-DTEND:20261120T033000Z
-SUMMARY:Grizzlies vs Warriors (DAZN MEM)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nWarriors broadca
- st: usually NBC Sports Bay Area\, Peacock add-on (not confirmed for this g
- ame)\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www
- .espn.com/nba/game/_/gameId/401910019
-URL:https://www.espn.com/nba/game/_/gameId/401910019
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910026@sports-teams-calendar
-DTSTART:20261122T010000Z
-DTEND:20261122T033000Z
-SUMMARY:Grizzlies @ Timberwolves (DAZN MEM)
-LOCATION:Target Center\, Minneapolis\, MN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nTimberwolves bro
- adcast: DAZN MIN\nOutside both teams' local areas: NBA League Pass\n\nNBA\
- nhttps://www.espn.com/nba/game/_/gameId/401910026
-URL:https://www.espn.com/nba/game/_/gameId/401910026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910036@sports-teams-calendar
-DTSTART:20261124T000000Z
-DTEND:20261124T023000Z
-SUMMARY:Grizzlies @ Hornets (DAZN MEM)
-LOCATION:Spectrum Center\, Charlotte\, NC
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nHornets broadcas
- t: usually TV 64 Charlotte\, DAZN (not confirmed for this game)\nOutside b
- oth teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/g
- ame/_/gameId/401910036
-URL:https://www.espn.com/nba/game/_/gameId/401910036
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909321@sports-teams-calendar
-DTSTART:20261126T010000Z
-DTEND:20261126T033000Z
-SUMMARY:Grizzlies vs Clippers (usually DAZN)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: usually DAZN (not confirme
- d for this game)\nClippers broadcast: ClipperVision\nOutside both teams' l
- ocal areas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhttps://www.es
- pn.com/nba/game/_/gameId/401909321
-URL:https://www.espn.com/nba/game/_/gameId/401909321
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909331@sports-teams-calendar
-DTSTART:20261128T013000Z
-DTEND:20261128T040000Z
-SUMMARY:Grizzlies @ Timberwolves (DAZN MEM)
-LOCATION:Target Center\, Minneapolis\, MN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nTimberwolves bro
- adcast: DAZN MIN\nOutside both teams' local areas: NBA League Pass\n\nNBA 
- · NBA Cup - Group Play\nhttps://www.espn.com/nba/game/_/gameId/401909331
-URL:https://www.espn.com/nba/game/_/gameId/401909331
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910051@sports-teams-calendar
-DTSTART:20261129T210000Z
-DTEND:20261129T233000Z
-SUMMARY:Grizzlies vs Lakers (DAZN MEM)
-LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: DAZN MEM\nLakers broadcast
- : Spectrum SportsNet\, Spectrum SportsNet+\nOutside both teams' local area
- s: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40191005
- 1
-URL:https://www.espn.com/nba/game/_/gameId/401910051
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nba-401910069@sports-teams-calendar
 DTSTART:20261202T000000Z
 DTEND:20261202T023000Z
@@ -264,15 +59,15 @@ URL:https://www.espn.com/nba/game/_/gameId/401937080
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270101T134858Z
 UID:espn-nba-401910090@sports-teams-calendar
 DTSTART:20261212T220000Z
 DTEND:20261213T003000Z
-SUMMARY:Grizzlies vs Bucks (NBA TV)
+SUMMARY:Grizzlies vs Bucks (ABC24 / NBA TV)
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nGrizzlies broadcast: usually 
- DAZN (not confirmed for this game)\nBucks broadcast: MyMi\, Bucks App\n\nN
- BA\nhttps://www.espn.com/nba/game/_/gameId/401910090
+DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nGrizzlies broadcast: ABC24\nB
+ ucks broadcast: MyMi\, Bucks App\n\nNBA\nhttps://www.espn.com/nba/game/_/g
+ ameId/401910090
 URL:https://www.espn.com/nba/game/_/gameId/401910090
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -291,16 +86,16 @@ URL:https://www.espn.com/nba/game/_/gameId/401910110
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270101T134858Z
 UID:espn-nba-401910125@sports-teams-calendar
 DTSTART:20261217T010000Z
 DTEND:20261217T033000Z
-SUMMARY:Grizzlies vs Heat (usually DAZN)
+SUMMARY:Grizzlies vs Heat (ABC24)
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: usually DAZN (not confirme
- d for this game)\nHeat broadcast: usually Local 10 Miami\, Local10+ Platin
- um (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
- gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910125
+DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: ABC24\nHeat broadcast: usu
+ ally Local 10 Miami\, Local10+ Platinum (not confirmed for this game)\nOut
+ side both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com
+ /nba/game/_/gameId/401910125
 URL:https://www.espn.com/nba/game/_/gameId/401910125
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -345,16 +140,16 @@ URL:https://www.espn.com/nba/game/_/gameId/401910165
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270101T134858Z
 UID:espn-nba-401910180@sports-teams-calendar
 DTSTART:20261224T010000Z
 DTEND:20261224T033000Z
-SUMMARY:Grizzlies vs Raptors (usually DAZN)
+SUMMARY:Grizzlies vs Raptors (ABC24)
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: usually DAZN (not confirme
- d for this game)\nRaptors broadcast: usually Sportsnet\, TSN (not confirme
- d for this game)\nOutside both teams' local areas: NBA League Pass\n\nNBA\
- nhttps://www.espn.com/nba/game/_/gameId/401910180
+DESCRIPTION:WHERE TO WATCH\nGrizzlies broadcast: ABC24\nRaptors broadcast: 
+ usually Sportsnet\, TSN (not confirmed for this game)\nOutside both teams'
+  local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/game
+ Id/401910180
 URL:https://www.espn.com/nba/game/_/gameId/401910180
 TRANSP:TRANSPARENT
 END:VEVENT

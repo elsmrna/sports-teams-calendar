@@ -8,58 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873036@sports-teams-calendar
-DTSTART:20261103T011500Z
-DTEND:20261103T043000Z
-SUMMARY:Bears @ Seahawks (ESPN / ESPN app)
-LOCATION:Lumen Field\, Seattle\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
- nhttps://www.espn.com/nfl/game/_/gameId/401873036
-URL:https://www.espn.com/nfl/game/_/gameId/401873036
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873050@sports-teams-calendar
-DTSTART:20261109T012000Z
-DTEND:20261109T043500Z
-SUMMARY:Bears vs Buccaneers (NBC / Peacock)
-LOCATION:Soldier Field\, Chicago\, IL
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
- ttps://www.espn.com/nfl/game/_/gameId/401873050
-URL:https://www.espn.com/nfl/game/_/gameId/401873050
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873071@sports-teams-calendar
-DTSTART:20261122T180000Z
-DTEND:20261122T211500Z
-SUMMARY:Bears vs Saints (Fox / Fox One)
-LOCATION:Soldier Field\, Chicago\, IL
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
- Fox afternoon games are often regional. If yours is not on locally\, it is
-  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
- 73071
-URL:https://www.espn.com/nfl/game/_/gameId/401873071
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873081@sports-teams-calendar
-DTSTART:20261126T180000Z
-DTEND:20261126T211500Z
-SUMMARY:Bears @ Lions (CBS / Paramount+)
-LOCATION:Ford Field\, Detroit\, MI
-DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
- nd Fox afternoon games are often regional. If yours is not on locally\, it
-  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
- 01873081
-URL:https://www.espn.com/nfl/game/_/gameId/401873081
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nfl-401873100@sports-teams-calendar
 DTSTART:20261206T180000Z
 DTEND:20261206T211500Z

@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-racing-600057447@sports-teams-calendar
-DTSTART:20261101T200000Z
-DTEND:20261101T230000Z
-SUMMARY:Mexico City Grand Prix (Apple TV)
-LOCATION:Autodromo Hermanos Rodriguez\, Mexico City\, Mexico
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
- pn.com/f1/race/_/id/600057447
-URL:https://www.espn.com/f1/race/_/id/600057447
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-racing-600057448@sports-teams-calendar
-DTSTART:20261108T170000Z
-DTEND:20261108T200000Z
-SUMMARY:MSC Cruises São Paulo Grand Prix (Apple TV)
-LOCATION:Autodromo Jose Carlos Pace\, Sao Paulo\, Brazil
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
- pn.com/f1/race/_/id/600057448
-URL:https://www.espn.com/f1/race/_/id/600057448
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-racing-600057449@sports-teams-calendar
-DTSTART:20261122T040000Z
-DTEND:20261122T070000Z
-SUMMARY:Heineken Las Vegas Grand Prix (Apple TV)
-LOCATION:Las Vegas Street Circuit\, Nevada\, USA
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
- pn.com/f1/race/_/id/600057449
-URL:https://www.espn.com/f1/race/_/id/600057449
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-racing-600057450@sports-teams-calendar
-DTSTART:20261129T160000Z
-DTEND:20261129T190000Z
-SUMMARY:Qatar Airways Qatar Grand Prix (Apple TV)
-LOCATION:Lusail International Circuit\, Lusail\, Qatar
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
- pn.com/f1/race/_/id/600057450
-URL:https://www.espn.com/f1/race/_/id/600057450
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-racing-600057451@sports-teams-calendar
 DTSTART:20261206T130000Z
 DTEND:20261206T160000Z
@@ -424,6 +376,54 @@ LOCATION:Las Vegas Street Circuit\, Nevada\, USA
 DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
  pn.com/f1/race/_/id/600063521
 URL:https://www.espn.com/f1/race/_/id/600063521
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-racing-600063522-sprint@sports-teams-calendar
+DTSTART:20271204T140000Z
+DTEND:20271204T170000Z
+SUMMARY:Qatar Airways Qatar Grand Prix: Sprint (Apple TV)
+LOCATION:Lusail International Circuit\, Lusail\, Qatar
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
+ pn.com/f1/race/_/id/600063522
+URL:https://www.espn.com/f1/race/_/id/600063522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-racing-600063522@sports-teams-calendar
+DTSTART:20271205T160000Z
+DTEND:20271205T190000Z
+SUMMARY:Qatar Airways Qatar Grand Prix (Apple TV)
+LOCATION:Lusail International Circuit\, Lusail\, Qatar
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
+ pn.com/f1/race/_/id/600063522
+URL:https://www.espn.com/f1/race/_/id/600063522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-racing-600063523-sprint@sports-teams-calendar
+DTSTART:20271211T100000Z
+DTEND:20271211T130000Z
+SUMMARY:Etihad Airways Abu Dhabi Grand Prix: Sprint (Apple TV)
+LOCATION:Yas Marina Circuit\, Abu Dhabi\, United Arab Emirates
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
+ pn.com/f1/race/_/id/600063523
+URL:https://www.espn.com/f1/race/_/id/600063523
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-racing-600063523@sports-teams-calendar
+DTSTART:20271212T130000Z
+DTEND:20271212T160000Z
+SUMMARY:Etihad Airways Abu Dhabi Grand Prix (Apple TV)
+LOCATION:Yas Marina Circuit\, Abu Dhabi\, United Arab Emirates
+DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nFormula 1\nhttps://www.es
+ pn.com/f1/race/_/id/600063523
+URL:https://www.espn.com/f1/race/_/id/600063523
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

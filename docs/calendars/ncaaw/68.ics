@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401928217@sports-teams-calendar
-DTSTART:20261102T180000Z
-DTEND:20261102T201500Z
-SUMMARY:Boise St vs Bushnell
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
- 401928217/bushnell-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928217/
- bushnell-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926999@sports-teams-calendar
-DTSTART:20261107T013000Z
-DTEND:20261107T034500Z
-SUMMARY:Boise St vs Portland St (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926999
- /portland-st-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926999/
- portland-st-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921547@sports-teams-calendar
-DTSTART:20261111T013000Z
-DTEND:20261111T034500Z
-SUMMARY:Boise St vs CSU Northridge (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921547
- /csu-northridge-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921547/
- csu-northridge-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918933@sports-teams-calendar
-DTSTART:20261114T013000Z
-DTEND:20261114T034500Z
-SUMMARY:Boise St vs Utah (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918933
- /utah-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918933/
- utah-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927013@sports-teams-calendar
-DTSTART:20261115T200000Z
-DTEND:20261115T221500Z
-SUMMARY:Boise St vs Utah Tech (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927013
- /utah-tech-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927013/
- utah-tech-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920467@sports-teams-calendar
-DTSTART:20261122T210000Z
-DTEND:20261122T231500Z
-SUMMARY:Boise St vs UC Davis (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920467
- /uc-davis-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920467/
- uc-davis-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401915875@sports-teams-calendar
-DTSTART:20261127T150000Z
-DTEND:20261127T171500Z
-SUMMARY:Boise St vs Stetson (BallerTV)
-LOCATION:Ocean Center\, Daytona Beach\, FL
-DESCRIPTION:WHERE TO WATCH\nBoise St broadcast: BallerTV\n\nWomen’s colle
- ge basketball · Daytona Beach Classic\nhttps://www.espn.com/womens-colleg
- e-basketball/game/_/gameId/401915875/stetson-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915875/
- stetson-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401915880@sports-teams-calendar
-DTSTART:20261128T181500Z
-DTEND:20261128T203000Z
-SUMMARY:Boise St vs Missouri (BallerTV)
-LOCATION:Ocean Center\, Daytona Beach\, FL
-DESCRIPTION:WHERE TO WATCH\nBoise St broadcast: BallerTV\n\nWomen’s colle
- ge basketball · Daytona Beach Classic\nhttps://www.espn.com/womens-colleg
- e-basketball/game/_/gameId/401915880/missouri-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915880/
- missouri-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401917739@sports-teams-calendar
 DTSTART:20261205T020000Z
 DTEND:20261205T041500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917770/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401918770@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Boise St vs South Dakota (YouTube)
 LOCATION:ExtraMile Arena\, Boise\, ID
 DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game?gameId=401918770
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401918770
+ ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918770
+ /south-dakota-boise-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918770/
+ south-dakota-boise-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

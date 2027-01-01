@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T174955Z
-UID:espn-golf-401850978@sports-teams-calendar
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261102
-SUMMARY:VidantaWorld Mexico Open (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
- derboard?tournamentId=401850978
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401850978
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401850979@sports-teams-calendar
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261109
-SUMMARY:World Wide Technology Championship (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf/lea
- derboard?tournamentId=401850979
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401850979
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401850980@sports-teams-calendar
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261117
-SUMMARY:Austin Championship pres. by Compliance Solutions (ESPN+ / Golf Cha
- nnel)
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, Golf Channel\nEarly and late 
- rounds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/
- golf/leaderboard?tournamentId=401850980
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401850980
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401850981@sports-teams-calendar
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261124
-SUMMARY:The RSM Classic (ESPN+ / Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, Golf Channel\nEarly and late 
- rounds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/
- golf/leaderboard?tournamentId=401850981
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401850981
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
 UID:espn-golf-401850982@sports-teams-calendar
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
@@ -593,6 +544,18 @@ DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
  ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
  /leaderboard?tournamentId=401948599
 URL:https://www.espn.com/golf/leaderboard?tournamentId=401948599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-golf-401948820@sports-teams-calendar
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271206
+SUMMARY:Hero World Challenge
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\nEarly and late roun
+ ds are often on different channels.\n\nPGA Tour\nhttps://www.espn.com/golf
+ /leaderboard?tournamentId=401948820
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401948820
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

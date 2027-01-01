@@ -8,60 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873036@sports-teams-calendar
-DTSTART:20261103T011500Z
-DTEND:20261103T043000Z
-SUMMARY:Seahawks vs Bears (ESPN / ESPN app)
-LOCATION:Lumen Field\, Seattle\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
- nhttps://www.espn.com/nfl/game/_/gameId/401873036
-URL:https://www.espn.com/nfl/game/_/gameId/401873036
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873048@sports-teams-calendar
-DTSTART:20261108T212500Z
-DTEND:20261109T004000Z
-SUMMARY:Seahawks vs Cardinals (Fox / Fox One)
-LOCATION:Lumen Field\, Seattle\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
- Fox afternoon games are often regional. If yours is not on locally\, it is
-  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
- 73048
-URL:https://www.espn.com/nfl/game/_/gameId/401873048
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873062@sports-teams-calendar
-DTSTART:20261115T210500Z
-DTEND:20261116T002000Z
-SUMMARY:Seahawks @ Raiders (CBS / Paramount+)
-LOCATION:Allegiant Stadium\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\nCBS a
- nd Fox afternoon games are often regional. If yours is not on locally\, it
-  is on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4
- 01873062
-URL:https://www.espn.com/nfl/game/_/gameId/401873062
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873091@sports-teams-calendar
-DTSTART:20261129T212500Z
-DTEND:20261130T004000Z
-SUMMARY:Seahawks @ 49ers (Fox / Fox One)
-LOCATION:Levi's Stadium\, Santa Clara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
- Fox afternoon games are often regional. If yours is not on locally\, it is
-  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
- 73091
-URL:https://www.espn.com/nfl/game/_/gameId/401873091
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nfl-401873108@sports-teams-calendar
 DTSTART:20261208T011500Z
 DTEND:20261208T043000Z

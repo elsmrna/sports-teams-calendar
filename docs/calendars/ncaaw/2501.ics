@@ -8,132 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917683@sports-teams-calendar
-DTSTART:20261103T033000Z
-DTEND:20261103T054500Z
-SUMMARY:Portland vs Willamette (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917683/w
- illamette-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917683/
- willamette-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401916150@sports-teams-calendar
-DTSTART:20261106T020000Z
-DTEND:20261106T041500Z
-SUMMARY:Portland @ BYU (ESPN+)
-LOCATION:Marriott Center\, Provo\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916150/p
- ortland-byu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916150/
- portland-byu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917691@sports-teams-calendar
-DTSTART:20261108T210000Z
-DTEND:20261108T231500Z
-SUMMARY:Portland @ Montana St (ESPN+)
-LOCATION:Worthington Arena\, Bozeman\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917691/p
- ortland-montana-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917691/
- portland-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917699@sports-teams-calendar
-DTSTART:20261112T010000Z
-DTEND:20261112T031500Z
-SUMMARY:Portland vs Warner Pacific (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917699/w
- arner-pacific-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917699/
- warner-pacific-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917703@sports-teams-calendar
-DTSTART:20261115T010000Z
-DTEND:20261115T031500Z
-SUMMARY:Postponed: Portland vs Long Beach St
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917703/l
- ong-beach-st-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917703/
- long-beach-st-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917709@sports-teams-calendar
-DTSTART:20261119T020000Z
-DTEND:20261119T041500Z
-SUMMARY:Portland vs Portland St (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917709/p
- ortland-st-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917709/
- portland-st-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401915983@sports-teams-calendar
-DTSTART:20261122T220000Z
-DTEND:20261123T001500Z
-SUMMARY:Portland vs Stanford (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915983/s
- tanford-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915983/
- stanford-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917724@sports-teams-calendar
-DTSTART:20261125T220000Z
-DTEND:20261126T001500Z
-SUMMARY:Portland vs Santa Barbara (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917724/s
- anta-barbara-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917724/
- santa-barbara-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401935613@sports-teams-calendar
-DTSTART:20261128T230000Z
-DTEND:20261129T011500Z
-SUMMARY:Portland vs Long Beach St (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401935613/l
- ong-beach-st-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401935613/
- long-beach-st-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401917735@sports-teams-calendar
 DTSTART:20261203T020000Z
 DTEND:20261203T041500Z
@@ -217,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917766/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401917775@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Portland @ Pacific (ESPN+)
 LOCATION:Alex G. Spanos Center\, Stockton\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401917775
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401917775
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917775/p
+ ortland-pacific
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917775/
+ portland-pacific
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

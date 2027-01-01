@@ -8,262 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-winter-850487@sports-teams-calendar
-DTSTART:20261102T000000Z
-DTEND:20261102T030000Z
-SUMMARY:Mazatlan vs Nayarit (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850487
-URL:https://www.milb.com/gameday/850487
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850485@sports-teams-calendar
-DTSTART:20261104T033000Z
-DTEND:20261104T063000Z
-SUMMARY:Mazatlan @ Mexicali (MLB.TV)
-LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850485
-URL:https://www.milb.com/gameday/850485
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850471@sports-teams-calendar
-DTSTART:20261105T033000Z
-DTEND:20261105T063000Z
-SUMMARY:Mazatlan @ Mexicali (MLB.TV)
-LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850471
-URL:https://www.milb.com/gameday/850471
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850476@sports-teams-calendar
-DTSTART:20261106T033000Z
-DTEND:20261106T063000Z
-SUMMARY:Mazatlan @ Mexicali (MLB.TV)
-LOCATION:Estadio Nido de los Aguilas\, Mexicali\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850476
-URL:https://www.milb.com/gameday/850476
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850466@sports-teams-calendar
-DTSTART:20261107T220000Z
-DTEND:20261108T010000Z
-SUMMARY:Mazatlan @ Navojoa (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/8504
- 66
-URL:https://www.milb.com/gameday/850466
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850474@sports-teams-calendar
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261108
-SUMMARY:Mazatlan @ Navojoa (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nStart time not set yet\n\nW
- inter Baseball · Mexican Pacific League · Doubleheader\, game 2\nhttps:/
- /www.milb.com/gameday/850474
-URL:https://www.milb.com/gameday/850474
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850460@sports-teams-calendar
-DTSTART:20261109T000000Z
-DTEND:20261109T030000Z
-SUMMARY:Mazatlan @ Navojoa (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850460
-URL:https://www.milb.com/gameday/850460
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850454@sports-teams-calendar
-DTSTART:20261111T023000Z
-DTEND:20261111T053000Z
-SUMMARY:Mazatlan vs Los Mochis (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850454
-URL:https://www.milb.com/gameday/850454
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850440@sports-teams-calendar
-DTSTART:20261112T023000Z
-DTEND:20261112T053000Z
-SUMMARY:Mazatlan vs Los Mochis (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850440
-URL:https://www.milb.com/gameday/850440
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850451@sports-teams-calendar
-DTSTART:20261113T023000Z
-DTEND:20261113T053000Z
-SUMMARY:Mazatlan vs Los Mochis (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850451
-URL:https://www.milb.com/gameday/850451
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850430@sports-teams-calendar
-DTSTART:20261114T020500Z
-DTEND:20261114T050500Z
-SUMMARY:Mazatlan @ Culiacan (MLB.TV)
-LOCATION:Estadio Juan Ley Fong\, Culiacan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850430
-URL:https://www.milb.com/gameday/850430
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850438@sports-teams-calendar
-DTSTART:20261115T010500Z
-DTEND:20261115T040500Z
-SUMMARY:Mazatlan @ Culiacan (MLB.TV)
-LOCATION:Estadio Juan Ley Fong\, Culiacan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850438
-URL:https://www.milb.com/gameday/850438
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850433@sports-teams-calendar
-DTSTART:20261116T000500Z
-DTEND:20261116T030500Z
-SUMMARY:Mazatlan @ Culiacan (MLB.TV)
-LOCATION:Estadio Juan Ley Fong\, Culiacan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850433
-URL:https://www.milb.com/gameday/850433
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850418@sports-teams-calendar
-DTSTART:20261118T023000Z
-DTEND:20261118T053000Z
-SUMMARY:Mazatlan vs Jalisco (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850418
-URL:https://www.milb.com/gameday/850418
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850421@sports-teams-calendar
-DTSTART:20261119T023000Z
-DTEND:20261119T053000Z
-SUMMARY:Mazatlan vs Jalisco (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850421
-URL:https://www.milb.com/gameday/850421
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850417@sports-teams-calendar
-DTSTART:20261120T023000Z
-DTEND:20261120T053000Z
-SUMMARY:Mazatlan vs Jalisco (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850417
-URL:https://www.milb.com/gameday/850417
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850394@sports-teams-calendar
-DTSTART:20261125T023000Z
-DTEND:20261125T053000Z
-SUMMARY:Mazatlan vs Obregon (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850394
-URL:https://www.milb.com/gameday/850394
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850382@sports-teams-calendar
-DTSTART:20261126T023000Z
-DTEND:20261126T053000Z
-SUMMARY:Mazatlan vs Obregon (MLB.TV)
-LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850382
-URL:https://www.milb.com/gameday/850382
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850373@sports-teams-calendar
-DTSTART:20261129T000000Z
-DTEND:20261129T030000Z
-SUMMARY:Mazatlan @ Jalisco (MLB.TV)
-LOCATION:Estadio Panamericano de los Charros\, Jalisco\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League\nhttps://www.milb.com/gameday/850373
-URL:https://www.milb.com/gameday/850373
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850368@sports-teams-calendar
-DTSTART:20261129T200000Z
-DTEND:20261129T230000Z
-SUMMARY:Mazatlan @ Jalisco (MLB.TV)
-LOCATION:Estadio Panamericano de los Charros\, Jalisco\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
- Pacific League · Doubleheader\, game 1\nhttps://www.milb.com/gameday/8503
- 68
-URL:https://www.milb.com/gameday/850368
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-winter-850389@sports-teams-calendar
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Mazatlan @ Jalisco (MLB.TV)
-LOCATION:Estadio Panamericano de los Charros\, Jalisco\, MX
-DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nStart time not set yet\n\nW
- inter Baseball · Mexican Pacific League · Doubleheader\, game 2\nhttps:/
- /www.milb.com/gameday/850389
-URL:https://www.milb.com/gameday/850389
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-winter-850361@sports-teams-calendar
 DTSTART:20261202T023000Z
 DTEND:20261202T053000Z
@@ -600,6 +344,90 @@ LOCATION:Estadio de los Yaquis\, Cd. Obregon
 DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Mexican 
  Pacific League\nhttps://www.milb.com/gameday/850219
 URL:https://www.milb.com/gameday/850219
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-winter-850221@sports-teams-calendar
+DTSTART:20270103T010000Z
+DTEND:20270103T040000Z
+SUMMARY:Mazatlan @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Playoffs
+  · Mexican Pacific League\nhttps://www.milb.com/gameday/850221
+URL:https://www.milb.com/gameday/850221
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-winter-850222@sports-teams-calendar
+DTSTART:20270104T000000Z
+DTEND:20270104T030000Z
+SUMMARY:Mazatlan @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Playoffs
+  · Mexican Pacific League\nhttps://www.milb.com/gameday/850222
+URL:https://www.milb.com/gameday/850222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-winter-850220@sports-teams-calendar
+DTSTART:20270106T023000Z
+DTEND:20270106T053000Z
+SUMMARY:Mazatlan vs Hermosillo (MLB.TV)
+LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Playoffs
+  · Mexican Pacific League\nhttps://www.milb.com/gameday/850220
+URL:https://www.milb.com/gameday/850220
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-winter-850226@sports-teams-calendar
+DTSTART:20270107T023000Z
+DTEND:20270107T053000Z
+SUMMARY:Mazatlan vs Hermosillo (MLB.TV)
+LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Playoffs
+  · Mexican Pacific League\nhttps://www.milb.com/gameday/850226
+URL:https://www.milb.com/gameday/850226
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-winter-850210@sports-teams-calendar
+DTSTART:20270108T023000Z
+DTEND:20270108T053000Z
+SUMMARY:Mazatlan vs Hermosillo (MLB.TV)
+LOCATION:Estadio Teodoro Mariscal\, Mazatlan\, MX
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Playoffs
+  · Mexican Pacific League\nhttps://www.milb.com/gameday/850210
+URL:https://www.milb.com/gameday/850210
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-winter-850204@sports-teams-calendar
+DTSTART:20270110T010000Z
+DTEND:20270110T040000Z
+SUMMARY:Mazatlan @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Playoffs
+  · Mexican Pacific League\nhttps://www.milb.com/gameday/850204
+URL:https://www.milb.com/gameday/850204
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-winter-850207@sports-teams-calendar
+DTSTART:20270111T000000Z
+DTEND:20270111T030000Z
+SUMMARY:Mazatlan @ Hermosillo (MLB.TV)
+LOCATION:Estadio Fernando Valenzuela\, Hermosillo\, SO
+DESCRIPTION:WHERE TO WATCH\nNational: MLB.TV\n\nWinter Baseball · Playoffs
+  · Mexican Pacific League\nhttps://www.milb.com/gameday/850207
+URL:https://www.milb.com/gameday/850207
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

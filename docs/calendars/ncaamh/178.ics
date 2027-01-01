@@ -8,68 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904379@sports-teams-calendar
-DTSTART:20261107T000000Z
-DTEND:20261107T023000Z
-SUMMARY:RIT @ Bentley
-LOCATION:Bentley Arena\, Waltham\, MA
-DESCRIPTION:WHERE TO WATCH\nBentley broadcast: FloHockey\n\nMen’s college
-  hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904380@sports-teams-calendar
-DTSTART:20261107T230000Z
-DTEND:20261108T013000Z
-SUMMARY:RIT @ Bentley
-LOCATION:Bentley Arena\, Waltham\, MA
-DESCRIPTION:WHERE TO WATCH\nBentley broadcast: FloSports\n\nMen’s college
-  hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904413@sports-teams-calendar
-DTSTART:20261114T220500Z
-DTEND:20261115T003500Z
-SUMMARY:RIT vs Canisius (FloSports)
-LOCATION:Gene Polisseni Center\, Rochester\, NY
-DESCRIPTION:WHERE TO WATCH\nRIT broadcast: FloSports\n\nMen’s college hoc
- key\nhttps://www.espn.com/mens-college-hockey/scoreboard
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904483@sports-teams-calendar
-DTSTART:20261128T003000Z
-DTEND:20261128T030000Z
-SUMMARY:RIT vs Clarkson (ESPN+)
-LOCATION:Herb Brooks Arena\, Lake Placid\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey · Ad
- irondack Winter Invitational\nhttps://www.espn.com/mens-college-hockey/sco
- reboard
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904484@sports-teams-calendar
-DTSTART:20261128T210000Z
-DTEND:20261128T233000Z
-SUMMARY:RIT vs St. Lawrence (ESPN+)
-LOCATION:Herb Brooks Arena\, Lake Placid\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college hockey · Ad
- irondack Winter Invitational\nhttps://www.espn.com/mens-college-hockey/sco
- reboard
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaamh-401904485@sports-teams-calendar
 DTSTART:20261205T000000Z
 DTEND:20261205T023000Z

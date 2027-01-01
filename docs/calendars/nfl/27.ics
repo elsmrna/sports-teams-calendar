@@ -8,58 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873025@sports-teams-calendar
-DTSTART:20261101T180000Z
-DTEND:20261101T211500Z
-SUMMARY:Buccaneers vs Falcons (Fox / Fox One)
-LOCATION:Raymond James Stadium\, Tampa\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
- Fox afternoon games are often regional. If yours is not on locally\, it is
-  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
- 73025
-URL:https://www.espn.com/nfl/game/_/gameId/401873025
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873050@sports-teams-calendar
-DTSTART:20261109T012000Z
-DTEND:20261109T043500Z
-SUMMARY:Buccaneers @ Bears (NBC / Peacock)
-LOCATION:Soldier Field\, Chicago\, IL
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nNFL\nh
- ttps://www.espn.com/nfl/game/_/gameId/401873050
-URL:https://www.espn.com/nfl/game/_/gameId/401873050
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873072@sports-teams-calendar
-DTSTART:20261122T180000Z
-DTEND:20261122T211500Z
-SUMMARY:Buccaneers @ Lions (Fox / Fox One)
-LOCATION:Ford Field\, Detroit\, MI
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
- Fox afternoon games are often regional. If yours is not on locally\, it is
-  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
- 73072
-URL:https://www.espn.com/nfl/game/_/gameId/401873072
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873094@sports-teams-calendar
-DTSTART:20261201T011500Z
-DTEND:20261201T043000Z
-SUMMARY:Buccaneers vs Panthers (ESPN / ESPN app)
-LOCATION:Raymond James Stadium\, Tampa\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNFL\
- nhttps://www.espn.com/nfl/game/_/gameId/401873094
-URL:https://www.espn.com/nfl/game/_/gameId/401873094
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nfl-401873101@sports-teams-calendar
 DTSTART:20261206T180000Z
 DTEND:20261206T211500Z

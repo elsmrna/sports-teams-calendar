@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882823@sports-teams-calendar
-DTSTART:20261101T173000Z
-DTEND:20261101T193000Z
-SUMMARY:Elche vs Valencia (ESPN+ / ESPN Deportes)
-LOCATION:Estadio Martínez Valero\, Elche
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882823/valencia-elche
-URL:https://www.espn.com/soccer/match/_/gameId/401882823/valencia-elche
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882814@sports-teams-calendar
-DTSTART:20261108T130000Z
-DTEND:20261108T150000Z
-SUMMARY:Elche vs Betis (ESPN+)
-LOCATION:Estadio Martínez Valero\, Elche
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nLa Liga\nhttps://www.espn.co
- m/soccer/match/_/gameId/401882814/real-betis-elche
-URL:https://www.espn.com/soccer/match/_/gameId/401882814/real-betis-elche
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882802@sports-teams-calendar
-DTSTART:20261123T200000Z
-DTEND:20261123T220000Z
-SUMMARY:Elche @ Levante (ESPN+ / ESPN Deportes)
-LOCATION:Estadi Ciutat de València\, Manises
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882802/elche-levante
-URL:https://www.espn.com/soccer/match/_/gameId/401882802/elche-levante
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882793@sports-teams-calendar
-DTSTART:20261128T173000Z
-DTEND:20261128T193000Z
-SUMMARY:Elche vs Atlético (ESPN+ / ESPN Deportes)
-LOCATION:Estadio Martínez Valero\, Elche
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882793/atletico-madrid-elche
-URL:https://www.espn.com/soccer/match/_/gameId/401882793/atletico-madrid-el
- che
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401936408@sports-teams-calendar
 DTSTART:20261201T200000Z
 DTEND:20261201T220000Z

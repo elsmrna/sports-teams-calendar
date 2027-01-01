@@ -8,47 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401879241@sports-teams-calendar
-DTSTART:20261107T150000Z
-DTEND:20261107T170000Z
-SUMMARY:Fulham vs Newcastle (USA Network / Peacock)
-LOCATION:Craven Cottage\, London
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Peacock\n\nPremier Leag
- ue\nhttps://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-
- fulham
-URL:https://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-f
- ulham
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879233@sports-teams-calendar
-DTSTART:20261121T123000Z
-DTEND:20261121T143000Z
-SUMMARY:Fulham @ Man City (USA Network / Universo)
-LOCATION:Etihad Stadium\, Manchester
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879233/fulham-mancheste
- r-city
-URL:https://www.espn.com/soccer/match/_/gameId/401879233/fulham-manchester-
- city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879228@sports-teams-calendar
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:Fulham vs Bournemouth (Peacock)
-LOCATION:Craven Cottage\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879228/afc-bournemouth-fulham
-URL:https://www.espn.com/soccer/match/_/gameId/401879228/afc-bournemouth-fu
- lham
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401878749@sports-teams-calendar
 DTSTART:20261203T200000Z
 DTEND:20261203T220000Z

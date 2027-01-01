@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926986@sports-teams-calendar
-DTSTART:20261104T020000Z
-DTEND:20261104T041500Z
-SUMMARY:Montana vs MT Western (ESPN+)
-LOCATION:Dahlberg Arena\, Missoula\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926986/m
- t-western-montana
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926986/
- mt-western-montana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401916151@sports-teams-calendar
-DTSTART:20261107T210000Z
-DTEND:20261107T231500Z
-SUMMARY:Montana @ BYU (ESPN+)
-LOCATION:Marriott Center\, Provo\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916151/m
- ontana-byu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916151/
- montana-byu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906982@sports-teams-calendar
-DTSTART:20261110T170000Z
-DTEND:20261110T191500Z
-SUMMARY:Montana @ Kansas St (ESPN+)
-LOCATION:Bramlage Coliseum\, Manhattan\, KS
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401906982/m
- ontana-kansas-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906982/
- montana-kansas-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923481@sports-teams-calendar
-DTSTART:20261114T020000Z
-DTEND:20261114T041500Z
-SUMMARY:Montana vs Houston
-LOCATION:Dahlberg Arena\, Missoula\, MT
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
- 401923481/houston-montana
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923481/
- houston-montana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926987@sports-teams-calendar
-DTSTART:20261119T020000Z
-DTEND:20261119T041500Z
-SUMMARY:Montana @ Gonzaga (YouTube)
-LOCATION:McCarthey Athletic Center\, Spokane\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926987
- /montana-gonzaga
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926987/
- montana-gonzaga
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926988@sports-teams-calendar
-DTSTART:20261122T210000Z
-DTEND:20261122T231500Z
-SUMMARY:Montana vs MT St Northern (ESPN+)
-LOCATION:Dahlberg Arena\, Missoula\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926988/m
- t-st-northern-montana
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926988/
- mt-st-northern-montana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926989@sports-teams-calendar
-DTSTART:20261125T020000Z
-DTEND:20261125T041500Z
-SUMMARY:Montana vs Carroll (MT) (ESPN+)
-LOCATION:Dahlberg Arena\, Missoula\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926989/c
- arroll-mt-montana
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926989/
- carroll-mt-montana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917730@sports-teams-calendar
-DTSTART:20261129T210000Z
-DTEND:20261129T231500Z
-SUMMARY:Montana @ Seattle U (ESPN+)
-LOCATION:Redhawk Center\, Seattle\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917730/m
- ontana-seattle-u
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917730/
- montana-seattle-u
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401914332@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -175,15 +63,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918768/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401914341@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Montana @ N Colorado (ESPN+)
 LOCATION:Bank of Colorado Arena\, Greeley\, CO
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401914341
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401914341
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401914341/m
+ ontana-n-colorado
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401914341/
+ montana-n-colorado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

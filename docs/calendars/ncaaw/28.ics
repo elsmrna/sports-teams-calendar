@@ -8,90 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927836@sports-teams-calendar
-DTSTART:20261102T190000Z
-DTEND:20261102T211500Z
-SUMMARY:UC San Diego @ Washington (B1G+)
-LOCATION:Alaska Airlines Arena\, Seattle\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
- nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927836/uc
- -san-diego-washington
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927836/
- uc-san-diego-washington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917689@sports-teams-calendar
-DTSTART:20261107T230000Z
-DTEND:20261108T011500Z
-SUMMARY:UC San Diego vs San Diego
-LOCATION:Pechanga Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Bill Walton Classic\nhttps://www.espn.com/womens-college-ba
- sketball/game/_/gameId/401917689/san-diego-uc-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917689/
- san-diego-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927000@sports-teams-calendar
-DTSTART:20261112T190000Z
-DTEND:20261112T211500Z
-SUMMARY:UC San Diego vs Portland St (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927000/p
- ortland-st-uc-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927000/
- portland-st-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917706@sports-teams-calendar
-DTSTART:20261115T210000Z
-DTEND:20261115T231500Z
-SUMMARY:UC San Diego vs San Francisco (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917706/s
- an-francisco-uc-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917706/
- san-francisco-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927847@sports-teams-calendar
-DTSTART:20261125T020000Z
-DTEND:20261125T041500Z
-SUMMARY:UC San Diego vs Whittier (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927847/w
- hittier-uc-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927847/
- whittier-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927848@sports-teams-calendar
-DTSTART:20261128T180000Z
-DTEND:20261128T201500Z
-SUMMARY:UC San Diego @ N Arizona (ESPN+)
-LOCATION:Rolle Activity Center\, Flagstaff\, AZ
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927848/u
- c-san-diego-n-arizona
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927848/
- uc-san-diego-n-arizona
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401921581@sports-teams-calendar
 DTSTART:20261204T010000Z
 DTEND:20261204T031500Z
@@ -175,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929633/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401921528@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:UC San Diego vs Fullerton (ESPN+)
 LOCATION:LionTree Arena\, San Diego\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401921528
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401921528
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921528/f
+ ullerton-uc-san-diego
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921528/
+ fullerton-uc-san-diego
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

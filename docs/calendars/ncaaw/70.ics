@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926957@sports-teams-calendar
-DTSTART:20261102T190000Z
-DTEND:20261102T211500Z
-SUMMARY:Idaho vs Saint Martin's (ESPN+)
-LOCATION:ICCU Arena\, Moscow\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926957/s
- aint-martins-idaho
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926957/
- saint-martins-idaho
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926958@sports-teams-calendar
-DTSTART:20261107T020000Z
-DTEND:20261107T041500Z
-SUMMARY:Idaho @ Gonzaga (YouTube)
-LOCATION:McCarthey Athletic Center\, Spokane\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926958
- /idaho-gonzaga
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926958/
- idaho-gonzaga
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401903555@sports-teams-calendar
-DTSTART:20261109T190000Z
-DTEND:20261109T211500Z
-SUMMARY:Idaho @ Washington St
-LOCATION:Beasley Coliseum\, Pullman\, WA
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
- 401903555/idaho-washington-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401903555/
- idaho-washington-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926959@sports-teams-calendar
-DTSTART:20261115T220000Z
-DTEND:20261116T001500Z
-SUMMARY:Idaho vs Walla Walla (ESPN+)
-LOCATION:ICCU Arena\, Moscow\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926959/w
- alla-walla-idaho
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926959/
- walla-walla-idaho
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920269@sports-teams-calendar
-DTSTART:20261121T020000Z
-DTEND:20261121T041500Z
-SUMMARY:Idaho @ Nevada (MW+)
-LOCATION:Lawlor Events Center\, Reno\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401920269/ida
- ho-nevada
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920269/
- idaho-nevada
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921580@sports-teams-calendar
-DTSTART:20261127T200000Z
-DTEND:20261127T221500Z
-SUMMARY:Idaho @ CA Baptist (ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · CBU Classic\nhttps://www.espn.com/womens-college-basketball/game/_/gam
- eId/401921580/idaho-ca-baptist
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921580/
- idaho-ca-baptist
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921549@sports-teams-calendar
-DTSTART:20261128T223000Z
-DTEND:20261129T004500Z
-SUMMARY:Idaho vs CSU Northridge (ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · CBU Classic\nhttps://www.espn.com/womens-college-basketball/game/_/gam
- eId/401921549/idaho-csu-northridge
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921549/
- idaho-csu-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401914330@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -189,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917765/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401914340@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Idaho @ Utah Tech (ESPN+)
 LOCATION:Burns Arena\, St. George\, UT
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401914340
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401914340
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401914340/i
+ daho-utah-tech
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401914340/
+ idaho-utah-tech
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

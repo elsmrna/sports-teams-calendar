@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401928371@sports-teams-calendar
-DTSTART:20261104T020000Z
-DTEND:20261104T041500Z
-SUMMARY:Santa Barbara vs UC Santa Cruz (ESPN+)
-LOCATION:The Thunderdome\, Santa Barbara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928371/u
- c-santa-cruz-santa-barbara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928371/
- uc-santa-cruz-santa-barbara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923188@sports-teams-calendar
-DTSTART:20261106T010000Z
-DTEND:20261106T031500Z
-SUMMARY:Santa Barbara @ Pepperdine (ESPN+)
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923188/s
- anta-barbara-pepperdine
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923188/
- santa-barbara-pepperdine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917692@sports-teams-calendar
-DTSTART:20261110T020000Z
-DTEND:20261110T041500Z
-SUMMARY:Santa Barbara vs Seattle U (ESPN+)
-LOCATION:The Thunderdome\, Santa Barbara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917692/s
- eattle-u-santa-barbara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917692/
- seattle-u-santa-barbara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906066@sports-teams-calendar
-DTSTART:20261114T200000Z
-DTEND:20261114T221500Z
-SUMMARY:Santa Barbara vs California (ESPN+)
-LOCATION:The Thunderdome\, Santa Barbara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401906066/c
- alifornia-santa-barbara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906066/
- california-santa-barbara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401928373@sports-teams-calendar
-DTSTART:20261118T020000Z
-DTEND:20261118T041500Z
-SUMMARY:Santa Barbara vs Cal Lutheran (ESPN+)
-LOCATION:The Thunderdome\, Santa Barbara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401928373/c
- al-lutheran-santa-barbara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928373/
- cal-lutheran-santa-barbara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927014@sports-teams-calendar
-DTSTART:20261121T020000Z
-DTEND:20261121T041500Z
-SUMMARY:Santa Barbara vs Utah Tech (ESPN+)
-LOCATION:The Thunderdome\, Santa Barbara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927014/u
- tah-tech-santa-barbara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927014/
- utah-tech-santa-barbara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917724@sports-teams-calendar
-DTSTART:20261125T220000Z
-DTEND:20261126T001500Z
-SUMMARY:Santa Barbara @ Portland (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917724/s
- anta-barbara-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917724/
- santa-barbara-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927002@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T221500Z
-SUMMARY:Santa Barbara @ Portland St (ESPN+)
-LOCATION:Viking Pavilion\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927002/s
- anta-barbara-portland-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927002/
- santa-barbara-portland-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401921497@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -175,15 +63,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928090/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401921585@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Santa Barbara vs CA Baptist (ESPN+)
 LOCATION:The Thunderdome\, Santa Barbara\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401921585
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401921585
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921585/c
+ a-baptist-santa-barbara
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921585/
+ ca-baptist-santa-barbara
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

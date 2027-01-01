@@ -8,45 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ufc-600061268@sports-teams-calendar
-DTSTART:20261107T220000Z
-DTEND:20261108T040000Z
-SUMMARY:UFC Fight Night: Cortes Acosta vs. Walker (Paramount+)
-LOCATION:Meta APEX\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\nThe main card starts abou
- t 3 hours after the first fights.\n\nUFC\nhttps://www.espn.com/mma/fightce
- nter/_/id/600061268/league/ufc
-URL:https://www.espn.com/mma/fightcenter/_/id/600061268/league/ufc
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ufc-600061400@sports-teams-calendar
-DTSTART:20261114T220000Z
-DTEND:20261115T040000Z
-SUMMARY:UFC 334: Gane vs. Hokit (Paramount+)
-LOCATION:Madison Square Garden\, New York\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\nThe main card starts abou
- t 4 hours after the first fights.\n\nUFC\nhttps://www.espn.com/mma/fightce
- nter/_/id/600061400/league/ufc
-URL:https://www.espn.com/mma/fightcenter/_/id/600061400/league/ufc
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ufc-600061665@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T210000Z
-SUMMARY:UFC Fight Night: Procházka vs. Stirling (Paramount+)
-LOCATION:ABHA Arena\, Doha\, Qatar
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\nThe main card starts abou
- t 3 hours after the first fights.\n\nUFC\nhttps://www.espn.com/mma/fightce
- nter/_/id/600061665/league/ufc
-URL:https://www.espn.com/mma/fightcenter/_/id/600061665/league/ufc
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ufc-600062700@sports-teams-calendar
 DTSTART:20261205T150000Z
 DTEND:20261205T210000Z

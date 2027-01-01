@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909759@sports-teams-calendar
-DTSTART:20261103T020000Z
-DTEND:20261103T041500Z
-SUMMARY:Abilene Chrstn @ Colorado (ESPN+)
-LOCATION:CU Events Center\, Boulder\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401909759/abile
- ne-chrstn-colorado
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909759/ab
- ilene-chrstn-colorado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917962@sports-teams-calendar
-DTSTART:20261107T190000Z
-DTEND:20261107T211500Z
-SUMMARY:Abilene Chrstn vs Lamar (ESPN+)
-LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917962/lamar
- -abilene-chrstn
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917962/la
- mar-abilene-chrstn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917963@sports-teams-calendar
-DTSTART:20261112T010000Z
-DTEND:20261112T031500Z
-SUMMARY:Abilene Chrstn vs SF Austin (ESPN+)
-LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917963/sf-au
- stin-abilene-chrstn
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917963/sf
- -austin-abilene-chrstn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917964@sports-teams-calendar
-DTSTART:20261117T010000Z
-DTEND:20261117T031500Z
-SUMMARY:Abilene Chrstn @ Missouri St (ESPN+)
-LOCATION:Great Southern Bank Arena\, Springfield\, MO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917964/abile
- ne-chrstn-missouri-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917964/ab
- ilene-chrstn-missouri-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917965@sports-teams-calendar
-DTSTART:20261119T020000Z
-DTEND:20261119T041500Z
-SUMMARY:Abilene Chrstn vs McMurry (ESPN+)
-LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917965/mcmur
- ry-abilene-chrstn
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917965/mc
- murry-abilene-chrstn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917966@sports-teams-calendar
-DTSTART:20261122T010000Z
-DTEND:20261122T031500Z
-SUMMARY:Abilene Chrstn vs SW Adventist (ESPN+)
-LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917966/sw-ad
- ventist-abilene-chrstn
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917966/sw
- -adventist-abilene-chrstn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917967@sports-teams-calendar
-DTSTART:20261125T190000Z
-DTEND:20261125T211500Z
-SUMMARY:Abilene Chrstn @ S Dakota St
-LOCATION:First Bank & Trust Arena\, Brookings\, SD
-DESCRIPTION:WHERE TO WATCH\nS Dakota St broadcast: Summit League Network\, 
- Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens
- -college-basketball/game/_/gameId/401917967/abilene-chrstn-s-dakota-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917967/ab
- ilene-chrstn-s-dakota-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917968@sports-teams-calendar
-DTSTART:20261129T010000Z
-DTEND:20261129T031500Z
-SUMMARY:Abilene Chrstn vs Dallas (ESPN+)
-LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917968/dalla
- s-abilene-chrstn
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917968/da
- llas-abilene-chrstn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917969@sports-teams-calendar
 DTSTART:20261202T010000Z
 DTEND:20261202T031500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917974/ab
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917975@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Abilene Chrstn vs North Florida (ESPN+)
 LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917975
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917975
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/north
+ -florida-abilene-chrstn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/no
+ rth-florida-abilene-chrstn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

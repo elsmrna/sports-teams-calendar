@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920024@sports-teams-calendar
-DTSTART:20261103T013000Z
-DTEND:20261103T034500Z
-SUMMARY:Denver @ Air Force (MW+)
-LOCATION:Clune Arena\, Colorado Springs\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401920024/den
- ver-air-force
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920024/
- denver-air-force
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923193@sports-teams-calendar
-DTSTART:20261105T010000Z
-DTEND:20261105T031500Z
-SUMMARY:Denver vs Lindenwood (ESPN+)
-LOCATION:Hamilton Gymnasium\, Denver\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923193/l
- indenwood-denver
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923193/
- lindenwood-denver
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923194@sports-teams-calendar
-DTSTART:20261107T230000Z
-DTEND:20261108T011500Z
-SUMMARY:Denver @ Weber St (ESPN+)
-LOCATION:Dee Events Center\, Ogden\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923194/d
- enver-weber-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923194/
- denver-weber-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923327@sports-teams-calendar
-DTSTART:20261111T010000Z
-DTEND:20261111T031500Z
-SUMMARY:Denver vs Colorado St (ESPN+)
-LOCATION:Hamilton Gymnasium\, Denver\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923327/c
- olorado-st-denver
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923327/
- colorado-st-denver
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401912967@sports-teams-calendar
-DTSTART:20261114T000000Z
-DTEND:20261114T021500Z
-SUMMARY:Denver @ LSU (SEC Network+ / ESPN app)
-LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401912967/denver-lsu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912967/
- denver-lsu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923328@sports-teams-calendar
-DTSTART:20261117T000000Z
-DTEND:20261117T021500Z
-SUMMARY:Denver vs Regis U (ESPN+)
-LOCATION:Hamilton Gymnasium\, Denver\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923328/r
- egis-u-denver
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923328/
- regis-u-denver
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923329@sports-teams-calendar
-DTSTART:20261125T010000Z
-DTEND:20261125T031500Z
-SUMMARY:Denver vs N Colorado (ESPN+)
-LOCATION:Hamilton Gymnasium\, Denver\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923329/n
- -colorado-denver
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923329/
- n-colorado-denver
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923330@sports-teams-calendar
-DTSTART:20261201T010000Z
-DTEND:20261201T031500Z
-SUMMARY:Denver vs CO Christian (ESPN+)
-LOCATION:Hamilton Gymnasium\, Denver\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923330/c
- o-christian-denver
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923330/
- co-christian-denver
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401923331@sports-teams-calendar
 DTSTART:20261204T010000Z
 DTEND:20261204T031500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920505/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401917774@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Denver vs Santa Clara (ESPN+)
 LOCATION:Hamilton Gymnasium\, Denver\, CO
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401917774
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401917774
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917774/s
+ anta-clara-denver
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917774/
+ santa-clara-denver
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

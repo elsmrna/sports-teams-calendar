@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-mls-761920@sports-teams-calendar
-DTSTART:20261101T213000Z
-DTEND:20261101T233000Z
-SUMMARY:Nashville vs Red Bull NY (Apple TV)
-LOCATION:GEODIS Park\, Nashville\, Tennessee
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761920
-URL:https://www.espn.com/soccer/match/_/gameId/761920
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-761937@sports-teams-calendar
-DTSTART:20261107T210000Z
-DTEND:20261107T230000Z
-SUMMARY:Nashville @ Cincinnati (Apple TV)
-LOCATION:TQL Stadium\, Cincinnati\, Ohio
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761937
-URL:https://www.espn.com/soccer/match/_/gameId/761937
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933731@sports-teams-calendar
-DTSTART:20261122T210000Z
-DTEND:20261122T230000Z
-SUMMARY:Nashville vs Cincinnati (FS1 / Fox One)
-LOCATION:GEODIS Park\, Nashville\, Tennessee
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
- e\n\nMLS · Playoffs · CIN leads series 1-0\nhttps://www.espn.com/soccer/
- match/_/gameId/401933731
-URL:https://www.espn.com/soccer/match/_/gameId/401933731
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933722@sports-teams-calendar
-DTSTART:20261128T233000Z
-DTEND:20261129T013000Z
-SUMMARY:Nashville @ Cincinnati (Apple TV)
-LOCATION:TQL Stadium\, Cincinnati\, Ohio
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · CIN wi
- n series 2-0\nhttps://www.espn.com/soccer/match/_/gameId/401933722
-URL:https://www.espn.com/soccer/match/_/gameId/401933722
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-mls-401950262@sports-teams-calendar
 DTSTART:20270217T000000Z
 DTEND:20270217T020000Z

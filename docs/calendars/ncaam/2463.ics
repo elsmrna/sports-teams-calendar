@@ -8,90 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401919028@sports-teams-calendar
-DTSTART:20261105T003000Z
-DTEND:20261105T024500Z
-SUMMARY:CSU Northridge @ Wichita St (ESPN+)
-LOCATION:Charles Koch Arena\, Wichita\, KS
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401919028/csu-n
- orthridge-wichita-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919028/cs
- u-northridge-wichita-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909797@sports-teams-calendar
-DTSTART:20261107T020000Z
-DTEND:20261107T041500Z
-SUMMARY:CSU Northridge @ Kansas St (ESPN+)
-LOCATION:Bramlage Coliseum\, Manhattan\, KS
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401909797/csu-n
- orthridge-kansas-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909797/cs
- u-northridge-kansas-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920296@sports-teams-calendar
-DTSTART:20261113T030000Z
-DTEND:20261113T051500Z
-SUMMARY:CSU Northridge vs Grace (CA) (ESPN+)
-LOCATION:Premier America Credit Union Arena\, Northridge\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920296/grace
- -ca-csu-northridge
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920296/gr
- ace-ca-csu-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920297@sports-teams-calendar
-DTSTART:20261118T000000Z
-DTEND:20261118T021500Z
-SUMMARY:CSU Northridge @ Troy (ESPN+)
-LOCATION:Trojan Arena\, Troy\, AL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920297/csu-n
- orthridge-troy
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920297/cs
- u-northridge-troy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920298@sports-teams-calendar
-DTSTART:20261120T230000Z
-DTEND:20261121T011500Z
-SUMMARY:CSU Northridge vs Delaware (ESPN+)
-LOCATION:Premier America Credit Union Arena\, Northridge\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920298/delaw
- are-csu-northridge
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920298/de
- laware-csu-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920299@sports-teams-calendar
-DTSTART:20261125T230000Z
-DTEND:20261126T011500Z
-SUMMARY:CSU Northridge @ Weber St (ESPN+)
-LOCATION:Dee Events Center\, Ogden\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920299/csu-n
- orthridge-weber-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920299/cs
- u-northridge-weber-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917379@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T051500Z
@@ -175,15 +91,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920303/n-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917391@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:CSU Northridge @ Sacramento St (ESPN+)
 LOCATION:Hornet Pavilion\, Sacramento\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917391
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917391
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917391/csu-n
+ orthridge-sacramento-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917391/cs
+ u-northridge-sacramento-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -8,59 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876902@sports-teams-calendar
-DTSTART:20261109T021000Z
-DTEND:20261109T041000Z
-SUMMARY:Guadalajara @ León
-LOCATION:Estadio León\, León de los Aldamas
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876902/guadalajara-leon
-URL:https://www.espn.com/soccer/match/_/gameId/401876902/guadalajara-leon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877047@sports-teams-calendar
-DTSTART:20261122T230700Z
-DTEND:20261123T010700Z
-SUMMARY:Guadalajara vs Cruz Azul
-LOCATION:Estadio Akron\, Guadalajara
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalajara
-URL:https://www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalaj
- ara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401931982@sports-teams-calendar
-DTSTART:20261127T010000Z
-DTEND:20261127T030000Z
-SUMMARY:Guadalajara @ Pachuca
-LOCATION:Estadio Hidalgo\, Pachuca
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
- g\nhttps://www.espn.com/soccer/match/_/gameId/401931982/guadalajara-pachuc
- a
-URL:https://www.espn.com/soccer/match/_/gameId/401931982/guadalajara-pachuc
- a
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401931983@sports-teams-calendar
-DTSTART:20261130T010700Z
-DTEND:20261130T030700Z
-SUMMARY:Guadalajara vs Pachuca
-LOCATION:Estadio Akron\, Guadalajara
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
- g - Guadalajara win 5-3 on aggregate\nhttps://www.espn.com/soccer/match/_/
- gameId/401931983/pachuca-guadalajara
-URL:https://www.espn.com/soccer/match/_/gameId/401931983/pachuca-guadalajar
- a
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401931999@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T050000Z

@@ -8,132 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401929383@sports-teams-calendar
-DTSTART:20261103T000000Z
-DTEND:20261103T021500Z
-SUMMARY:E Kentucky vs KCU (ESPN+)
-LOCATION:Baptist Health Arena\, Richmond\, KY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401929383/kcu-e
- -kentucky
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929383/kc
- u-e-kentucky
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401929385@sports-teams-calendar
-DTSTART:20261107T000000Z
-DTEND:20261107T021500Z
-SUMMARY:E Kentucky vs Midway (ESPN+)
-LOCATION:Baptist Health Arena\, Richmond\, KY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401929385/midwa
- y-e-kentucky
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929385/mi
- dway-e-kentucky
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920306@sports-teams-calendar
-DTSTART:20261111T000000Z
-DTEND:20261111T021500Z
-SUMMARY:E Kentucky @ Georgia Tech (ACC Network Extra / ESPN app)
-LOCATION:McCamish Pavilion\, Atlanta\, GA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
- ketball/game/_/gameId/401920306/e-kentucky-georgia-tech
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920306/e-
- kentucky-georgia-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401929386@sports-teams-calendar
-DTSTART:20261114T000000Z
-DTEND:20261114T021500Z
-SUMMARY:E Kentucky vs Kentucky St (ESPN+)
-LOCATION:Baptist Health Arena\, Richmond\, KY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401929386/kentu
- cky-st-e-kentucky
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929386/ke
- ntucky-st-e-kentucky
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928841@sports-teams-calendar
-DTSTART:20261117T000000Z
-DTEND:20261117T021500Z
-SUMMARY:E Kentucky @ Kent State (ESPN+)
-LOCATION:M.A.C. Center\, Kent\, OH
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401928841/e-ken
- tucky-kent-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928841/e-
- kentucky-kent-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921107@sports-teams-calendar
-DTSTART:20261121T000000Z
-DTEND:20261121T021500Z
-SUMMARY:E Kentucky vs Bellarmine (ESPN+)
-LOCATION:Baptist Health Arena\, Richmond\, KY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401921107/bella
- rmine-e-kentucky
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921107/be
- llarmine-e-kentucky
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401929387@sports-teams-calendar
-DTSTART:20261122T210000Z
-DTEND:20261122T231500Z
-SUMMARY:E Kentucky vs Alice Lloyd (ESPN+)
-LOCATION:Baptist Health Arena\, Richmond\, KY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401929387/alice
- -lloyd-e-kentucky
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929387/al
- ice-lloyd-e-kentucky
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911029@sports-teams-calendar
-DTSTART:20261125T180000Z
-DTEND:20261125T201500Z
-SUMMARY:E Kentucky @ Miami OH (ESPN+)
-LOCATION:Millett Hall\, Oxford\, OH
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401911029/e-ken
- tucky-miami-oh
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911029/e-
- kentucky-miami-oh
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926218@sports-teams-calendar
-DTSTART:20261128T210000Z
-DTEND:20261128T231500Z
-SUMMARY:E Kentucky vs Tennessee Tech (ESPN+)
-LOCATION:Baptist Health Arena\, Richmond\, KY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926218/tenne
- ssee-tech-e-kentucky
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926218/te
- nnessee-tech-e-kentucky
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401926735@sports-teams-calendar
 DTSTART:20261203T000000Z
 DTEND:20261203T021500Z
@@ -204,15 +78,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911343/e-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401922259@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:E Kentucky @ West Florida (ESPN+)
 LOCATION:UWF Field House\, Pensacola\, FL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401922259
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401922259
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401922259/e-ken
+ tucky-west-florida
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922259/e-
+ kentucky-west-florida
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

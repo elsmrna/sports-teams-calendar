@@ -8,61 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856849@sports-teams-calendar
-DTSTART:20261107T170000Z
-DTEND:20261107T203000Z
-SUMMARY:BYU @ Utah (ABC / ESPN app)
-LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
- ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856849
- /byu-utah
-URL:https://www.espn.com/college-football/game/_/gameId/401856849/byu-utah
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856858@sports-teams-calendar
-DTSTART:20261115T000000Z
-DTEND:20261115T033000Z
-SUMMARY:BYU vs Baylor (Fox / Fox One)
-LOCATION:LaVell Edwards Stadium\, Provo\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
- e football\nhttps://www.espn.com/college-football/game/_/gameId/401856858/
- baylor-byu
-URL:https://www.espn.com/college-football/game/_/gameId/401856858/baylor-by
- u
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856866@sports-teams-calendar
-DTSTART:20261121T170000Z
-DTEND:20261121T203000Z
-SUMMARY:BYU @ Kansas (ABC / ESPN app)
-LOCATION:David Booth Kansas Memorial Stadium\, Lawrence\, KS
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
- ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856866
- /byu-kansas
-URL:https://www.espn.com/college-football/game/_/gameId/401856866/byu-kansa
- s
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856876@sports-teams-calendar
-DTSTART:20261128T203000Z
-DTEND:20261129T000000Z
-SUMMARY:BYU vs Cincinnati (Fox / Fox One)
-LOCATION:LaVell Edwards Stadium\, Provo\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\n\nColleg
- e football\nhttps://www.espn.com/college-football/game/_/gameId/401856876/
- cincinnati-byu
-URL:https://www.espn.com/college-football/game/_/gameId/401856876/cincinnat
- i-byu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaf-401874295@sports-teams-calendar
 DTSTART:20261219T010000Z
 DTEND:20261219T043000Z

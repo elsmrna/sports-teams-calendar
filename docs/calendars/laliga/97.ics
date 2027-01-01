@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882824@sports-teams-calendar
-DTSTART:20261102T200000Z
-DTEND:20261102T220000Z
-SUMMARY:Osasuna @ Deportivo (ESPN+ / ESPN Deportes)
-LOCATION:Riazor\, La Coruña
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882824/osasuna-deportivo
-URL:https://www.espn.com/soccer/match/_/gameId/401882824/osasuna-deportivo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882811@sports-teams-calendar
-DTSTART:20261107T173000Z
-DTEND:20261107T193000Z
-SUMMARY:Osasuna vs Athletic (ESPN+ / ESPN Deportes)
-LOCATION:El Sadar\, Pamplona
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882811/athletic-club-osasuna
-URL:https://www.espn.com/soccer/match/_/gameId/401882811/athletic-club-osas
- una
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882801@sports-teams-calendar
-DTSTART:20261122T173000Z
-DTEND:20261122T193000Z
-SUMMARY:Osasuna vs Málaga (ESPN+ / ESPN Deportes)
-LOCATION:El Sadar\, Pamplona
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882801/malaga-osasuna
-URL:https://www.espn.com/soccer/match/_/gameId/401882801/malaga-osasuna
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882787@sports-teams-calendar
-DTSTART:20261129T130000Z
-DTEND:20261129T150000Z
-SUMMARY:Osasuna @ Valencia (ESPN+ / ESPN Deportes)
-LOCATION:Mestalla Stadium\, Manises
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882787/osasuna-valencia
-URL:https://www.espn.com/soccer/match/_/gameId/401882787/osasuna-valencia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401936418@sports-teams-calendar
 DTSTART:20261203T200000Z
 DTEND:20261203T220000Z

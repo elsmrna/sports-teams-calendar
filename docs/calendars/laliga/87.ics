@@ -8,60 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882819@sports-teams-calendar
-DTSTART:20261101T151500Z
-DTEND:20261101T171500Z
-SUMMARY:Racing vs Real Madrid (ESPN+ / ESPN Deportes)
-LOCATION:El Sardineros\, Santander
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882819/real-madrid-racing-santa
- nder
-URL:https://www.espn.com/soccer/match/_/gameId/401882819/real-madrid-racing
- -santander
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882812@sports-teams-calendar
-DTSTART:20261107T130000Z
-DTEND:20261107T150000Z
-SUMMARY:Racing @ Málaga (ESPN+ / ESPN Deportes)
-LOCATION:La Rosaleda\, Malaga
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882812/racing-santander-malaga
-URL:https://www.espn.com/soccer/match/_/gameId/401882812/racing-santander-m
- alaga
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882800@sports-teams-calendar
-DTSTART:20261122T151500Z
-DTEND:20261122T171500Z
-SUMMARY:Racing vs Real Sociedad (ESPN+ / ESPN Deportes)
-LOCATION:El Sardineros\, Santander
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882800/real-sociedad-racing-san
- tander
-URL:https://www.espn.com/soccer/match/_/gameId/401882800/real-sociedad-raci
- ng-santander
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882791@sports-teams-calendar
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Racing @ Levante (ESPN+ / ESPN Deportes)
-LOCATION:Estadi Ciutat de València\, Manises
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882791/racing-santander-levante
-URL:https://www.espn.com/soccer/match/_/gameId/401882791/racing-santander-l
- evante
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401936401@sports-teams-calendar
 DTSTART:20261201T180000Z
 DTEND:20261201T200000Z

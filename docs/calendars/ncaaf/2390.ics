@@ -8,62 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401858291@sports-teams-calendar
-DTSTART:20261108T003000Z
-DTEND:20261108T040000Z
-SUMMARY:Miami @ Notre Dame (NBC / Peacock)
-LOCATION:Notre Dame Stadium\, Notre Dame\, IN
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\nStreaming app: Peacock\n\nColleg
- e football\nhttps://www.espn.com/college-football/game/_/gameId/401858291/
- miami-notre-dame
-URL:https://www.espn.com/college-football/game/_/gameId/401858291/miami-not
- re-dame
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401858296@sports-teams-calendar
-DTSTART:20261114T170000Z
-DTEND:20261114T203000Z
-SUMMARY:Miami vs Duke (ABC / ESPN app)
-LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
- ge football\nhttps://www.espn.com/college-football/game/_/gameId/401858296
- /duke-miami
-URL:https://www.espn.com/college-football/game/_/gameId/401858296/duke-miam
- i
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401858302@sports-teams-calendar
-DTSTART:20261122T000000Z
-DTEND:20261122T033000Z
-SUMMARY:Miami vs Virginia Tech (ESPN / ESPN app)
-LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\, Disney+\nStreaming app: ESPN a
- pp\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameI
- d/401858302/virginia-tech-miami
-URL:https://www.espn.com/college-football/game/_/gameId/401858302/virginia-
- tech-miami
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401858311@sports-teams-calendar
-DTSTART:20261128T170000Z
-DTEND:20261128T203000Z
-SUMMARY:Miami vs Boston College (ESPN / ESPN app)
-LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nColl
- ege football\nhttps://www.espn.com/college-football/game/_/gameId/40185831
- 1/boston-college-miami
-URL:https://www.espn.com/college-football/game/_/gameId/401858311/boston-co
- llege-miami
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaf-401858318@sports-teams-calendar
 DTSTART:20261205T170000Z
 DTEND:20261205T203000Z

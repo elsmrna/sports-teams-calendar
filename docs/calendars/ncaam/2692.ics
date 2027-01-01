@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925947@sports-teams-calendar
-DTSTART:20261103T023000Z
-DTEND:20261103T044500Z
-SUMMARY:Weber St @ Oregon St
-LOCATION:Gill Coliseum\, Corvallis\, OR
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
- asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
- 25947/weber-st-oregon-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925947/we
- ber-st-oregon-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920435@sports-teams-calendar
-DTSTART:20261108T020000Z
-DTEND:20261108T041500Z
-SUMMARY:Weber St vs Utah Valley (ESPN+)
-LOCATION:Dee Events Center\, Ogden\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920435/utah-
- valley-weber-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920435/ut
- ah-valley-weber-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921699@sports-teams-calendar
-DTSTART:20261111T020000Z
-DTEND:20261111T041500Z
-SUMMARY:Weber St @ Utah (ESPN+)
-LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401921699/weber
- -st-utah
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921699/we
- ber-st-utah
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925948@sports-teams-calendar
-DTSTART:20261114T230000Z
-DTEND:20261115T011500Z
-SUMMARY:Weber St vs Lincoln (CA) (ESPN+)
-LOCATION:Dee Events Center\, Ogden\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401925948/linco
- ln-ca-weber-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925948/li
- ncoln-ca-weber-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925949@sports-teams-calendar
-DTSTART:20261119T020000Z
-DTEND:20261119T041500Z
-SUMMARY:Weber St @ Utah State (YouTube)
-LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
- \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401925949/web
- er-st-utah-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925949/we
- ber-st-utah-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925950@sports-teams-calendar
-DTSTART:20261125T000000Z
-DTEND:20261125T021500Z
-SUMMARY:Weber St vs Tarleton St (ESPN+)
-LOCATION:Dee Events Center\, Ogden\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401925950/tarle
- ton-st-weber-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925950/ta
- rleton-st-weber-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920299@sports-teams-calendar
-DTSTART:20261125T230000Z
-DTEND:20261126T011500Z
-SUMMARY:Weber St vs CSU Northridge (ESPN+)
-LOCATION:Dee Events Center\, Ogden\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920299/csu-n
- orthridge-weber-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920299/cs
- u-northridge-weber-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920160@sports-teams-calendar
-DTSTART:20261128T220000Z
-DTEND:20261129T001500Z
-SUMMARY:Weber St @ Fullerton (ESPN+)
-LOCATION:Titan Gym\, Fullerton\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920160/weber
- -st-fullerton
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920160/we
- ber-st-fullerton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401913420@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -189,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925952/we
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401913430@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Weber St vs N Arizona (ESPN+)
 LOCATION:Dee Events Center\, Ogden\, UT
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401913430
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401913430
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913430/n-ari
+ zona-weber-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913430/n-
+ arizona-weber-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -8,90 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920122@sports-teams-calendar
-DTSTART:20261103T033000Z
-DTEND:20261103T054500Z
-SUMMARY:Cal Poly vs Cal State SM (ESPN+)
-LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920122/cal-s
- tate-sm-cal-poly
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920122/ca
- l-state-sm-cal-poly
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909739@sports-teams-calendar
-DTSTART:20261106T033000Z
-DTEND:20261106T054500Z
-SUMMARY:Cal Poly @ Arizona (truTV)
-LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
-DESCRIPTION:WHERE TO WATCH\nNational: truTV\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401909739/cal-p
- oly-arizona
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909739/ca
- l-poly-arizona
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911346@sports-teams-calendar
-DTSTART:20261112T020000Z
-DTEND:20261112T041500Z
-SUMMARY:Cal Poly @ Grand Canyon (MW+)
-LOCATION:Global Credit Union Arena\, Phoenix\, AZ
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
- tps://www.espn.com/mens-college-basketball/game/_/gameId/401911346/cal-pol
- y-grand-canyon
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911346/ca
- l-poly-grand-canyon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920123@sports-teams-calendar
-DTSTART:20261114T020000Z
-DTEND:20261114T041500Z
-SUMMARY:Cal Poly @ Idaho (ESPN+)
-LOCATION:ICCU Arena\, Moscow\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920123/cal-p
- oly-idaho
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920123/ca
- l-poly-idaho
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920124@sports-teams-calendar
-DTSTART:20261115T230000Z
-DTEND:20261116T011500Z
-SUMMARY:Cal Poly @ Montana St (ESPN+)
-LOCATION:Worthington Arena\, Bozeman\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920124/cal-p
- oly-montana-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920124/ca
- l-poly-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920125@sports-teams-calendar
-DTSTART:20261122T000000Z
-DTEND:20261122T021500Z
-SUMMARY:Cal Poly vs N Arizona (ESPN+)
-LOCATION:Mott Athletics Center\, San Luis Obispo\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920125/n-ari
- zona-cal-poly
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920125/n-
- arizona-cal-poly
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917379@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T051500Z
@@ -161,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920127/ca
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917386@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Cal Poly @ UC Riverside (ESPN+)
 LOCATION:SRC Arena\, Riverside\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917386
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917386
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917386/cal-p
+ oly-uc-riverside
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917386/ca
+ l-poly-uc-riverside
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

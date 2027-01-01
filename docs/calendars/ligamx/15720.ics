@@ -8,33 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876910@sports-teams-calendar
-DTSTART:20261107T010000Z
-DTEND:20261107T030000Z
-SUMMARY:Atl. San Luis vs Juárez
-LOCATION:Estadio Libertad Financiera\, San Luis Potosi
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876910/fc-juarez-atletico-de-san-lui
- s
-URL:https://www.espn.com/soccer/match/_/gameId/401876910/fc-juarez-atletico
- -de-san-luis
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877054@sports-teams-calendar
-DTSTART:20261121T010000Z
-DTEND:20261121T030000Z
-SUMMARY:Atl. San Luis @ Puebla
-LOCATION:Estadio Cuauhtémoc\, Puebla
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877054/atletico-de-san-luis-puebla
-URL:https://www.espn.com/soccer/match/_/gameId/401877054/atletico-de-san-lu
- is-puebla
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401944068@sports-teams-calendar
 DTSTART:20270109T230000Z
 DTEND:20270110T010000Z

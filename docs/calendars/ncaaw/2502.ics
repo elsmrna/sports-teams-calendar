@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923187@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:Portland St vs Pepperdine (ESPN+)
-LOCATION:Viking Pavilion\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923187/p
- epperdine-portland-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923187/
- pepperdine-portland-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926999@sports-teams-calendar
-DTSTART:20261107T013000Z
-DTEND:20261107T034500Z
-SUMMARY:Portland St @ Boise St (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926999
- /portland-st-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926999/
- portland-st-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917695@sports-teams-calendar
-DTSTART:20261111T020000Z
-DTEND:20261111T041500Z
-SUMMARY:Portland St @ San Diego (ESPN+)
-LOCATION:Jenny Craig Pavilion\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917695/p
- ortland-st-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917695/
- portland-st-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927000@sports-teams-calendar
-DTSTART:20261112T190000Z
-DTEND:20261112T211500Z
-SUMMARY:Portland St @ UC San Diego (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927000/p
- ortland-st-uc-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927000/
- portland-st-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927001@sports-teams-calendar
-DTSTART:20261115T210000Z
-DTEND:20261115T231500Z
-SUMMARY:Portland St @ San José St (MW+)
-LOCATION:Provident Credit Union Event Center\, San Jose\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401927001/por
- tland-st-san-jose-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927001/
- portland-st-san-jose-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917709@sports-teams-calendar
-DTSTART:20261119T020000Z
-DTEND:20261119T041500Z
-SUMMARY:Portland St @ Portland (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917709/p
- ortland-st-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917709/
- portland-st-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921523@sports-teams-calendar
-DTSTART:20261125T030000Z
-DTEND:20261125T051500Z
-SUMMARY:Portland St vs Fullerton (ESPN+)
-LOCATION:Viking Pavilion\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921523/f
- ullerton-portland-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921523/
- fullerton-portland-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927002@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T221500Z
-SUMMARY:Portland St vs Santa Barbara (ESPN+)
-LOCATION:Viking Pavilion\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927002/s
- anta-barbara-portland-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927002/
- santa-barbara-portland-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401914329@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927005/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401914362@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Portland St vs Montana St (ESPN+)
 LOCATION:Viking Pavilion\, Portland\, OR
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401914362
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401914362
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401914362/m
+ ontana-st-portland-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401914362/
+ montana-st-portland-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

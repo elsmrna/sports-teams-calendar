@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928787@sports-teams-calendar
-DTSTART:20261104T013000Z
-DTEND:20261104T034500Z
-SUMMARY:New Mexico St vs Western NM (ESPN+)
-LOCATION:Pan American Center\, Las Cruces\, NM
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401928787/weste
- rn-nm-new-mexico-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928787/we
- stern-nm-new-mexico-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928788@sports-teams-calendar
-DTSTART:20261107T220000Z
-DTEND:20261108T001500Z
-SUMMARY:New Mexico St @ Gonzaga
-LOCATION:McCarthey Athletic Center\, Spokane\, WA
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
- asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
- 28788/new-mexico-st-gonzaga
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928788/ne
- w-mexico-st-gonzaga
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911533@sports-teams-calendar
-DTSTART:20261113T020000Z
-DTEND:20261113T041500Z
-SUMMARY:New Mexico St @ UTEP (MW+)
-LOCATION:Don Haskins Center\, El Paso\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
- tps://www.espn.com/mens-college-basketball/game/_/gameId/401911533/new-mex
- ico-st-utep
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911533/ne
- w-mexico-st-utep
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928789@sports-teams-calendar
-DTSTART:20261115T210000Z
-DTEND:20261115T231500Z
-SUMMARY:New Mexico St vs San Diego St (The CW)
-LOCATION:Frontwave Arena\, Oceanside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball 
- · Compete 4 Cause Classic\nhttps://www.espn.com/mens-college-basketball/g
- ame/_/gameId/401928789/new-mexico-st-san-diego-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928789/ne
- w-mexico-st-san-diego-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911534@sports-teams-calendar
-DTSTART:20261120T020000Z
-DTEND:20261120T041500Z
-SUMMARY:New Mexico St vs UTEP (ESPN+)
-LOCATION:Pan American Center\, Las Cruces\, NM
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401911534/utep-
- new-mexico-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911534/ut
- ep-new-mexico-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928790@sports-teams-calendar
-DTSTART:20261122T193000Z
-DTEND:20261122T214500Z
-SUMMARY:New Mexico St vs Robert Morris
-LOCATION:The Reef\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
- asketball · Jacksonville Classic\nhttps://www.espn.com/mens-college-baske
- tball/game/_/gameId/401928790/robert-morris-new-mexico-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928790/ro
- bert-morris-new-mexico-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928791@sports-teams-calendar
-DTSTART:20261124T160000Z
-DTEND:20261124T181500Z
-SUMMARY:New Mexico St vs Ohio
-LOCATION:The Reef\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
- asketball · Jacksonville Classic\nhttps://www.espn.com/mens-college-baske
- tball/game/_/gameId/401928791/ohio-new-mexico-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928791/oh
- io-new-mexico-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926229@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T221500Z
-SUMMARY:New Mexico St vs Denver (ESPN+)
-LOCATION:Pan American Center\, Las Cruces\, NM
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926229/denve
- r-new-mexico-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926229/de
- nver-new-mexico-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401924899@sports-teams-calendar
 DTSTART:20261205T191500Z
 DTEND:20261205T213000Z
@@ -189,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401942284/ne
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401905603@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:New Mexico St vs FIU (ESPN+)
 LOCATION:Pan American Center\, Las Cruces\, NM
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401905603
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401905603
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905603/fiu-n
+ ew-mexico-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905603/fi
+ u-new-mexico-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

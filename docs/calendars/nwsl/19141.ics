@@ -8,42 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401854034@sports-teams-calendar
-DTSTART:20261101T220000Z
-DTEND:20261102T000000Z
-SUMMARY:Utah @ Gotham (ESPN / ESPN app)
-LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNWSL
- \nhttps://www.espn.com/soccer/match/_/gameId/401854034
-URL:https://www.espn.com/soccer/match/_/gameId/401854034
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401932959@sports-teams-calendar
-DTSTART:20261107T030000Z
-DTEND:20261107T050000Z
-SUMMARY:Utah @ San Diego (Prime Video)
-LOCATION:Snapdragon Stadium\, San Diego\, California
-DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNWSL · Playoffs\nhttp
- s://www.espn.com/soccer/match/_/gameId/401932959
-URL:https://www.espn.com/soccer/match/_/gameId/401932959
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401933734@sports-teams-calendar
-DTSTART:20261114T170000Z
-DTEND:20261114T190000Z
-SUMMARY:Utah @ Washington (CBS / Paramount+)
-LOCATION:Audi Field\, Washington\, District of Columbia
-DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL · Playoffs\
- nhttps://www.espn.com/soccer/match/_/gameId/401933734
-URL:https://www.espn.com/soccer/match/_/gameId/401933734
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nwsl-401943840@sports-teams-calendar
 DTSTART:20270213T190000Z
 DTEND:20270213T210000Z

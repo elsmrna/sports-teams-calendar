@@ -8,46 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902869@sports-teams-calendar
-DTSTART:20261107T124500Z
-DTEND:20261107T144500Z
-SUMMARY:Everton @ Chelsea (Paramount+)
-LOCATION:Stamford Bridge\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902869/everton-chelsea
-URL:https://www.espn.com/soccer/match/_/gameId/401902869/everton-chelsea
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902861@sports-teams-calendar
-DTSTART:20261114T150000Z
-DTEND:20261114T170000Z
-SUMMARY:Everton @ Spurs (Paramount+)
-LOCATION:Gaughan Group Stadium\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902861/everton-tottenham-ho
- tspur
-URL:https://www.espn.com/soccer/match/_/gameId/401902861/everton-tottenham-
- hotspur
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902855@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Everton vs Brighton (Paramount+)
-LOCATION:Goodison Park\, Liverpool
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902855/brighton-hove-albion
- -everton
-URL:https://www.espn.com/soccer/match/_/gameId/401902855/brighton-hove-albi
- on-everton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-wsl-401902851@sports-teams-calendar
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z

@@ -8,72 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-championship-401880184@sports-teams-calendar
-DTSTART:20261103T200000Z
-DTEND:20261103T220000Z
-SUMMARY:Millwall @ Birmingham (Paramount+)
-LOCATION:St. Andrew's Stadium\, Birmingham
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
- ://www.espn.com/soccer/match/_/gameId/401880184/millwall-birmingham-city
-URL:https://www.espn.com/soccer/match/_/gameId/401880184/millwall-birmingha
- m-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-championship-401880162@sports-teams-calendar
-DTSTART:20261107T150000Z
-DTEND:20261107T170000Z
-SUMMARY:Millwall @ West Brom (Paramount+)
-LOCATION:The Hawthorns\, West Bromwich
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
- ://www.espn.com/soccer/match/_/gameId/401880162/millwall-west-bromwich-alb
- ion
-URL:https://www.espn.com/soccer/match/_/gameId/401880162/millwall-west-brom
- wich-albion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-championship-401880156@sports-teams-calendar
-DTSTART:20261121T123000Z
-DTEND:20261121T143000Z
-SUMMARY:Millwall vs QPR (Paramount+)
-LOCATION:The Den\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
- ://www.espn.com/soccer/match/_/gameId/401880156/queens-park-rangers-millwa
- ll
-URL:https://www.espn.com/soccer/match/_/gameId/401880156/queens-park-ranger
- s-millwall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-championship-401880138@sports-teams-calendar
-DTSTART:20261125T200000Z
-DTEND:20261125T220000Z
-SUMMARY:Millwall @ Stoke (Paramount+)
-LOCATION:bet365 Stadium\, Stoke-on-Trent
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
- ://www.espn.com/soccer/match/_/gameId/401880138/millwall-stoke-city
-URL:https://www.espn.com/soccer/match/_/gameId/401880138/millwall-stoke-cit
- y
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-championship-401880132@sports-teams-calendar
-DTSTART:20261128T150000Z
-DTEND:20261128T170000Z
-SUMMARY:Millwall vs Burnley (Paramount+)
-LOCATION:The Den\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
- ://www.espn.com/soccer/match/_/gameId/401880132/burnley-millwall
-URL:https://www.espn.com/soccer/match/_/gameId/401880132/burnley-millwall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-championship-401880114@sports-teams-calendar
 DTSTART:20261205T123000Z
 DTEND:20261205T143000Z
@@ -154,17 +88,15 @@ URL:https://www.espn.com/soccer/match/_/gameId/401879672/portsmouth-millwal
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T125815Z
+DTSTAMP:20270101T134858Z
 UID:espn-championship-401879660@sports-teams-calendar
 DTSTART:20270101T123000Z
 DTEND:20270101T143000Z
 SUMMARY:Millwall vs Wolves (Paramount+)
 LOCATION:The Den\, London
 DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nEFL Championship\nhttps
- ://www.espn.com/soccer/match/_/gameId/401879660/wolverhampton-wanderers-mi
- llwall
-URL:https://www.espn.com/soccer/match/_/gameId/401879660/wolverhampton-wand
- erers-millwall
+ ://www.espn.com/soccer/match/_/gameId/401879660
+URL:https://www.espn.com/soccer/match/_/gameId/401879660
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

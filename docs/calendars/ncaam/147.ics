@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925878@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:Montana St @ Colorado St
-LOCATION:Moby Arena\, Fort Collins\, CO
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
- asketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
- 25878/montana-st-colorado-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925878/mo
- ntana-st-colorado-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401924264@sports-teams-calendar
-DTSTART:20261107T200000Z
-DTEND:20261107T221500Z
-SUMMARY:Montana St vs Long Beach St (ESPN+)
-LOCATION:Worthington Arena\, Bozeman\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401924264/long-
- beach-st-montana-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924264/lo
- ng-beach-st-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921741@sports-teams-calendar
-DTSTART:20261113T020000Z
-DTEND:20261113T041500Z
-SUMMARY:Montana St @ BYU (ESPN+)
-LOCATION:Marriott Center\, Provo\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401921741/monta
- na-st-byu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921741/mo
- ntana-st-byu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920124@sports-teams-calendar
-DTSTART:20261115T230000Z
-DTEND:20261116T011500Z
-SUMMARY:Montana St vs Cal Poly (ESPN+)
-LOCATION:Worthington Arena\, Bozeman\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920124/cal-p
- oly-montana-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920124/ca
- l-poly-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925879@sports-teams-calendar
-DTSTART:20261118T040000Z
-DTEND:20261118T061500Z
-SUMMARY:Montana St @ Gonzaga (CBS Sports Network)
-LOCATION:McCarthey Athletic Center\, Spokane\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nMen’s college
-  basketball\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/40
- 1925879/montana-st-gonzaga
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925879/mo
- ntana-st-gonzaga
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920413@sports-teams-calendar
-DTSTART:20261120T000000Z
-DTEND:20261120T021500Z
-SUMMARY:Montana St @ High Point (ESPN+)
-LOCATION:Qubein Center\, High Point\, NC
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920413/monta
- na-st-high-point
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920413/mo
- ntana-st-high-point
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925880@sports-teams-calendar
-DTSTART:20261126T020000Z
-DTEND:20261126T041500Z
-SUMMARY:Montana St vs NW Indian (ESPN+)
-LOCATION:Worthington Arena\, Bozeman\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401925880/nw-in
- dian-montana-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925880/nw
- -indian-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925881@sports-teams-calendar
-DTSTART:20261201T010000Z
-DTEND:20261201T031500Z
-SUMMARY:Montana St @ South Dakota
-LOCATION:Sanford Coyote Sports Center\, Vermillion\, SD
-DESCRIPTION:WHERE TO WATCH\nSouth Dakota broadcast: Summit League Network\,
-  Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/men
- s-college-basketball/game/_/gameId/401925881/montana-st-south-dakota
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925881/mo
- ntana-st-south-dakota
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401913424@sports-teams-calendar
 DTSTART:20261206T010000Z
 DTEND:20261206T031500Z
@@ -189,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925885/no
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401913429@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Montana St vs Portland St (ESPN+)
 LOCATION:Worthington Arena\, Bozeman\, MT
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401913429
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401913429
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913429/portl
+ and-st-montana-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913429/po
+ rtland-st-montana-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

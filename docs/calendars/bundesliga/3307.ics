@@ -8,46 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884737@sports-teams-calendar
-DTSTART:20261107T143000Z
-DTEND:20261107T163000Z
-SUMMARY:Paderborn vs Frankfurt (Fandango)
-LOCATION:Home Deluxe Arena\, Paderborn
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884737/eintracht-frankfurt-sc-paderborn-0
- 7
-URL:https://www.espn.com/soccer/match/_/gameId/401884737/eintracht-frankfur
- t-sc-paderborn-07
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884735@sports-teams-calendar
-DTSTART:20261121T143000Z
-DTEND:20261121T163000Z
-SUMMARY:Paderborn @ Leverkusen (Fandango)
-LOCATION:BayArena\, Leverkusen
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884735/sc-paderborn-07-bayer-leverkusen
-URL:https://www.espn.com/soccer/match/_/gameId/401884735/sc-paderborn-07-ba
- yer-leverkusen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884719@sports-teams-calendar
-DTSTART:20261128T143000Z
-DTEND:20261128T163000Z
-SUMMARY:Paderborn vs Schalke (Fandango)
-LOCATION:Home Deluxe Arena\, Paderborn
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884719/schalke-04-sc-paderborn-07
-URL:https://www.espn.com/soccer/match/_/gameId/401884719/schalke-04-sc-pade
- rborn-07
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884718@sports-teams-calendar
 DTSTART:20261204T193000Z
 DTEND:20261204T213000Z

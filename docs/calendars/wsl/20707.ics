@@ -8,61 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902878@sports-teams-calendar
-DTSTART:20261101T120000Z
-DTEND:20261101T140000Z
-SUMMARY:Aston Villa @ Arsenal (Paramount+)
-LOCATION:Emirates Stadium\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902878/aston-villa-arsenal
-URL:https://www.espn.com/soccer/match/_/gameId/401902878/aston-villa-arsena
- l
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902870@sports-teams-calendar
-DTSTART:20261108T120000Z
-DTEND:20261108T140000Z
-SUMMARY:Aston Villa vs Man Utd (Paramount+)
-LOCATION:Villa Park\, Birmingham
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902870/manchester-united-as
- ton-villa
-URL:https://www.espn.com/soccer/match/_/gameId/401902870/manchester-united-
- aston-villa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902859@sports-teams-calendar
-DTSTART:20261115T140000Z
-DTEND:20261115T160000Z
-SUMMARY:Aston Villa vs Birmingham (Paramount+)
-LOCATION:Villa Park\, Birmingham
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902859/birmingham-city-asto
- n-villa
-URL:https://www.espn.com/soccer/match/_/gameId/401902859/birmingham-city-as
- ton-villa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902856@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Aston Villa @ Charlton (Paramount+)
-LOCATION:The Valley\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902856/aston-villa-charlton
- -athletic
-URL:https://www.espn.com/soccer/match/_/gameId/401902856/aston-villa-charlt
- on-athletic
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-wsl-401902845@sports-teams-calendar
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z

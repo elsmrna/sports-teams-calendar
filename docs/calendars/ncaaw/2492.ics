@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923187@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:Pepperdine @ Portland St (ESPN+)
-LOCATION:Viking Pavilion\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923187/p
- epperdine-portland-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923187/
- pepperdine-portland-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923188@sports-teams-calendar
-DTSTART:20261106T010000Z
-DTEND:20261106T031500Z
-SUMMARY:Pepperdine vs Santa Barbara (ESPN+)
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923188/s
- anta-barbara-pepperdine
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923188/
- santa-barbara-pepperdine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923189@sports-teams-calendar
-DTSTART:20261111T020000Z
-DTEND:20261111T041500Z
-SUMMARY:Pepperdine vs Cal State DH (ESPN+)
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923189/c
- al-state-dh-pepperdine
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923189/
- cal-state-dh-pepperdine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401915325@sports-teams-calendar
-DTSTART:20261114T020000Z
-DTEND:20261114T041500Z
-SUMMARY:Pepperdine vs Princeton (ESPN+)
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915325/p
- rinceton-pepperdine
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915325/
- princeton-pepperdine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920268@sports-teams-calendar
-DTSTART:20261117T190000Z
-DTEND:20261117T211500Z
-SUMMARY:Pepperdine @ Nevada (MW+)
-LOCATION:Lawlor Events Center\, Reno\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401920268/pep
- perdine-nevada
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920268/
- pepperdine-nevada
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913834@sports-teams-calendar
-DTSTART:20261123T010000Z
-DTEND:20261123T031500Z
-SUMMARY:Pepperdine @ Rice (ESPN+)
-LOCATION:Tudor Fieldhouse\, Houston\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913834/p
- epperdine-rice
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913834/
- pepperdine-rice
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923190@sports-teams-calendar
-DTSTART:20261124T200000Z
-DTEND:20261124T221500Z
-SUMMARY:Pepperdine @ Sam Houston (ESPN+)
-LOCATION:Bernard G. Johnson Coliseum\, Huntsville\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923190/p
- epperdine-sam-houston
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923190/
- pepperdine-sam-houston
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401923191@sports-teams-calendar
 DTSTART:20261203T030000Z
 DTEND:20261203T051500Z
@@ -189,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923192/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401917776@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Pepperdine vs San Francisco (ESPN+)
 LOCATION:The Mountain at Mullin Park\, Malibu\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401917776
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401917776
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917776/s
+ an-francisco-pepperdine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917776/
+ san-francisco-pepperdine
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

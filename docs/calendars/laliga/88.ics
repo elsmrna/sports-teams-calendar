@@ -8,43 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882813@sports-teams-calendar
-DTSTART:20261107T151500Z
-DTEND:20261107T171500Z
-SUMMARY:Espanyol vs Deportivo (ESPN+ / ESPN Deportes)
-LOCATION:RCDE Stadium\, Barcelona
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882813/deportivo-espanyol
-URL:https://www.espn.com/soccer/match/_/gameId/401882813/deportivo-espanyol
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882805@sports-teams-calendar
-DTSTART:20261120T200000Z
-DTEND:20261120T220000Z
-SUMMARY:Espanyol @ Athletic (ESPN+ / ESPN Deportes)
-LOCATION:San Mamés\, Bilbao
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882805/espanyol-athletic-club
-URL:https://www.espn.com/soccer/match/_/gameId/401882805/espanyol-athletic-
- club
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882792@sports-teams-calendar
-DTSTART:20261130T200000Z
-DTEND:20261130T220000Z
-SUMMARY:Espanyol vs Getafe (ESPN+ / ESPN Deportes)
-LOCATION:RCDE Stadium\, Barcelona
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol
-URL:https://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401882786@sports-teams-calendar
 DTSTART:20261204T200000Z
 DTEND:20261204T220000Z

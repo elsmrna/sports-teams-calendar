@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876415@sports-teams-calendar
-DTSTART:20261101T161500Z
-DTEND:20261101T181500Z
-SUMMARY:Paris FC vs Monaco (beIN Sports)
-LOCATION:Stade Jean Bouin\, Paris
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876415/as-monaco-paris-fc
-URL:https://www.espn.com/soccer/match/_/gameId/401876415/as-monaco-paris-fc
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876411@sports-teams-calendar
-DTSTART:20261107T180000Z
-DTEND:20261107T200000Z
-SUMMARY:Paris FC @ Auxerre (beIN Sports)
-LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876411/paris-fc-aj-auxerre
-URL:https://www.espn.com/soccer/match/_/gameId/401876411/paris-fc-aj-auxerr
- e
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876397@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Paris FC vs Angers (beIN Sports)
-LOCATION:Stade Jean Bouin\, Paris
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876397/angers-paris-fc
-URL:https://www.espn.com/soccer/match/_/gameId/401876397/angers-paris-fc
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876392@sports-teams-calendar
-DTSTART:20261127T194500Z
-DTEND:20261127T214500Z
-SUMMARY:Paris FC @ Brest (beIN Sports)
-LOCATION:Stade Francis-Le Blé\, Brest
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876392/paris-fc-brest
-URL:https://www.espn.com/soccer/match/_/gameId/401876392/paris-fc-brest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligue1-401876381@sports-teams-calendar
 DTSTART:20261205T194500Z
 DTEND:20261205T214500Z

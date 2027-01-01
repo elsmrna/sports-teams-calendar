@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882824@sports-teams-calendar
-DTSTART:20261102T200000Z
-DTEND:20261102T220000Z
-SUMMARY:Deportivo vs Osasuna (ESPN+ / ESPN Deportes)
-LOCATION:Riazor\, La Coruña
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882824/osasuna-deportivo
-URL:https://www.espn.com/soccer/match/_/gameId/401882824/osasuna-deportivo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882813@sports-teams-calendar
-DTSTART:20261107T151500Z
-DTEND:20261107T171500Z
-SUMMARY:Deportivo @ Espanyol (ESPN+ / ESPN Deportes)
-LOCATION:RCDE Stadium\, Barcelona
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882813/deportivo-espanyol
-URL:https://www.espn.com/soccer/match/_/gameId/401882813/deportivo-espanyol
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882806@sports-teams-calendar
-DTSTART:20261121T130000Z
-DTEND:20261121T150000Z
-SUMMARY:Deportivo @ Alavés (ESPN+ / ESPN Deportes)
-LOCATION:Mendizorrotza\, Vitoria-Gasteiz
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882806/deportivo-alaves
-URL:https://www.espn.com/soccer/match/_/gameId/401882806/deportivo-alaves
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882794@sports-teams-calendar
-DTSTART:20261129T151500Z
-DTEND:20261129T171500Z
-SUMMARY:Deportivo vs Barcelona (ESPN+ / ESPN Deportes)
-LOCATION:Riazor\, La Coruña
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882794/barcelona-deportivo
-URL:https://www.espn.com/soccer/match/_/gameId/401882794/barcelona-deportiv
- o
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401936415@sports-teams-calendar
 DTSTART:20261202T180000Z
 DTEND:20261202T200000Z

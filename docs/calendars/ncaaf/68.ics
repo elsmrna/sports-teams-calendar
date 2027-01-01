@@ -8,62 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401860911@sports-teams-calendar
-DTSTART:20261107T230000Z
-DTEND:20261108T023000Z
-SUMMARY:Boise St @ Colorado St (USA Network)
-LOCATION:Canvas Stadium\, Fort Collins\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
- s://www.espn.com/college-football/game/_/gameId/401860911/boise-st-colorad
- o-st
-URL:https://www.espn.com/college-football/game/_/gameId/401860911/boise-st-
- colorado-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401860914@sports-teams-calendar
-DTSTART:20261114T230000Z
-DTEND:20261115T023000Z
-SUMMARY:Boise St vs Oregon St (USA Network)
-LOCATION:Albertsons Stadium\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
- s://www.espn.com/college-football/game/_/gameId/401860914/oregon-st-boise-
- st
-URL:https://www.espn.com/college-football/game/_/gameId/401860914/oregon-st
- -boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401860925@sports-teams-calendar
-DTSTART:20261122T023000Z
-DTEND:20261122T060000Z
-SUMMARY:Boise St vs San Diego St (USA Network)
-LOCATION:Albertsons Stadium\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
- s://www.espn.com/college-football/game/_/gameId/401860925/san-diego-st-boi
- se-st
-URL:https://www.espn.com/college-football/game/_/gameId/401860925/san-diego
- -st-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401860926@sports-teams-calendar
-DTSTART:20261128T230000Z
-DTEND:20261129T023000Z
-SUMMARY:Boise St @ Colorado St (USA Network)
-LOCATION:Canvas Stadium\, Fort Collins\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nCollege football\nhttp
- s://www.espn.com/college-football/game/_/gameId/401860926/boise-st-colorad
- o-st
-URL:https://www.espn.com/college-football/game/_/gameId/401860926/boise-st-
- colorado-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaf-401869542@sports-teams-calendar
 DTSTART:20261205T010000Z
 DTEND:20261205T043000Z

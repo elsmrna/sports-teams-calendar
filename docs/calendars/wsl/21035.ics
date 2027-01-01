@@ -8,62 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902875@sports-teams-calendar
-DTSTART:20261101T143000Z
-DTEND:20261101T163000Z
-SUMMARY:Charlton vs Chelsea (Paramount+)
-LOCATION:The Valley\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902875/chelsea-charlton-ath
- letic
-URL:https://www.espn.com/soccer/match/_/gameId/401902875/chelsea-charlton-a
- thletic
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902867@sports-teams-calendar
-DTSTART:20261108T140000Z
-DTEND:20261108T160000Z
-SUMMARY:Charlton @ C Palace (Paramount+)
-LOCATION:VBS Community Stadium\, Sutton Coldfield
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902867/charlton-athletic-cr
- ystal-palace
-URL:https://www.espn.com/soccer/match/_/gameId/401902867/charlton-athletic-
- crystal-palace
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902860@sports-teams-calendar
-DTSTART:20261115T140000Z
-DTEND:20261115T160000Z
-SUMMARY:Charlton @ West Ham (Paramount+)
-LOCATION:Victoria Road\, Dagenham
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902860/charlton-athletic-we
- st-ham-united
-URL:https://www.espn.com/soccer/match/_/gameId/401902860/charlton-athletic-
- west-ham-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902856@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Charlton vs Aston Villa (Paramount+)
-LOCATION:The Valley\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902856/aston-villa-charlton
- -athletic
-URL:https://www.espn.com/soccer/match/_/gameId/401902856/aston-villa-charlt
- on-athletic
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-wsl-401902846@sports-teams-calendar
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z

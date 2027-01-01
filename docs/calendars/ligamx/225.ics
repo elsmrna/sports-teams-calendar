@@ -8,42 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876912@sports-teams-calendar
-DTSTART:20261101T230000Z
-DTEND:20261102T010000Z
-SUMMARY:Santos vs Necaxa
-LOCATION:Estadio Corona\, Torreón
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876912/necaxa-santos
-URL:https://www.espn.com/soccer/match/_/gameId/401876912/necaxa-santos
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876908@sports-teams-calendar
-DTSTART:20261107T030000Z
-DTEND:20261107T050000Z
-SUMMARY:Santos @ Atlante
-LOCATION:Estadio Banorte\, Mexico City
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876908/santos-atlante
-URL:https://www.espn.com/soccer/match/_/gameId/401876908/santos-atlante
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877051@sports-teams-calendar
-DTSTART:20261121T230000Z
-DTEND:20261122T010000Z
-SUMMARY:Santos vs León
-LOCATION:Estadio Corona\, Torreón
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877051/leon-santos
-URL:https://www.espn.com/soccer/match/_/gameId/401877051/leon-santos
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401944071@sports-teams-calendar
 DTSTART:20270110T010000Z
 DTEND:20270110T030000Z

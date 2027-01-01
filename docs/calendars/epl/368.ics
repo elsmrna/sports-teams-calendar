@@ -8,59 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401878762@sports-teams-calendar
-DTSTART:20261102T200000Z
-DTEND:20261102T220000Z
-SUMMARY:Everton @ Newcastle (USA Network / Universo)
-LOCATION:St. James' Park\, Newcastle-upon-Tyne
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastl
- e-united
-URL:https://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastle-
- united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879242@sports-teams-calendar
-DTSTART:20261106T200000Z
-DTEND:20261106T220000Z
-SUMMARY:Everton vs Coventry (USA Network / Universo)
-LOCATION:Hill Dickinson Stadium\, Liverpool
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879242/coventry-city-ev
- erton
-URL:https://www.espn.com/soccer/match/_/gameId/401879242/coventry-city-ever
- ton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879237@sports-teams-calendar
-DTSTART:20261123T200000Z
-DTEND:20261123T220000Z
-SUMMARY:Everton @ Brentford (USA Network)
-LOCATION:Gtech Community Stadium\, Brentford
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nPremier League\nhttps:
- //www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
-URL:https://www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879229@sports-teams-calendar
-DTSTART:20261129T120000Z
-DTEND:20261129T140000Z
-SUMMARY:Everton vs Liverpool (USA Network / Universo)
-LOCATION:Hill Dickinson Stadium\, Liverpool
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everto
- n
-URL:https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401878751@sports-teams-calendar
 DTSTART:20261202T201500Z
 DTEND:20261202T221500Z

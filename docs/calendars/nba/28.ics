@@ -8,204 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nba-401909906@sports-teams-calendar
-DTSTART:20261102T020000Z
-DTEND:20261102T043000Z
-SUMMARY:Raptors @ Lakers (usually Sportsnet)
-LOCATION:crypto.com Arena\, Los Angeles\, CA
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nLakers broadcast: Spectrum SportsNet\, Spectrum
-  SportsNet+\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttp
- s://www.espn.com/nba/game/_/gameId/401909906
-URL:https://www.espn.com/nba/game/_/gameId/401909906
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909920@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T053000Z
-SUMMARY:Raptors @ Clippers (usually Sportsnet)
-LOCATION:Intuit Dome\, Inglewood\, CA
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nClippers broadcast: KTLA\, ClipperVision\nOutsi
- de both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/n
- ba/game/_/gameId/401909920
-URL:https://www.espn.com/nba/game/_/gameId/401909920
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909931@sports-teams-calendar
-DTSTART:20261105T020000Z
-DTEND:20261105T043000Z
-SUMMARY:Raptors @ Nuggets (usually Sportsnet)
-LOCATION:Ball Arena\, Denver\, CO
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nNuggets broadcast: usually Altitude Sports\, Al
- titude+\, KTVD 20 (not confirmed for this game)\nOutside both teams' local
-  areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401
- 909931
-URL:https://www.espn.com/nba/game/_/gameId/401909931
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909292@sports-teams-calendar
-DTSTART:20261107T010000Z
-DTEND:20261107T033000Z
-SUMMARY:Raptors @ Bucks (usually Sportsnet)
-LOCATION:Fiserv Forum\, Milwaukee\, WI
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nBucks broadcast: MyMi\, Bucks App\nOutside both
-  teams' local areas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhttps
- ://www.espn.com/nba/game/_/gameId/401909292
-URL:https://www.espn.com/nba/game/_/gameId/401909292
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909955@sports-teams-calendar
-DTSTART:20261110T003000Z
-DTEND:20261110T030000Z
-SUMMARY:Raptors vs Grizzlies (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nGrizzlies broadcast: DAZN MEM\nOutside both tea
- ms' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/g
- ameId/401909955
-URL:https://www.espn.com/nba/game/_/gameId/401909955
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909968@sports-teams-calendar
-DTSTART:20261112T000000Z
-DTEND:20261112T023000Z
-SUMMARY:Raptors vs Celtics (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nCeltics broadcast: usually NBC Sports Boston\, 
- Peacock add-on (not confirmed for this game)\nOutside both teams' local ar
- eas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909
- 968
-URL:https://www.espn.com/nba/game/_/gameId/401909968
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909976@sports-teams-calendar
-DTSTART:20261113T000000Z
-DTEND:20261113T023000Z
-SUMMARY:Raptors @ 76ers (usually Sportsnet)
-LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\n76ers broadcast: usually NBC Sports Philadelphi
- a\, Peacock add-on (not confirmed for this game)\nOutside both teams' loca
- l areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/40
- 1909976
-URL:https://www.espn.com/nba/game/_/gameId/401909976
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909990@sports-teams-calendar
-DTSTART:20261115T230000Z
-DTEND:20261116T013000Z
-SUMMARY:Raptors vs Knicks (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nKnicks broadcast: usually MSG Network\, DAZN (n
- ot confirmed for this game)\nOutside both teams' local areas: NBA League P
- ass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909990
-URL:https://www.espn.com/nba/game/_/gameId/401909990
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910002@sports-teams-calendar
-DTSTART:20261118T003000Z
-DTEND:20261118T030000Z
-SUMMARY:Raptors vs Knicks (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nKnicks broadcast: usually MSG Network\, DAZN (n
- ot confirmed for this game)\nOutside both teams' local areas: NBA League P
- ass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910002
-URL:https://www.espn.com/nba/game/_/gameId/401910002
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910012@sports-teams-calendar
-DTSTART:20261119T003000Z
-DTEND:20261119T030000Z
-SUMMARY:Raptors vs Wizards (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nWizards broadcast: Monumental Sports Network\nO
- utside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.c
- om/nba/game/_/gameId/401910012
-URL:https://www.espn.com/nba/game/_/gameId/401910012
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909308@sports-teams-calendar
-DTSTART:20261121T003000Z
-DTEND:20261121T030000Z
-SUMMARY:Raptors @ Pistons (Prime Video)
-LOCATION:Little Caesars Arena\, Detroit\, MI
-DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA · NBA Cup - Group
-  Play\nhttps://www.espn.com/nba/game/_/gameId/401909308
-URL:https://www.espn.com/nba/game/_/gameId/401909308
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910039@sports-teams-calendar
-DTSTART:20261124T003000Z
-DTEND:20261124T030000Z
-SUMMARY:Raptors vs Bucks (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nBucks broadcast: MyMi\, Bucks App\nOutside both
-  teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game
- /_/gameId/401910039
-URL:https://www.espn.com/nba/game/_/gameId/401910039
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909329@sports-teams-calendar
-DTSTART:20261128T003000Z
-DTEND:20261128T030000Z
-SUMMARY:Raptors vs Nets (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nNets broadcast: DAZN (YES)\nOutside both teams'
-  local areas: NBA League Pass\n\nNBA · NBA Cup - Group Play\nhttps://www.
- espn.com/nba/game/_/gameId/401909329
-URL:https://www.espn.com/nba/game/_/gameId/401909329
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910057@sports-teams-calendar
-DTSTART:20261129T230000Z
-DTEND:20261130T013000Z
-SUMMARY:Raptors vs Nuggets (usually Sportsnet)
-LOCATION:Scotiabank Arena\, Toronto\, ON
-DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nNuggets broadcast: usually Altitude Sports\, Al
- titude+\, KTVD 20 (not confirmed for this game)\nOutside both teams' local
-  areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401
- 910057
-URL:https://www.espn.com/nba/game/_/gameId/401910057
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nba-401910072@sports-teams-calendar
 DTSTART:20261202T013000Z
 DTEND:20261202T040000Z
@@ -343,16 +145,16 @@ URL:https://www.espn.com/nba/game/_/gameId/401910169
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270101T134858Z
 UID:espn-nba-401910180@sports-teams-calendar
 DTSTART:20261224T010000Z
 DTEND:20261224T033000Z
 SUMMARY:Raptors @ Grizzlies (usually Sportsnet)
 LOCATION:FedExForum\, Memphis\, TN
 DESCRIPTION:WHERE TO WATCH\nRaptors broadcast: usually Sportsnet\, TSN (not
-  confirmed for this game)\nGrizzlies broadcast: usually DAZN (not confirme
- d for this game)\nOutside both teams' local areas: NBA League Pass\n\nNBA\
- nhttps://www.espn.com/nba/game/_/gameId/401910180
+  confirmed for this game)\nGrizzlies broadcast: ABC24\nOutside both teams'
+  local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/game
+ Id/401910180
 URL:https://www.espn.com/nba/game/_/gameId/401910180
 TRANSP:TRANSPARENT
 END:VEVENT

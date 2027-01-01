@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920716@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:E Washington @ Stanford (ACC Network Extra / ESPN app)
-LOCATION:Maples Pavilion\, Stanford\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
- ketball/game/_/gameId/401920716/e-washington-stanford
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920716/e-
- washington-stanford
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920717@sports-teams-calendar
-DTSTART:20261106T230000Z
-DTEND:20261107T011500Z
-SUMMARY:E Washington @ Oregon (B1G+)
-LOCATION:Matthew Knight Arena\, Eugene\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nMen’s college basketball\nh
- ttps://www.espn.com/mens-college-basketball/game/_/gameId/401920717/e-wash
- ington-oregon
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920717/e-
- washington-oregon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920718@sports-teams-calendar
-DTSTART:20261110T023000Z
-DTEND:20261110T044500Z
-SUMMARY:E Washington @ Oregon St (YouTube)
-LOCATION:Gill Coliseum\, Corvallis\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
- \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920718/e-w
- ashington-oregon-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920718/e-
- washington-oregon-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920719@sports-teams-calendar
-DTSTART:20261114T020000Z
-DTEND:20261114T041500Z
-SUMMARY:E Washington vs Corban (ESPN+)
-LOCATION:Reese Court\, Cheney\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920719/corba
- n-e-washington
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920719/co
- rban-e-washington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920720@sports-teams-calendar
-DTSTART:20261118T013000Z
-DTEND:20261118T034500Z
-SUMMARY:E Washington @ Utah (ESPN+)
-LOCATION:Jon M. Huntsman Center\, Salt Lake City\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920720/e-was
- hington-utah
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920720/e-
- washington-utah
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920721@sports-teams-calendar
-DTSTART:20261124T030000Z
-DTEND:20261124T051500Z
-SUMMARY:E Washington @ UNLV (MW+)
-LOCATION:Thomas & Mack Center\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
- tps://www.espn.com/mens-college-basketball/game/_/gameId/401920721/e-washi
- ngton-unlv
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920721/e-
- washington-unlv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917545@sports-teams-calendar
-DTSTART:20261126T020000Z
-DTEND:20261126T041500Z
-SUMMARY:E Washington @ LMU (ESPN+)
-LOCATION:Gersten Pavilion\, Los Angeles\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917545/e-was
- hington-lmu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917545/e-
- washington-lmu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920722@sports-teams-calendar
-DTSTART:20261129T200000Z
-DTEND:20261129T221500Z
-SUMMARY:E Washington @ Wyoming (MW+)
-LOCATION:Arena-Auditorium\, Laramie\, WY
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
- tps://www.espn.com/mens-college-basketball/game/_/gameId/401920722/e-washi
- ngton-wyoming
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920722/e-
- washington-wyoming
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401913416@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T051500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920725/wa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401913426@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:E Washington vs Southern Utah (ESPN+)
 LOCATION:Reese Court\, Cheney\, WA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401913426
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401913426
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913426/south
+ ern-utah-e-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913426/so
+ uthern-utah-e-washington
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

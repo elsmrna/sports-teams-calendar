@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928357@sports-teams-calendar
-DTSTART:20261103T000000Z
-DTEND:20261103T021500Z
-SUMMARY:FIU vs New College (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401928357/new-c
- ollege-fiu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928357/ne
- w-college-fiu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922248@sports-teams-calendar
-DTSTART:20261106T220000Z
-DTEND:20261107T001500Z
-SUMMARY:FIU vs West Florida (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922248/west-
- florida-fiu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922248/we
- st-florida-fiu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922211@sports-teams-calendar
-DTSTART:20261114T000000Z
-DTEND:20261114T021500Z
-SUMMARY:FIU @ FGCU (ESPN+)
-LOCATION:Alico Arena\, Fort Myers\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922211/fiu-f
- gcu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922211/fi
- u-fgcu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401919018@sports-teams-calendar
-DTSTART:20261118T003000Z
-DTEND:20261118T024500Z
-SUMMARY:FIU @ UAB (ESPN+)
-LOCATION:Bartow Arena\, Birmingham\, AL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401919018/fiu-u
- ab
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919018/fi
- u-uab
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401924266@sports-teams-calendar
-DTSTART:20261123T180000Z
-DTEND:20261123T201500Z
-SUMMARY:FIU vs Long Beach St (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · Florida International MTE\nhttps://www.espn.com/mens-college-basketball
- /game/_/gameId/401924266/long-beach-st-fiu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924266/lo
- ng-beach-st-fiu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928358@sports-teams-calendar
-DTSTART:20261124T180000Z
-DTEND:20261124T201500Z
-SUMMARY:FIU vs Southern Utah (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · Florida International MTE\nhttps://www.espn.com/mens-college-basketball
- /game/_/gameId/401928358/southern-utah-fiu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928358/so
- uthern-utah-fiu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928359@sports-teams-calendar
-DTSTART:20261125T203000Z
-DTEND:20261125T224500Z
-SUMMARY:FIU vs Arkansas St (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · Florida International MTE\nhttps://www.espn.com/mens-college-basketball
- /game/_/gameId/401928359/arkansas-st-fiu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928359/ar
- kansas-st-fiu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401923264@sports-teams-calendar
 DTSTART:20261203T000000Z
 DTEND:20261203T021500Z
@@ -189,15 +91,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401932195/tr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401905603@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:FIU @ New Mexico St (ESPN+)
 LOCATION:Pan American Center\, Las Cruces\, NM
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401905603
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401905603
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905603/fiu-n
+ ew-mexico-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905603/fi
+ u-new-mexico-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

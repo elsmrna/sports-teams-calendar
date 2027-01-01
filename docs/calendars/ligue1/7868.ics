@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876418@sports-teams-calendar
-DTSTART:20261101T161500Z
-DTEND:20261101T181500Z
-SUMMARY:Angers @ Lyon (beIN Sports)
-LOCATION:Groupama Stadium\, Lyon
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876418/angers-lyon
-URL:https://www.espn.com/soccer/match/_/gameId/401876418/angers-lyon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876412@sports-teams-calendar
-DTSTART:20261108T161500Z
-DTEND:20261108T181500Z
-SUMMARY:Angers vs Nice (beIN Sports)
-LOCATION:Stade Raymond Kopa\, Angers
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876412/nice-angers
-URL:https://www.espn.com/soccer/match/_/gameId/401876412/nice-angers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876397@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Angers @ Paris FC (beIN Sports)
-LOCATION:Stade Jean Bouin\, Paris
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876397/angers-paris-fc
-URL:https://www.espn.com/soccer/match/_/gameId/401876397/angers-paris-fc
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876394@sports-teams-calendar
-DTSTART:20261128T161500Z
-DTEND:20261128T181500Z
-SUMMARY:Angers vs Lens (beIN Sports)
-LOCATION:Stade Raymond Kopa\, Angers
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876394/lens-angers
-URL:https://www.espn.com/soccer/match/_/gameId/401876394/lens-angers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligue1-401876382@sports-teams-calendar
 DTSTART:20261205T194500Z
 DTEND:20261205T214500Z

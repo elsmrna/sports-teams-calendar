@@ -8,58 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884750@sports-teams-calendar
-DTSTART:20261101T143000Z
-DTEND:20261101T163000Z
-SUMMARY:Union Berlin vs Cologne (Fandango)
-LOCATION:Stadion An der Alten Försterei\, Berlin
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884750/fc-cologne-1-fc-union-berlin
-URL:https://www.espn.com/soccer/match/_/gameId/401884750/fc-cologne-1-fc-un
- ion-berlin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884741@sports-teams-calendar
-DTSTART:20261108T163000Z
-DTEND:20261108T183000Z
-SUMMARY:Union Berlin @ Freiburg (Fandango)
-LOCATION:Europa-Park Stadion\, Freiburg im Breisgau
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884741/1-fc-union-berlin-sc-freiburg
-URL:https://www.espn.com/soccer/match/_/gameId/401884741/1-fc-union-berlin-
- sc-freiburg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884732@sports-teams-calendar
-DTSTART:20261121T143000Z
-DTEND:20261121T163000Z
-SUMMARY:Union Berlin vs RB Leipzig (Fandango)
-LOCATION:Stadion An der Alten Försterei\, Berlin
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884732/rb-leipzig-1-fc-union-berlin
-URL:https://www.espn.com/soccer/match/_/gameId/401884732/rb-leipzig-1-fc-un
- ion-berlin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884723@sports-teams-calendar
-DTSTART:20261128T143000Z
-DTEND:20261128T163000Z
-SUMMARY:Union Berlin @ Mainz (Fandango)
-LOCATION:MEWA ARENA\, Mainz
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884723/1-fc-union-berlin-mainz
-URL:https://www.espn.com/soccer/match/_/gameId/401884723/1-fc-union-berlin-
- mainz
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884712@sports-teams-calendar
 DTSTART:20261205T143000Z
 DTEND:20261205T163000Z

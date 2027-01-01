@@ -8,44 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401854034@sports-teams-calendar
-DTSTART:20261101T220000Z
-DTEND:20261102T000000Z
-SUMMARY:Gotham vs Utah (ESPN / ESPN app)
-LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNWSL
- \nhttps://www.espn.com/soccer/match/_/gameId/401854034
-URL:https://www.espn.com/soccer/match/_/gameId/401854034
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401932958@sports-teams-calendar
-DTSTART:20261108T173000Z
-DTEND:20261108T193000Z
-SUMMARY:Gotham vs Seattle (ABC / ESPN app)
-LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
- SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
- 1932958
-URL:https://www.espn.com/soccer/match/_/gameId/401932958
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401933740@sports-teams-calendar
-DTSTART:20261115T200000Z
-DTEND:20261115T220000Z
-SUMMARY:Gotham vs Kansas City (ABC / ESPN app)
-LOCATION:Icahn Stadium\, New York City\, New York
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
- SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
- 1933740
-URL:https://www.espn.com/soccer/match/_/gameId/401933740
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nwsl-401938975@sports-teams-calendar
 DTSTART:20270207T013000Z
 DTEND:20270207T033000Z

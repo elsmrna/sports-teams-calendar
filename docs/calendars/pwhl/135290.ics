@@ -8,28 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-pwhl-401935161@sports-teams-calendar
-DTSTART:20261123T025000Z
-DTEND:20261123T052000Z
-SUMMARY:Vanguards vs Frost
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPWHL · Preseason
- \nhttps://www.thepwhl.com/en/schedule
-URL:https://www.thepwhl.com/en/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-pwhl-401935164@sports-teams-calendar
-DTSTART:20261124T200000Z
-DTEND:20261124T223000Z
-SUMMARY:Vanguards @ Goldeneyes
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPWHL · Preseason
- \nhttps://www.thepwhl.com/en/schedule
-URL:https://www.thepwhl.com/en/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-pwhl-401935268@sports-teams-calendar
 DTSTART:20261207T010000Z
 DTEND:20261207T033000Z

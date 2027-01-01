@@ -8,62 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856741@sports-teams-calendar
-DTSTART:20261108T003000Z
-DTEND:20261108T040000Z
-SUMMARY:Georgia @ Ole Miss (ABC / ESPN app)
-LOCATION:Vaught-Hemingway Stadium\, Oxford\, MS
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
- ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856741
- /georgia-ole-miss
-URL:https://www.espn.com/college-football/game/_/gameId/401856741/georgia-o
- le-miss
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856883@sports-teams-calendar
-DTSTART:20261114T203000Z
-DTEND:20261115T000000Z
-SUMMARY:Georgia vs Missouri (ABC / ESPN app)
-LOCATION:Sanford Stadium\, Athens\, GA
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\, Disney+\nStreaming app: ESPN ap
- p\n\nCollege football\nhttps://www.espn.com/college-football/game/_/gameId
- /401856883/missouri-georgia
-URL:https://www.espn.com/college-football/game/_/gameId/401856883/missouri-
- georgia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856753@sports-teams-calendar
-DTSTART:20261122T003000Z
-DTEND:20261122T040000Z
-SUMMARY:Georgia @ South Carolina (ABC / ESPN app)
-LOCATION:Williams-Brice Stadium\, Columbia\, SC
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
- ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856753
- /georgia-south-carolina
-URL:https://www.espn.com/college-football/game/_/gameId/401856753/georgia-s
- outh-carolina
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401856760@sports-teams-calendar
-DTSTART:20261128T203000Z
-DTEND:20261129T000000Z
-SUMMARY:Georgia vs Georgia Tech (ABC / ESPN app)
-LOCATION:Sanford Stadium\, Athens\, GA
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\nStreaming app: ESPN app\n\nColle
- ge football\nhttps://www.espn.com/college-football/game/_/gameId/401856760
- /georgia-tech-georgia
-URL:https://www.espn.com/college-football/game/_/gameId/401856760/georgia-t
- ech-georgia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaf-401869545@sports-teams-calendar
 DTSTART:20261205T210000Z
 DTEND:20261206T003000Z

@@ -8,48 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902870@sports-teams-calendar
-DTSTART:20261108T120000Z
-DTEND:20261108T140000Z
-SUMMARY:Man Utd @ Aston Villa (Paramount+)
-LOCATION:Villa Park\, Birmingham
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902870/manchester-united-as
- ton-villa
-URL:https://www.espn.com/soccer/match/_/gameId/401902870/manchester-united-
- aston-villa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902863@sports-teams-calendar
-DTSTART:20261114T124500Z
-DTEND:20261114T144500Z
-SUMMARY:Man Utd vs C Palace (Paramount+)
-LOCATION:Leigh Sports Village\, Manchester
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902863/crystal-palace-manch
- ester-united
-URL:https://www.espn.com/soccer/match/_/gameId/401902863/crystal-palace-man
- chester-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-wsl-401902857@sports-teams-calendar
-DTSTART:20261122T120000Z
-DTEND:20261122T140000Z
-SUMMARY:Man Utd @ Birmingham (Paramount+)
-LOCATION:St. Andrew's Stadium\, Birmingham
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nWomen’s Super League\
- nhttps://www.espn.com/soccer/match/_/gameId/401902857/manchester-united-bi
- rmingham-city
-URL:https://www.espn.com/soccer/match/_/gameId/401902857/manchester-united-
- birmingham-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-wsl-401902850@sports-teams-calendar
 DTSTART:20261213T120000Z
 DTEND:20261213T140000Z

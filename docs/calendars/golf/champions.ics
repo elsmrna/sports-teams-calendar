@@ -8,30 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T174955Z
-UID:espn-golf-401832051@sports-teams-calendar
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261102
-SUMMARY:Simmons Bank Championship (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nPGA Tour Champions\nhttps://www.espn.co
- m/golf/leaderboard?tournamentId=401832051
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401832051
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401832050@sports-teams-calendar
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261116
-SUMMARY:Charles Schwab Cup Championship (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nPGA Tour Champions\nhttps://www.espn.co
- m/golf/leaderboard?tournamentId=401832050
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401832050
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
 UID:espn-golf-401832049@sports-teams-calendar
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
@@ -366,6 +342,18 @@ DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
  ent)\nEarly and late rounds are often on different channels.\n\nPGA Tour C
  hampions\nhttps://www.espn.com/golf/leaderboard?tournamentId=401932345
 URL:https://www.espn.com/golf/leaderboard?tournamentId=401932345
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-golf-401932346@sports-teams-calendar
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271206
+SUMMARY:Skechers World Champions Cup (usually Golf Channel)
+DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
+ ent)\nEarly and late rounds are often on different channels.\n\nPGA Tour C
+ hampions\nhttps://www.espn.com/golf/leaderboard?tournamentId=401932346
+URL:https://www.espn.com/golf/leaderboard?tournamentId=401932346
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

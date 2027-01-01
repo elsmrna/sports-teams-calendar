@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882821@sports-teams-calendar
-DTSTART:20261101T130000Z
-DTEND:20261101T150000Z
-SUMMARY:Sevilla @ Getafe (ESPN+ / ESPN Deportes)
-LOCATION:Estadio Coliseum\, Getafe
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882821/sevilla-getafe
-URL:https://www.espn.com/soccer/match/_/gameId/401882821/sevilla-getafe
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882809@sports-teams-calendar
-DTSTART:20261106T200000Z
-DTEND:20261106T220000Z
-SUMMARY:Sevilla vs Alavés (ESPN+ / ESPN Deportes)
-LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882809/alaves-sevilla
-URL:https://www.espn.com/soccer/match/_/gameId/401882809/alaves-sevilla
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882797@sports-teams-calendar
-DTSTART:20261121T173000Z
-DTEND:20261121T193000Z
-SUMMARY:Sevilla vs Betis (ESPN+ / ESPN Deportes)
-LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882797/real-betis-sevilla
-URL:https://www.espn.com/soccer/match/_/gameId/401882797/real-betis-sevilla
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882788@sports-teams-calendar
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:Sevilla @ Real Sociedad (ESPN+ / ESPN Deportes)
-LOCATION:Reale Arena\, San Sebastian
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882788/sevilla-real-sociedad
-URL:https://www.espn.com/soccer/match/_/gameId/401882788/sevilla-real-socie
- dad
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401936409@sports-teams-calendar
 DTSTART:20261203T180000Z
 DTEND:20261203T200000Z

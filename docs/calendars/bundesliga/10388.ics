@@ -8,45 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884745@sports-teams-calendar
-DTSTART:20261107T143000Z
-DTEND:20261107T163000Z
-SUMMARY:Elversberg @ Dortmund (Fandango)
-LOCATION:Signal Iduna Park\, Aue
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884745/sv-elversberg-borussia-dortmund
-URL:https://www.espn.com/soccer/match/_/gameId/401884745/sv-elversberg-boru
- ssia-dortmund
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884728@sports-teams-calendar
-DTSTART:20261121T143000Z
-DTEND:20261121T163000Z
-SUMMARY:Elversberg vs Freiburg (Fandango)
-LOCATION:URSAPHARM-Arena an der Kaiserlinde\, Spiesen-Elversberg
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884728/sc-freiburg-sv-elversberg
-URL:https://www.espn.com/soccer/match/_/gameId/401884728/sc-freiburg-sv-elv
- ersberg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884721@sports-teams-calendar
-DTSTART:20261128T143000Z
-DTEND:20261128T163000Z
-SUMMARY:Elversberg @ Cologne (Fandango)
-LOCATION:RheinEnergieStadion\, Cologne
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884721/sv-elversberg-fc-cologne
-URL:https://www.espn.com/soccer/match/_/gameId/401884721/sv-elversberg-fc-c
- ologne
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884710@sports-teams-calendar
 DTSTART:20261206T163000Z
 DTEND:20261206T183000Z

@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920370@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:UC San Diego vs Whittier (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920370/whitt
- ier-uc-san-diego
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920370/wh
- ittier-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920371@sports-teams-calendar
-DTSTART:20261108T030000Z
-DTEND:20261108T051500Z
-SUMMARY:UC San Diego vs Fresno St (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920371/fresn
- o-st-uc-san-diego
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920371/fr
- esno-st-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920372@sports-teams-calendar
-DTSTART:20261114T030000Z
-DTEND:20261114T051500Z
-SUMMARY:UC San Diego @ Utah State (The CW)
-LOCATION:Dee Glen Smith Spectrum\, Logan\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nMen’s college basketball\
- nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401920372/uc-s
- an-diego-utah-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920372/uc
- -san-diego-utah-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920373@sports-teams-calendar
-DTSTART:20261117T030000Z
-DTEND:20261117T051500Z
-SUMMARY:UC San Diego vs Texas Southern (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920373/texas
- -southern-uc-san-diego
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920373/te
- xas-southern-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917542@sports-teams-calendar
-DTSTART:20261123T024500Z
-DTEND:20261123T050000Z
-SUMMARY:UC San Diego vs Seattle U
-LOCATION:Acrisure Arena\, Palm Springs\, CA
-DESCRIPTION:WHERE TO WATCH\nSeattle U broadcast: FloSports\n\nMen’s colle
- ge basketball · Acrisure Series\nhttps://www.espn.com/mens-college-basket
- ball/game/_/gameId/401917542/uc-san-diego-seattle-u
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917542/uc
- -san-diego-seattle-u
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921664@sports-teams-calendar
-DTSTART:20261124T045900Z
-DTEND:20261124T071400Z
-SUMMARY:UC San Diego vs San José St
-LOCATION:Acrisure Arena\, Palm Springs\, CA
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMen’s college b
- asketball · Acrisure Series - Third Place Game\nhttps://www.espn.com/mens
- -college-basketball/game/_/gameId/401921664/san-jose-st-uc-san-diego
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921664/sa
- n-jose-st-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917551@sports-teams-calendar
-DTSTART:20261129T030000Z
-DTEND:20261129T051500Z
-SUMMARY:UC San Diego vs LMU (ESPN+)
-LOCATION:LionTree Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917551/lmu-u
- c-san-diego
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917551/lm
- u-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917377@sports-teams-calendar
 DTSTART:20261204T033000Z
 DTEND:20261204T054500Z
@@ -175,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911478/uc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917387@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:UC San Diego @ Fullerton (ESPN+)
 LOCATION:Titan Gym\, Fullerton\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917387
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917387
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917387/uc-sa
+ n-diego-fullerton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917387/uc
+ -san-diego-fullerton
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

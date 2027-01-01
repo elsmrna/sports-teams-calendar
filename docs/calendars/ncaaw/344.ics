@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918854@sports-teams-calendar
-DTSTART:20261104T003000Z
-DTEND:20261104T024500Z
-SUMMARY:Mississippi St vs North Alabama (SEC Network+ / ESPN app)
-LOCATION:Humphrey Coliseum\, Starkville\, MS
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401918854/north-alabama-mississippi-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918854/
- north-alabama-mississippi-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918855@sports-teams-calendar
-DTSTART:20261108T200000Z
-DTEND:20261108T221500Z
-SUMMARY:Mississippi St @ UT Martin (ESPN+)
-LOCATION:Kathleen and Tom Elam Center\, Martin\, TN
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918855/m
- ississippi-st-ut-martin
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918855/
- mississippi-st-ut-martin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918856@sports-teams-calendar
-DTSTART:20261112T003000Z
-DTEND:20261112T024500Z
-SUMMARY:Mississippi St vs Troy (SEC Network+ / ESPN app)
-LOCATION:Humphrey Coliseum\, Starkville\, MS
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401918856/troy-mississippi-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918856/
- troy-mississippi-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918857@sports-teams-calendar
-DTSTART:20261114T170000Z
-DTEND:20261114T191500Z
-SUMMARY:Mississippi St @ Buffalo (ESPN+)
-LOCATION:Broadview Arena\, Buffalo\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918857/m
- ississippi-st-buffalo
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918857/
- mississippi-st-buffalo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918611@sports-teams-calendar
-DTSTART:20261117T170000Z
-DTEND:20261117T191500Z
-SUMMARY:Mississippi St vs Alabama St (SEC Network+ / ESPN app)
-LOCATION:Humphrey Coliseum\, Starkville\, MS
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401918611/alabama-st-mississippi-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918611/
- alabama-st-mississippi-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918858@sports-teams-calendar
-DTSTART:20261122T200000Z
-DTEND:20261122T221500Z
-SUMMARY:Mississippi St @ Southern Miss (ESPN+)
-LOCATION:Reed Green Coliseum\, Hattiesburg\, MS
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918858/m
- ississippi-st-southern-miss
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918858/
- mississippi-st-southern-miss
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918859@sports-teams-calendar
-DTSTART:20261127T160000Z
-DTEND:20261127T181500Z
-SUMMARY:Mississippi St vs Indiana
-LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Fort Myers Tip-Off - Shell Division\nhttps://www.espn.com/w
- omens-college-basketball/game/_/gameId/401918859/indiana-mississippi-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918859/
- indiana-mississippi-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918005@sports-teams-calendar
-DTSTART:20261128T160000Z
-DTEND:20261128T181500Z
-SUMMARY:Mississippi St vs TCU (ION)
-LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ION\n\nWomen’s college basketball 
- · Fort Myers Tip-Off - Shell Division\nhttps://www.espn.com/womens-colleg
- e-basketball/game/_/gameId/401918005/tcu-mississippi-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918005/
- tcu-mississippi-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401916009@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -204,7 +92,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918562/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401912825@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
@@ -212,8 +100,9 @@ SUMMARY:Mississippi St @ Missouri (SEC Network+ / ESPN app)
 LOCATION:Mizzou Arena\, Columbia\, MO
 DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
  \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game?gameId=401912825
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401912825
+ etball/game/_/gameId/401912825/mississippi-st-missouri
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912825/
+ mississippi-st-missouri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

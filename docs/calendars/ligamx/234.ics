@@ -8,58 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876907@sports-teams-calendar
-DTSTART:20261107T230000Z
-DTEND:20261108T010000Z
-SUMMARY:Pachuca @ Atlas
-LOCATION:Estadio Jalisco\, Guadalajara
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876907/pachuca-atlas
-URL:https://www.espn.com/soccer/match/_/gameId/401876907/pachuca-atlas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877050@sports-teams-calendar
-DTSTART:20261121T225000Z
-DTEND:20261122T005000Z
-SUMMARY:Pachuca vs Toluca
-LOCATION:Estadio Hidalgo\, Pachuca
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877050/toluca-pachuca
-URL:https://www.espn.com/soccer/match/_/gameId/401877050/toluca-pachuca
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401931982@sports-teams-calendar
-DTSTART:20261127T010000Z
-DTEND:20261127T030000Z
-SUMMARY:Pachuca vs Guadalajara
-LOCATION:Estadio Hidalgo\, Pachuca
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
- g\nhttps://www.espn.com/soccer/match/_/gameId/401931982/guadalajara-pachuc
- a
-URL:https://www.espn.com/soccer/match/_/gameId/401931982/guadalajara-pachuc
- a
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401931983@sports-teams-calendar
-DTSTART:20261130T010700Z
-DTEND:20261130T030700Z
-SUMMARY:Pachuca @ Guadalajara
-LOCATION:Estadio Akron\, Guadalajara
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
- g - Guadalajara win 5-3 on aggregate\nhttps://www.espn.com/soccer/match/_/
- gameId/401931983/pachuca-guadalajara
-URL:https://www.espn.com/soccer/match/_/gameId/401931983/pachuca-guadalajar
- a
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401944070@sports-teams-calendar
 DTSTART:20270111T020000Z
 DTEND:20270111T040000Z

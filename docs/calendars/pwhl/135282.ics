@@ -8,28 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-pwhl-401935171@sports-teams-calendar
-DTSTART:20261124T210000Z
-DTEND:20261124T233000Z
-SUMMARY:Victoire @ Sirens
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPWHL · Preseason
- \nhttps://www.thepwhl.com/en/schedule
-URL:https://www.thepwhl.com/en/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-pwhl-401935165@sports-teams-calendar
-DTSTART:20261125T180000Z
-DTEND:20261125T203000Z
-SUMMARY:Victoire vs Fleet
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPWHL · Preseason
- \nhttps://www.thepwhl.com/en/schedule
-URL:https://www.thepwhl.com/en/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-pwhl-401935226@sports-teams-calendar
 DTSTART:20261206T000000Z
 DTEND:20261206T023000Z

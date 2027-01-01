@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874983@sports-teams-calendar
-DTSTART:20261101T140000Z
-DTEND:20261101T160000Z
-SUMMARY:Cagliari @ Lazio (Paramount+)
-LOCATION:Olimpico\, Roma
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874983/cagliari-lazio
-URL:https://www.espn.com/soccer/match/_/gameId/401874983/cagliari-lazio
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874791@sports-teams-calendar
-DTSTART:20261107T140000Z
-DTEND:20261107T160000Z
-SUMMARY:Cagliari vs Frosinone (Paramount+)
-LOCATION:Unipol Domus\, Cagliari
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874791/frosinone-cagliari
-URL:https://www.espn.com/soccer/match/_/gameId/401874791/frosinone-cagliari
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875056@sports-teams-calendar
-DTSTART:20261121T140000Z
-DTEND:20261121T160000Z
-SUMMARY:Cagliari @ Como (Paramount+)
-LOCATION:Giuseppe Sinigaglia\, Como
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401875056/cagliari-como
-URL:https://www.espn.com/soccer/match/_/gameId/401875056/cagliari-como
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875019@sports-teams-calendar
-DTSTART:20261130T194500Z
-DTEND:20261130T214500Z
-SUMMARY:Cagliari vs Milan (Paramount+)
-LOCATION:Unipol Domus\, Cagliari
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401875019/ac-milan-cagliari
-URL:https://www.espn.com/soccer/match/_/gameId/401875019/ac-milan-cagliari
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-seriea-401875107@sports-teams-calendar
 DTSTART:20261207T194500Z
 DTEND:20261207T214500Z

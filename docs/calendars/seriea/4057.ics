@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874782@sports-teams-calendar
-DTSTART:20261101T140000Z
-DTEND:20261101T160000Z
-SUMMARY:Frosinone vs Torino (Paramount+)
-LOCATION:Stadio Benito Stirpe\, Frosinone
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874782/torino-frosinone
-URL:https://www.espn.com/soccer/match/_/gameId/401874782/torino-frosinone
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874791@sports-teams-calendar
-DTSTART:20261107T140000Z
-DTEND:20261107T160000Z
-SUMMARY:Frosinone @ Cagliari (Paramount+)
-LOCATION:Unipol Domus\, Cagliari
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874791/frosinone-cagliari
-URL:https://www.espn.com/soccer/match/_/gameId/401874791/frosinone-cagliari
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874989@sports-teams-calendar
-DTSTART:20261122T170000Z
-DTEND:20261122T190000Z
-SUMMARY:Frosinone @ Milan (Paramount+)
-LOCATION:San Siro\, Milano
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874989/frosinone-ac-milan
-URL:https://www.espn.com/soccer/match/_/gameId/401874989/frosinone-ac-milan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875081@sports-teams-calendar
-DTSTART:20261128T140000Z
-DTEND:20261128T160000Z
-SUMMARY:Frosinone vs Parma (Paramount+)
-LOCATION:Stadio Benito Stirpe\, Frosinone
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401875081/parma-frosinone
-URL:https://www.espn.com/soccer/match/_/gameId/401875081/parma-frosinone
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-seriea-401875023@sports-teams-calendar
 DTSTART:20261205T170000Z
 DTEND:20261205T190000Z

@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921577@sports-teams-calendar
-DTSTART:20261105T020000Z
-DTEND:20261105T041500Z
-SUMMARY:CA Baptist @ Oregon St (YouTube)
-LOCATION:Gill Coliseum\, Corvallis\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921577
- /ca-baptist-oregon-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921577/
- ca-baptist-oregon-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921578@sports-teams-calendar
-DTSTART:20261107T010000Z
-DTEND:20261107T031500Z
-SUMMARY:CA Baptist @ Utah Tech (ESPN+)
-LOCATION:Burns Arena\, St. George\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921578/c
- a-baptist-utah-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921578/
- ca-baptist-utah-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917700@sports-teams-calendar
-DTSTART:20261114T010000Z
-DTEND:20261114T031500Z
-SUMMARY:CA Baptist vs Pacific (ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917700/p
- acific-ca-baptist
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917700/
- pacific-ca-baptist
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921579@sports-teams-calendar
-DTSTART:20261118T190000Z
-DTEND:20261118T211500Z
-SUMMARY:CA Baptist @ San José St (MW+)
-LOCATION:Provident Credit Union Event Center\, San Jose\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401921579/ca-
- baptist-san-jose-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921579/
- ca-baptist-san-jose-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920406@sports-teams-calendar
-DTSTART:20261121T010000Z
-DTEND:20261121T031500Z
-SUMMARY:CA Baptist @ UC Davis (MW+)
-LOCATION:University Credit Union Center\, Davis\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401920406/ca-
- baptist-uc-davis
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920406/
- ca-baptist-uc-davis
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921580@sports-teams-calendar
-DTSTART:20261127T200000Z
-DTEND:20261127T221500Z
-SUMMARY:CA Baptist vs Idaho (ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · CBU Classic\nhttps://www.espn.com/womens-college-basketball/game/_/gam
- eId/401921580/idaho-ca-baptist
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921580/
- idaho-ca-baptist
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918729@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T221500Z
-SUMMARY:CA Baptist vs St Thomas (ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · CBU Classic\nhttps://www.espn.com/womens-college-basketball/game/_/gam
- eId/401918729/st-thomas-ca-baptist
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918729/
- st-thomas-ca-baptist
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401921581@sports-teams-calendar
 DTSTART:20261204T010000Z
 DTEND:20261204T031500Z
@@ -175,15 +77,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921584/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401921585@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:CA Baptist @ Santa Barbara (ESPN+)
 LOCATION:The Thunderdome\, Santa Barbara\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401921585
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401921585
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921585/c
+ a-baptist-santa-barbara
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921585/
+ ca-baptist-santa-barbara
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

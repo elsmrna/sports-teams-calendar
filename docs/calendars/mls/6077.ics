@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-mls-761933@sports-teams-calendar
-DTSTART:20261102T024500Z
-DTEND:20261102T044500Z
-SUMMARY:Houston @ Portland (FS1 / Fox One)
-LOCATION:Providence Park\, Portland\, Oregon
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\, FOX Deportes\nStream
- ing app: Fox One\n\nMLS\nhttps://www.espn.com/soccer/match/_/gameId/761933
-URL:https://www.espn.com/soccer/match/_/gameId/761933
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-761944@sports-teams-calendar
-DTSTART:20261108T000000Z
-DTEND:20261108T020000Z
-SUMMARY:Houston vs St. Louis (Apple TV)
-LOCATION:Shell Energy Stadium\, Houston\, Texas
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761944
-URL:https://www.espn.com/soccer/match/_/gameId/761944
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933738@sports-teams-calendar
-DTSTART:20261125T030000Z
-DTEND:20261125T050000Z
-SUMMARY:Houston @ San Jose (FS1 / Fox One)
-LOCATION:PayPal Park\, San Jose\, California
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
- e\n\nMLS · Playoffs · SJ leads series 1-0\nhttps://www.espn.com/soccer/m
- atch/_/gameId/401933738
-URL:https://www.espn.com/soccer/match/_/gameId/401933738
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933724@sports-teams-calendar
-DTSTART:20261128T193000Z
-DTEND:20261128T213000Z
-SUMMARY:Houston vs San Jose (Apple TV)
-LOCATION:Shell Energy Stadium\, Houston\, Texas
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Series
-  tied 1-1\nhttps://www.espn.com/soccer/match/_/gameId/401933724
-URL:https://www.espn.com/soccer/match/_/gameId/401933724
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-mls-401933715@sports-teams-calendar
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z

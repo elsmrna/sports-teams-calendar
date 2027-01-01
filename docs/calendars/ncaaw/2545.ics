@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401912964@sports-teams-calendar
-DTSTART:20261103T000000Z
-DTEND:20261103T021500Z
-SUMMARY:SE Louisiana @ LSU (SEC Network / ESPN app)
-LOCATION:Pete Maravich Assembly Center\, Baton Rouge\, LA
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
- n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
- tball/game/_/gameId/401912964/se-louisiana-lsu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401912964/
- se-louisiana-lsu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920315@sports-teams-calendar
-DTSTART:20261105T170000Z
-DTEND:20261105T191500Z
-SUMMARY:SE Louisiana vs UA Monticello (ESPN+)
-LOCATION:University Center\, Hammond\, LA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920315/u
- a-monticello-se-louisiana
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920315/
- ua-monticello-se-louisiana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917941@sports-teams-calendar
-DTSTART:20261113T003000Z
-DTEND:20261113T024500Z
-SUMMARY:SE Louisiana @ TCU (ESPN+)
-LOCATION:Schollmaier Arena\, Fort Worth\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917941/s
- e-louisiana-tcu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917941/
- se-louisiana-tcu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918943@sports-teams-calendar
-DTSTART:20261115T200000Z
-DTEND:20261115T221500Z
-SUMMARY:SE Louisiana @ Texas Tech (ESPN+)
-LOCATION:United Supermarkets Arena\, Lubbock\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918943/s
- e-louisiana-texas-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918943/
- se-louisiana-texas-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920316@sports-teams-calendar
-DTSTART:20261119T000000Z
-DTEND:20261119T021500Z
-SUMMARY:SE Louisiana @ Grambling
-LOCATION:Fredrick C. Hobdy Assembly Center\, Grambling\, LA
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/
- 401920316/se-louisiana-grambling
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920316/
- se-louisiana-grambling
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918669@sports-teams-calendar
-DTSTART:20261122T190000Z
-DTEND:20261122T211500Z
-SUMMARY:SE Louisiana vs Louisiana (ESPN+)
-LOCATION:University Center\, Hammond\, LA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918669/l
- ouisiana-se-louisiana
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918669/
- louisiana-se-louisiana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918845@sports-teams-calendar
-DTSTART:20261126T000000Z
-DTEND:20261126T021500Z
-SUMMARY:SE Louisiana @ Texas (SEC Network / ESPN app)
-LOCATION:Moody Center\, Austin\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
- n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-baske
- tball/game/_/gameId/401918845/se-louisiana-texas
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918845/
- se-louisiana-texas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401920317@sports-teams-calendar
 DTSTART:20261204T000000Z
 DTEND:20261204T021500Z
@@ -204,15 +106,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920321/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401920095@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:SE Louisiana @ Lamar (ESPN+)
 LOCATION:Montagne Center\, Beaumont\, TX
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401920095
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401920095
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920095/s
+ e-louisiana-lamar
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920095/
+ se-louisiana-lamar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

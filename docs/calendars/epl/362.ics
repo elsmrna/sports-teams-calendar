@@ -8,75 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401915387@sports-teams-calendar
-DTSTART:20261103T200000Z
-DTEND:20261103T220000Z
-SUMMARY:Aston Villa @ Barcelona (Paramount+)
-LOCATION:Spotify Camp Nou\, Barcelona
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
- ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915387/aston-vi
- lla-barcelona
-URL:https://www.espn.com/soccer/match/_/gameId/401915387/aston-villa-barcel
- ona
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879240@sports-teams-calendar
-DTSTART:20261108T163000Z
-DTEND:20261108T183000Z
-SUMMARY:Aston Villa @ Man Utd (USA Network / Telemundo)
-LOCATION:Old Trafford\, Manchester
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
- ague\nhttps://www.espn.com/soccer/match/_/gameId/401879240/aston-villa-man
- chester-united
-URL:https://www.espn.com/soccer/match/_/gameId/401879240/aston-villa-manche
- ster-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401878756@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:Aston Villa vs Sunderland (Peacock)
-LOCATION:Villa Park\, Birmingham
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401878756/sunderland-aston-villa
-URL:https://www.espn.com/soccer/match/_/gameId/401878756/sunderland-aston-v
- illa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401915300@sports-teams-calendar
-DTSTART:20261124T174500Z
-DTEND:20261124T194500Z
-SUMMARY:Aston Villa @ Galatasaray (Paramount+)
-LOCATION:RAMS Park\, Istanbul
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nPremier League · Champ
- ions League\nhttps://www.espn.com/soccer/match/_/gameId/401915300/aston-vi
- lla-galatasaray
-URL:https://www.espn.com/soccer/match/_/gameId/401915300/aston-villa-galata
- saray
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401878752@sports-teams-calendar
-DTSTART:20261128T173000Z
-DTEND:20261128T193000Z
-SUMMARY:Aston Villa @ Ipswich (USA Network / Telemundo)
-LOCATION:Portman Road\, Ipswich
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
- ague\nhttps://www.espn.com/soccer/match/_/gameId/401878752/aston-villa-ips
- wich-town
-URL:https://www.espn.com/soccer/match/_/gameId/401878752/aston-villa-ipswic
- h-town
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401878751@sports-teams-calendar
 DTSTART:20261202T201500Z
 DTEND:20261202T221500Z
@@ -172,15 +103,15 @@ URL:https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-vi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-epl-401878729@sports-teams-calendar
 DTSTART:20270102T173000Z
 DTEND:20270102T193000Z
 SUMMARY:Aston Villa @ Bournemouth (NBC / Peacock)
 LOCATION:Vitality Stadium\, Bournemouth
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Universo\nStreaming app: Peacoc
- k\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878729/
- aston-villa-afc-bournemouth
+DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Peacock\, Universo\n\nPremier L
+ eague\nhttps://www.espn.com/soccer/match/_/gameId/401878729/aston-villa-af
+ c-bournemouth
 URL:https://www.espn.com/soccer/match/_/gameId/401878729/aston-villa-afc-bo
  urnemouth
 TRANSP:TRANSPARENT

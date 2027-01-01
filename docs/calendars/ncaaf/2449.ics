@@ -8,47 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401864537@sports-teams-calendar
-DTSTART:20261115T040000Z
-DTEND:20261115T073000Z
-SUMMARY:N Dakota St @ Hawai'i (The CW)
-LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
-DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
- ww.espn.com/college-football/game/_/gameId/401864537/n-dakota-st-hawaii
-URL:https://www.espn.com/college-football/game/_/gameId/401864537/n-dakota-
- st-hawaii
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401864543@sports-teams-calendar
-DTSTART:20261121T210000Z
-DTEND:20261122T003000Z
-SUMMARY:N Dakota St vs N Illinois (The CW)
-LOCATION:Fargodome\, Fargo\, ND
-DESCRIPTION:WHERE TO WATCH\nNational: The CW\n\nCollege football\nhttps://w
- ww.espn.com/college-football/game/_/gameId/401864543/n-illinois-n-dakota-s
- t
-URL:https://www.espn.com/college-football/game/_/gameId/401864543/n-illinoi
- s-n-dakota-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401864549@sports-teams-calendar
-DTSTART:20261127T203000Z
-DTEND:20261128T000000Z
-SUMMARY:N Dakota St @ San José St (CBS Sports Network)
-LOCATION:CEFCU Stadium\, San Jose\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\n\nCollege footbal
- l\nhttps://www.espn.com/college-football/game/_/gameId/401864549/n-dakota-
- st-san-jose-st
-URL:https://www.espn.com/college-football/game/_/gameId/401864549/n-dakota-
- st-san-jose-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaf-401874049@sports-teams-calendar
 DTSTART:20261205T020000Z
 DTEND:20261205T053000Z

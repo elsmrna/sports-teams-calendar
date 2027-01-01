@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906063@sports-teams-calendar
-DTSTART:20261106T020000Z
-DTEND:20261106T041500Z
-SUMMARY:Long Beach St @ California (ACC Network Extra / ESPN app)
-LOCATION:Haas Pavilion\, Berkeley\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401906063/long-beach-st-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906063/
- long-beach-st-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917693@sports-teams-calendar
-DTSTART:20261110T020000Z
-DTEND:20261110T041500Z
-SUMMARY:Long Beach St vs Santa Clara (ESPN+)
-LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917693/s
- anta-clara-long-beach-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917693/
- santa-clara-long-beach-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917703@sports-teams-calendar
-DTSTART:20261115T010000Z
-DTEND:20261115T031500Z
-SUMMARY:Postponed: Long Beach St @ Portland
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917703/l
- ong-beach-st-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917703/
- long-beach-st-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917710@sports-teams-calendar
-DTSTART:20261120T020000Z
-DTEND:20261120T041500Z
-SUMMARY:Long Beach St @ San Francisco (ESPN+)
-LOCATION:The Sobrato Center\, San Francisco\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917710/l
- ong-beach-st-san-francisco
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917710/
- long-beach-st-san-francisco
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927840@sports-teams-calendar
-DTSTART:20261121T190000Z
-DTEND:20261121T211500Z
-SUMMARY:Long Beach St @ San José St (MW+)
-LOCATION:Provident Credit Union Event Center\, San Jose\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401927840/lon
- g-beach-st-san-jose-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927840/
- long-beach-st-san-jose-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401935613@sports-teams-calendar
-DTSTART:20261128T230000Z
-DTEND:20261129T011500Z
-SUMMARY:Long Beach St @ Portland (ESPN+)
-LOCATION:Chiles Center\, Portland\, OR
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401935613/l
- ong-beach-st-portland
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401935613/
- long-beach-st-portland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927841@sports-teams-calendar
-DTSTART:20261201T020000Z
-DTEND:20261201T041500Z
-SUMMARY:Long Beach St vs Hope Int'l (ESPN+)
-LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401927841/h
- ope-intl-long-beach-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927841/
- hope-intl-long-beach-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401923134@sports-teams-calendar
 DTSTART:20261204T010000Z
 DTEND:20261204T031500Z
@@ -175,15 +77,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927842/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401921623@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Long Beach St @ UC Irvine (ESPN+)
 LOCATION:Bren Events Center\, Irvine\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401921623
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401921623
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921623/l
+ ong-beach-st-uc-irvine
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921623/
+ long-beach-st-uc-irvine
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

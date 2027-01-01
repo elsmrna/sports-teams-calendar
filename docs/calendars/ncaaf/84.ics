@@ -8,47 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401858518@sports-teams-calendar
-DTSTART:20261114T203000Z
-DTEND:20261115T000000Z
-SUMMARY:Indiana vs USC (CBS / Paramount+)
-LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
-DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nCol
- lege football\nhttps://www.espn.com/college-football/game/_/gameId/4018585
- 18/usc-indiana
-URL:https://www.espn.com/college-football/game/_/gameId/401858518/usc-india
- na
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401858535@sports-teams-calendar
-DTSTART:20261121T203000Z
-DTEND:20261122T000000Z
-SUMMARY:Indiana @ Washington (Peacock)
-LOCATION:Husky Stadium\, Seattle\, WA
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nCollege football\nhttps://
- www.espn.com/college-football/game/_/gameId/401858535/indiana-washington
-URL:https://www.espn.com/college-football/game/_/gameId/401858535/indiana-w
- ashington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaf-401858538@sports-teams-calendar
-DTSTART:20261129T000000Z
-DTEND:20261129T033000Z
-SUMMARY:Indiana vs Purdue (FS1 / Fox One)
-LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nColleg
- e football\nhttps://www.espn.com/college-football/game/_/gameId/401858538/
- purdue-indiana
-URL:https://www.espn.com/college-football/game/_/gameId/401858538/purdue-in
- diana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaf-401869534@sports-teams-calendar
 DTSTART:20261206T010000Z
 DTEND:20261206T043000Z

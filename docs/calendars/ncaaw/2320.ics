@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920084@sports-teams-calendar
-DTSTART:20261102T233000Z
-DTEND:20261103T014500Z
-SUMMARY:Lamar vs LA Christian (ESPN+)
-LOCATION:Montagne Center\, Beaumont\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920084/l
- a-christian-lamar
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920084/
- la-christian-lamar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920085@sports-teams-calendar
-DTSTART:20261106T003000Z
-DTEND:20261106T024500Z
-SUMMARY:Lamar @ UT Arlington (ESPN+)
-LOCATION:College Park Center\, Arlington\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920085/l
- amar-ut-arlington
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920085/
- lamar-ut-arlington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918941@sports-teams-calendar
-DTSTART:20261110T000000Z
-DTEND:20261110T021500Z
-SUMMARY:Lamar @ Texas Tech (ESPN+)
-LOCATION:United Supermarkets Arena\, Lubbock\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401918941/l
- amar-texas-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918941/
- lamar-texas-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920086@sports-teams-calendar
-DTSTART:20261113T010000Z
-DTEND:20261113T031500Z
-SUMMARY:Lamar vs Arlington Bapt (ESPN+)
-LOCATION:Montagne Center\, Beaumont\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920086/a
- rlington-bapt-lamar
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920086/
- arlington-bapt-lamar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920087@sports-teams-calendar
-DTSTART:20261116T220000Z
-DTEND:20261117T001500Z
-SUMMARY:Lamar @ Texas A&M (SEC Network+ / ESPN app)
-LOCATION:Reed Arena\, College Station\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401920087/lamar-texas-am
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920087/
- lamar-texas-am
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920088@sports-teams-calendar
-DTSTART:20261121T003000Z
-DTEND:20261121T024500Z
-SUMMARY:Lamar vs Texas St (ESPN+)
-LOCATION:Montagne Center\, Beaumont\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920088/t
- exas-st-lamar
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920088/
- texas-st-lamar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920089@sports-teams-calendar
-DTSTART:20261125T210000Z
-DTEND:20261125T231500Z
-SUMMARY:Lamar vs UIC (ESPN+)
-LOCATION:Tudor Fieldhouse\, Houston\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · Rice Invitational\nhttps://www.espn.com/womens-college-basketball/game
- /_/gameId/401920089/uic-lamar
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920089/
- uic-lamar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913836@sports-teams-calendar
-DTSTART:20261127T210000Z
-DTEND:20261127T231500Z
-SUMMARY:Lamar @ Rice (ESPN+)
-LOCATION:Tudor Fieldhouse\, Houston\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · Rice Invitational\nhttps://www.espn.com/womens-college-basketball/game
- /_/gameId/401913836/lamar-rice
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913836/
- lamar-rice
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401920090@sports-teams-calendar
 DTSTART:20261204T003000Z
 DTEND:20261204T024500Z
@@ -189,15 +77,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920094/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401920095@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Lamar vs SE Louisiana (ESPN+)
 LOCATION:Montagne Center\, Beaumont\, TX
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401920095
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401920095
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920095/s
+ e-louisiana-lamar
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920095/
+ se-louisiana-lamar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

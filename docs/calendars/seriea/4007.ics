@@ -8,42 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874800@sports-teams-calendar
-DTSTART:20261108T140000Z
-DTEND:20261108T160000Z
-SUMMARY:Monza vs Atalanta (CBS Sports Network / Paramount+)
-LOCATION:U-Power Stadium\, Monza
-DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nSe
- rie A\nhttps://www.espn.com/soccer/match/_/gameId/401874800/atalanta-monza
-URL:https://www.espn.com/soccer/match/_/gameId/401874800/atalanta-monza
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875009@sports-teams-calendar
-DTSTART:20261123T194500Z
-DTEND:20261123T214500Z
-SUMMARY:Monza vs Fiorentina (Paramount+)
-LOCATION:U-Power Stadium\, Monza
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401875009/fiorentina-monza
-URL:https://www.espn.com/soccer/match/_/gameId/401875009/fiorentina-monza
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874769@sports-teams-calendar
-DTSTART:20261129T170000Z
-DTEND:20261129T190000Z
-SUMMARY:Monza @ AS Roma (Paramount+)
-LOCATION:Olimpico\, Roma
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874769/monza-as-roma
-URL:https://www.espn.com/soccer/match/_/gameId/401874769/monza-as-roma
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-seriea-401874975@sports-teams-calendar
 DTSTART:20261205T140000Z
 DTEND:20261205T160000Z

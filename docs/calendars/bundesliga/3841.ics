@@ -8,44 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884744@sports-teams-calendar
-DTSTART:20261107T143000Z
-DTEND:20261107T163000Z
-SUMMARY:Augsburg @ RB Leipzig (Fandango)
-LOCATION:Red Bull Arena\, Leipzig
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884744/fc-augsburg-rb-leipzig
-URL:https://www.espn.com/soccer/match/_/gameId/401884744/fc-augsburg-rb-lei
- pzig
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884733@sports-teams-calendar
-DTSTART:20261122T143000Z
-DTEND:20261122T163000Z
-SUMMARY:Augsburg vs Mainz (Fandango)
-LOCATION:WWK Arena\, Augsburg
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884733/mainz-fc-augsburg
-URL:https://www.espn.com/soccer/match/_/gameId/401884733/mainz-fc-augsburg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884725@sports-teams-calendar
-DTSTART:20261129T163000Z
-DTEND:20261129T183000Z
-SUMMARY:Augsburg @ Hoffenheim (Fandango)
-LOCATION:PreZero Arena\, Sinsheim
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884725/fc-augsburg-tsg-hoffenheim
-URL:https://www.espn.com/soccer/match/_/gameId/401884725/fc-augsburg-tsg-ho
- ffenheim
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884713@sports-teams-calendar
 DTSTART:20261205T143000Z
 DTEND:20261205T163000Z

@@ -8,107 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920434@sports-teams-calendar
-DTSTART:20261103T010000Z
-DTEND:20261103T031500Z
-SUMMARY:Utah Valley vs W Colorado (ESPN+)
-LOCATION:UCCU Center\, Orem\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920434/w-col
- orado-utah-valley
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920434/w-
- colorado-utah-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920435@sports-teams-calendar
-DTSTART:20261108T020000Z
-DTEND:20261108T041500Z
-SUMMARY:Utah Valley @ Weber St (ESPN+)
-LOCATION:Dee Events Center\, Ogden\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920435/utah-
- valley-weber-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920435/ut
- ah-valley-weber-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911455@sports-teams-calendar
-DTSTART:20261115T030000Z
-DTEND:20261115T051500Z
-SUMMARY:Utah Valley @ Nevada (MW+)
-LOCATION:Lawlor Events Center\, Reno\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
- tps://www.espn.com/mens-college-basketball/game/_/gameId/401911455/utah-va
- lley-nevada
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911455/ut
- ah-valley-nevada
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401916125@sports-teams-calendar
-DTSTART:20261121T010000Z
-DTEND:20261121T031500Z
-SUMMARY:Utah Valley vs East Carolina (ESPN+)
-LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
- n Islands
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · U.S. Virgin Islands Paradise Jam\nhttps://www.espn.com/mens-college-bas
- ketball/game/_/gameId/401916125/east-carolina-utah-valley
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916125/ea
- st-carolina-utah-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921206@sports-teams-calendar
-DTSTART:20261123T011000Z
-DTEND:20261123T032500Z
-SUMMARY:Utah Valley vs UT Martin (ESPN+)
-LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
- n Islands
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · U.S. Virgin Islands Paradise Jam\nhttps://www.espn.com/mens-college-bas
- ketball/game/_/gameId/401921206/ut-martin-utah-valley
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921206/ut
- -martin-utah-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921208@sports-teams-calendar
-DTSTART:20261124T010000Z
-DTEND:20261124T031500Z
-SUMMARY:Utah Valley vs SF Austin (ESPN+)
-LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
- n Islands
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · U.S. Virgin Islands Paradise Jam - Championship\nhttps://www.espn.com/m
- ens-college-basketball/game/_/gameId/401921208/sf-austin-utah-valley
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921208/sf
- -austin-utah-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920436@sports-teams-calendar
-DTSTART:20261128T210000Z
-DTEND:20261128T231500Z
-SUMMARY:Utah Valley vs San José St (ESPN+)
-LOCATION:UCCU Center\, Orem\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920436/san-j
- ose-st-utah-valley
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920436/sa
- n-jose-st-utah-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917375@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T051500Z
@@ -178,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920438/ju
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917390@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Utah Valley vs Bakersfield (ESPN+)
 LOCATION:UCCU Center\, Orem\, UT
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917390
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917390
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917390/baker
+ sfield-utah-valley
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917390/ba
+ kersfield-utah-valley
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

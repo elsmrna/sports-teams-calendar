@@ -8,47 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401878758@sports-teams-calendar
-DTSTART:20261107T123000Z
-DTEND:20261107T143000Z
-SUMMARY:Leeds vs Spurs (USA Network / Universo)
-LOCATION:Elland Road\, Leeds
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401878758/tottenham-hotspu
- r-leeds-united
-URL:https://www.espn.com/soccer/match/_/gameId/401878758/tottenham-hotspur-
- leeds-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879236@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:Leeds @ Chelsea (Peacock)
-LOCATION:Stamford Bridge\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879236/leeds-united-chelsea
-URL:https://www.espn.com/soccer/match/_/gameId/401879236/leeds-united-chels
- ea
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879227@sports-teams-calendar
-DTSTART:20261128T150000Z
-DTEND:20261128T170000Z
-SUMMARY:Leeds vs Coventry (USA Network / Universo)
-LOCATION:Elland Road\, Leeds
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-le
- eds-united
-URL:https://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-leed
- s-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401879218@sports-teams-calendar
 DTSTART:20261202T193000Z
 DTEND:20261202T213000Z

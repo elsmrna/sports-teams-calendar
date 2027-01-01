@@ -8,44 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882812@sports-teams-calendar
-DTSTART:20261107T130000Z
-DTEND:20261107T150000Z
-SUMMARY:Málaga vs Racing (ESPN+ / ESPN Deportes)
-LOCATION:La Rosaleda\, Malaga
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882812/racing-santander-malaga
-URL:https://www.espn.com/soccer/match/_/gameId/401882812/racing-santander-m
- alaga
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882801@sports-teams-calendar
-DTSTART:20261122T173000Z
-DTEND:20261122T193000Z
-SUMMARY:Málaga @ Osasuna (ESPN+ / ESPN Deportes)
-LOCATION:El Sadar\, Pamplona
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882801/malaga-osasuna
-URL:https://www.espn.com/soccer/match/_/gameId/401882801/malaga-osasuna
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-laliga-401882790@sports-teams-calendar
-DTSTART:20261128T151500Z
-DTEND:20261128T171500Z
-SUMMARY:Málaga vs Athletic (ESPN+ / ESPN Deportes)
-LOCATION:La Rosaleda\, Malaga
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\, ESPN Deportes\n\nLa Liga\nhtt
- ps://www.espn.com/soccer/match/_/gameId/401882790/athletic-club-malaga
-URL:https://www.espn.com/soccer/match/_/gameId/401882790/athletic-club-mala
- ga
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-laliga-401936407@sports-teams-calendar
 DTSTART:20261203T200000Z
 DTEND:20261203T220000Z

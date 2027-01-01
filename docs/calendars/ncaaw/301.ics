@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917680@sports-teams-calendar
-DTSTART:20261103T010000Z
-DTEND:20261103T031500Z
-SUMMARY:San Diego @ New Mexico St (ESPN+)
-LOCATION:Pan American Center\, Las Cruces\, NM
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917680/s
- an-diego-new-mexico-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917680/
- san-diego-new-mexico-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917689@sports-teams-calendar
-DTSTART:20261107T230000Z
-DTEND:20261108T011500Z
-SUMMARY:San Diego vs UC San Diego
-LOCATION:Pechanga Arena\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Bill Walton Classic\nhttps://www.espn.com/womens-college-ba
- sketball/game/_/gameId/401917689/san-diego-uc-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917689/
- san-diego-uc-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917695@sports-teams-calendar
-DTSTART:20261111T020000Z
-DTEND:20261111T041500Z
-SUMMARY:San Diego vs Portland St (ESPN+)
-LOCATION:Jenny Craig Pavilion\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917695/p
- ortland-st-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917695/
- portland-st-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917702@sports-teams-calendar
-DTSTART:20261114T220000Z
-DTEND:20261115T001500Z
-SUMMARY:San Diego vs CSU Northridge (ESPN+)
-LOCATION:Jenny Craig Pavilion\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917702/c
- su-northridge-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917702/
- csu-northridge-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401916084@sports-teams-calendar
-DTSTART:20261118T013000Z
-DTEND:20261118T034500Z
-SUMMARY:San Diego @ Arizona St (ESPN+)
-LOCATION:Desert Financial Arena\, Tempe\, AZ
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916084/s
- an-diego-arizona-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916084/
- san-diego-arizona-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917714@sports-teams-calendar
-DTSTART:20261122T030000Z
-DTEND:20261122T051500Z
-SUMMARY:San Diego vs UC Irvine (ESPN+)
-LOCATION:Jenny Craig Pavilion\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917714/u
- c-irvine-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917714/
- uc-irvine-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917720@sports-teams-calendar
-DTSTART:20261126T020000Z
-DTEND:20261126T041500Z
-SUMMARY:San Diego @ Utah Tech (ESPN+)
-LOCATION:Burns Arena\, St. George\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917720/s
- an-diego-utah-tech
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917720/
- san-diego-utah-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917728@sports-teams-calendar
-DTSTART:20261128T210000Z
-DTEND:20261128T231500Z
-SUMMARY:San Diego @ Southern Utah (ESPN+)
-LOCATION:America First Event Center\, Cedar City\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917728/s
- an-diego-southern-utah
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917728/
- san-diego-southern-utah
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401917736@sports-teams-calendar
 DTSTART:20261203T020000Z
 DTEND:20261203T041500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917768/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401917773@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:San Diego vs Saint Mary's (ESPN+)
 LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401917773
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401917773
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917773/s
+ aint-marys-san-diego
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917773/
+ saint-marys-san-diego
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

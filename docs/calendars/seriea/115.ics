@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874971@sports-teams-calendar
-DTSTART:20261102T194500Z
-DTEND:20261102T214500Z
-SUMMARY:Parma @ Atalanta (Paramount+)
-LOCATION:New Balance Arena\, Bergamo
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874971/parma-atalanta
-URL:https://www.espn.com/soccer/match/_/gameId/401874971/parma-atalanta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874974@sports-teams-calendar
-DTSTART:20261107T170000Z
-DTEND:20261107T190000Z
-SUMMARY:Parma vs Bologna (Paramount+)
-LOCATION:Ennio Tardini\, Parma
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874974/bologna-parma
-URL:https://www.espn.com/soccer/match/_/gameId/401874974/bologna-parma
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874967@sports-teams-calendar
-DTSTART:20261121T170000Z
-DTEND:20261121T190000Z
-SUMMARY:Parma vs AS Roma (Paramount+)
-LOCATION:Ennio Tardini\, Parma
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874967/as-roma-parma
-URL:https://www.espn.com/soccer/match/_/gameId/401874967/as-roma-parma
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875081@sports-teams-calendar
-DTSTART:20261128T140000Z
-DTEND:20261128T160000Z
-SUMMARY:Parma @ Frosinone (Paramount+)
-LOCATION:Stadio Benito Stirpe\, Frosinone
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401875081/parma-frosinone
-URL:https://www.espn.com/soccer/match/_/gameId/401875081/parma-frosinone
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-seriea-401874995@sports-teams-calendar
 DTSTART:20261206T194500Z
 DTEND:20261206T214500Z

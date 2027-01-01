@@ -8,42 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T174955Z
-UID:espn-golf-401822708@sports-teams-calendar
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261109
-SUMMARY:Abu Dhabi Aldar Championship (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nDP World Tour\nhttps://www.espn.com/gol
- f/leaderboard?tournamentId=401822708
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401822708
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401822709@sports-teams-calendar
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261116
-SUMMARY:DP World Tour Championship (usually Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nUsually Golf Channel (not confirmed for this ev
- ent)\nEarly and late rounds are often on different channels.\n\nDP World T
- our\nhttps://www.espn.com/golf/leaderboard?tournamentId=401822709
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401822709
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401921631@sports-teams-calendar
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261130
-SUMMARY:BMW Australian PGA Championship (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nDP World Tour\nhttps://www.espn.com/gol
- f/leaderboard?tournamentId=401921631
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401921631
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
 UID:espn-golf-401921632@sports-teams-calendar
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207

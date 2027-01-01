@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401910995@sports-teams-calendar
-DTSTART:20261103T000000Z
-DTEND:20261103T021500Z
-SUMMARY:Marshall vs Buffalo (ESPN+)
-LOCATION:Cam Henderson Center\, Huntington\, WV
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · MAC-SBC Challenge\nhttps://www.espn.com/mens-college-basketball/game/_/
- gameId/401910995/buffalo-marshall
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401910995/bu
- ffalo-marshall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920856@sports-teams-calendar
-DTSTART:20261107T190000Z
-DTEND:20261107T211500Z
-SUMMARY:Marshall vs Toledo (ESPN+)
-LOCATION:Cam Henderson Center\, Huntington\, WV
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920856/toled
- o-marshall
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920856/to
- ledo-marshall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401916315@sports-teams-calendar
-DTSTART:20261109T230000Z
-DTEND:20261110T011500Z
-SUMMARY:Marshall @ Ohio State (Big Ten Network / Fox One)
-LOCATION:Schottenstein Center\, Columbus\, OH
-DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
- ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
- ball/game/_/gameId/401916315/marshall-ohio-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401916315/ma
- rshall-ohio-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920750@sports-teams-calendar
-DTSTART:20261114T180000Z
-DTEND:20261114T201500Z
-SUMMARY:Marshall @ Youngstown St (ESPN+)
-LOCATION:Zidian Family Arena at Beeghly Center\, Youngstown\, OH
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920750/marsh
- all-youngstown-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920750/ma
- rshall-youngstown-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920857@sports-teams-calendar
-DTSTART:20261118T000000Z
-DTEND:20261118T021500Z
-SUMMARY:Marshall vs ETSU (ESPN+)
-LOCATION:Cam Henderson Center\, Huntington\, WV
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920857/etsu-
- marshall
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920857/et
- su-marshall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401912710@sports-teams-calendar
-DTSTART:20261121T020000Z
-DTEND:20261121T041500Z
-SUMMARY:Marshall @ North Carolina (ACC Network / ESPN app)
-LOCATION:Dean E. Smith Center\, Chapel Hill\, NC
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
- n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
- l/game/_/gameId/401912710/marshall-north-carolina
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401912710/ma
- rshall-north-carolina
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920858@sports-teams-calendar
-DTSTART:20261125T210000Z
-DTEND:20261125T231500Z
-SUMMARY:Marshall vs Prairie View (ESPN+)
-LOCATION:Cam Henderson Center\, Huntington\, WV
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920858/prair
- ie-view-marshall
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920858/pr
- airie-view-marshall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920859@sports-teams-calendar
-DTSTART:20261128T190000Z
-DTEND:20261128T211500Z
-SUMMARY:Marshall vs East Texas A&M (ESPN+)
-LOCATION:Cam Henderson Center\, Huntington\, WV
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920859/east-
- texas-am-marshall
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920859/ea
- st-texas-am-marshall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401920860@sports-teams-calendar
 DTSTART:20261203T000000Z
 DTEND:20261203T021500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920863/wv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401911962@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Marshall vs South Alabama (ESPN+)
 LOCATION:Cam Henderson Center\, Huntington\, WV
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401911962
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401911962
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911962/south
+ -alabama-marshall
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911962/so
+ uth-alabama-marshall
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

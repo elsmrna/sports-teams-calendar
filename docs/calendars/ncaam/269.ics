@@ -8,120 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909522@sports-teams-calendar
-DTSTART:20261103T003000Z
-DTEND:20261103T024500Z
-SUMMARY:Marquette vs Mercyhurst (ESPN+)
-LOCATION:Fiserv Forum\, Milwaukee\, WI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401909522/mercy
- hurst-marquette
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909522/me
- rcyhurst-marquette
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909523@sports-teams-calendar
-DTSTART:20261107T010000Z
-DTEND:20261107T031500Z
-SUMMARY:Marquette vs Detroit Mercy (ESPN+)
-LOCATION:Fiserv Forum\, Milwaukee\, WI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401909523/detro
- it-mercy-marquette
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909523/de
- troit-mercy-marquette
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909524@sports-teams-calendar
-DTSTART:20261112T000000Z
-DTEND:20261112T021500Z
-SUMMARY:Marquette @ Michigan (FS1 / Fox One)
-LOCATION:Crisler Center\, Ann Arbor\, MI
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\nStreaming app: Fox One\n\nMen’
- s college basketball\nhttps://www.espn.com/mens-college-basketball/game/_/
- gameId/401909524/marquette-michigan
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909524/ma
- rquette-michigan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909525@sports-teams-calendar
-DTSTART:20261115T193000Z
-DTEND:20261115T214500Z
-SUMMARY:Marquette vs Missouri (Peacock)
-LOCATION:United Center\, Chicago\, IL
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nMen’s college basketball
-  · Legends Classic\nhttps://www.espn.com/mens-college-basketball/game/_/g
- ameId/401909525/marquette-missouri
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909525/ma
- rquette-missouri
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909526@sports-teams-calendar
-DTSTART:20261119T003000Z
-DTEND:20261119T024500Z
-SUMMARY:Marquette vs N Illinois (ESPN+)
-LOCATION:Fiserv Forum\, Milwaukee\, WI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401909526/n-ill
- inois-marquette
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909526/n-
- illinois-marquette
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909527@sports-teams-calendar
-DTSTART:20261122T180000Z
-DTEND:20261122T201500Z
-SUMMARY:Marquette vs Chicago St (ESPN+)
-LOCATION:Fiserv Forum\, Milwaukee\, WI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401909527/chica
- go-st-marquette
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909527/ch
- icago-st-marquette
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920428@sports-teams-calendar
-DTSTART:20261125T170000Z
-DTEND:20261125T191500Z
-SUMMARY:Marquette vs Virginia (ESPN2 / ESPN app)
-LOCATION:Imperial Arena\, Nassau\, Bahamas
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN2\nStreaming app: ESPN app\n\nMen
- ’s college basketball · Battle 4 Atlantis - Signature Series\nhttps://w
- ww.espn.com/mens-college-basketball/game/_/gameId/401920428/virginia-marqu
- ette
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920428/vi
- rginia-marquette
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920810@sports-teams-calendar
-DTSTART:20261127T220000Z
-DTEND:20261128T001500Z
-SUMMARY:Marquette vs Texas A&M (SEC Network / ESPN app)
-LOCATION:Imperial Arena\, Nassau\, Bahamas
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network\nStreaming app: ESPN app\
- n\nMen’s college basketball · Battle 4 Atlantis - Signature Series\nhtt
- ps://www.espn.com/mens-college-basketball/game/_/gameId/401920810/marquett
- e-texas-am
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920810/ma
- rquette-texas-am
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401909528@sports-teams-calendar
 DTSTART:20261202T003000Z
 DTEND:20261202T024500Z
@@ -205,7 +91,7 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920576/ma
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401920582@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
@@ -213,8 +99,9 @@ SUMMARY:Marquette @ Creighton (NBCSN / Peacock)
 LOCATION:CHI Health Center Omaha\, Omaha\, NE
 DESCRIPTION:WHERE TO WATCH\nNational: NBCSN\nStreaming app: Peacock\n\nMen
  ’s college basketball\nhttps://www.espn.com/mens-college-basketball/game
- ?gameId=401920582
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401920582
+ /_/gameId/401920582/marquette-creighton
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920582/ma
+ rquette-creighton
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

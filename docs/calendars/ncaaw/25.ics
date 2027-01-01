@@ -8,135 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401903553@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:California vs Washington St (ACC Network Extra / ESPN app)
-LOCATION:Haas Pavilion\, Berkeley\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401903553/washington-st-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401903553/
- washington-st-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906063@sports-teams-calendar
-DTSTART:20261106T020000Z
-DTEND:20261106T041500Z
-SUMMARY:California vs Long Beach St (ACC Network Extra / ESPN app)
-LOCATION:Haas Pavilion\, Berkeley\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401906063/long-beach-st-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906063/
- long-beach-st-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906064@sports-teams-calendar
-DTSTART:20261108T190000Z
-DTEND:20261108T211500Z
-SUMMARY:California vs San Francisco
-LOCATION:Tahoe Blue Event Center\, Stateline\, NV
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Lake Tahoe Classic\nhttps://www.espn.com/womens-college-bas
- ketball/game/_/gameId/401906064/san-francisco-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906064/
- san-francisco-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906065@sports-teams-calendar
-DTSTART:20261112T190000Z
-DTEND:20261112T211500Z
-SUMMARY:California vs Charleston (ACC Network Extra / ESPN app)
-LOCATION:Haas Pavilion\, Berkeley\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401906065/charleston-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906065/
- charleston-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906066@sports-teams-calendar
-DTSTART:20261114T200000Z
-DTEND:20261114T221500Z
-SUMMARY:California @ Santa Barbara (ESPN+)
-LOCATION:The Thunderdome\, Santa Barbara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401906066/c
- alifornia-santa-barbara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906066/
- california-santa-barbara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906067@sports-teams-calendar
-DTSTART:20261121T000000Z
-DTEND:20261121T021500Z
-SUMMARY:California vs Hawai'i (BallerTV / MW+)
-LOCATION:George Q. Cannon Activities Center\, Laie\, HI
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\nCalifornia broadcast: BallerTV\,
-  Hawaii News Now\n\nWomen’s college basketball · North Shore Showcase\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401906067/haw
- aii-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906067/
- hawaii-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401906068@sports-teams-calendar
-DTSTART:20261123T220000Z
-DTEND:20261124T001500Z
-SUMMARY:California vs Gonzaga (BallerTV / MW+)
-LOCATION:George Q. Cannon Activities Center\, Laie\, HI
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\nCalifornia broadcast: BallerTV\n
- \nWomen’s college basketball · North Shore Showcase\nhttps://www.espn.c
- om/womens-college-basketball/game/_/gameId/401906068/gonzaga-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906068/
- gonzaga-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927985@sports-teams-calendar
-DTSTART:20261127T200000Z
-DTEND:20261127T221500Z
-SUMMARY:California vs Delaware (ACC Network Extra / ESPN app)
-LOCATION:Haas Pavilion\, Berkeley\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nWomen’s college basketball · Raising the B.A.R. Invitational\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401927985/del
- aware-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927985/
- delaware-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401930137@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T221500Z
-SUMMARY:California vs East Carolina (ACC Network Extra / ESPN app)
-LOCATION:Haas Pavilion\, Berkeley\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nWomen’s college basketball · Raising the B.A.R. Invitational -
-  Championship\nhttps://www.espn.com/womens-college-basketball/game/_/gameI
- d/401930137/east-carolina-california
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930137/
- east-carolina-california
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401906069@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -208,7 +79,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401906072/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401918270@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
@@ -216,8 +87,9 @@ SUMMARY:California @ Notre Dame (ACC Network Extra / ESPN app)
 LOCATION:Purcell Pavilion\, South Bend\, IN
 DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
  N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game?gameId=401918270
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401918270
+ -basketball/game/_/gameId/401918270/california-notre-dame
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918270/
+ california-notre-dame
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -8,71 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-tennis-10-2026@sports-teams-calendar
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261102
-SUMMARY:Erste Bank Open
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
- /www.espn.com/tennis/scoreboard/tournament/_/eventId/10-2026/competitionTy
- pe/1
-URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/10-2026/com
- petitionType/1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-tennis-23-2026@sports-teams-calendar
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261102
-SUMMARY:Swiss Indoors Basel
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
- /www.espn.com/tennis/scoreboard/tournament/_/eventId/23-2026/competitionTy
- pe/1
-URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/23-2026/com
- petitionType/1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-tennis-13-2026@sports-teams-calendar
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261109
-SUMMARY:Rolex Paris Masters
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
- /www.espn.com/tennis/scoreboard/tournament/_/eventId/13-2026/competitionTy
- pe/1
-URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/13-2026/com
- petitionType/1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-tennis-148-2026@sports-teams-calendar
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261115
-SUMMARY:Bybit Stockholm Open
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
- /www.espn.com/tennis/scoreboard/tournament/_/eventId/148-2026/competitionT
- ype/1
-URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/148-2026/co
- mpetitionType/1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-tennis-339-2026@sports-teams-calendar
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261123
-SUMMARY:Nitto ATP Finals
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
- /www.espn.com/tennis/scoreboard/tournament/_/eventId/339-2026/competitionT
- ype/3
-URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/339-2026/co
- mpetitionType/3
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-tennis-865-2026@sports-teams-calendar
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261214
@@ -98,9 +33,9 @@ URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/970-2027/co
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20270101T134858Z
 UID:espn-tennis-925-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270104
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270117
 SUMMARY:ASB Classic
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
@@ -273,9 +208,9 @@ URL:https://www.espn.com/tennis/schedule
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20270101T134858Z
 UID:espn-tennis-713-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270314
+DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270329
 SUMMARY:Miami Open presented by Itau
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
@@ -361,9 +296,9 @@ URL:https://www.espn.com/tennis/schedule
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T131749Z
+DTSTAMP:20270101T134858Z
 UID:espn-tennis-414-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270503
+DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270517
 SUMMARY:Internazionali BNL d'Italia
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
@@ -740,6 +675,17 @@ UID:espn-tennis-339-2027@sports-teams-calendar
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271123
 SUMMARY:Nitto ATP Finals
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
+ /www.espn.com/tennis/schedule
+URL:https://www.espn.com/tennis/schedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T134858Z
+UID:espn-tennis-865-2027@sports-teams-calendar
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271213
+SUMMARY:Next Gen ATP Finals
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nATP Tour\nhttps:/
  /www.espn.com/tennis/schedule
 URL:https://www.espn.com/tennis/schedule

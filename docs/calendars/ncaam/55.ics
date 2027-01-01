@@ -8,132 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926739@sports-teams-calendar
-DTSTART:20261103T013000Z
-DTEND:20261103T034500Z
-SUMMARY:Jax State vs LaGrange (ESPN+)
-LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926739/lagra
- nge-jax-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926739/la
- grange-jax-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926780@sports-teams-calendar
-DTSTART:20261106T010000Z
-DTEND:20261106T031500Z
-SUMMARY:Jax State @ South Alabama (ESPN+)
-LOCATION:Mitchell Center\, Mobile\, AL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926780/jax-s
- tate-south-alabama
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926780/ja
- x-state-south-alabama
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925702@sports-teams-calendar
-DTSTART:20261112T010000Z
-DTEND:20261112T031500Z
-SUMMARY:Jax State @ Houston (ESPN+)
-LOCATION:Fertitta Center\, Houston\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401925702/jax-s
- tate-houston
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925702/ja
- x-state-houston
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401919017@sports-teams-calendar
-DTSTART:20261115T000000Z
-DTEND:20261115T021500Z
-SUMMARY:Jax State vs UAB (ESPN+)
-LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401919017/uab-j
- ax-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919017/ua
- b-jax-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926781@sports-teams-calendar
-DTSTART:20261118T003000Z
-DTEND:20261118T024500Z
-SUMMARY:Jax State @ Louisiana Tech (ESPN+)
-LOCATION:Thomas Assembly Center\, Ruston\, LA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926781/jax-s
- tate-louisiana-tech
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926781/ja
- x-state-louisiana-tech
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926782@sports-teams-calendar
-DTSTART:20261121T000000Z
-DTEND:20261121T021500Z
-SUMMARY:Jax State vs Georgia St (ESPN+)
-LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926782/georg
- ia-st-jax-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926782/ge
- orgia-st-jax-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917544@sports-teams-calendar
-DTSTART:20261126T035500Z
-DTEND:20261126T061000Z
-SUMMARY:Jax State vs Pacific (FloSports)
-LOCATION:Resorts World Event Center\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nJax State broadcast: FloSports\n\nMen’s colle
- ge basketball · Resorts World Classic\nhttps://www.espn.com/mens-college-
- basketball/game/_/gameId/401917544/pacific-jax-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917544/pa
- cific-jax-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911523@sports-teams-calendar
-DTSTART:20261127T010000Z
-DTEND:20261127T031500Z
-SUMMARY:Jax State vs UC Davis (FloSports)
-LOCATION:Resorts World Event Center\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nJax State broadcast: FloSports\n\nMen’s colle
- ge basketball · Resorts World Classic\nhttps://www.espn.com/mens-college-
- basketball/game/_/gameId/401911523/uc-davis-jax-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911523/uc
- -davis-jax-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926783@sports-teams-calendar
-DTSTART:20261128T033000Z
-DTEND:20261128T054500Z
-SUMMARY:Jax State vs Omaha (FloSports)
-LOCATION:Resorts World Event Center\, Las Vegas\, NV
-DESCRIPTION:WHERE TO WATCH\nJax State broadcast: FloSports\n\nMen’s colle
- ge basketball · Resorts World Classic\nhttps://www.espn.com/mens-college-
- basketball/game/_/gameId/401926783/omaha-jax-state
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926783/om
- aha-jax-state
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401926784@sports-teams-calendar
 DTSTART:20261202T000000Z
 DTEND:20261202T021500Z
@@ -203,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919038/ja
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401905604@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Jax State vs MTSU (ESPN+)
 LOCATION:Pete Mathews Coliseum\, Jacksonville\, AL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401905604
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401905604
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401905604/mtsu-
+ jax-state
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401905604/mt
+ su-jax-state
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

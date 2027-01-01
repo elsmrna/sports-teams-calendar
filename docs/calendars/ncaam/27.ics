@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926776@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:UC Riverside vs La Verne (ESPN+)
-LOCATION:SRC Arena\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926776/la-ve
- rne-uc-riverside
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926776/la
- -verne-uc-riverside
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926227@sports-teams-calendar
-DTSTART:20261108T003000Z
-DTEND:20261108T024500Z
-SUMMARY:UC Riverside vs Denver (ESPN+)
-LOCATION:SRC Arena\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926227/denve
- r-uc-riverside
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926227/de
- nver-uc-riverside
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911471@sports-teams-calendar
-DTSTART:20261113T030000Z
-DTEND:20261113T051500Z
-SUMMARY:UC Riverside @ San José St (MW+)
-LOCATION:Provident Credit Union Event Center\, San Jose\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nMen’s college basketball\nht
- tps://www.espn.com/mens-college-basketball/game/_/gameId/401911471/uc-rive
- rside-san-jose-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911471/uc
- -riverside-san-jose-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926777@sports-teams-calendar
-DTSTART:20261114T230000Z
-DTEND:20261115T011500Z
-SUMMARY:UC Riverside @ Fresno St (YouTube)
-LOCATION:Save Mart Center\, Fresno\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nMen’s college basketball
- \nhttps://www.espn.com/mens-college-basketball/game/_/gameId/401926777/uc-
- riverside-fresno-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926777/uc
- -riverside-fresno-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917535@sports-teams-calendar
-DTSTART:20261119T023000Z
-DTEND:20261119T044500Z
-SUMMARY:UC Riverside @ San Diego (ESPN+)
-LOCATION:Jenny Craig Pavilion\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917535/uc-ri
- verside-san-diego
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917535/uc
- -riverside-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925917@sports-teams-calendar
-DTSTART:20261125T220000Z
-DTEND:20261126T001500Z
-SUMMARY:UC Riverside vs Portland St (ESPN+)
-LOCATION:SRC Arena\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401925917/portl
- and-st-uc-riverside
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925917/po
- rtland-st-uc-riverside
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926778@sports-teams-calendar
-DTSTART:20261128T220000Z
-DTEND:20261129T001500Z
-SUMMARY:UC Riverside vs Lincoln (CA) (ESPN+)
-LOCATION:SRC Arena\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926778/linco
- ln-ca-uc-riverside
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926778/li
- ncoln-ca-uc-riverside
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917376@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T051500Z
@@ -175,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926139/uc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917386@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:UC Riverside vs Cal Poly (ESPN+)
 LOCATION:SRC Arena\, Riverside\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917386
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917386
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917386/cal-p
+ oly-uc-riverside
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917386/ca
+ l-poly-uc-riverside
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

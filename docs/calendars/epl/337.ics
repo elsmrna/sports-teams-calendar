@@ -8,44 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401879244@sports-teams-calendar
-DTSTART:20261108T140000Z
-DTEND:20261108T160000Z
-SUMMARY:Brentford @ Brighton (Peacock)
-LOCATION:American Express Stadium\, Falmer
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879244/brentford-brighton-hove-albion
-URL:https://www.espn.com/soccer/match/_/gameId/401879244/brentford-brighton
- -hove-albion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879237@sports-teams-calendar
-DTSTART:20261123T200000Z
-DTEND:20261123T220000Z
-SUMMARY:Brentford vs Everton (USA Network)
-LOCATION:Gtech Community Stadium\, Brentford
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nPremier League\nhttps:
- //www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
-URL:https://www.espn.com/soccer/match/_/gameId/401879237/everton-brentford
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879226@sports-teams-calendar
-DTSTART:20261128T150000Z
-DTEND:20261128T170000Z
-SUMMARY:Brentford @ Man Utd (Peacock)
-LOCATION:Old Trafford\, Manchester
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united
-URL:https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchest
- er-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401878750@sports-teams-calendar
 DTSTART:20261202T201500Z
 DTEND:20261202T221500Z

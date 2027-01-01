@@ -8,28 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-pwhl-401935170@sports-teams-calendar
-DTSTART:20261123T223000Z
-DTEND:20261124T010000Z
-SUMMARY:Sceptres @ Havoc
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPWHL · Preseason
- \nhttps://www.thepwhl.com/en/schedule
-URL:https://www.thepwhl.com/en/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-pwhl-401935163@sports-teams-calendar
-DTSTART:20261125T000000Z
-DTEND:20261125T023000Z
-SUMMARY:Sceptres vs Charge
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nPWHL · Preseason
- \nhttps://www.thepwhl.com/en/schedule
-URL:https://www.thepwhl.com/en/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-pwhl-401935449@sports-teams-calendar
 DTSTART:20261206T190000Z
 DTEND:20261206T213000Z

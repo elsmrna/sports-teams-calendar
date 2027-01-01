@@ -8,69 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876911@sports-teams-calendar
-DTSTART:20261102T011000Z
-DTEND:20261102T031000Z
-SUMMARY:Cruz Azul vs León
-LOCATION:Estadio Banorte\, Mexico City
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876911/leon-cruz-azul
-URL:https://www.espn.com/soccer/match/_/gameId/401876911/leon-cruz-azul
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876906@sports-teams-calendar
-DTSTART:20261108T010000Z
-DTEND:20261108T030000Z
-SUMMARY:Cruz Azul @ Tigres
-LOCATION:Estadio Universitario\, San Nicolás de los Garza
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876906/cruz-azul-tigres-uanl
-URL:https://www.espn.com/soccer/match/_/gameId/401876906/cruz-azul-tigres-u
- anl
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877047@sports-teams-calendar
-DTSTART:20261122T230700Z
-DTEND:20261123T010700Z
-SUMMARY:Cruz Azul @ Guadalajara
-LOCATION:Estadio Akron\, Guadalajara
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalajara
-URL:https://www.espn.com/soccer/match/_/gameId/401877047/cruz-azul-guadalaj
- ara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401931995@sports-teams-calendar
-DTSTART:20261127T031000Z
-DTEND:20261127T051000Z
-SUMMARY:Cruz Azul @ León
-LOCATION:Estadio León\, León de los Aldamas
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 1st Le
- g\nhttps://www.espn.com/soccer/match/_/gameId/401931995/cruz-azul-leon
-URL:https://www.espn.com/soccer/match/_/gameId/401931995/cruz-azul-leon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401932000@sports-teams-calendar
-DTSTART:20261130T030000Z
-DTEND:20261130T050000Z
-SUMMARY:Cruz Azul vs León
-LOCATION:Estadio Banorte\, Mexico City
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX · 2nd Le
- g - Cruz Azul win 6-2 on aggregate\nhttps://www.espn.com/soccer/match/_/ga
- meId/401932000/leon-cruz-azul
-URL:https://www.espn.com/soccer/match/_/gameId/401932000/leon-cruz-azul
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401931984@sports-teams-calendar
 DTSTART:20261203T020000Z
 DTEND:20261203T040000Z

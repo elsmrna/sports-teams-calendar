@@ -8,44 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884740@sports-teams-calendar
-DTSTART:20261107T143000Z
-DTEND:20261107T163000Z
-SUMMARY:Mainz vs Bayern (Fandango)
-LOCATION:MEWA ARENA\, Mainz
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884740/bayern-munich-mainz
-URL:https://www.espn.com/soccer/match/_/gameId/401884740/bayern-munich-main
- z
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884733@sports-teams-calendar
-DTSTART:20261122T143000Z
-DTEND:20261122T163000Z
-SUMMARY:Mainz @ Augsburg (Fandango)
-LOCATION:WWK Arena\, Augsburg
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884733/mainz-fc-augsburg
-URL:https://www.espn.com/soccer/match/_/gameId/401884733/mainz-fc-augsburg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884723@sports-teams-calendar
-DTSTART:20261128T143000Z
-DTEND:20261128T163000Z
-SUMMARY:Mainz vs Union Berlin (Fandango)
-LOCATION:MEWA ARENA\, Mainz
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884723/1-fc-union-berlin-mainz
-URL:https://www.espn.com/soccer/match/_/gameId/401884723/1-fc-union-berlin-
- mainz
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884717@sports-teams-calendar
 DTSTART:20261205T143000Z
 DTEND:20261205T163000Z

@@ -8,132 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920343@sports-teams-calendar
-DTSTART:20261104T030000Z
-DTEND:20261104T051500Z
-SUMMARY:North Florida @ CA Baptist (ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920343/north
- -florida-ca-baptist
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920343/no
- rth-florida-ca-baptist
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922219@sports-teams-calendar
-DTSTART:20261107T033000Z
-DTEND:20261107T054500Z
-SUMMARY:North Florida @ UCLA (Big Ten Network / Fox One)
-LOCATION:Pauley Pavilion\, Los Angeles\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
- ne\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basket
- ball/game/_/gameId/401922219/north-florida-ucla
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922219/no
- rth-florida-ucla
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921720@sports-teams-calendar
-DTSTART:20261110T000000Z
-DTEND:20261110T021500Z
-SUMMARY:North Florida @ Miami (ACC Network / ESPN app)
-LOCATION:Watsco Center\, Coral Gables\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network\nStreaming app: ESPN app\
- n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketbal
- l/game/_/gameId/401921720/north-florida-miami
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921720/no
- rth-florida-miami
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922220@sports-teams-calendar
-DTSTART:20261114T190000Z
-DTEND:20261114T211500Z
-SUMMARY:North Florida vs The Citadel (ESPN+)
-LOCATION:UNF Arena\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922220/the-c
- itadel-north-florida
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922220/th
- e-citadel-north-florida
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922221@sports-teams-calendar
-DTSTART:20261118T000000Z
-DTEND:20261118T021500Z
-SUMMARY:North Florida vs Ft Lauderdale (ESPN+)
-LOCATION:UNF Arena\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922221/ft-la
- uderdale-north-florida
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922221/ft
- -lauderdale-north-florida
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922222@sports-teams-calendar
-DTSTART:20261121T190000Z
-DTEND:20261121T211500Z
-SUMMARY:North Florida vs Little Rock (ESPN+)
-LOCATION:UNF Arena\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922222/littl
- e-rock-north-florida
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922222/li
- ttle-rock-north-florida
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917919@sports-teams-calendar
-DTSTART:20261124T000000Z
-DTEND:20261124T021500Z
-SUMMARY:North Florida vs C Arkansas (ESPN+)
-LOCATION:UNF Arena\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917919/c-ark
- ansas-north-florida
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917919/c-
- arkansas-north-florida
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922223@sports-teams-calendar
-DTSTART:20261125T190000Z
-DTEND:20261125T211500Z
-SUMMARY:North Florida vs Warner (ESPN+)
-LOCATION:UNF Arena\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922223/warne
- r-north-florida
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922223/wa
- rner-north-florida
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401922224@sports-teams-calendar
-DTSTART:20261128T190000Z
-DTEND:20261128T211500Z
-SUMMARY:North Florida @ Columbia (ESPN+)
-LOCATION:Levien Gymnasium\, New York\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401922224/north
- -florida-columbia
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922224/no
- rth-florida-columbia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401922225@sports-teams-calendar
 DTSTART:20261204T000000Z
 DTEND:20261204T021500Z
@@ -231,15 +105,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906790/no
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917975@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:North Florida @ Abilene Chrstn (ESPN+)
 LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917975
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917975
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/north
+ -florida-abilene-chrstn
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/no
+ rth-florida-abilene-chrstn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

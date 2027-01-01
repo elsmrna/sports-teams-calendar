@@ -8,42 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876408@sports-teams-calendar
-DTSTART:20261108T161500Z
-DTEND:20261108T181500Z
-SUMMARY:Le Mans vs Monaco (beIN Sports)
-LOCATION:Stade Marie-Marvingt\, Le Mans
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876408/as-monaco-le-mans
-URL:https://www.espn.com/soccer/match/_/gameId/401876408/as-monaco-le-mans
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876400@sports-teams-calendar
-DTSTART:20261122T194500Z
-DTEND:20261122T214500Z
-SUMMARY:Le Mans @ Marseille (beIN Sports)
-LOCATION:Stade Vélodrome\, Marseille
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876400/le-mans-marseille
-URL:https://www.espn.com/soccer/match/_/gameId/401876400/le-mans-marseille
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876390@sports-teams-calendar
-DTSTART:20261128T194500Z
-DTEND:20261128T214500Z
-SUMMARY:Le Mans vs Lille
-LOCATION:Stade Marie-Marvingt\, Le Mans
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
- www.espn.com/soccer/match/_/gameId/401876390/lille-le-mans
-URL:https://www.espn.com/soccer/match/_/gameId/401876390/lille-le-mans
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligue1-401876381@sports-teams-calendar
 DTSTART:20261205T194500Z
 DTEND:20261205T214500Z

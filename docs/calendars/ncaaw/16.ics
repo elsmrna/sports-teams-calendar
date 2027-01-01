@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921597@sports-teams-calendar
-DTSTART:20261104T003000Z
-DTEND:20261104T024500Z
-SUMMARY:Sacramento St @ UT Arlington (ESPN+)
-LOCATION:College Park Center\, Arlington\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921597/s
- acramento-st-ut-arlington
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921597/
- sacramento-st-ut-arlington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920265@sports-teams-calendar
-DTSTART:20261108T020000Z
-DTEND:20261108T041500Z
-SUMMARY:Sacramento St @ Nevada (MW+)
-LOCATION:Lawlor Events Center\, Reno\, NV
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401920265/sac
- ramento-st-nevada
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920265/
- sacramento-st-nevada
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921598@sports-teams-calendar
-DTSTART:20261110T023000Z
-DTEND:20261110T044500Z
-SUMMARY:Sacramento St vs Cal State EB (ESPN+)
-LOCATION:Hornet Pavilion\, Sacramento\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921598/c
- al-state-eb-sacramento-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921598/
- cal-state-eb-sacramento-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921599@sports-teams-calendar
-DTSTART:20261112T230000Z
-DTEND:20261113T011500Z
-SUMMARY:Sacramento St @ Buffalo (ESPN+)
-LOCATION:Broadview Arena\, Buffalo\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921599/s
- acramento-st-buffalo
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921599/
- sacramento-st-buffalo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401916195@sports-teams-calendar
-DTSTART:20261114T180000Z
-DTEND:20261114T201500Z
-SUMMARY:Sacramento St @ Niagara (ESPN+)
-LOCATION:Gallagher Center\, Niagara Falls\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916195/s
- acramento-st-niagara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916195/
- sacramento-st-niagara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917711@sports-teams-calendar
-DTSTART:20261120T190000Z
-DTEND:20261120T211500Z
-SUMMARY:Sacramento St vs Pacific (ESPN+)
-LOCATION:Hornet Pavilion\, Sacramento\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917711/p
- acific-sacramento-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917711/
- pacific-sacramento-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913061@sports-teams-calendar
-DTSTART:20261129T210000Z
-DTEND:20261129T231500Z
-SUMMARY:Sacramento St @ Arizona (ESPN+)
-LOCATION:McKale Center at ALKEME Arena\, Tucson\, AZ
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913061/s
- acramento-st-arizona
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913061/
- sacramento-st-arizona
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401921524@sports-teams-calendar
 DTSTART:20261204T023000Z
 DTEND:20261204T044500Z
@@ -175,15 +77,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921602/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401921552@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Sacramento St @ CSU Northridge (ESPN+)
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401921552
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401921552
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921552/s
+ acramento-st-csu-northridge
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921552/
+ sacramento-st-csu-northridge
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

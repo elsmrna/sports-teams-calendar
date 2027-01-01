@@ -8,48 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884739@sports-teams-calendar
-DTSTART:20261106T193000Z
-DTEND:20261106T213000Z
-SUMMARY:Gladbach @ Hamburg (Fandango)
-LOCATION:Volksparkstadion\, Hamburg Norderstedt
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884739/borussia-monchengladbach-hamburg-s
- v
-URL:https://www.espn.com/soccer/match/_/gameId/401884739/borussia-monchengl
- adbach-hamburg-sv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884731@sports-teams-calendar
-DTSTART:20261121T143000Z
-DTEND:20261121T163000Z
-SUMMARY:Gladbach vs Dortmund (Fandango)
-LOCATION:BORUSSIA-PARK\, Mönchengladbach
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884731/borussia-dortmund-borussia-monchen
- gladbach
-URL:https://www.espn.com/soccer/match/_/gameId/401884731/borussia-dortmund-
- borussia-monchengladbach
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884720@sports-teams-calendar
-DTSTART:20261127T193000Z
-DTEND:20261127T213000Z
-SUMMARY:Gladbach @ Bremen (Fandango)
-LOCATION:Weserstadion\, Bremen
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884720/borussia-monchengladbach-werder-br
- emen
-URL:https://www.espn.com/soccer/match/_/gameId/401884720/borussia-monchengl
- adbach-werder-bremen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884716@sports-teams-calendar
 DTSTART:20261205T143000Z
 DTEND:20261205T163000Z

@@ -8,76 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920348@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:Sacramento St vs Jessup (ESPN+)
-LOCATION:Hornet Pavilion\, Sacramento\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920348/jessu
- p-sacramento-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920348/je
- ssup-sacramento-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401917519@sports-teams-calendar
-DTSTART:20261108T030000Z
-DTEND:20261108T051500Z
-SUMMARY:Sacramento St @ Santa Clara (ESPN+)
-LOCATION:Leavey Center\, Santa Clara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401917519/sacra
- mento-st-santa-clara
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917519/sa
- cramento-st-santa-clara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401911520@sports-teams-calendar
-DTSTART:20261115T010000Z
-DTEND:20261115T031500Z
-SUMMARY:Sacramento St vs UC Davis (ESPN+)
-LOCATION:Hornet Pavilion\, Sacramento\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401911520/uc-da
- vis-sacramento-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911520/uc
- -davis-sacramento-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920349@sports-teams-calendar
-DTSTART:20261120T030000Z
-DTEND:20261120T051500Z
-SUMMARY:Sacramento St @ Stanford (ACC Network Extra / ESPN app)
-LOCATION:Maples Pavilion\, Stanford\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
- ketball/game/_/gameId/401920349/sacramento-st-stanford
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920349/sa
- cramento-st-stanford
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920350@sports-teams-calendar
-DTSTART:20261128T190000Z
-DTEND:20261128T211500Z
-SUMMARY:Sacramento St @ Presbyterian (ESPN+)
-LOCATION:Templeton Center\, Clinton\, SC
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920350/sacra
- mento-st-presbyterian
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920350/sa
- cramento-st-presbyterian
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917374@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T051500Z
@@ -161,15 +91,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917586/pa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917391@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Sacramento St vs CSU Northridge (ESPN+)
 LOCATION:Hornet Pavilion\, Sacramento\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917391
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917391
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917391/csu-n
+ orthridge-sacramento-st
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917391/cs
+ u-northridge-sacramento-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

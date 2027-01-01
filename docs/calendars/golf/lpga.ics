@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T174955Z
-UID:espn-golf-401835174@sports-teams-calendar
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261102
-SUMMARY:Maybank Championship (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/golf/le
- aderboard?tournamentId=401835174
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401835174
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401835175@sports-teams-calendar
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261109
-SUMMARY:TOTO Japan Classic (Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: Golf Channel\nEarly and late rounds a
- re often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/golf/le
- aderboard?tournamentId=401835175
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401835175
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401835176@sports-teams-calendar
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261116
-SUMMARY:The ANNIKA driven by Gainbridge at Pelican (CNBC / Golf Channel)
-DESCRIPTION:WHERE TO WATCH\nNational: CNBC\, Golf Channel\nEarly and late r
- ounds are often on different channels.\n\nLPGA Tour\nhttps://www.espn.com/
- golf/leaderboard?tournamentId=401835176
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401835176
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
-UID:espn-golf-401835177@sports-teams-calendar
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261123
-SUMMARY:CME Group Tour Championship (CNBC / NBC)
-DESCRIPTION:WHERE TO WATCH\nNational: CNBC\, NBC\, Golf Channel\, Peacock\n
- Early and late rounds are often on different channels.\n\nLPGA Tour\nhttps
- ://www.espn.com/golf/leaderboard?tournamentId=401835177
-URL:https://www.espn.com/golf/leaderboard?tournamentId=401835177
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T174955Z
 UID:espn-golf-401929307@sports-teams-calendar
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270208

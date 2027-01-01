@@ -8,43 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874974@sports-teams-calendar
-DTSTART:20261107T170000Z
-DTEND:20261107T190000Z
-SUMMARY:Bologna @ Parma (Paramount+)
-LOCATION:Ennio Tardini\, Parma
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874974/bologna-parma
-URL:https://www.espn.com/soccer/match/_/gameId/401874974/bologna-parma
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875047@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Bologna vs Udinese (CBS Sports Network / Paramount+)
-LOCATION:Renato Dall'Ara\, Bologna
-DESCRIPTION:WHERE TO WATCH\nNational: CBS Sports Network\, Paramount+\n\nSe
- rie A\nhttps://www.espn.com/soccer/match/_/gameId/401875047/udinese-bologn
- a
-URL:https://www.espn.com/soccer/match/_/gameId/401875047/udinese-bologna
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401875004@sports-teams-calendar
-DTSTART:20261127T194500Z
-DTEND:20261127T214500Z
-SUMMARY:Bologna @ Venezia (Paramount+)
-LOCATION:Stadio Pier Luigi Penzo\, Venezia
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401875004/bologna-venezia
-URL:https://www.espn.com/soccer/match/_/gameId/401875004/bologna-venezia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-seriea-401874984@sports-teams-calendar
 DTSTART:20261204T194500Z
 DTEND:20261204T214500Z

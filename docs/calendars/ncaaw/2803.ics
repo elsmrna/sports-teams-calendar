@@ -8,132 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913754@sports-teams-calendar
-DTSTART:20261102T220000Z
-DTEND:20261103T001500Z
-SUMMARY:Bryant vs MIT (ESPN+)
-LOCATION:Chace Athletic Center\, Smithfield\, RI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913754/m
- it-bryant
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913754/
- mit-bryant
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913755@sports-teams-calendar
-DTSTART:20261105T230000Z
-DTEND:20261106T011500Z
-SUMMARY:Bryant vs Marist (ESPN+)
-LOCATION:Chace Athletic Center\, Smithfield\, RI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · America East-Metro Challenge\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401913755/marist-bryant
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913755/
- marist-bryant
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913756@sports-teams-calendar
-DTSTART:20261108T190000Z
-DTEND:20261108T211500Z
-SUMMARY:Bryant @ Manhattan (ESPN+)
-LOCATION:Draddy Gymnasium\, Riverdale\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · America East-Metro Challenge\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401913756/bryant-manhattan
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913756/
- bryant-manhattan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913036@sports-teams-calendar
-DTSTART:20261112T000000Z
-DTEND:20261112T021500Z
-SUMMARY:Bryant @ Providence (ESPN+)
-LOCATION:Alumni Hall (RI)\, Providence\, RI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913036/b
- ryant-providence
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913036/
- bryant-providence
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913757@sports-teams-calendar
-DTSTART:20261116T230000Z
-DTEND:20261117T011500Z
-SUMMARY:Bryant @ Holy Cross (ESPN+)
-LOCATION:Hart Center Arena\, Worcester\, MA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913757/b
- ryant-holy-cross
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913757/
- bryant-holy-cross
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913758@sports-teams-calendar
-DTSTART:20261121T180000Z
-DTEND:20261121T201500Z
-SUMMARY:Bryant @ Northeastern
-LOCATION:Cabot Center\, Boston\, MA
-DESCRIPTION:WHERE TO WATCH\nNortheastern broadcast: FloSports\n\nWomen’s 
- college basketball\nhttps://www.espn.com/womens-college-basketball/game/_/
- gameId/401913758/bryant-northeastern
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913758/
- bryant-northeastern
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913759@sports-teams-calendar
-DTSTART:20261124T230000Z
-DTEND:20261125T011500Z
-SUMMARY:Bryant vs Stonehill (ESPN+)
-LOCATION:Chace Athletic Center\, Smithfield\, RI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913759/s
- tonehill-bryant
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913759/
- stonehill-bryant
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913760@sports-teams-calendar
-DTSTART:20261129T180000Z
-DTEND:20261129T201500Z
-SUMMARY:Bryant vs Boston U (ESPN+)
-LOCATION:Chace Athletic Center\, Smithfield\, RI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913760/b
- oston-u-bryant
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913760/
- boston-u-bryant
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401930162@sports-teams-calendar
-DTSTART:20261130T230000Z
-DTEND:20261201T011500Z
-SUMMARY:Bryant vs American Int'l (ESPN+)
-LOCATION:Chace Athletic Center\, Smithfield\, RI
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401930162/a
- merican-intl-bryant
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401930162/
- american-intl-bryant
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401913761@sports-teams-calendar
 DTSTART:20261208T230000Z
 DTEND:20261209T011500Z
@@ -189,15 +63,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401911667/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401913345@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Bryant @ New Hampshire (ESPN+)
 LOCATION:Lundholm Gymnasium\, Durham\, NH
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401913345
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401913345
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401913345/b
+ ryant-new-hampshire
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913345/
+ bryant-new-hampshire
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

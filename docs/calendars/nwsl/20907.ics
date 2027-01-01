@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401854036@sports-teams-calendar
-DTSTART:20261101T220000Z
-DTEND:20261102T000000Z
-SUMMARY:Kansas City @ Louisville (ESPN+)
-LOCATION:Lynn Family Stadium\, Louisville\, Kentucky
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
- occer/match/_/gameId/401854036
-URL:https://www.espn.com/soccer/match/_/gameId/401854036
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401932976@sports-teams-calendar
-DTSTART:20261107T170000Z
-DTEND:20261107T190000Z
-SUMMARY:Kansas City vs Angel City (CBS / Paramount+)
-LOCATION:CPKC Stadium\, Kansas City\, Missouri
-DESCRIPTION:WHERE TO WATCH\nNational: CBS\nStreaming app: Paramount+\n\nNWS
- L · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/401932976
-URL:https://www.espn.com/soccer/match/_/gameId/401932976
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401933740@sports-teams-calendar
-DTSTART:20261115T200000Z
-DTEND:20261115T220000Z
-SUMMARY:Kansas City @ Gotham (ABC / ESPN app)
-LOCATION:Icahn Stadium\, New York City\, New York
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
- SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
- 1933740
-URL:https://www.espn.com/soccer/match/_/gameId/401933740
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401934232@sports-teams-calendar
-DTSTART:20261122T010000Z
-DTEND:20261122T030000Z
-SUMMARY:Kansas City @ Washington (CBS / Paramount+)
-LOCATION:Audi Field\, Washington\, District of Columbia
-DESCRIPTION:WHERE TO WATCH\nNational: CBS\, Paramount+\n\nNWSL · Playoffs\
- nhttps://www.espn.com/soccer/match/_/gameId/401934232
-URL:https://www.espn.com/soccer/match/_/gameId/401934232
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nwsl-401938975@sports-teams-calendar
 DTSTART:20270207T013000Z
 DTEND:20270207T033000Z

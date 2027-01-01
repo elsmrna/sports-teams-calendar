@@ -8,28 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-racing-202611010020@sports-teams-calendar
-DTSTART:20261101T190000Z
-DTEND:20261101T220000Z
-SUMMARY:NASCAR Cup Series at Martinsville (NBC / Peacock)
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\, HBO Max\nStreaming app: Peacock
- \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
-URL:https://www.espn.com/racing/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-racing-202611080042@sports-teams-calendar
-DTSTART:20261108T200000Z
-DTEND:20261108T230000Z
-SUMMARY:NASCAR Cup Series at Miami (NBC / Peacock)
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\, HBO Max\nStreaming app: Peacock
- \n\nNASCAR Cup Series\nhttps://www.espn.com/racing/schedule
-URL:https://www.espn.com/racing/schedule
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-racing-202702130043@sports-teams-calendar
 DTSTART:20270214T010000Z
 DTEND:20270214T040000Z

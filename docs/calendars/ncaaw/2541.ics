@@ -8,120 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917681@sports-teams-calendar
-DTSTART:20261103T013000Z
-DTEND:20261103T034500Z
-SUMMARY:Santa Clara @ Wyoming (MW+)
-LOCATION:Arena-Auditorium\, Laramie\, WY
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401917681/san
- ta-clara-wyoming
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917681/
- santa-clara-wyoming
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917688@sports-teams-calendar
-DTSTART:20261107T230000Z
-DTEND:20261108T011500Z
-SUMMARY:Santa Clara @ Utah Valley (ESPN+)
-LOCATION:UCCU Center\, Orem\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917688/s
- anta-clara-utah-valley
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917688/
- santa-clara-utah-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917693@sports-teams-calendar
-DTSTART:20261110T020000Z
-DTEND:20261110T041500Z
-SUMMARY:Santa Clara @ Long Beach St (ESPN+)
-LOCATION:LBS Financial Credit Union Pyramid\, Long Beach\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917693/s
- anta-clara-long-beach-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917693/
- santa-clara-long-beach-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401915980@sports-teams-calendar
-DTSTART:20261114T030000Z
-DTEND:20261114T051500Z
-SUMMARY:Santa Clara vs Stanford (ESPN+)
-LOCATION:Leavey Center\, Santa Clara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401915980/s
- tanford-santa-clara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915980/
- stanford-santa-clara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917707@sports-teams-calendar
-DTSTART:20261118T030000Z
-DTEND:20261118T051500Z
-SUMMARY:Santa Clara vs Grand Canyon (ESPN+)
-LOCATION:Leavey Center\, Santa Clara\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917707/g
- rand-canyon-santa-clara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917707/
- grand-canyon-santa-clara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401916085@sports-teams-calendar
-DTSTART:20261121T013000Z
-DTEND:20261121T034500Z
-SUMMARY:Santa Clara @ Arizona St (ESPN+)
-LOCATION:Mullett Arena\, Tempe\, AZ
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916085/s
- anta-clara-arizona-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916085/
- santa-clara-arizona-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401913021@sports-teams-calendar
-DTSTART:20261127T010000Z
-DTEND:20261127T031500Z
-SUMMARY:Santa Clara vs Xavier (ESPN+)
-LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
- n Islands
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · Paradise Jam - Island Division\nhttps://www.espn.com/womens-college-ba
- sketball/game/_/gameId/401913021/xavier-santa-clara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913021/
- xavier-santa-clara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921215@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T221500Z
-SUMMARY:Santa Clara vs Texas Tech (ESPN+)
-LOCATION:Elridge Blake Sports and Fitness Center\, Charlotte Amalie\, Virgi
- n Islands
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · Paradise Jam - Island Division - Championship\nhttps://www.espn.com/wo
- mens-college-basketball/game/_/gameId/401921215/texas-tech-santa-clara
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921215/
- texas-tech-santa-clara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401917737@sports-teams-calendar
 DTSTART:20261204T030000Z
 DTEND:20261204T051500Z
@@ -205,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917772/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401917774@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Santa Clara @ Denver (ESPN+)
 LOCATION:Hamilton Gymnasium\, Denver\, CO
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401917774
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401917774
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917774/s
+ anta-clara-denver
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917774/
+ santa-clara-denver
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

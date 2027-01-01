@@ -8,57 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876419@sports-teams-calendar
-DTSTART:20261102T194500Z
-DTEND:20261102T214500Z
-SUMMARY:Lorient vs Brest (beIN Sports)
-LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876419/brest-lorient
-URL:https://www.espn.com/soccer/match/_/gameId/401876419/brest-lorient
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876409@sports-teams-calendar
-DTSTART:20261108T161500Z
-DTEND:20261108T181500Z
-SUMMARY:Lorient @ Le Havre AC (beIN Sports)
-LOCATION:Stade Océane\, Le Havre
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876409/lorient-le-havre-ac
-URL:https://www.espn.com/soccer/match/_/gameId/401876409/lorient-le-havre-a
- c
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876401@sports-teams-calendar
-DTSTART:20261122T161500Z
-DTEND:20261122T181500Z
-SUMMARY:Lorient vs Rennes (beIN Sports)
-LOCATION:Stade du Moustoir - Yves Allainmat\, Lorient
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876401/stade-rennais-lorient
-URL:https://www.espn.com/soccer/match/_/gameId/401876401/stade-rennais-lori
- ent
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876387@sports-teams-calendar
-DTSTART:20261128T194500Z
-DTEND:20261128T214500Z
-SUMMARY:Lorient @ PSG
-LOCATION:Parc des Princes\, Paris
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
- www.espn.com/soccer/match/_/gameId/401876387/lorient-paris-saint-germain
-URL:https://www.espn.com/soccer/match/_/gameId/401876387/lorient-paris-sain
- t-germain
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligue1-401876379@sports-teams-calendar
 DTSTART:20261205T194500Z
 DTEND:20261205T214500Z

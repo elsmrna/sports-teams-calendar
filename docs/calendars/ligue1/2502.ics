@@ -8,43 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876412@sports-teams-calendar
-DTSTART:20261108T161500Z
-DTEND:20261108T181500Z
-SUMMARY:Nice @ Angers (beIN Sports)
-LOCATION:Stade Raymond Kopa\, Angers
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876412/nice-angers
-URL:https://www.espn.com/soccer/match/_/gameId/401876412/nice-angers
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876398@sports-teams-calendar
-DTSTART:20261121T161500Z
-DTEND:20261121T181500Z
-SUMMARY:Nice vs PSG (beIN Sports)
-LOCATION:Allianz Riviera\, Nice
-DESCRIPTION:WHERE TO WATCH\nNational: beIN Sports\n\nLigue 1\nhttps://www.e
- spn.com/soccer/match/_/gameId/401876398/paris-saint-germain-nice
-URL:https://www.espn.com/soccer/match/_/gameId/401876398/paris-saint-germai
- n-nice
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligue1-401876388@sports-teams-calendar
-DTSTART:20261128T194500Z
-DTEND:20261128T214500Z
-SUMMARY:Nice vs Troyes
-LOCATION:Allianz Riviera\, Nice
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLigue 1\nhttps://
- www.espn.com/soccer/match/_/gameId/401876388/troyes-nice
-URL:https://www.espn.com/soccer/match/_/gameId/401876388/troyes-nice
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligue1-401876383@sports-teams-calendar
 DTSTART:20261206T194500Z
 DTEND:20261206T214500Z

@@ -8,42 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-mls-761941@sports-teams-calendar
-DTSTART:20261107T210000Z
-DTEND:20261107T230000Z
-SUMMARY:Philadelphia vs Toronto (Apple TV)
-LOCATION:Subaru Park\, Chester\, Pennsylvania
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761941
-URL:https://www.espn.com/soccer/match/_/gameId/761941
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933733@sports-teams-calendar
-DTSTART:20261121T190000Z
-DTEND:20261121T210000Z
-SUMMARY:Philadelphia @ New England (Apple TV)
-LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · NE lea
- ds series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933733
-URL:https://www.espn.com/soccer/match/_/gameId/401933733
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933723@sports-teams-calendar
-DTSTART:20261128T213000Z
-DTEND:20261128T233000Z
-SUMMARY:Philadelphia vs New England (Apple TV)
-LOCATION:Subaru Park\, Chester\, Pennsylvania
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · Series
-  tied 1-1\nhttps://www.espn.com/soccer/match/_/gameId/401933723
-URL:https://www.espn.com/soccer/match/_/gameId/401933723
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-mls-401933719@sports-teams-calendar
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z

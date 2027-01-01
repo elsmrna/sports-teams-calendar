@@ -8,185 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nba-401909921@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T053000Z
-SUMMARY:Heat @ Lakers (usually Local 10 Miami)
-LOCATION:crypto.com Arena\, Los Angeles\, CA
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nLakers broadcast: Spectrum Spor
- tsNet\, Spectrum SportsNet+\nOutside both teams' local areas: NBA League P
- ass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909921
-URL:https://www.espn.com/nba/game/_/gameId/401909921
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909935@sports-teams-calendar
-DTSTART:20261105T033000Z
-DTEND:20261105T060000Z
-SUMMARY:Heat @ Clippers (usually Local 10 Miami)
-LOCATION:Intuit Dome\, Inglewood\, CA
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nClippers broadcast: ClipperVisi
- on\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.e
- spn.com/nba/game/_/gameId/401909935
-URL:https://www.espn.com/nba/game/_/gameId/401909935
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909937@sports-teams-calendar
-DTSTART:20261106T030000Z
-DTEND:20261106T053000Z
-SUMMARY:Heat @ Warriors (NBA TV)
-LOCATION:Chase Center\, San Francisco\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nHeat broadcast: usually Local
-  10 Miami\, Local10+ Platinum (not confirmed for this game)\nWarriors broa
- dcast: usually NBC Sports Bay Area\, Peacock add-on (not confirmed for thi
- s game)\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401909937
-URL:https://www.espn.com/nba/game/_/gameId/401909937
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909951@sports-teams-calendar
-DTSTART:20261109T020000Z
-DTEND:20261109T043000Z
-SUMMARY:Heat @ Kings (usually Local 10 Miami)
-LOCATION:Golden 1 Center\, Sacramento\, CA
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nKings broadcast: usually NBC Sp
- orts California\, Kings+\, Peacock add-on (not confirmed for this game)\nO
- utside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.c
- om/nba/game/_/gameId/401909951
-URL:https://www.espn.com/nba/game/_/gameId/401909951
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909963@sports-teams-calendar
-DTSTART:20261111T020000Z
-DTEND:20261111T043000Z
-SUMMARY:Heat @ Jazz (usually Local 10 Miami)
-LOCATION:Delta Center\, Salt Lake City\, UT
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nJazz broadcast: KJZZ-TV\, Jazz+
- \nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.esp
- n.com/nba/game/_/gameId/401909963
-URL:https://www.espn.com/nba/game/_/gameId/401909963
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909298@sports-teams-calendar
-DTSTART:20261114T010000Z
-DTEND:20261114T033000Z
-SUMMARY:Heat vs Cavaliers (usually Local 10 Miami)
-LOCATION:Kaseya Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nCavaliers broadcast: DAZN CLE\n
- Outside both teams' local areas: NBA League Pass\n\nNBA · NBA Cup - Group
-  Play\nhttps://www.espn.com/nba/game/_/gameId/401909298
-URL:https://www.espn.com/nba/game/_/gameId/401909298
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909982@sports-teams-calendar
-DTSTART:20261115T010000Z
-DTEND:20261115T033000Z
-SUMMARY:Heat vs Pistons (NBA TV)
-LOCATION:Kaseya Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: NBA TV\nHeat broadcast: usually Local
-  10 Miami\, Local10+ Platinum (not confirmed for this game)\nPistons broad
- cast: usually TV 20 Detroit\, DAZN (not confirmed for this game)\n\nNBA\nh
- ttps://www.espn.com/nba/game/_/gameId/401909982
-URL:https://www.espn.com/nba/game/_/gameId/401909982
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909998@sports-teams-calendar
-DTSTART:20261117T003000Z
-DTEND:20261117T030000Z
-SUMMARY:Heat vs Rockets (usually Local 10 Miami)
-LOCATION:Kaseya Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nRockets broadcast: usually Spac
- e City Home Network\, SCHN+ (not confirmed for this game)\nOutside both te
- ams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/
- gameId/401909998
-URL:https://www.espn.com/nba/game/_/gameId/401909998
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910009@sports-teams-calendar
-DTSTART:20261119T000000Z
-DTEND:20261119T023000Z
-SUMMARY:Heat vs Bucks (ESPN / ESPN app)
-LOCATION:Kaseya Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\nBucks 
- broadcast: MyMi\, Bucks App\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId
- /401910009
-URL:https://www.espn.com/nba/game/_/gameId/401910009
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910030@sports-teams-calendar
-DTSTART:20261122T230000Z
-DTEND:20261123T013000Z
-SUMMARY:Heat vs Thunder (usually Local 10 Miami)
-LOCATION:Kaseya Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nThunder broadcast: KSBI\, Thund
- er App\nOutside both teams' local areas: NBA League Pass\n\nNBA\nhttps://w
- ww.espn.com/nba/game/_/gameId/401910030
-URL:https://www.espn.com/nba/game/_/gameId/401910030
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909317@sports-teams-calendar
-DTSTART:20261125T220000Z
-DTEND:20261126T003000Z
-SUMMARY:Heat @ 76ers (ESPN / ESPN app)
-LOCATION:Xfinity Mobile Arena\, Philadelphia\, PA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN\nStreaming app: ESPN app\n\nNBA 
- · NBA Cup - Group Play\nhttps://www.espn.com/nba/game/_/gameId/401909317
-URL:https://www.espn.com/nba/game/_/gameId/401909317
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401909326@sports-teams-calendar
-DTSTART:20261128T000000Z
-DTEND:20261128T023000Z
-SUMMARY:Heat @ Knicks (Prime Video)
-LOCATION:Madison Square Garden\, New York\, NY
-DESCRIPTION:WHERE TO WATCH\nNational: Prime Video\n\nNBA · NBA Cup - Group
-  Play\nhttps://www.espn.com/nba/game/_/gameId/401909326
-URL:https://www.espn.com/nba/game/_/gameId/401909326
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nba-401910054@sports-teams-calendar
-DTSTART:20261129T203000Z
-DTEND:20261129T230000Z
-SUMMARY:Heat @ Cavaliers (usually Local 10 Miami)
-LOCATION:Rocket Arena\, Cleveland\, OH
-DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nCavaliers broadcast: DAZN CLE\n
- Outside both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.
- com/nba/game/_/gameId/401910054
-URL:https://www.espn.com/nba/game/_/gameId/401910054
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nba-401910070@sports-teams-calendar
 DTSTART:20261202T003000Z
 DTEND:20261202T030000Z
@@ -268,16 +89,16 @@ URL:https://www.espn.com/nba/game/_/gameId/401910108
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270101T134858Z
 UID:espn-nba-401910125@sports-teams-calendar
 DTSTART:20261217T010000Z
 DTEND:20261217T033000Z
 SUMMARY:Heat @ Grizzlies (usually Local 10 Miami)
 LOCATION:FedExForum\, Memphis\, TN
 DESCRIPTION:WHERE TO WATCH\nHeat broadcast: usually Local 10 Miami\, Local1
- 0+ Platinum (not confirmed for this game)\nGrizzlies broadcast: usually DA
- ZN (not confirmed for this game)\nOutside both teams' local areas: NBA Lea
- gue Pass\n\nNBA\nhttps://www.espn.com/nba/game/_/gameId/401910125
+ 0+ Platinum (not confirmed for this game)\nGrizzlies broadcast: ABC24\nOut
+ side both teams' local areas: NBA League Pass\n\nNBA\nhttps://www.espn.com
+ /nba/game/_/gameId/401910125
 URL:https://www.espn.com/nba/game/_/gameId/401910125
 TRANSP:TRANSPARENT
 END:VEVENT

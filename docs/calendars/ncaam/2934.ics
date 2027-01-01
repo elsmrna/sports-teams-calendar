@@ -8,104 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920133@sports-teams-calendar
-DTSTART:20261106T023000Z
-DTEND:20261106T044500Z
-SUMMARY:Bakersfield vs Stanton (ESPN+)
-LOCATION:Icardo Center\, Bakersfield\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920133/stant
- on-bakersfield
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920133/st
- anton-bakersfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920134@sports-teams-calendar
-DTSTART:20261108T230000Z
-DTEND:20261109T011500Z
-SUMMARY:Bakersfield vs N Dakota St (ESPN+)
-LOCATION:Icardo Center\, Bakersfield\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920134/n-dak
- ota-st-bakersfield
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920134/n-
- dakota-st-bakersfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920135@sports-teams-calendar
-DTSTART:20261113T000000Z
-DTEND:20261113T021500Z
-SUMMARY:Bakersfield @ W Illinois (ESPN+)
-LOCATION:Western Hall\, Macomb\, IL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920135/baker
- sfield-w-illinois
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920135/ba
- kersfield-w-illinois
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920136@sports-teams-calendar
-DTSTART:20261115T190000Z
-DTEND:20261115T211500Z
-SUMMARY:Bakersfield @ N Dakota St
-LOCATION:Scheels Center\, Fargo\, ND
-DESCRIPTION:WHERE TO WATCH\nN Dakota St broadcast: Summit League Network\, 
- WDAY\, Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.c
- om/mens-college-basketball/game/_/gameId/401920136/bakersfield-n-dakota-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920136/ba
- kersfield-n-dakota-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920137@sports-teams-calendar
-DTSTART:20261121T020000Z
-DTEND:20261121T041500Z
-SUMMARY:Bakersfield @ Idaho (ESPN+)
-LOCATION:ICCU Arena\, Moscow\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920137/baker
- sfield-idaho
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920137/ba
- kersfield-idaho
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920138@sports-teams-calendar
-DTSTART:20261126T010000Z
-DTEND:20261126T031500Z
-SUMMARY:Bakersfield @ Pepperdine (ESPN+)
-LOCATION:Firestone Fieldhouse\, Malibu\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920138/baker
- sfield-pepperdine
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920138/ba
- kersfield-pepperdine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920139@sports-teams-calendar
-DTSTART:20261128T220000Z
-DTEND:20261129T001500Z
-SUMMARY:Bakersfield vs N Arizona (ESPN+)
-LOCATION:Icardo Center\, Bakersfield\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920139/n-ari
- zona-bakersfield
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920139/n-
- arizona-bakersfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401917378@sports-teams-calendar
 DTSTART:20261204T023000Z
 DTEND:20261204T044500Z
@@ -175,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917584/ba
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401917390@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:Bakersfield @ Utah Valley (ESPN+)
 LOCATION:UCCU Center\, Orem\, UT
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401917390
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401917390
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401917390/baker
+ sfield-utah-valley
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401917390/ba
+ kersfield-utah-valley
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

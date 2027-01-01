@@ -8,132 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925921@sports-teams-calendar
-DTSTART:20261103T030000Z
-DTEND:20261103T051500Z
-SUMMARY:Southern Utah vs West Coast (ESPN+)
-LOCATION:America First Event Center\, Cedar City\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401925921/west-
- coast-southern-utah
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925921/we
- st-coast-southern-utah
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401925922@sports-teams-calendar
-DTSTART:20261106T013000Z
-DTEND:20261106T034500Z
-SUMMARY:Southern Utah vs Grace (CA) (ESPN+)
-LOCATION:America First Event Center\, Cedar City\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401925922/grace
- -ca-southern-utah
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401925922/gr
- ace-ca-southern-utah
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401931055@sports-teams-calendar
-DTSTART:20261108T013000Z
-DTEND:20261108T034500Z
-SUMMARY:Southern Utah vs Bethesda (ESPN+)
-LOCATION:America First Event Center\, Cedar City\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401931055/bethe
- sda-southern-utah
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401931055/be
- thesda-southern-utah
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920412@sports-teams-calendar
-DTSTART:20261113T000000Z
-DTEND:20261113T021500Z
-SUMMARY:Southern Utah @ High Point (ESPN+)
-LOCATION:Qubein Center\, High Point\, NC
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920412/south
- ern-utah-high-point
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920412/so
- uthern-utah-high-point
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401909728@sports-teams-calendar
-DTSTART:20261114T210000Z
-DTEND:20261114T231500Z
-SUMMARY:Southern Utah @ Wake Forest (ACC Network Extra / ESPN app)
-LOCATION:LJVM Coliseum\, Winston-Salem\, NC
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nMen’s college basketball\nhttps://www.espn.com/mens-college-bas
- ketball/game/_/gameId/401909728/southern-utah-wake-forest
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909728/so
- uthern-utah-wake-forest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401906867@sports-teams-calendar
-DTSTART:20261120T010000Z
-DTEND:20261120T031500Z
-SUMMARY:Southern Utah @ Texas (SEC Network+ / ESPN app)
-LOCATION:Moody Center\, Austin\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
- ll/game/_/gameId/401906867/southern-utah-texas
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906867/so
- uthern-utah-texas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401929445@sports-teams-calendar
-DTSTART:20261123T204500Z
-DTEND:20261123T230000Z
-SUMMARY:Southern Utah vs Arkansas St (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · Florida International MTE\nhttps://www.espn.com/mens-college-basketball
- /game/_/gameId/401929445/southern-utah-arkansas-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401929445/so
- uthern-utah-arkansas-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401928358@sports-teams-calendar
-DTSTART:20261124T180000Z
-DTEND:20261124T201500Z
-SUMMARY:Southern Utah @ FIU (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · Florida International MTE\nhttps://www.espn.com/mens-college-basketball
- /game/_/gameId/401928358/southern-utah-fiu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401928358/so
- uthern-utah-fiu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401924268@sports-teams-calendar
-DTSTART:20261125T180000Z
-DTEND:20261125T201500Z
-SUMMARY:Southern Utah vs Long Beach St (ESPN+)
-LOCATION:Ocean Bank Convocation Center\, Miami\, FL
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball 
- · Florida International MTE\nhttps://www.espn.com/mens-college-basketball
- /game/_/gameId/401924268/southern-utah-long-beach-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401924268/so
- uthern-utah-long-beach-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401913418@sports-teams-calendar
 DTSTART:20261204T013000Z
 DTEND:20261204T034500Z
@@ -203,15 +77,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921762/so
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401913426@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Southern Utah @ E Washington (ESPN+)
 LOCATION:Reese Court\, Cheney\, WA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401913426
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401913426
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401913426/south
+ ern-utah-e-washington
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401913426/so
+ uthern-utah-e-washington
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -8,43 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-mls-761935@sports-teams-calendar
-DTSTART:20261107T210000Z
-DTEND:20261107T230000Z
-SUMMARY:Columbus @ Chicago (Apple TV)
-LOCATION:SeatGeek Stadium\, Bridgeview\, Illinois
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761935
-URL:https://www.espn.com/soccer/match/_/gameId/761935
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933739@sports-teams-calendar
-DTSTART:20261121T230000Z
-DTEND:20261122T010000Z
-SUMMARY:Columbus @ Miami (Apple TV)
-LOCATION:Nu Stadium\, Miami\, Florida
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · CLB le
- ads series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933739
-URL:https://www.espn.com/soccer/match/_/gameId/401933739
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933727@sports-teams-calendar
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:Columbus vs Miami (FS1 / Fox One)
-LOCATION:ScottsMiracle-Gro Field\, Columbus\, Ohio
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
- e\n\nMLS · Playoffs · CLB win series 2-0\nhttps://www.espn.com/soccer/ma
- tch/_/gameId/401933727
-URL:https://www.espn.com/soccer/match/_/gameId/401933727
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-mls-401937601@sports-teams-calendar
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z

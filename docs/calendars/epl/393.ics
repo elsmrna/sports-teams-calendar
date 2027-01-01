@@ -8,48 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401878757@sports-teams-calendar
-DTSTART:20261107T173000Z
-DTEND:20261107T193000Z
-SUMMARY:Nottm Forest vs Man City (NBC / Peacock)
-LOCATION:The City Ground\, Nottingham
-DESCRIPTION:WHERE TO WATCH\nNational: NBC\, Telemundo\nStreaming app: Peaco
- ck\n\nPremier League\nhttps://www.espn.com/soccer/match/_/gameId/401878757
- /manchester-city-nottingham-forest
-URL:https://www.espn.com/soccer/match/_/gameId/401878757/manchester-city-no
- ttingham-forest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879238@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:Nottm Forest @ Bournemouth (Peacock)
-LOCATION:Vitality Stadium\, Bournemouth
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879238/nottingham-forest-afc-bournemou
- th
-URL:https://www.espn.com/soccer/match/_/gameId/401879238/nottingham-forest-
- afc-bournemouth
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879225@sports-teams-calendar
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Nottm Forest vs Chelsea (USA Network / Universo)
-LOCATION:The City Ground\, Nottingham
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879225/chelsea-nottingh
- am-forest
-URL:https://www.espn.com/soccer/match/_/gameId/401879225/chelsea-nottingham
- -forest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401879220@sports-teams-calendar
 DTSTART:20261202T193000Z
 DTEND:20261202T213000Z

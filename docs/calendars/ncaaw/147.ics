@@ -8,76 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926990@sports-teams-calendar
-DTSTART:20261102T180000Z
-DTEND:20261102T201500Z
-SUMMARY:Montana St vs Black Hills St (ESPN+)
-LOCATION:Worthington Arena\, Bozeman\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926990/b
- lack-hills-st-montana-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926990/
- black-hills-st-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917691@sports-teams-calendar
-DTSTART:20261108T210000Z
-DTEND:20261108T231500Z
-SUMMARY:Montana St vs Portland (ESPN+)
-LOCATION:Worthington Arena\, Bozeman\, MT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917691/p
- ortland-montana-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917691/
- portland-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921426@sports-teams-calendar
-DTSTART:20261120T010000Z
-DTEND:20261120T031500Z
-SUMMARY:Montana St @ Iowa (B1G+)
-LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
-DESCRIPTION:WHERE TO WATCH\nNational: B1G+\n\nWomen’s college basketball\
- nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921426/mo
- ntana-st-iowa
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921426/
- montana-st-iowa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923670@sports-teams-calendar
-DTSTART:20261124T210000Z
-DTEND:20261124T231500Z
-SUMMARY:Montana St vs Oklahoma (Spiideo)
-LOCATION:The Reef\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nMontana St broadcast: Spiideo\n\nWomen’s coll
- ege basketball · Jacksonville Classic\nhttps://www.espn.com/womens-colleg
- e-basketball/game/_/gameId/401923670/oklahoma-montana-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923670/
- oklahoma-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923671@sports-teams-calendar
-DTSTART:20261125T210000Z
-DTEND:20261125T231500Z
-SUMMARY:Montana St vs MTSU (Spiideo)
-LOCATION:The Reef\, Jacksonville\, FL
-DESCRIPTION:WHERE TO WATCH\nMontana St broadcast: Spiideo\n\nWomen’s coll
- ege basketball · Jacksonville Classic\nhttps://www.espn.com/womens-colleg
- e-basketball/game/_/gameId/401923671/mtsu-montana-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923671/
- mtsu-montana-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401914337@sports-teams-calendar
 DTSTART:20261206T010000Z
 DTEND:20261206T031500Z
@@ -161,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917767/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401914362@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Montana St @ Portland St (ESPN+)
 LOCATION:Viking Pavilion\, Portland\, OR
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401914362
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401914362
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401914362/m
+ ontana-st-portland-st
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401914362/
+ montana-st-portland-st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

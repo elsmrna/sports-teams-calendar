@@ -8,30 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876909@sports-teams-calendar
-DTSTART:20261107T010000Z
-DTEND:20261107T030000Z
-SUMMARY:Tijuana @ Necaxa
-LOCATION:Estadio Victoria\, Aguascalientes
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876909/tijuana-necaxa
-URL:https://www.espn.com/soccer/match/_/gameId/401876909/tijuana-necaxa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877052@sports-teams-calendar
-DTSTART:20261121T031000Z
-DTEND:20261121T051000Z
-SUMMARY:Tijuana vs Atlante
-LOCATION:Estadio Caliente\, Tijuana
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877052/atlante-tijuana
-URL:https://www.espn.com/soccer/match/_/gameId/401877052/atlante-tijuana
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401944125@sports-teams-calendar
 DTSTART:20270110T030000Z
 DTEND:20270110T050000Z

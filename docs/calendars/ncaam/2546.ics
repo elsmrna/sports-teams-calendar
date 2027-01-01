@@ -8,132 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920701@sports-teams-calendar
-DTSTART:20261103T003000Z
-DTEND:20261103T024500Z
-SUMMARY:SE Missouri vs Lipscomb (ESPN+)
-LOCATION:Show Me Center\, Cape Girardeau\, MO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401920701/lipsc
- omb-se-missouri
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920701/li
- pscomb-se-missouri
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926151@sports-teams-calendar
-DTSTART:20261105T003000Z
-DTEND:20261105T024500Z
-SUMMARY:SE Missouri vs Webster (ESPN+)
-LOCATION:Show Me Center\, Cape Girardeau\, MO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926151/webst
- er-se-missouri
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926151/we
- bster-se-missouri
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921820@sports-teams-calendar
-DTSTART:20261108T180000Z
-DTEND:20261108T201500Z
-SUMMARY:SE Missouri @ South Carolina (SEC Network+ / ESPN app)
-LOCATION:Colonial Life Arena\, Columbia\, SC
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nMen’s college basketball\nhttps://www.espn.com/mens-college-basketba
- ll/game/_/gameId/401921820/se-missouri-south-carolina
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921820/se
- -missouri-south-carolina
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926152@sports-teams-calendar
-DTSTART:20261114T003000Z
-DTEND:20261114T024500Z
-SUMMARY:SE Missouri @ MTSU (ESPN+)
-LOCATION:Murphy Center\, Murfreesboro\, TN
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926152/se-mi
- ssouri-mtsu
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926152/se
- -missouri-mtsu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926153@sports-teams-calendar
-DTSTART:20261117T003000Z
-DTEND:20261117T024500Z
-SUMMARY:SE Missouri vs Midway (ESPN+)
-LOCATION:Show Me Center\, Cape Girardeau\, MO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926153/midwa
- y-se-missouri
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926153/mi
- dway-se-missouri
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401920845@sports-teams-calendar
-DTSTART:20261120T010000Z
-DTEND:20261120T031500Z
-SUMMARY:SE Missouri @ St Thomas
-LOCATION:Lee & Penny Anderson Arena\, Saint Paul\, MN
-DESCRIPTION:WHERE TO WATCH\nSt Thomas broadcast: Summit League Network\, Mi
- dco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens-c
- ollege-basketball/game/_/gameId/401920845/se-missouri-st-thomas
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920845/se
- -missouri-st-thomas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401926154@sports-teams-calendar
-DTSTART:20261125T003000Z
-DTEND:20261125T024500Z
-SUMMARY:SE Missouri vs Purdue FW (ESPN+)
-LOCATION:Show Me Center\, Cape Girardeau\, MO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401926154/purdu
- e-fw-se-missouri
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926154/pu
- rdue-fw-se-missouri
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401921009@sports-teams-calendar
-DTSTART:20261128T200000Z
-DTEND:20261128T221500Z
-SUMMARY:SE Missouri @ Kansas City
-LOCATION:Swinney Center\, Kansas City\, MO
-DESCRIPTION:WHERE TO WATCH\nKansas City broadcast: Summit League Network\, 
- Midco Sports Plus\n\nMen’s college basketball\nhttps://www.espn.com/mens
- -college-basketball/game/_/gameId/401921009/se-missouri-kansas-city
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921009/se
- -missouri-kansas-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaam-401919034@sports-teams-calendar
-DTSTART:20261201T003000Z
-DTEND:20261201T024500Z
-SUMMARY:SE Missouri @ Wichita St (ESPN+)
-LOCATION:Charles Koch Arena\, Wichita\, KS
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game/_/gameId/401919034/se-mi
- ssouri-wichita-st
-URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401919034/se
- -missouri-wichita-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaam-401926155@sports-teams-calendar
 DTSTART:20261204T003000Z
 DTEND:20261204T024500Z
@@ -217,15 +91,17 @@ URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926156/st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaam-401911547@sports-teams-calendar
 DTSTART:20261231T213000Z
 DTEND:20261231T234500Z
 SUMMARY:SE Missouri @ E Illinois (ESPN+)
 LOCATION:Groniger Arena\, Charleston\, IL
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nMen’s college basketball\n
- https://www.espn.com/mens-college-basketball/game?gameId=401911547
-URL:https://www.espn.com/mens-college-basketball/game?gameId=401911547
+ https://www.espn.com/mens-college-basketball/game/_/gameId/401911547/se-mi
+ ssouri-e-illinois
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401911547/se
+ -missouri-e-illinois
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

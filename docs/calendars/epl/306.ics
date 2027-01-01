@@ -8,45 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401878760@sports-teams-calendar
-DTSTART:20261107T150000Z
-DTEND:20261107T170000Z
-SUMMARY:Hull @ Arsenal (Peacock / Universo)
-LOCATION:Emirates Stadium\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\, Universo\n\nPremier League\
- nhttps://www.espn.com/soccer/match/_/gameId/401878760/hull-city-arsenal
-URL:https://www.espn.com/soccer/match/_/gameId/401878760/hull-city-arsenal
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879234@sports-teams-calendar
-DTSTART:20261122T140000Z
-DTEND:20261122T160000Z
-SUMMARY:Hull vs Brighton (USA Network / Telemundo)
-LOCATION:The MKM Stadium\, Hull
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
- ague\nhttps://www.espn.com/soccer/match/_/gameId/401879234/brighton-hove-a
- lbion-hull-city
-URL:https://www.espn.com/soccer/match/_/gameId/401879234/brighton-hove-albi
- on-hull-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879230@sports-teams-calendar
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:Hull @ C Palace (Peacock)
-LOCATION:Selhurst Park\, London
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879230/hull-city-crystal-palace
-URL:https://www.espn.com/soccer/match/_/gameId/401879230/hull-city-crystal-
- palace
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401879220@sports-teams-calendar
 DTSTART:20261202T193000Z
 DTEND:20261202T213000Z

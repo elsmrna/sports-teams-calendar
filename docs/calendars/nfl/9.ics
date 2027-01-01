@@ -8,46 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873049@sports-teams-calendar
-DTSTART:20261108T212500Z
-DTEND:20261109T004000Z
-SUMMARY:Packers @ Patriots (Fox / Fox One)
-LOCATION:Gillette Stadium\, Foxborough\, MA
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
- Fox afternoon games are often regional. If yours is not on locally\, it is
-  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
- 73049
-URL:https://www.espn.com/nfl/game/_/gameId/401873049
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873060@sports-teams-calendar
-DTSTART:20261115T180000Z
-DTEND:20261115T211500Z
-SUMMARY:Packers vs Vikings (Fox / Fox One)
-LOCATION:Lambeau Field\, Green Bay\, WI
-DESCRIPTION:WHERE TO WATCH\nNational: Fox\nStreaming app: Fox One\nCBS and 
- Fox afternoon games are often regional. If yours is not on locally\, it is
-  on NFL Sunday Ticket.\n\nNFL\nhttps://www.espn.com/nfl/game/_/gameId/4018
- 73060
-URL:https://www.espn.com/nfl/game/_/gameId/401873060
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nfl-401873079@sports-teams-calendar
-DTSTART:20261126T010000Z
-DTEND:20261126T041500Z
-SUMMARY:Packers @ Rams (Netflix)
-LOCATION:SoFi Stadium\, Inglewood\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: Netflix\n\nNFL\nhttps://www.espn.com/
- nfl/game/_/gameId/401873079
-URL:https://www.espn.com/nfl/game/_/gameId/401873079
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nfl-401873099@sports-teams-calendar
 DTSTART:20261206T180000Z
 DTEND:20261206T211500Z

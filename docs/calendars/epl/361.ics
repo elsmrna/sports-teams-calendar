@@ -8,62 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401878762@sports-teams-calendar
-DTSTART:20261102T200000Z
-DTEND:20261102T220000Z
-SUMMARY:Newcastle vs Everton (USA Network / Universo)
-LOCATION:St. James' Park\, Newcastle-upon-Tyne
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastl
- e-united
-URL:https://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastle-
- united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879241@sports-teams-calendar
-DTSTART:20261107T150000Z
-DTEND:20261107T170000Z
-SUMMARY:Newcastle @ Fulham (USA Network / Peacock)
-LOCATION:Craven Cottage\, London
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Peacock\n\nPremier Leag
- ue\nhttps://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-
- fulham
-URL:https://www.espn.com/soccer/match/_/gameId/401879241/newcastle-united-f
- ulham
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879232@sports-teams-calendar
-DTSTART:20261121T173000Z
-DTEND:20261121T193000Z
-SUMMARY:Newcastle vs Arsenal (USA Network / Telemundo)
-LOCATION:St. James' Park\, Newcastle-upon-Tyne
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Telemundo\n\nPremier Le
- ague\nhttps://www.espn.com/soccer/match/_/gameId/401879232/arsenal-newcast
- le-united
-URL:https://www.espn.com/soccer/match/_/gameId/401879232/arsenal-newcastle-
- united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879231@sports-teams-calendar
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:Newcastle @ Brighton (USA Network / Universo)
-LOCATION:American Express Stadium\, Falmer
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879231/newcastle-united
- -brighton-hove-albion
-URL:https://www.espn.com/soccer/match/_/gameId/401879231/newcastle-united-b
- righton-hove-albion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401879217@sports-teams-calendar
 DTSTART:20261202T201500Z
 DTEND:20261202T221500Z

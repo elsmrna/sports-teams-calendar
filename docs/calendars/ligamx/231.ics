@@ -8,31 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876903@sports-teams-calendar
-DTSTART:20261109T000000Z
-DTEND:20261109T020000Z
-SUMMARY:Puebla @ Queretaro
-LOCATION:Estadio Corregidora\, Santiago de Querétaro
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876903/puebla-queretaro
-URL:https://www.espn.com/soccer/match/_/gameId/401876903/puebla-queretaro
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877054@sports-teams-calendar
-DTSTART:20261121T010000Z
-DTEND:20261121T030000Z
-SUMMARY:Puebla vs Atl. San Luis
-LOCATION:Estadio Cuauhtémoc\, Puebla
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877054/atletico-de-san-luis-puebla
-URL:https://www.espn.com/soccer/match/_/gameId/401877054/atletico-de-san-lu
- is-puebla
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401944098@sports-teams-calendar
 DTSTART:20270111T000000Z
 DTEND:20270111T020000Z

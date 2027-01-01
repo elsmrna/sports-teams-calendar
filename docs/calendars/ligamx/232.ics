@@ -8,32 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401876906@sports-teams-calendar
-DTSTART:20261108T010000Z
-DTEND:20261108T030000Z
-SUMMARY:Tigres vs Cruz Azul
-LOCATION:Estadio Universitario\, San Nicolás de los Garza
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401876906/cruz-azul-tigres-uanl
-URL:https://www.espn.com/soccer/match/_/gameId/401876906/cruz-azul-tigres-u
- anl
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ligamx-401877048@sports-teams-calendar
-DTSTART:20261122T030000Z
-DTEND:20261122T050000Z
-SUMMARY:Tigres vs América
-LOCATION:Estadio Universitario\, San Nicolás de los Garza
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nLiga MX\nhttps://
- www.espn.com/soccer/match/_/gameId/401877048/america-tigres-uanl
-URL:https://www.espn.com/soccer/match/_/gameId/401877048/america-tigres-uan
- l
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ligamx-401944071@sports-teams-calendar
 DTSTART:20270110T010000Z
 DTEND:20270110T030000Z

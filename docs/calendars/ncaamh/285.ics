@@ -8,56 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904631@sports-teams-calendar
-DTSTART:20261114T000700Z
-DTEND:20261114T023700Z
-SUMMARY:Lake Superior State @ Michigan Tech
-LOCATION:MacInnes Student Ice Arena\, Houghton\, MI
-DESCRIPTION:WHERE TO WATCH\nMichigan Tech broadcast: Midco Sports Net\n\nMe
- n’s college hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904632@sports-teams-calendar
-DTSTART:20261114T230700Z
-DTEND:20261115T013700Z
-SUMMARY:Lake Superior State @ Michigan Tech
-LOCATION:MacInnes Student Ice Arena\, Houghton\, MI
-DESCRIPTION:WHERE TO WATCH\nMichigan Tech broadcast: Midco Sports Net\n\nMe
- n’s college hockey\nhttps://www.espn.com/mens-college-hockey/scoreboard
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904560@sports-teams-calendar
-DTSTART:20261121T000700Z
-DTEND:20261121T023700Z
-SUMMARY:Lake Superior State vs Bemidji State (Midco Sports Net)
-LOCATION:Taffy Abel Arena\, Sault Sainte Marie\, MI
-DESCRIPTION:WHERE TO WATCH\nLake Superior State broadcast: Midco Sports Net
- \n\nMen’s college hockey\nhttps://www.espn.com/mens-college-hockey/score
- board
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaamh-401904561@sports-teams-calendar
-DTSTART:20261121T230700Z
-DTEND:20261122T013700Z
-SUMMARY:Lake Superior State vs Bemidji State (Midco Sports Net)
-LOCATION:Taffy Abel Arena\, Sault Sainte Marie\, MI
-DESCRIPTION:WHERE TO WATCH\nLake Superior State broadcast: Midco Sports Net
- \n\nMen’s college hockey\nhttps://www.espn.com/mens-college-hockey/score
- board
-URL:https://www.espn.com/mens-college-hockey/scoreboard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaamh-401904613@sports-teams-calendar
 DTSTART:20261205T000700Z
 DTEND:20261205T023700Z

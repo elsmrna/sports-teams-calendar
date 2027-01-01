@@ -8,91 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921546@sports-teams-calendar
-DTSTART:20261104T020000Z
-DTEND:20261104T041500Z
-SUMMARY:CSU Northridge vs La Sierra (ESPN+)
-LOCATION:Premier America Credit Union Arena\, Northridge\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921546/l
- a-sierra-csu-northridge
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921546/
- la-sierra-csu-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921547@sports-teams-calendar
-DTSTART:20261111T013000Z
-DTEND:20261111T034500Z
-SUMMARY:CSU Northridge @ Boise St (YouTube)
-LOCATION:ExtraMile Arena\, Boise\, ID
-DESCRIPTION:WHERE TO WATCH\nNational: YouTube\n\nWomen’s college basketba
- ll\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921547
- /csu-northridge-boise-st
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921547/
- csu-northridge-boise-st
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917702@sports-teams-calendar
-DTSTART:20261114T220000Z
-DTEND:20261115T001500Z
-SUMMARY:CSU Northridge @ San Diego (ESPN+)
-LOCATION:Jenny Craig Pavilion\, San Diego\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917702/c
- su-northridge-san-diego
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917702/
- csu-northridge-san-diego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921548@sports-teams-calendar
-DTSTART:20261120T020000Z
-DTEND:20261120T041500Z
-SUMMARY:CSU Northridge vs San Diego St (ESPN+)
-LOCATION:Premier America Credit Union Arena\, Northridge\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921548/s
- an-diego-st-csu-northridge
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921548/
- san-diego-st-csu-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918728@sports-teams-calendar
-DTSTART:20261127T223000Z
-DTEND:20261128T004500Z
-SUMMARY:CSU Northridge vs St Thomas (Summit League Network / ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\nCSU Northridge broadcast: Summ
- it League Network\, Midco Sports Plus\n\nWomen’s college basketball · C
- BU Classic\nhttps://www.espn.com/womens-college-basketball/game/_/gameId/4
- 01918728/st-thomas-csu-northridge
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918728/
- st-thomas-csu-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401921549@sports-teams-calendar
-DTSTART:20261128T223000Z
-DTEND:20261129T004500Z
-SUMMARY:CSU Northridge vs Idaho (ESPN+)
-LOCATION:Dale E. and Sarah Ann Fowler Events Center\, Riverside\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
-  · CBU Classic\nhttps://www.espn.com/womens-college-basketball/game/_/gam
- eId/401921549/idaho-csu-northridge
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921549/
- idaho-csu-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401921466@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -148,15 +63,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921551/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401921552@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:CSU Northridge vs Sacramento St (ESPN+)
 LOCATION:Premier America Credit Union Arena\, Northridge\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401921552
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401921552
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401921552/s
+ acramento-st-csu-northridge
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921552/
+ sacramento-st-csu-northridge
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

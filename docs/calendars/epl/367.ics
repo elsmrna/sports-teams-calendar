@@ -8,47 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401878758@sports-teams-calendar
-DTSTART:20261107T123000Z
-DTEND:20261107T143000Z
-SUMMARY:Spurs @ Leeds (USA Network / Universo)
-LOCATION:Elland Road\, Leeds
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401878758/tottenham-hotspu
- r-leeds-united
-URL:https://www.espn.com/soccer/match/_/gameId/401878758/tottenham-hotspur-
- leeds-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401878754@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:Spurs vs Ipswich (USA Network / Universo)
-LOCATION:Tottenham Hotspur Stadium\, London
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401878754/ipswich-town-tot
- tenham-hotspur
-URL:https://www.espn.com/soccer/match/_/gameId/401878754/ipswich-town-totte
- nham-hotspur
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879224@sports-teams-calendar
-DTSTART:20261129T140500Z
-DTEND:20261129T160500Z
-SUMMARY:Spurs @ Sunderland (Peacock)
-LOCATION:Stadium of Light\, Sunderland
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879224/tottenham-hotspur-sunderland
-URL:https://www.espn.com/soccer/match/_/gameId/401879224/tottenham-hotspur-
- sunderland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401878749@sports-teams-calendar
 DTSTART:20261203T200000Z
 DTEND:20261203T220000Z

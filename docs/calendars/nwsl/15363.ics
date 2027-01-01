@@ -8,31 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401854037@sports-teams-calendar
-DTSTART:20261101T220000Z
-DTEND:20261102T000000Z
-SUMMARY:Seattle vs Orlando (ESPN+)
-LOCATION:Lumen Field\, Seattle\, Washington
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nNWSL\nhttps://www.espn.com/s
- occer/match/_/gameId/401854037
-URL:https://www.espn.com/soccer/match/_/gameId/401854037
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-nwsl-401932958@sports-teams-calendar
-DTSTART:20261108T173000Z
-DTEND:20261108T193000Z
-SUMMARY:Seattle @ Gotham (ABC / ESPN app)
-LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
-DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN Deportes\nStreaming app: E
- SPN app\n\nNWSL · Playoffs\nhttps://www.espn.com/soccer/match/_/gameId/40
- 1932958
-URL:https://www.espn.com/soccer/match/_/gameId/401932958
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-nwsl-401943839@sports-teams-calendar
 DTSTART:20270213T233000Z
 DTEND:20270214T013000Z

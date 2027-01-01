@@ -8,119 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401915978@sports-teams-calendar
-DTSTART:20261105T030000Z
-DTEND:20261105T051500Z
-SUMMARY:Saint Mary's @ Stanford (ACC Network Extra / ESPN app)
-LOCATION:Maples Pavilion\, Stanford\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ACC Network Extra\nStreaming app: ESP
- N app\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401915978/saint-marys-stanford
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915978/
- saint-marys-stanford
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917690@sports-teams-calendar
-DTSTART:20261107T200000Z
-DTEND:20261107T221500Z
-SUMMARY:Saint Mary's @ Air Force (MW+)
-LOCATION:Clune Arena\, Colorado Springs\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball\n
- https://www.espn.com/womens-college-basketball/game/_/gameId/401917690/sai
- nt-marys-air-force
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917690/
- saint-marys-air-force
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917694@sports-teams-calendar
-DTSTART:20261111T030000Z
-DTEND:20261111T051500Z
-SUMMARY:Saint Mary's vs Chico St (ESPN+)
-LOCATION:University Credit Union Pavilion\, Moraga\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917694/c
- hico-st-saint-marys
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917694/
- chico-st-saint-marys
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401928045@sports-teams-calendar
-DTSTART:20261113T210000Z
-DTEND:20261113T231500Z
-SUMMARY:Saint Mary's @ Hawai'i (MW+)
-LOCATION:Stan Sheriff Center\, Honolulu\, HI
-DESCRIPTION:WHERE TO WATCH\nNational: MW+\n\nWomen’s college basketball 
- · Bank of Hawaii Classic\nhttps://www.espn.com/womens-college-basketball/
- game/_/gameId/401928045/saint-marys-hawaii
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401928045/
- saint-marys-hawaii
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401927488@sports-teams-calendar
-DTSTART:20261115T220000Z
-DTEND:20261116T001500Z
-SUMMARY:Saint Mary's vs Alabama A&M
-LOCATION:Stan Sheriff Center\, Honolulu\, HI
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Bank of Hawaii Classic\nhttps://www.espn.com/womens-college
- -basketball/game/_/gameId/401927488/saint-marys-alabama-am
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401927488/
- saint-marys-alabama-am
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401915966@sports-teams-calendar
-DTSTART:20261124T000000Z
-DTEND:20261124T021500Z
-SUMMARY:Saint Mary's vs SMU
-LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Hoopfest Women’s Basketball Classic\nhttps://www.espn.com
- /womens-college-basketball/game/_/gameId/401915966/smu-saint-marys
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401915966/
- smu-saint-marys
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401929342@sports-teams-calendar
-DTSTART:20261125T180000Z
-DTEND:20261125T201500Z
-SUMMARY:Saint Mary's vs Old Dominion
-LOCATION:Fifth Third Arena (TX)\, Frisco\, TX
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWomen’s college
-  basketball · Hoopfest Women’s Basketball Classic\nhttps://www.espn.com
- /womens-college-basketball/game/_/gameId/401929342/saint-marys-old-dominio
- n
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401929342/
- saint-marys-old-dominion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401917729@sports-teams-calendar
-DTSTART:20261129T000000Z
-DTEND:20261129T021500Z
-SUMMARY:Saint Mary's vs San José St (ESPN+)
-LOCATION:University Credit Union Pavilion\, Moraga\, CA
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917729/s
- an-jose-st-saint-marys
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917729/
- san-jose-st-saint-marys
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401917732@sports-teams-calendar
 DTSTART:20261203T010000Z
 DTEND:20261203T031500Z
@@ -204,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917770/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401917773@sports-teams-calendar
 DTSTART:20261231T220000Z
 DTEND:20270101T001500Z
 SUMMARY:Saint Mary's @ San Diego (ESPN+)
 LOCATION:Jenny Craig Pavilion\, San Diego\, CA
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401917773
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401917773
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401917773/s
+ aint-marys-san-diego
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401917773/
+ saint-marys-san-diego
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

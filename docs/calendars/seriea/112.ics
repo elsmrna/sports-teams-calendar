@@ -8,54 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874983@sports-teams-calendar
-DTSTART:20261101T140000Z
-DTEND:20261101T160000Z
-SUMMARY:Lazio vs Cagliari (Paramount+)
-LOCATION:Olimpico\, Roma
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874983/cagliari-lazio
-URL:https://www.espn.com/soccer/match/_/gameId/401874983/cagliari-lazio
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874810@sports-teams-calendar
-DTSTART:20261108T113000Z
-DTEND:20261108T133000Z
-SUMMARY:Lazio @ Napoli (Paramount+)
-LOCATION:Stadio Diego Armando Maradona\, Napoli
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874810/lazio-napoli
-URL:https://www.espn.com/soccer/match/_/gameId/401874810/lazio-napoli
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874981@sports-teams-calendar
-DTSTART:20261121T140000Z
-DTEND:20261121T160000Z
-SUMMARY:Lazio vs Lecce (Paramount+)
-LOCATION:Olimpico\, Roma
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874981/lecce-lazio
-URL:https://www.espn.com/soccer/match/_/gameId/401874981/lecce-lazio
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-seriea-401874826@sports-teams-calendar
-DTSTART:20261128T170000Z
-DTEND:20261128T190000Z
-SUMMARY:Lazio @ Torino (Paramount+)
-LOCATION:Stadio Olimpico Grande Torino\, Torino
-DESCRIPTION:WHERE TO WATCH\nNational: Paramount+\n\nSerie A\nhttps://www.es
- pn.com/soccer/match/_/gameId/401874826/lazio-torino
-URL:https://www.espn.com/soccer/match/_/gameId/401874826/lazio-torino
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-seriea-401875029@sports-teams-calendar
 DTSTART:20261206T140000Z
 DTEND:20261206T160000Z

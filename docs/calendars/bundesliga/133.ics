@@ -8,45 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884742@sports-teams-calendar
-DTSTART:20261108T183000Z
-DTEND:20261108T203000Z
-SUMMARY:Schalke @ Hoffenheim (Fandango)
-LOCATION:PreZero Arena\, Sinsheim
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884742/schalke-04-tsg-hoffenheim
-URL:https://www.espn.com/soccer/match/_/gameId/401884742/schalke-04-tsg-hof
- fenheim
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884729@sports-teams-calendar
-DTSTART:20261121T173000Z
-DTEND:20261121T193000Z
-SUMMARY:Schalke vs Stuttgart (Fandango)
-LOCATION:Veltins Arena\, Gelsenkirchen
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884729/vfb-stuttgart-schalke-04
-URL:https://www.espn.com/soccer/match/_/gameId/401884729/vfb-stuttgart-scha
- lke-04
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884719@sports-teams-calendar
-DTSTART:20261128T143000Z
-DTEND:20261128T163000Z
-SUMMARY:Schalke @ Paderborn (Fandango)
-LOCATION:Home Deluxe Arena\, Paderborn
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884719/schalke-04-sc-paderborn-07
-URL:https://www.espn.com/soccer/match/_/gameId/401884719/schalke-04-sc-pade
- rborn-07
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884711@sports-teams-calendar
 DTSTART:20261206T143000Z
 DTEND:20261206T163000Z

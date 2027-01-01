@@ -8,55 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-mls-761927@sports-teams-calendar
-DTSTART:20261101T203000Z
-DTEND:20261101T223000Z
-SUMMARY:Vancouver vs Seattle (Apple TV)
-LOCATION:BC Place\, Vancouver
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761927
-URL:https://www.espn.com/soccer/match/_/gameId/761927
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-761934@sports-teams-calendar
-DTSTART:20261107T210000Z
-DTEND:20261107T230000Z
-SUMMARY:Vancouver @ CF Montréal (Apple TV)
-LOCATION:Stade Saputo\, Montreal
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761934
-URL:https://www.espn.com/soccer/match/_/gameId/761934
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933729@sports-teams-calendar
-DTSTART:20261123T013000Z
-DTEND:20261123T033000Z
-SUMMARY:Vancouver vs Salt Lake (Apple TV)
-LOCATION:BC Place\, Vancouver
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · VAN le
- ads series 1-0\nhttps://www.espn.com/soccer/match/_/gameId/401933729
-URL:https://www.espn.com/soccer/match/_/gameId/401933729
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933725@sports-teams-calendar
-DTSTART:20261128T030000Z
-DTEND:20261128T050000Z
-SUMMARY:Vancouver @ Salt Lake (FS1 / Fox One)
-LOCATION:America First Field\, Sandy\, Utah
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
- e\n\nMLS · Playoffs · VAN win series 2-0\nhttps://www.espn.com/soccer/ma
- tch/_/gameId/401933725
-URL:https://www.espn.com/soccer/match/_/gameId/401933725
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-mls-401937447@sports-teams-calendar
 DTSTART:20261206T233000Z
 DTEND:20261207T013000Z

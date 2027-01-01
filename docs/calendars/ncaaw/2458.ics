@@ -8,118 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926993@sports-teams-calendar
-DTSTART:20261103T000000Z
-DTEND:20261103T021500Z
-SUMMARY:N Colorado vs Hastings (ESPN+)
-LOCATION:Bank of Colorado Arena\, Greeley\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926993/h
- astings-n-colorado
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926993/
- hastings-n-colorado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401918841@sports-teams-calendar
-DTSTART:20261108T010000Z
-DTEND:20261108T031500Z
-SUMMARY:N Colorado @ Texas (SEC Network+ / ESPN app)
-LOCATION:Moody Center\, Austin\, TX
-DESCRIPTION:WHERE TO WATCH\nNational: SEC Network+\nStreaming app: ESPN app
- \n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-bask
- etball/game/_/gameId/401918841/n-colorado-texas
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918841/
- n-colorado-texas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926994@sports-teams-calendar
-DTSTART:20261110T010000Z
-DTEND:20261110T031500Z
-SUMMARY:N Colorado vs Northern NM (ESPN+)
-LOCATION:Bank of Colorado Arena\, Greeley\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926994/n
- orthern-nm-n-colorado
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926994/
- northern-nm-n-colorado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926995@sports-teams-calendar
-DTSTART:20261114T200000Z
-DTEND:20261114T221500Z
-SUMMARY:N Colorado vs Sam Houston (ESPN+)
-LOCATION:Bank of Colorado Arena\, Greeley\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926995/s
- am-houston-n-colorado
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926995/
- sam-houston-n-colorado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401920405@sports-teams-calendar
-DTSTART:20261117T010000Z
-DTEND:20261117T031500Z
-SUMMARY:N Colorado vs UC Davis (ESPN+)
-LOCATION:Bank of Colorado Arena\, Greeley\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401920405/u
- c-davis-n-colorado
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401920405/
- uc-davis-n-colorado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401916155@sports-teams-calendar
-DTSTART:20261121T210000Z
-DTEND:20261121T231500Z
-SUMMARY:N Colorado @ BYU (ESPN+)
-LOCATION:Marriott Center\, Provo\, UT
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401916155/n
- -colorado-byu
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401916155/
- n-colorado-byu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401923329@sports-teams-calendar
-DTSTART:20261125T010000Z
-DTEND:20261125T031500Z
-SUMMARY:N Colorado @ Denver (ESPN+)
-LOCATION:Hamilton Gymnasium\, Denver\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401923329/n
- -colorado-denver
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401923329/
- n-colorado-denver
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
-UID:espn-ncaaw-401926996@sports-teams-calendar
-DTSTART:20261127T210000Z
-DTEND:20261127T231500Z
-SUMMARY:N Colorado vs CO Christian (ESPN+)
-LOCATION:Bank of Colorado Arena\, Greeley\, CO
-DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401926996/c
- o-christian-n-colorado
-URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926996/
- co-christian-n-colorado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
 UID:espn-ncaaw-401914330@sports-teams-calendar
 DTSTART:20261204T020000Z
 DTEND:20261204T041500Z
@@ -203,15 +91,17 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401926053/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T224355Z
+DTSTAMP:20270101T134858Z
 UID:espn-ncaaw-401914341@sports-teams-calendar
 DTSTART:20261231T210000Z
 DTEND:20261231T231500Z
 SUMMARY:N Colorado vs Montana (ESPN+)
 LOCATION:Bank of Colorado Arena\, Greeley\, CO
 DESCRIPTION:WHERE TO WATCH\nNational: ESPN+\n\nWomen’s college basketball
- \nhttps://www.espn.com/womens-college-basketball/game?gameId=401914341
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401914341
+ \nhttps://www.espn.com/womens-college-basketball/game/_/gameId/401914341/m
+ ontana-n-colorado
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401914341/
+ montana-n-colorado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

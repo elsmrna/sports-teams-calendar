@@ -8,59 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884752@sports-teams-calendar
-DTSTART:20261101T163000Z
-DTEND:20261101T183000Z
-SUMMARY:Hamburg @ Frankfurt (USA Network)
-LOCATION:Deutsche Bank Park\, Frankfurt
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\n\nBundesliga\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401884752/hamburg-sv-eintracht-frankfurt
-URL:https://www.espn.com/soccer/match/_/gameId/401884752/hamburg-sv-eintrac
- ht-frankfurt
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884739@sports-teams-calendar
-DTSTART:20261106T193000Z
-DTEND:20261106T213000Z
-SUMMARY:Hamburg vs Gladbach (Fandango)
-LOCATION:Volksparkstadion\, Hamburg Norderstedt
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884739/borussia-monchengladbach-hamburg-s
- v
-URL:https://www.espn.com/soccer/match/_/gameId/401884739/borussia-monchengl
- adbach-hamburg-sv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884730@sports-teams-calendar
-DTSTART:20261122T163000Z
-DTEND:20261122T183000Z
-SUMMARY:Hamburg @ Bremen (Fandango)
-LOCATION:Weserstadion\, Bremen
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884730/hamburg-sv-werder-bremen
-URL:https://www.espn.com/soccer/match/_/gameId/401884730/hamburg-sv-werder-
- bremen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-bundesliga-401884722@sports-teams-calendar
-DTSTART:20261128T143000Z
-DTEND:20261128T163000Z
-SUMMARY:Hamburg vs Bayern (Fandango)
-LOCATION:Volksparkstadion\, Hamburg Norderstedt
-DESCRIPTION:WHERE TO WATCH\nNational: Fandango\n\nBundesliga\nhttps://www.e
- spn.com/soccer/match/_/gameId/401884722/bayern-munich-hamburg-sv
-URL:https://www.espn.com/soccer/match/_/gameId/401884722/bayern-munich-hamb
- urg-sv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-bundesliga-401884712@sports-teams-calendar
 DTSTART:20261205T143000Z
 DTEND:20261205T163000Z

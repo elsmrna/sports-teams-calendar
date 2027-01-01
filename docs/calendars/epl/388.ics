@@ -8,47 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T170223Z
-UID:espn-epl-401879242@sports-teams-calendar
-DTSTART:20261106T200000Z
-DTEND:20261106T220000Z
-SUMMARY:Coventry @ Everton (USA Network / Universo)
-LOCATION:Hill Dickinson Stadium\, Liverpool
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879242/coventry-city-ev
- erton
-URL:https://www.espn.com/soccer/match/_/gameId/401879242/coventry-city-ever
- ton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879235@sports-teams-calendar
-DTSTART:20261121T150000Z
-DTEND:20261121T170000Z
-SUMMARY:Coventry vs C Palace (Peacock)
-LOCATION:Coventry Building Society Arena\, Coventry
-DESCRIPTION:WHERE TO WATCH\nNational: Peacock\n\nPremier League\nhttps://ww
- w.espn.com/soccer/match/_/gameId/401879235/crystal-palace-coventry-city
-URL:https://www.espn.com/soccer/match/_/gameId/401879235/crystal-palace-cov
- entry-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
-UID:espn-epl-401879227@sports-teams-calendar
-DTSTART:20261128T150000Z
-DTEND:20261128T170000Z
-SUMMARY:Coventry @ Leeds (USA Network / Universo)
-LOCATION:Elland Road\, Leeds
-DESCRIPTION:WHERE TO WATCH\nNational: USA Network\, Universo\n\nPremier Lea
- gue\nhttps://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-le
- eds-united
-URL:https://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-leed
- s-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T170223Z
 UID:espn-epl-401879221@sports-teams-calendar
 DTSTART:20261201T200000Z
 DTEND:20261201T220000Z

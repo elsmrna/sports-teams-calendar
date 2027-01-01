@@ -8,43 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
-UID:espn-mls-761938@sports-teams-calendar
-DTSTART:20261107T210000Z
-DTEND:20261107T230000Z
-SUMMARY:Charlotte @ Miami (Apple TV)
-LOCATION:Nu Stadium\, Miami\, Florida
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS\nhttps://www.espn.com
- /soccer/match/_/gameId/761938
-URL:https://www.espn.com/soccer/match/_/gameId/761938
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933730@sports-teams-calendar
-DTSTART:20261122T233000Z
-DTEND:20261123T013000Z
-SUMMARY:Charlotte @ Chicago (FS1 / Fox One)
-LOCATION:SeatGeek Stadium\, Bridgeview\, Illinois
-DESCRIPTION:WHERE TO WATCH\nNational: FS1\, Apple TV\nStreaming app: Fox On
- e\n\nMLS · Playoffs · CLT leads series 1-0\nhttps://www.espn.com/soccer/
- match/_/gameId/401933730
-URL:https://www.espn.com/soccer/match/_/gameId/401933730
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mls-401933737@sports-teams-calendar
-DTSTART:20261128T173000Z
-DTEND:20261128T193000Z
-SUMMARY:Charlotte vs Chicago (Apple TV)
-LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
-DESCRIPTION:WHERE TO WATCH\nNational: Apple TV\n\nMLS · Playoffs · CLT wi
- n series 2-0\nhttps://www.espn.com/soccer/match/_/gameId/401933737
-URL:https://www.espn.com/soccer/match/_/gameId/401933737
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
 UID:espn-mls-401937455@sports-teams-calendar
 DTSTART:20261206T170000Z
 DTEND:20261206T190000Z
