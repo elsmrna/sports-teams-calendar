@@ -91,7 +91,7 @@ URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921858/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T224912Z
+DTSTAMP:20270102T122638Z
 UID:espn-ncaaw-401922068@sports-teams-calendar
 DTSTART:20270101T210000Z
 DTEND:20270101T231500Z
@@ -99,8 +99,9 @@ SUMMARY:Oregon @ Penn State (Big Ten Network / Fox One)
 LOCATION:Rec Hall\, University Park\, PA
 DESCRIPTION:WHERE TO WATCH\nNational: Big Ten Network\nStreaming app: Fox O
  ne\n\nWomen’s college basketball\nhttps://www.espn.com/womens-college-ba
- sketball/game?gameId=401922068
-URL:https://www.espn.com/womens-college-basketball/game?gameId=401922068
+ sketball/game/_/gameId/401922068/oregon-penn-state
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922068/
+ oregon-penn-state
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

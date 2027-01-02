@@ -7,29 +7,15 @@ X-WR-CALNAME:Cincinnati Reds
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401917876@sports-teams-calendar
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
+DTSTART:20270219T200500Z
+DTEND:20270219T230500Z
 SUMMARY:Reds vs Guardians
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191787
- 6
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401917876
 URL:https://www.espn.com/mlb/game/_/gameId/401917876
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mlb-401916476@sports-teams-calendar
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:Reds vs Giants
-LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191647
- 6
-URL:https://www.espn.com/mlb/game/_/gameId/401916476
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -45,6 +31,18 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916472
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20270102T122638Z
+UID:espn-mlb-401916476@sports-teams-calendar
+DTSTART:20270220T200500Z
+DTEND:20270220T230500Z
+SUMMARY:Reds vs Giants
+LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916476
+URL:https://www.espn.com/mlb/game/_/gameId/401916476
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261224T165425Z
 UID:espn-mlb-401916488@sports-teams-calendar
 DTSTART:20270221T200500Z
@@ -57,15 +55,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916488
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916504@sports-teams-calendar
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
+DTSTART:20270222T200500Z
+DTEND:20270222T230500Z
 SUMMARY:Reds vs Royals
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191650
- 4
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916504
 URL:https://www.espn.com/mlb/game/_/gameId/401916504
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -83,28 +80,26 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916534
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916547@sports-teams-calendar
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
+DTSTART:20270225T200500Z
+DTEND:20270225T230500Z
 SUMMARY:Reds vs Diamondbacks
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191654
- 7
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916547
 URL:https://www.espn.com/mlb/game/_/gameId/401916547
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916565@sports-teams-calendar
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
+DTSTART:20270226T200500Z
+DTEND:20270226T230500Z
 SUMMARY:Reds vs Rockies
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191656
- 5
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916565
 URL:https://www.espn.com/mlb/game/_/gameId/401916565
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -133,41 +128,38 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916597
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916609@sports-teams-calendar
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
+DTSTART:20270301T200500Z
+DTEND:20270301T230500Z
 SUMMARY:Reds vs White Sox
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191660
- 9
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916609
 URL:https://www.espn.com/mlb/game/_/gameId/401916609
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916621@sports-teams-calendar
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270303
+DTSTART:20270302T200500Z
+DTEND:20270302T230500Z
 SUMMARY:Reds vs Padres
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191662
- 1
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916621
 URL:https://www.espn.com/mlb/game/_/gameId/401916621
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916644@sports-teams-calendar
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
+DTSTART:20270304T200500Z
+DTEND:20270304T230500Z
 SUMMARY:Reds vs Athletics
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191664
- 4
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916644
 URL:https://www.espn.com/mlb/game/_/gameId/401916644
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -197,41 +189,38 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916678
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916690@sports-teams-calendar
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
+DTSTART:20270307T200500Z
+DTEND:20270307T230500Z
 SUMMARY:Reds vs Angels
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191669
- 0
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916690
 URL:https://www.espn.com/mlb/game/_/gameId/401916690
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916705@sports-teams-calendar
-DTSTART;VALUE=DATE:20270308
-DTEND;VALUE=DATE:20270309
+DTSTART:20270308T200500Z
+DTEND:20270308T230500Z
 SUMMARY:Reds @ Guardians
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191670
- 5
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916705
 URL:https://www.espn.com/mlb/game/_/gameId/401916705
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916721@sports-teams-calendar
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
+DTSTART:20270309T200500Z
+DTEND:20270309T230500Z
 SUMMARY:Reds vs Brewers
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191672
- 1
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916721
 URL:https://www.espn.com/mlb/game/_/gameId/401916721
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -260,28 +249,26 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916747
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916764@sports-teams-calendar
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270313
+DTSTART:20270312T200500Z
+DTEND:20270312T230500Z
 SUMMARY:Reds vs Mariners
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191676
- 4
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916764
 URL:https://www.espn.com/mlb/game/_/gameId/401916764
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916782@sports-teams-calendar
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+DTSTART:20270313T200500Z
+DTEND:20270313T230500Z
 SUMMARY:Reds vs Rangers
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191678
- 2
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916782
 URL:https://www.espn.com/mlb/game/_/gameId/401916782
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -310,15 +297,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916795
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916818@sports-teams-calendar
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
+DTSTART:20270317T010500Z
+DTEND:20270317T040500Z
 SUMMARY:Reds vs Cubs
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191681
- 8
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916818
 URL:https://www.espn.com/mlb/game/_/gameId/401916818
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -335,15 +321,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916832
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916847@sports-teams-calendar
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270319
+DTSTART:20270318T200500Z
+DTEND:20270318T230500Z
 SUMMARY:Reds vs Dodgers
 LOCATION:Goodyear Ballpark\, Goodyear\, Arizona
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191684
- 7
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916847
 URL:https://www.espn.com/mlb/game/_/gameId/401916847
 TRANSP:TRANSPARENT
 END:VEVENT

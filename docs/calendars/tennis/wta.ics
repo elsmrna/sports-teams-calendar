@@ -72,16 +72,16 @@ URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/925-2027/co
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T203322Z
+DTSTAMP:20270102T122638Z
 UID:espn-tennis-979-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270104
+DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270110
 SUMMARY:Workday Canberra International
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
  /www.espn.com/tennis/scoreboard/tournament/_/eventId/979-2027/competitionT
- ype/4
+ ype/2
 URL:https://www.espn.com/tennis/scoreboard/tournament/_/eventId/979-2027/co
- mpetitionType/4
+ mpetitionType/2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -246,17 +246,6 @@ URL:https://www.espn.com/tennis/schedule/_/type/wta
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T224912Z
-UID:espn-tennis-25-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270221
-SUMMARY:Dubai Duty Free Tennis Championships
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
- /www.espn.com/tennis/schedule/_/type/wta
-URL:https://www.espn.com/tennis/schedule/_/type/wta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261225T203322Z
 UID:espn-tennis-1057-2027@sports-teams-calendar
 DTSTART;VALUE=DATE:20270213
@@ -273,6 +262,17 @@ UID:espn-tennis-1059-2027@sports-teams-calendar
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270228
 SUMMARY:Open Arena Les Sables d'Olonne
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
+ /www.espn.com/tennis/schedule/_/type/wta
+URL:https://www.espn.com/tennis/schedule/_/type/wta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T122638Z
+UID:espn-tennis-25-2027@sports-teams-calendar
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270228
+SUMMARY:Dubai Duty Free Tennis Championships
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
  /www.espn.com/tennis/schedule/_/type/wta
 URL:https://www.espn.com/tennis/schedule/_/type/wta
@@ -345,9 +345,9 @@ URL:https://www.espn.com/tennis/schedule/_/type/wta
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T134858Z
+DTSTAMP:20270102T122638Z
 UID:espn-tennis-713-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270315
+DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270329
 SUMMARY:Miami Open presented by Itau
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
@@ -422,9 +422,9 @@ URL:https://www.espn.com/tennis/schedule/_/type/wta
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T224912Z
+DTSTAMP:20270102T122638Z
 UID:espn-tennis-413-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270418
+DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270503
 SUMMARY:Mutua Madrid Open
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
@@ -444,9 +444,9 @@ URL:https://www.espn.com/tennis/schedule/_/type/wta
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T134858Z
+DTSTAMP:20270102T122638Z
 UID:espn-tennis-414-2027@sports-teams-calendar
-DTSTART;VALUE=DATE:20270502
+DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270517
 SUMMARY:Internazionali BNL d'Italia
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
@@ -708,10 +708,10 @@ URL:https://www.espn.com/tennis/schedule/_/type/wta
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T224912Z
+DTSTAMP:20270102T122638Z
 UID:espn-tennis-959-2027@sports-teams-calendar
 DTSTART;VALUE=DATE:20270927
-DTEND;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271006
 SUMMARY:China Open
 DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nWTA Tour\nhttps:/
  /www.espn.com/tennis/schedule/_/type/wta

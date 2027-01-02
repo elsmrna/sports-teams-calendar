@@ -7,42 +7,27 @@ X-WR-CALNAME:Boston Red Sox
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916423@sports-teams-calendar
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+DTSTART:20270220T180500Z
+DTEND:20270220T210500Z
 SUMMARY:Red Sox @ Rays
 LOCATION:Charlotte Sports Park\, Port Charlotte\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191642
- 3
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916423
 URL:https://www.espn.com/mlb/game/_/gameId/401916423
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916479@sports-teams-calendar
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+DTSTART:20270221T180500Z
+DTEND:20270221T210500Z
 SUMMARY:Red Sox vs Twins
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191647
- 9
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916479
 URL:https://www.espn.com/mlb/game/_/gameId/401916479
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
-UID:espn-mlb-401916498@sports-teams-calendar
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
-SUMMARY:Red Sox vs Cardinals
-LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191649
- 8
-URL:https://www.espn.com/mlb/game/_/gameId/401916498
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -58,15 +43,26 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916493
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
+UID:espn-mlb-401916498@sports-teams-calendar
+DTSTART:20270222T180500Z
+DTEND:20270222T210500Z
+SUMMARY:Red Sox vs Cardinals
+LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916498
+URL:https://www.espn.com/mlb/game/_/gameId/401916498
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916516@sports-teams-calendar
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
+DTSTART:20270223T180500Z
+DTEND:20270223T210500Z
 SUMMARY:Red Sox vs Phillies
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191651
- 6
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916516
 URL:https://www.espn.com/mlb/game/_/gameId/401916516
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -83,15 +79,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916524
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916540@sports-teams-calendar
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
+DTSTART:20270225T180500Z
+DTEND:20270225T210500Z
 SUMMARY:Red Sox vs Orioles
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191654
- 0
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916540
 URL:https://www.espn.com/mlb/game/_/gameId/401916540
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,15 +103,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916555
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916570@sports-teams-calendar
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+DTSTART:20270227T180500Z
+DTEND:20270227T210500Z
 SUMMARY:Red Sox vs Braves
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191657
- 0
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916570
 URL:https://www.espn.com/mlb/game/_/gameId/401916570
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -133,15 +127,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916587
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916607@sports-teams-calendar
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
+DTSTART:20270301T180500Z
+DTEND:20270301T210500Z
 SUMMARY:Red Sox vs Rays
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191660
- 7
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916607
 URL:https://www.espn.com/mlb/game/_/gameId/401916607
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -171,28 +164,26 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916624
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916652@sports-teams-calendar
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
+DTSTART:20270305T180500Z
+DTEND:20270305T210500Z
 SUMMARY:Red Sox @ Rays
 LOCATION:Charlotte Sports Park\, Port Charlotte\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191665
- 2
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916652
 URL:https://www.espn.com/mlb/game/_/gameId/401916652
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916655@sports-teams-calendar
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
+DTSTART:20270305T180500Z
+DTEND:20270305T210500Z
 SUMMARY:Red Sox vs Twins
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191665
- 5
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916655
 URL:https://www.espn.com/mlb/game/_/gameId/401916655
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -209,15 +200,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916666
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916688@sports-teams-calendar
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
+DTSTART:20270307T180500Z
+DTEND:20270307T210500Z
 SUMMARY:Red Sox vs Blue Jays
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191668
- 8
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916688
 URL:https://www.espn.com/mlb/game/_/gameId/401916688
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -246,28 +236,26 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916712
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916724@sports-teams-calendar
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
+DTSTART:20270310T180500Z
+DTEND:20270310T210500Z
 SUMMARY:Red Sox vs Braves
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191672
- 4
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916724
 URL:https://www.espn.com/mlb/game/_/gameId/401916724
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916742@sports-teams-calendar
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270312
+DTSTART:20270311T180500Z
+DTEND:20270311T210500Z
 SUMMARY:Red Sox vs Nationals
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191674
- 2
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916742
 URL:https://www.espn.com/mlb/game/_/gameId/401916742
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -284,15 +272,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916751
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916773@sports-teams-calendar
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+DTSTART:20270313T180500Z
+DTEND:20270313T210500Z
 SUMMARY:Red Sox vs Rays
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191677
- 3
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916773
 URL:https://www.espn.com/mlb/game/_/gameId/401916773
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -309,28 +296,26 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916784
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916799@sports-teams-calendar
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
+DTSTART:20270315T170500Z
+DTEND:20270315T200500Z
 SUMMARY:Red Sox vs Tigers
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191679
- 9
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916799
 URL:https://www.espn.com/mlb/game/_/gameId/401916799
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916826@sports-teams-calendar
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
+DTSTART:20270317T170500Z
+DTEND:20270317T200500Z
 SUMMARY:Red Sox vs Yankees
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191682
- 6
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916826
 URL:https://www.espn.com/mlb/game/_/gameId/401916826
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -347,15 +332,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916838
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916855@sports-teams-calendar
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
+DTSTART:20270319T170500Z
+DTEND:20270319T200500Z
 SUMMARY:Red Sox vs Pirates
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191685
- 5
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916855
 URL:https://www.espn.com/mlb/game/_/gameId/401916855
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -372,15 +356,14 @@ URL:https://www.espn.com/mlb/game/_/gameId/401916869
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T165425Z
+DTSTAMP:20270102T122638Z
 UID:espn-mlb-401916884@sports-teams-calendar
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
+DTSTART:20270321T170500Z
+DTEND:20270321T200500Z
 SUMMARY:Red Sox vs Twins
 LOCATION:JetBlue Park at Fenway South\, Fort Myers\, Florida
-DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nStart time not se
- t yet\n\nMLB · Preseason\nhttps://www.espn.com/mlb/game/_/gameId/40191688
- 4
+DESCRIPTION:WHERE TO WATCH\nChannels not announced yet\n\nMLB · Preseason\
+ nhttps://www.espn.com/mlb/game/_/gameId/401916884
 URL:https://www.espn.com/mlb/game/_/gameId/401916884
 TRANSP:TRANSPARENT
 END:VEVENT

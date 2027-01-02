@@ -21,7 +21,7 @@ URL:https://www.espn.com/college-football/game/_/gameId/401869545/texas-geo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T224912Z
+DTSTAMP:20270102T122638Z
 UID:espn-ncaaf-401874342@sports-teams-calendar
 DTSTART:20270101T210000Z
 DTEND:20270102T003000Z
@@ -29,9 +29,24 @@ SUMMARY:Georgia vs BYU (ABC / ESPN app)
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
 DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN\nStreaming app: ESPN app\n
  \nCollege football · Postseason · College Football Playoff Quarterfinal 
- at the Chick-fil-A Peach Bowl\nhttps://www.espn.com/college-football/game?
- gameId=401874342
-URL:https://www.espn.com/college-football/game?gameId=401874342
+ at the Chick-fil-A Peach Bowl\nhttps://www.espn.com/college-football/game/
+ _/gameId/401874342/byu-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T122638Z
+UID:espn-ncaaf-401874300@sports-teams-calendar
+DTSTART:20270115T003000Z
+DTEND:20270115T040000Z
+SUMMARY:Georgia vs TBD (TNT)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:WHERE TO WATCH\nNational: TNT\n\nCollege football · Postseason
+  · College Football Playoff Semifinal at the Capital One Orange Bowl\nhtt
+ ps://www.espn.com/college-football/game/_/gameId/401874300/tbd-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401874300/tbd-georg
+ ia
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

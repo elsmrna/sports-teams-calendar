@@ -21,7 +21,7 @@ URL:https://www.espn.com/college-football/game/_/gameId/401874295/indiana-b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T224912Z
+DTSTAMP:20270102T122638Z
 UID:espn-ncaaf-401874342@sports-teams-calendar
 DTSTART:20270101T210000Z
 DTEND:20270102T003000Z
@@ -29,9 +29,10 @@ SUMMARY:BYU vs Georgia (ABC / ESPN app)
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
 DESCRIPTION:WHERE TO WATCH\nNational: ABC\, ESPN\nStreaming app: ESPN app\n
  \nCollege football · Postseason · College Football Playoff Quarterfinal 
- at the Chick-fil-A Peach Bowl\nhttps://www.espn.com/college-football/game?
- gameId=401874342
-URL:https://www.espn.com/college-football/game?gameId=401874342
+ at the Chick-fil-A Peach Bowl\nhttps://www.espn.com/college-football/game/
+ _/gameId/401874342/byu-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
+ ia
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
